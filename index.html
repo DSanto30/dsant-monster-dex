@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v3.5 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v4.0 • Sua jornada em Monster Hunter</title>
 <style>
 :root{color-scheme:dark;--bg:#071217;--panel:#101e25;--panel2:#162832;--border:#27424c;--text:#eaf5f3;--muted:#96b0b5;--mint:#6ee7bd;--amber:#f0bf76;--red:#f28e86;--blue:#8bbce7;--r:16px;--shadow:0 12px 35px #0003}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(circle at 85% -10%,#12362f 0,transparent 31rem),var(--bg);color:var(--text)}button,input,select,textarea{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.42}a{color:var(--mint)}.hidden{display:none!important}.app{min-height:100vh;display:grid;grid-template-columns:272px minmax(0,1fr)}
@@ -69,6 +69,20 @@ dialog{border:1px solid #56756d;border-radius:17px;background:#10232b;color:var(
 .avatar .icon-source-dot{position:absolute;right:2px;bottom:2px;width:9px;height:9px;border-radius:50%;background:#6ee7bd;border:1px solid #133127;box-shadow:0 0 0 2px #172d35}
 .icon-selected{border-color:#4b9b7c!important}
 @media(max-width:760px){.iconcontrols .btn{flex:1}}
+
+.eq-row{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.eq-cols{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:860px){.eq-cols{grid-template-columns:1fr}}
+.eq-card{border:1px solid #36575d;background:#142a31;border-radius:12px;padding:13px 15px;margin:0 0 12px;line-height:1.55;font-size:13px}
+.eq-card h3{margin:2px 0 8px}.eq-card h4{margin:14px 0 6px}
+.eq-wrow{padding:3px 0;font-size:13px;line-height:1.5}
+.eq-wname{background:none;border:none;color:var(--mint);font-weight:700;padding:0;text-align:left}
+.eq-wname:hover{text-decoration:underline}
+.eq-mark{color:var(--amber);font-weight:800;font-size:11px}.eq-mark.tgt{color:var(--blue)}
+.eq-sharp{display:inline-flex;width:150px;height:10px;border:1px solid #0008;border-radius:3px;overflow:hidden;vertical-align:middle;background:#222}
+.eq-sharp span{display:block;height:100%}
+.eq-on{color:var(--mint);font-weight:750}.eq-off{color:var(--red);font-weight:750}
+#equipPanel select,#equipPanel input{background:#0e2129;border:1px solid #3a5861;color:var(--text);border-radius:9px;padding:8px 10px;font-size:13px}
 </style>
 </head>
 <body>
@@ -77,7 +91,7 @@ dialog{border:1px solid #56756d;border-radius:17px;background:#10232b;color:var(
 <main>
 <div class="topline"><div><div class="tiny">DSant • Hunter's journal</div><h1 class="title">Seu diário de caçadas<span style="color:var(--mint)">.</span></h1><p class="subtitle">Escolha um jogo, marque caçadas, consulte fraquezas e veja miniaturas do bestiário.</p></div><div class="buttons"><button class="btn" id="iconGalleryBtn">🖼 Ícones offline</button><button class="btn" id="exportBtn">↓ Backup JSON</button><button class="btn" id="importBtn">↑ Importar</button><input class="hiddenfile" id="importFile" type="file" accept="application/json,.json"/><button class="btn warn" id="resetBtn">↺ Zerar</button></div></div>
 <select class="mobilegame" id="mobileGame" aria-label="Selecionar jogo"></select>
-<section class="hero"><div><span id="quality" class="statuspill">BASE CONFERIDA</span><h2 id="gameTitle">Monster Hunter Freedom</h2><p id="gameDesc"></p><div class="tabline"><button class="btn small primary" id="addMonster">＋ Adicionar monstro</button><button class="btn small ghost" id="globalBtn">☷ Catálogo da franquia</button><button class="btn small ghost" id="calculatorBtn">⚔ Calculadora de dano</button><a class="btn small ghost" id="guideBtn" href="https://www.monsterhunterwiki.org/wiki/Monsters" target="_blank" rel="noopener">↗ Guia de monstros</a></div><p class="hint" style="max-width:290px">Fraquezas, zonas de dano e drops conferidos por jogo. Quando a tabela é de uma versão correspondente, isso fica avisado no monstro.</p><div class="seal" aria-hidden="true">⚔</div></section>
+<section class="hero"><div><span id="quality" class="statuspill">BASE CONFERIDA</span><h2 id="gameTitle">Monster Hunter Freedom</h2><p id="gameDesc"></p><div class="tabline"><button class="btn small primary" id="addMonster">＋ Adicionar monstro</button><button class="btn small ghost" id="globalBtn">☷ Catálogo da franquia</button><button class="btn small ghost" id="calculatorBtn">⚔ Calculadora de dano</button><button class="btn small ghost" id="equipBtn">🛡 Armas e armaduras</button><a class="btn small ghost" id="guideBtn" href="https://www.monsterhunterwiki.org/wiki/Monsters" target="_blank" rel="noopener">↗ Guia de monstros</a></div><p class="hint" style="max-width:290px">Fraquezas, zonas de dano e drops conferidos por jogo. Quando a tabela é de uma versão correspondente, isso fica avisado no monstro.</p><div class="seal" aria-hidden="true">⚔</div></section>
 <section class="stats" aria-label="Estatísticas"><div class="stat"><div class="val" id="statTotal">0</div><div class="lab">Monstros no jogo</div></div><div class="stat"><div class="val" id="statDone">0</div><div class="lab">Já enfrentados</div></div><div class="stat"><div class="val" id="statKills">0</div><div class="lab">Abates registrados</div></div><div class="stat"><div class="val" id="statCap">0</div><div class="lab">Capturas registradas</div><div class="progress"><span id="statProgress" style="width:0%"></span></div></div></section>
 <div class="toolbar"><div class="searchwrap"><span>⌕</span><input id="search" type="search" placeholder="Buscar monstro..." autocomplete="off" aria-label="Buscar monstro" /></div><select id="sizeFilter" aria-label="Categoria"><option value="all">Todos os tamanhos</option><option value="L">Monstros grandes</option><option value="S">Monstros pequenos</option></select><select id="statusFilter" aria-label="Progresso"><option value="all">Todo o progresso</option><option value="pending">Não enfrentados</option><option value="done">Já enfrentados</option><option value="captured">Já capturados</option></select></div>
 <div class="subbar"><div><strong id="resultCount" style="color:#d7f5e9">0 monstros</strong> <span id="rosterNotice"></span></div><div class="chips"><button class="chip active" id="sortAlpha">A–Z</button><button class="chip" id="sortRecent">Mais caçados</button></div></div>
@@ -101,6 +115,15 @@ dialog{border:1px solid #56756d;border-radius:17px;background:#10232b;color:var(
 <div class="calc-result"><div class="calc-num"><strong id="outRaw">—</strong><span>Dano físico estimado</span></div><div class="calc-num"><strong id="outElement">—</strong><span>Dano elemental estimado</span></div><div class="calc-num total"><strong id="outTotal">—</strong><span>Por acerto (soma aproximada)</span></div></div>
 <div class="proofbox"><strong>Importante:</strong> valores 1,00 para missão e fúria são hipóteses neutras, não os multiplicadores reais de todas as missões. O valor de movimento precisa ser informado pelo usuário; não corresponde automaticamente ao nome da arma. Afiação vermelha/laranja/amarela pode incluir ajustes adicionais de golpe no jogo que não são modelados aqui.</div>
 <div class="calc-source">Fórmula e multiplicadores: <a href="https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/78652/damage-formula" target="_blank" rel="noopener">guia de cálculo de MHFU</a>. Zonas de acerto: páginas por monstro de <a href="https://mh.mtwildwood.net/mhfu/monsters/" target="_blank" rel="noopener">Mt. Wildwood</a> (com referências ao guia oficial de MHFU). Modelo: dano bruto/5,2 etc. × movimento × afiação × zona × modificadores, mais dano elemental/10 × afiação elemental × zona elemental × modificadores.</div>
+</section>
+
+<section id="equipPanel" class="calc-panel hidden" aria-label="Árvores de armas e armaduras">
+<div class="tiny">ARMAS E ARMADURAS</div><h2>Árvore de criação e montador de sets</h2>
+<p class="calc-intro">Acompanhe a evolução da sua arma, veja o que falta e contra quem caçar, e teste sets de armadura antes de farmar as peças. Os dados de cada jogo carregam sob demanda.</p>
+<div class="eq-row"><label>Jogo <select id="equipGame"></select></label>
+<button class="btn small" id="eqTabWeapons">⚔ Armas</button>
+<button class="btn small" id="eqTabArmor">🛡 Armaduras / Montador de sets</button></div>
+<div id="equipBody"></div>
 </section>
 <div id="monsterGrid" class="monster-grid"></div>
 <div class="footer">DSant Monster Dex v2.0 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
@@ -398,6 +421,278 @@ refreshIconLibrary();
 
 resetCalcMonsters();render();save();
 })();
+
+/* ===== DSant Monster Dex — Armas e armaduras (Etapa 2) =====
+   Dados por jogo em data/<jogo>.json, carregados sob demanda.
+   Progresso salvo em localStorage na chave dsant-monster-dex-equip-v1. */
+const EQ_GAMES=[
+ {id:'mhfu',label:'Monster Hunter Freedom Unite'},
+ {id:'mhf2',label:'Monster Hunter Freedom 2 (derivado do MHFU)'},
+ {id:'mhp3',label:'Monster Hunter Portable 3rd'},
+ {id:'mhgu',label:'Monster Hunter Generations Ultimate'},
+ {id:'mh4u',label:'Monster Hunter 4 Ultimate'},
+ {id:'mh3u',label:'Monster Hunter 3 Ultimate'},
+ {id:'mhw',label:'Monster Hunter: World / Iceborne'},
+ {id:'mhr',label:'Monster Hunter Rise / Sunbreak'},
+ {id:'mhwilds',label:'Monster Hunter Wilds'}
+];
+const EQ_STORE='dsant-monster-dex-equip-v1';
+const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
+const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
+const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
+let eqData=null,eqGame='mhfu',eqTab='weapons',eqType=null,eqQuery='',eqSelWeapon=null,eqArmorQuery='';
+let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
+eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};
+function eqSave(){try{localStorage.setItem(EQ_STORE,JSON.stringify(eqState))}catch(e){}}
+function eqEsc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function eqSet(){if(!eqState.sets[eqGame])eqState.sets[eqGame]={pieces:{},decos:[],charm:{s1:'',p1:0,s2:'',p2:0}};return eqState.sets[eqGame]}
+async function eqLoad(game){
+ eqGame=game;eqData=null;eqSelWeapon=null;
+ const box=$('equipBody');box.innerHTML='<div class="emptybox">Carregando dados de equipamentos…</div>';
+ try{
+  const r=await fetch('data/'+game+'.json');
+  if(!r.ok)throw new Error('HTTP '+r.status);
+  eqData=await r.json();
+  eqType=(eqData.weaponTypes&&eqData.weaponTypes[0]&&eqData.weaponTypes[0].id)||null;
+  eqRender();
+ }catch(e){
+  box.innerHTML='<div class="emptybox"><strong>Dados de equipamentos indisponíveis</strong><br>Não foi possível carregar <code>data/'+eqEsc(game)+'.json</code> ('+eqEsc(e.message)+').<br>Se você abriu o app como arquivo local (offline), essa seção precisa do site publicado ou dos arquivos <code>data/</code> ao lado do HTML. O restante do Dex continua funcionando normalmente.<br><button class="btn small primary" style="margin-top:12px" onclick="eqLoad(eqGame)">Tentar de novo</button></div>';
+ }
+}
+function eqWeaponById(id){return eqData.weapons.find(w=>w.id===id)}
+function eqArmorById(id){return eqData.armor.find(a=>a.id===id)}
+function eqDecoById(id){return (eqData.decorations||[]).find(d=>d.id===id)}
+function eqSources(item){
+ const src=(eqData.itemSources||{})[item];
+ if(!src||!src.length)return '';
+ return ' <span class="hint">← '+src.map(m=>'<a href="#" onclick="return eqGoMonster(\''+eqEsc(m).replace(/'/g,"\\'")+'\')">'+eqEsc(m)+'</a>').join(', ')+'</span>';
+}
+function eqGoMonster(name){
+ try{
+  if(typeof gameMap!=='undefined'&&gameMap[eqGame]){core.selected=eqGame;core.global=false;core.calculator=false;core.query=name;const s=$('search');if(s)s.value=name;render();const g=$('monsterGrid');if(g)g.scrollIntoView({behavior:'smooth'});}
+ }catch(e){}
+ return false;
+}
+function eqMatsHtml(mats){
+ if(!mats||!mats.length)return '<span class="hint">sem materiais listados na fonte</span>';
+ return mats.map(m=>eqEsc(m[0])+' ×'+m[1]+eqSources(m[0])).join('<br>');
+}
+function eqSharpHtml(w){
+ const bar=arr=>{if(!arr)return '';const tot=arr.reduce((a,b)=>a+b,0)||1;return '<span class="eq-sharp">'+arr.map((v,i)=>v>0?'<span title="'+EQ_COLOR_NAMES[i]+': '+v+'" style="background:'+EQ_COLORS[i]+';width:'+Math.max(3,100*v/tot)+'%"></span>':'').join('')+'</span>'};
+ let h=bar(w.sharpness);
+ if(w.sharpnessPlus)h+=' <span class="hint">c/ Artisan:</span> '+bar(w.sharpnessPlus);
+ return h||'<span class="hint">afiação não listada na fonte</span>';
+}
+function eqRender(){
+ if(!eqData)return;
+ $('equipGame').value=eqGame;
+ $('eqTabWeapons').classList.toggle('primary',eqTab==='weapons');
+ $('eqTabArmor').classList.toggle('primary',eqTab==='armor');
+ let head='<p class="hint">'+eqEsc(eqData.credit||'')+(eqData.note?' '+eqEsc(eqData.note):'')+'</p>';
+ $('equipBody').innerHTML=head+(eqTab==='weapons'?eqWeaponsHtml():eqArmorHtml());
+}
+function eqWeaponsHtml(){
+ const types=eqData.weaponTypes||[];
+ let h='<div class="eq-row"><label>Tipo <select onchange="eqType=this.value;eqRender()">'+types.map(t=>'<option value="'+eqEsc(t.id)+'"'+(t.id===eqType?' selected':'')+'>'+eqEsc(t.label)+'</option>').join('')+'</select></label>'
+ +'<input type="search" placeholder="Buscar arma…" value="'+eqEsc(eqQuery)+'" oninput="eqQuery=this.value;eqRenderTree()">'
+ +'<span class="hint">Marque sua arma atual e o alvo para ver o caminho de evolução e contra quem caçar.</span></div>'
+ +'<div class="eq-cols"><div id="eqTree">'+eqTreeHtml()+'</div><div id="eqWeaponDetail">'+eqWeaponDetailHtml()+'</div></div>';
+ return h;
+}
+function eqRenderTree(){const t=$('eqTree');if(t)t.innerHTML=eqTreeHtml()}
+function eqTreeHtml(){
+ const list=eqData.weapons.filter(w=>w.type===eqType);
+ const ids=new Set(list.map(w=>w.id));
+ const q=eqQuery.trim().toLowerCase();
+ const match=w=>!q||w.name.toLowerCase().includes(q);
+ const cur=eqState.current[eqGame],tgt=eqState.target[eqGame];
+ const row=(w,depth)=>{
+  const marks=(w.id===cur?' <span class="eq-mark">★ atual</span>':'')+(w.id===tgt?' <span class="eq-mark tgt">◎ alvo</span>':'');
+  const el=w.element?' · '+eqEsc(w.element.type)+' '+w.element.value:(w.status?' · '+eqEsc(w.status.type)+' '+w.status.value:'');
+  let s='<div class="eq-wrow" style="margin-left:'+(depth*16)+'px"><button class="eq-wname" onclick="eqSelWeapon=\''+w.id+'\';eqRender()">'+eqEsc(w.name)+'</button>'
+   +'<span class="hint">ATK '+w.attack+el+(w.affinity?' · afin. '+w.affinity+'%':'')+' · R'+(w.rarity??'?')+'</span>'+marks+'</div>';
+  for(const n of (w.next||[])){const c=eqWeaponById(n);if(c&&ids.has(n))s+=row(c,depth+1)}
+  return s;
+ };
+ if(q){
+  const hits=list.filter(match);
+  return hits.length?hits.map(w=>row(w,0)).join(''):'<div class="emptybox">Nenhuma arma encontrada.</div>';
+ }
+ const roots=list.filter(w=>!w.prev||!ids.has(w.prev));
+ return roots.map(w=>row(w,0)).join('')||'<div class="emptybox">Sem armas deste tipo na fonte.</div>';
+}
+function eqPathTo(fromId,toId){
+ if(!fromId||!toId)return null;
+ const prev={};const queue=[fromId];prev[fromId]=null;
+ while(queue.length){const id=queue.shift();if(id===toId)break;const w=eqWeaponById(id);if(!w)continue;
+  for(const n of (w.next||[]))if(!(n in prev)){prev[n]=id;queue.push(n)}}
+ if(!(toId in prev))return null;
+ const path=[];let c=toId;while(c){path.unshift(c);c=prev[c]}return path;
+}
+function eqWeaponDetailHtml(){
+ const w=eqSelWeapon?eqWeaponById(eqSelWeapon):null;
+ const cur=eqState.current[eqGame],tgt=eqState.target[eqGame];
+ let h='';
+ if(w){
+  const ranged=['bow','light-bowgun','heavy-bowgun'].includes(w.type);
+  h+='<div class="eq-card"><h3>'+eqEsc(w.name)+'</h3>'
+  +'<p>Ataque <strong>'+w.attack+'</strong>'+(w.element?' · '+eqEsc(w.element.type)+' '+w.element.value:'')+(w.status?' · '+eqEsc(w.status.type)+' '+w.status.value:'')
+  +(w.affinity?' · Afinidade '+w.affinity+'%':'')+' · Raridade '+(w.rarity??'?')+' · Slots: '+((w.slots||[]).length?(w.slots.join('+')):'nenhum')
+  +(w.defenseBonus?' · Defesa +'+w.defenseBonus:'')+'</p>'
+  +'<p>Afiação: '+eqSharpHtml(w)+'</p>'
+  +(w.skills&&w.skills.length?'<p>Habilidades: '+w.skills.map(s=>eqEsc(s[0])+' Lv'+s[1]).join(', ')+'</p>':'')
+  +'<p><strong>Criar</strong>'+(w.create&&w.create.cost?' ('+w.create.cost+'z)':'')+':<br>'+eqMatsHtml(w.create&&w.create.mats)+'</p>'
+  +'<p><strong>Melhorar</strong>'+(w.upgrade&&w.upgrade.cost?' ('+w.upgrade.cost+'z)':'')+':<br>'+eqMatsHtml(w.upgrade&&w.upgrade.mats)+'</p>'
+  +'<div class="eq-row"><button class="btn small" onclick="eqState.current[eqGame]=\''+w.id+'\';eqSave();eqRender()">★ É minha arma atual</button>'
+  +'<button class="btn small" onclick="eqState.target[eqGame]=\''+w.id+'\';eqSave();eqRender()">◎ Quero evoluir até aqui</button>'
+  +(eqGame==='mhfu'&&!ranged?'<button class="btn small primary" onclick="eqSendCalc(\''+w.id+'\')">⚔ Enviar à calculadora</button>':'')
+  +'</div>'
+  +(ranged?'<p class="hint">Arma à distância: a calculadora atual modela só corpo a corpo do MHFU.</p>':'')
+  +(eqGame!=='mhfu'?'<p class="hint">Calculadora de dano: por enquanto só MHFU (fórmulas variam por geração).</p>':'')
+  +'</div>';
+ }
+ // Caminho de evolução atual -> alvo
+ if(cur&&tgt&&cur!==tgt){
+  const path=eqPathTo(cur,tgt);
+  h+='<div class="eq-card"><h3>Caminho de evolução</h3>';
+  if(!path){h+='<p>O alvo não é evolução direta da sua arma atual nesta árvore. Marque como atual uma arma anterior ao alvo.</p>'}
+  else{
+   const total={};let cost=0;
+   h+='<ol>'+path.slice(1).map(id=>{const s=eqWeaponById(id);const mats=(s.upgrade&&s.upgrade.mats)||[];
+     mats.forEach(m=>total[m[0]]=(total[m[0]]||0)+m[1]);cost+=(s.upgrade&&s.upgrade.cost)||0;
+     return '<li><strong>'+eqEsc(s.name)+'</strong>'+(s.upgrade&&s.upgrade.cost?' ('+s.upgrade.cost+'z)':'')+'<br>'+eqMatsHtml(mats)+'</li>'}).join('')+'</ol>'
+    +'<p><strong>Total para chegar lá</strong>'+(cost?' ('+cost+'z)':'')+':<br>'+eqMatsHtml(Object.entries(total))+'</p>';
+  }
+  h+='</div>';
+ }else if(cur||tgt){
+  h+='<div class="eq-card"><h3>Caminho de evolução</h3><p class="hint">Marque a arma atual (★) e o alvo (◎) para ver os passos, materiais e monstros.</p></div>';
+ }
+ return h||'<div class="emptybox">Selecione uma arma na árvore.</div>';
+}
+function eqSendCalc(id){
+ const w=eqWeaponById(id);if(!w)return;
+ const map={'great-sword':'greatsword','long-sword':'longsword','sword-and-shield':'sns','dual-blades':'duals','hammer':'hammer','hunting-horn':'horn','lance':'lance','gunlance':'gunlance'};
+ if(!map[w.type])return;
+ core.calculator=true;core.global=false;render();
+ $('calcWeapon').value=map[w.type];$('calcRaw').value=w.attack;
+ if(w.element){$('calcElement').value=w.element.type.toLowerCase();$('calcElementValue').value=w.element.value}
+ else{$('calcElement').value='none';$('calcElementValue').value=0}
+ if(w.sharpness){let best=0;w.sharpness.forEach((v,i)=>{if(v>0)best=i});
+  $('calcSharp').value=['red','orange','yellow','green','blue','white','purple'][best]}
+ if(typeof calculateDamage==='function')calculateDamage();
+ $('calculatorPanel').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function eqArmorHtml(){
+ const set=eqSet();
+ const q=eqArmorQuery.trim().toLowerCase();
+ let h='<div class="eq-row"><input type="search" placeholder="Filtrar peças…" value="'+eqEsc(eqArmorQuery)+'" oninput="eqArmorQuery=this.value;eqRender()">'
+ +'<span class="hint">Monte o set, teste as habilidades e veja a lista de farm antes de correr atrás das peças.</span></div><div class="eq-cols"><div>';
+ for(const [part,label] of EQ_PARTS){
+  const pieces=eqData.armor.filter(a=>a.part===part&&(!q||a.name.toLowerCase().includes(q)));
+  h+='<div class="eq-card"><label><strong>'+label+'</strong><br><select style="width:100%" onchange="eqSet().pieces[\''+part+'\']=this.value||null;eqSave();eqRender()">'
+   +'<option value="">— nenhuma —</option>'
+   +pieces.map(a=>'<option value="'+a.id+'"'+(set.pieces[part]===a.id?' selected':'')+'>'+eqEsc(a.name)+' (Def '+a.defense+(a.class?', '+eqEsc(a.class):'')+')</option>').join('')
+   +'</select></label>';
+  const sel=set.pieces[part]?eqArmorById(set.pieces[part]):null;
+  if(sel)h+='<p class="hint">Def '+sel.defense+(sel.defenseMax?'–'+sel.defenseMax:'')+' · Res F/Á/T/G/D: '+(sel.res||[]).join('/')+' · Slots: '+((sel.slots||[]).join('+')||'0')
+   +'<br>'+(sel.skills||[]).map(s=>eqEsc(s[0])+' '+(eqData.skillSystem==='points'?(s[1]>0?'+':'')+s[1]:'Lv'+s[1])).join(' · ')+'</p>';
+  h+='</div>';
+ }
+ // Decorações
+ const decos=eqData.decorations||[];
+ h+='<div class="eq-card"><strong>Decorações</strong><div class="eq-row"><select id="eqDecoPick">'
+  +decos.map(d=>'<option value="'+d.id+'">'+eqEsc(d.name)+' ('+d.slots+' slot'+(d.slots>1?'s':'')+(d.kind?', '+d.kind:'')+') — '+(d.skills||[]).map(s=>eqEsc(s[0])+' '+(eqData.skillSystem==='points'?(s[1]>0?'+':'')+s[1]:'Lv'+s[1])).join(', ')+'</option>').join('')
+  +'</select><button class="btn small" onclick="eqSet().decos.push(document.getElementById(\'eqDecoPick\').value);eqSave();eqRender()">Adicionar</button></div>'
+  +set.decos.map((id,i)=>{const d=eqDecoById(id);return d?'<div class="eq-wrow">'+eqEsc(d.name)+' <button class="btn small ghost" onclick="eqSet().decos.splice('+i+',1);eqSave();eqRender()">remover</button></div>':''}).join('')
+  +'</div>';
+ // Talismã manual
+ const ch=set.charm;
+ h+='<div class="eq-card"><strong>Talismã (manual)</strong><p class="hint">Talismãs aleatórios: digite o que o seu tem.</p>'
+  +'<div class="eq-row"><input placeholder="Habilidade 1" value="'+eqEsc(ch.s1)+'" onchange="eqSet().charm.s1=this.value;eqSave();eqRender()">'
+  +'<input type="number" style="width:70px" value="'+ch.p1+'" onchange="eqSet().charm.p1=+this.value||0;eqSave();eqRender()">'
+  +'<input placeholder="Habilidade 2" value="'+eqEsc(ch.s2)+'" onchange="eqSet().charm.s2=this.value;eqSave();eqRender()">'
+  +'<input type="number" style="width:70px" value="'+ch.p2+'" onchange="eqSet().charm.p2=+this.value||0;eqSave();eqRender()"></div></div>';
+ h+='</div><div>'+eqSetSummaryHtml()+'</div></div>';
+ return h;
+}
+function eqSetSummaryHtml(){
+ const set=eqSet();
+ const pieces=EQ_PARTS.map(([p])=>set.pieces[p]?eqArmorById(set.pieces[p]):null).filter(Boolean);
+ const decos=set.decos.map(eqDecoById).filter(Boolean);
+ const defense=pieces.reduce((s,a)=>s+(a.defense||0),0);
+ const defenseMax=pieces.reduce((s,a)=>s+(a.defenseMax||a.defense||0),0);
+ const res=[0,0,0,0,0];pieces.forEach(a=>(a.res||[]).forEach((v,i)=>res[i]+=v));
+ const slotCap=pieces.reduce((s,a)=>s+(a.slots||[]).reduce((x,y)=>x+y,0),0);
+ const slotUsed=decos.reduce((s,d)=>s+(d.slots||0),0);
+ // skills
+ const tot={};
+ const chest=set.pieces.chest?eqArmorById(set.pieces.chest):null;
+ let torsoMult=1;
+ if(eqData.skillSystem==='points'){
+  const torsoPieces=pieces.filter(a=>a.part!=='chest'&&(a.skills||[]).some(s=>(s[0]==='Torso Inc'||s[0]==='Torso Up')&&s[1]>0)).length;
+  torsoMult=1+torsoPieces;
+ }
+ for(const a of pieces){const mult=(chest&&a.id===chest.id)?torsoMult:1;
+  for(const [name,val] of (a.skills||[])){if(name==='Torso Inc'||name==='Torso Up')continue;tot[name]=(tot[name]||0)+val*mult}}
+ for(const d of decos)for(const [name,val] of (d.skills||[]))tot[name]=(tot[name]||0)+val;
+ const ch=set.charm;
+ if(ch.s1&&ch.p1)tot[ch.s1]=(tot[ch.s1]||0)+ch.p1;
+ if(ch.s2&&ch.p2)tot[ch.s2]=(tot[ch.s2]||0)+ch.p2;
+ let skillRows='';
+ const entries=Object.entries(tot).sort((a,b)=>b[1]-a[1]);
+ if(eqData.skillSystem==='points'){
+  skillRows=entries.map(([name,pts])=>{
+   const th=((eqData.skills||{})[name]||{}).thresholds||[];
+   let active=null,next=null;
+   for(const [t,label] of th){if(pts>=t&&t>0)active=[t,label];if(pts<=t&&t<0)active=[t,label]}
+   const pos=th.filter(t=>t[0]>pts&&t[0]>0).sort((a,b)=>a[0]-b[0])[0];
+   if(pos)next='faltam '+(pos[0]-pts)+' p/ '+pos[1];
+   const cls=active?(active[0]>0?'eq-on':'eq-off'):'';
+   return '<div class="eq-wrow"><span class="'+cls+'">'+eqEsc(name)+' '+(pts>0?'+':'')+pts+'</span>'+(active?' <strong>'+eqEsc(active[1])+'</strong>':'')+(next?' <span class="hint">('+next+')</span>':'')+'</div>';
+  }).join('');
+ }else{
+  skillRows=entries.map(([name,lvl])=>{
+   const max=((eqData.skills||{})[name]||{}).max;
+   const eff=max?Math.min(lvl,max):lvl;
+   return '<div class="eq-wrow"><span class="eq-on">'+eqEsc(name)+' Lv'+eff+'</span>'+(max&&lvl>max?' <span class="hint">(soma '+lvl+', teto '+max+')</span>':max?' <span class="hint">/ '+max+'</span>':'')+'</div>';
+  }).join('');
+  // set/group bonus
+  const setCount={};
+  for(const a of pieces)for(const ss of (a.setSkills||[])){setCount[ss.name]=Math.max(setCount[ss.name]||0,pieces.filter(p=>(p.setSkills||[]).some(x=>x.name===ss.name)).length)}
+  const bonusRows=Object.entries(setCount).map(([name,count])=>{
+   const reqs=[...new Set(pieces.flatMap(a=>(a.setSkills||[]).filter(x=>x.name===name).map(x=>x.piecesRequired)))].sort((x,y)=>x-y);
+   const on=reqs.filter(r=>count>=r);
+   return '<div class="eq-wrow"><span class="'+(on.length?'eq-on':'')+'">'+eqEsc(name)+'</span> <span class="hint">'+count+' peça(s); ativa com '+reqs.join('/')+'</span></div>';
+  }).join('');
+  if(bonusRows)skillRows+='<h4>Bônus de conjunto</h4>'+bonusRows;
+ }
+ // farm list
+ const farm={};let cost=0;
+ for(const a of pieces){(a.mats||[]).forEach(m=>farm[m[0]]=(farm[m[0]]||0)+m[1]);cost+=a.cost||0}
+ for(const d of decos){(d.mats||[]).forEach(m=>farm[m[0]]=(farm[m[0]]||0)+m[1]);cost+=d.cost||0}
+ return '<div class="eq-card"><h3>Set montado</h3>'
+  +'<p>Defesa <strong>'+defense+(defenseMax!==defense?'–'+defenseMax:'')+'</strong> · Resistências F/Á/T/G/D: '+res.join('/')
+  +'<br>Slots: '+slotUsed+'/'+slotCap+(slotUsed>slotCap?' <span class="eq-off">⚠ decorações não cabem</span>':'')
+  +(torsoMult>1?'<br><span class="hint">Torso Inc: pontos do peito ×'+torsoMult+'</span>':'')+'</p>'
+  +'<h4>Habilidades</h4>'+(skillRows||'<p class="hint">Escolha peças para ver as habilidades.</p>')
+  +'<h4>Lista de farm</h4>'+(Object.keys(farm).length?'<p>'+eqMatsHtml(Object.entries(farm).sort())+(cost?'<br><span class="hint">Custo total: '+cost+'z</span>':'')+'</p>':'<p class="hint">Sem materiais listados para as peças escolhidas.</p>')
+  +'</div>';
+}
+function eqInit(){
+ const sel=$('equipGame');
+ sel.innerHTML=EQ_GAMES.map(g=>'<option value="'+g.id+'">'+eqEsc(g.label)+'</option>').join('');
+ sel.addEventListener('change',()=>eqLoad(sel.value));
+ $('eqTabWeapons').addEventListener('click',()=>{eqTab='weapons';eqRender()});
+ $('eqTabArmor').addEventListener('click',()=>{eqTab='armor';eqRender()});
+ const btn=$('equipBtn'),panel=$('equipPanel');
+ btn.addEventListener('click',()=>{
+  const open=panel.classList.toggle('hidden')===false;
+  btn.classList.toggle('primary',open);
+  if(open){if(!eqData)eqLoad(eqGame);panel.scrollIntoView({behavior:'smooth',block:'start'})}
+ });
+}
+eqInit();
+
 </script>
 </body>
 </html>
