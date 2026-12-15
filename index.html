@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v5.2 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v5.3 • Sua jornada em Monster Hunter</title>
 <style id="home-critical">
 html{background:#000}
 body.home-ativa{overflow:hidden}
@@ -177,10 +177,11 @@ dialog{border:1px solid #56756d;border-radius:17px;background:#10232b;color:var(
 .cac-wrap h3{margin:18px 0 8px;font-size:18px}
 .cac-sub{color:var(--cac-muted);margin:0 0 14px;max-width:62ch}
 
-/* Faixa do modo demonstração: impossível confundir com conta real */
-.cac-demo-banner{border:2px dashed var(--cac-amber);background:#2a2410;color:#ffe9b8;
-  border-radius:14px;padding:14px 16px;margin:0 0 16px;font-weight:700}
-.cac-demo-banner small{display:block;font-weight:600;color:#e8d5a0;margin-top:4px}
+/* Tela "em breve" enquanto o servidor não está ligado */
+.cac-breve{border:2px dashed var(--cac-border);background:var(--cac-panel);
+  border-radius:16px;padding:22px 18px;margin:0 0 16px}
+.cac-breve h3{margin-top:0}
+.cac-breve p{color:var(--cac-muted);margin:0 0 10px;max-width:62ch}
 
 /* Abas internas da seção */
 .cac-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
@@ -300,7 +301,7 @@ button.cac-hunter:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V5.2</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V5.3</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas, drops e calculadora</small></button>
@@ -388,7 +389,7 @@ function navIr(view){
 </section>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v5.2 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v5.3 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -711,7 +712,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v5.2';
+const EQ_VERSION='v5.3';
 let eqData=null,eqGame='mhfu',eqTab='weapons',eqType='sword-and-shield',eqQuery='',eqSelWeapon=null,eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};
@@ -722,7 +723,7 @@ const EQ_CACHE={};
 function eqFetch(game){
  if(EQ_CACHE[game])return EQ_CACHE[game];
  EQ_CACHE[game]=(async()=>{
-  const r=await fetch('data/'+game+'.json?v=16');
+  const r=await fetch('data/'+game+'.json?v=17');
   if(!r.ok)throw new Error('HTTP '+r.status);
   return await r.json();
  })();
@@ -1502,9 +1503,9 @@ if(_equipBtnBig)_equipBtnBig.addEventListener('click',function(){const home=docu
      4. No drawer, adicione a opção "Caçadores" chamando navIr('cacadores')
         e trate 'cacadores' no navIr: esconder splash/sns/equip, mostrar
         #cacadoresPanel e chamar cacOpen().
-   Sem as chaves abaixo, roda em MODO DEMONSTRAÇÃO LOCAL (rotulado na tela,
-   dados fictícios só neste aparelho). Com as chaves, usa o Supabase de
-   verdade (auth + tabelas + realtime). NUNCA coloque a chave
+   Sem as chaves abaixo, a seção mostra apenas a tela honesta de "em breve"
+   (sem contas, perfis ou mensagens de mentira). Com as chaves, usa o
+   Supabase de verdade (auth + tabelas + realtime). NUNCA coloque a chave
    service_role/secret aqui: só a anon/publishable, que é pública.
    ========================================================================== */
 
@@ -1515,10 +1516,9 @@ const SUPABASE_URL = '';
 const SUPABASE_ANON_KEY = '';
 /* ================================================================= */
 
-const CAC_DEMO = !(SUPABASE_URL && SUPABASE_ANON_KEY);
+const CAC_SEM_SERVIDOR = !(SUPABASE_URL && SUPABASE_ANON_KEY);
 const CAC_Q = "'"; /* aspas simples p/ montar onclick sem escapes */
 const CAC_CDN = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js';
-const CAC_DEMO_STORE = 'dsant-dex-cacadores-demo-v1';
 
 const CAC_GAMES = [
   ['mhwilds', 'Monster Hunter Wilds'], ['mhrs', 'Monster Hunter Rise: Sunbreak'],
@@ -1557,73 +1557,6 @@ const CAC_REASONS = [
   ['spam', 'Spam'], ['ofensa', 'Ofensa'], ['assedio', 'Assédio'],
   ['conteudo-improprio', 'Conteúdo impróprio'], ['outro', 'Outro']
 ];
-
-/* ------------------------- dados fictícios (demo) ------------------------ */
-function cacDemoHunters() {
-  return [
-    { id: 'demo-1', hunter_name: 'RathalosRei', avatar_monster: 'Rathalos', bio: 'Caçador fictício da demonstração. Adoro caçadas em grupo no MHFU.', games: ['mhfu', 'mhp3'], platforms: ['emulador'], hr: 9, mr: null, favorite_weapon: 'great-sword', play_time: 'noite', timezone: 'America/Sao_Paulo', discord: 'rathalosrei.demo', role: 'hunter' },
-    { id: 'demo-2', hunter_name: 'LunaSnS', avatar_monster: 'Nargacuga', bio: 'Perfil de mentira para testar a busca. Espada e escudo sempre.', games: ['mhfu', 'mhgu', 'mhr'], platforms: ['switch', 'emulador'], hr: 120, mr: 40, favorite_weapon: 'sword-and-shield', play_time: 'tarde', timezone: 'America/Sao_Paulo', discord: 'lunasns.demo', role: 'hunter' },
-    { id: 'demo-3', hunter_name: 'TigrexBrabo', avatar_monster: 'Tigrex', bio: 'Outro caçador fictício. Farmando set no Portable 3rd.', games: ['mhp3', 'mh3u'], platforms: ['emulador', 'ps4'], hr: 6, mr: null, favorite_weapon: 'hammer', play_time: 'madrugada', timezone: 'America/Fortaleza', discord: '', role: 'hunter' },
-    { id: 'demo-4', hunter_name: 'YukiArqueira', avatar_monster: 'Mizutsune', bio: 'Demonstração: arco no Rise e no Wilds, quase toda noite.', games: ['mhr', 'mhrs', 'mhwilds'], platforms: ['pc', 'ps5'], hr: 300, mr: 180, favorite_weapon: 'bow', play_time: 'noite', timezone: 'America/Sao_Paulo', discord: 'yukiarqueira.demo', role: 'hunter' },
-    { id: 'demo-5', hunter_name: 'VelhoFerreiro', avatar_monster: 'Gravios', bio: 'Fictício também. Desde o MH1, ajudo quem está começando.', games: ['mh1', 'mhf', 'mhfu', 'mhw'], platforms: ['pc', 'emulador'], hr: 999, mr: 500, favorite_weapon: 'lance', play_time: 'manha', timezone: 'America/Bahia', discord: '', role: 'mod' }
-  ];
-}
-function cacDemoSeedMessages() {
-  var agora = Date.now();
-  function m(id, room, author, body, minAtras) {
-    return { id: id, room_id: room, author_id: author, body: body,
-             created_at: new Date(agora - minAtras * 60000).toISOString(), deleted_at: null };
-  }
-  return [
-    m('demo-m1', 'geral', 'demo-5', 'Bem-vindo à demonstração dos Caçadores! Nada aqui é real ainda.', 50),
-    m('demo-m2', 'geral', 'demo-2', 'Quando ligar no Supabase, esta sala vira o chat de verdade da guilda.', 42),
-    m('demo-m3', 'mhfu', 'demo-1', 'Alguém para caçar Tigrex hoje à noite? (mensagem fictícia)', 30),
-    m('demo-m4', 'mhfu', 'demo-2', 'Eu vou! Levo espada e escudo de veneno. (fictício)', 25),
-    m('demo-m5', 'mhp3', 'demo-3', 'Farmando Zinogre no Portable 3rd, sala aberta. (fictício)', 15)
-  ];
-}
-function cacDemoCreateState() {
-  return { user: null, profile: null, hunters: cacDemoHunters(),
-           messages: cacDemoSeedMessages(), blocks: [], reports: [], seq: 100 };
-}
-function cacDemoLogin(state, email) {
-  state.user = { id: 'demo-eu', email: String(email || 'demo@exemplo.local') };
-  if (!state.profile) {
-    state.profile = { id: 'demo-eu', hunter_name: 'CaçadorDemo', avatar_monster: 'Rathalos',
-      bio: 'Meu perfil fictício da demonstração. Edite à vontade: fica só neste aparelho.',
-      games: ['mhfu'], platforms: ['emulador'], hr: null, mr: null,
-      favorite_weapon: 'sword-and-shield', play_time: 'noite',
-      timezone: 'America/Sao_Paulo', discord: '', role: 'hunter', status: 'active' };
-  }
-  return state;
-}
-function cacDemoSaveProfile(state, dados) {
-  if (!state.profile) cacDemoLogin(state);
-  Object.assign(state.profile, dados, { id: 'demo-eu' });
-  return state.profile;
-}
-function cacDemoSearch(state, filtros) {
-  filtros = filtros || {};
-  var todos = state.hunters.concat(state.profile ? [state.profile] : []);
-  return todos.filter(function (h) {
-    if (filtros.texto && h.hunter_name.toLowerCase().indexOf(String(filtros.texto).toLowerCase()) < 0) return false;
-    if (filtros.game && (h.games || []).indexOf(filtros.game) < 0) return false;
-    if (filtros.platform && (h.platforms || []).indexOf(filtros.platform) < 0) return false;
-    if (filtros.play_time && h.play_time !== filtros.play_time) return false;
-    if (filtros.weapon && h.favorite_weapon !== filtros.weapon) return false;
-    return true;
-  });
-}
-function cacDemoSendMessage(state, roomId, body) {
-  if (!state.user || !state.profile) throw new Error('Entre na demonstração antes de enviar.');
-  var texto = String(body || '').trim();
-  if (!texto) throw new Error('Escreva uma mensagem.');
-  if (texto.length > 500) throw new Error('Mensagem com no máximo 500 caracteres.');
-  var msg = { id: 'demo-m' + (++state.seq), room_id: roomId, author_id: state.profile.id,
-              body: texto, created_at: new Date().toISOString(), deleted_at: null };
-  state.messages.push(msg);
-  return msg;
-}
 
 /* ------------------------------ utilidades ------------------------------- */
 function cacEsc(s) {
@@ -1670,26 +1603,10 @@ function cacErro(e, contexto) {
 var cacState = {
   tab: 'perfil', sb: null, ready: false, user: null, profile: null,
   room: null, messages: [], names: {}, blocked: {}, viewing: null,
-  demo: null, channel: null, busy: false
+  channel: null, busy: false
 };
 function cacIsMod() {
   return !!(cacState.profile && (cacState.profile.role === 'mod' || cacState.profile.role === 'admin'));
-}
-function cacDemoLoad() {
-  if (cacState.demo) return cacState.demo;
-  try {
-    var raw = localStorage.getItem(CAC_DEMO_STORE);
-    cacState.demo = raw ? JSON.parse(raw) : cacDemoCreateState();
-  } catch (e) { cacState.demo = cacDemoCreateState(); }
-  if (cacState.demo.user) {
-    cacState.user = cacState.demo.user;
-    cacState.profile = cacState.demo.profile;
-  }
-  (cacState.demo.blocks || []).forEach(function (id) { cacState.blocked[id] = true; });
-  return cacState.demo;
-}
-function cacDemoPersist() {
-  try { localStorage.setItem(CAC_DEMO_STORE, JSON.stringify(cacState.demo)); } catch (e) {}
 }
 
 /* ------------------------------- renderização ---------------------------- */
@@ -1703,7 +1620,7 @@ function cacOpen() {
 }
 function cacInit() {
   cacState.ready = true;
-  if (CAC_DEMO) { cacDemoLoad(); cacRender(); return; }
+  if (CAC_SEM_SERVIDOR) { cacRenderEmBreve(); return; }
   cacRenderLoading('Conectando aos Caçadores…');
   cacLoadSupabase().then(function () { return cacRefreshSession(); })
     .then(cacRender)
@@ -1713,9 +1630,23 @@ function cacRenderLoading(texto) {
   var panel = cacEl('cacadoresPanel');
   if (panel) panel.innerHTML = '<div class="cac-wrap"><div class="cac-empty">' + cacEsc(texto) + '</div></div>';
 }
+function cacRenderEmBreve() {
+  var panel = cacEl('cacadoresPanel');
+  if (!panel) return;
+  panel.innerHTML = '<div class="cac-wrap">'
+    + '<h2>👥 Caçadores</h2>'
+    + '<div class="cac-breve"><h3>🚧 Em breve</h3>'
+    + '<p>Contas de caçador, perfis, busca de parceiros, salas e bate-papo '
+    + 'chegam quando o servidor do Dex for ligado.</p>'
+    + '<p>Por enquanto não há nenhum caçador registrado aqui — e nenhum de '
+    + 'mentira também. O restante do Dex (monstros, árvore de armas e '
+    + 'armaduras) continua funcionando normalmente, sem precisar de conta.</p>'
+    + '</div></div>';
+}
 function cacRender() {
   var panel = cacEl('cacadoresPanel');
   if (!panel) return;
+  if (CAC_SEM_SERVIDOR) return cacRenderEmBreve();
   var tabs = [
     ['perfil', cacState.user ? '👤 Meu perfil' : '🔑 Entrar / cadastrar'],
     ['buscar', '🔎 Buscar caçadores'],
@@ -1727,11 +1658,6 @@ function cacRender() {
     + '<p class="cac-sub">Crie seu perfil de caçador, encontre parceiros de caçada '
     + 'por jogo, plataforma e horário, e converse nas salas da guilda. '
     + 'O Dex continua funcionando sem conta; login só destrava esta parte.</p>';
-  if (CAC_DEMO) {
-    html += '<div class="cac-demo-banner">⚠ MODO DEMONSTRAÇÃO LOCAL'
-      + '<small>As chaves do Supabase ainda não foram ligadas: nenhuma conta real é criada, '
-      + 'os caçadores e mensagens são fictícios e tudo fica só neste aparelho.</small></div>';
-  }
   html += '<div id="cac-aviso" class="cac-msg" role="status"></div>'
     + '<div class="cac-tabs" role="tablist">'
     + tabs.map(function (t) {
@@ -1775,20 +1701,16 @@ function cacRenderLogin() {
     + '<input id="cac-email" class="cac-input" type="email" autocomplete="email" placeholder="voce@exemplo.com"></label>'
     + '<label class="cac-field"><span>Senha</span>'
     + '<input id="cac-senha" class="cac-input" type="password" autocomplete="current-password" placeholder="Sua senha">'
-    + '<small>' + (CAC_DEMO
-        ? 'Na demonstração, qualquer e-mail e senha servem — nada sai deste aparelho.'
-        : 'No cadastro, você recebe um e-mail de confirmação antes do primeiro acesso.') + '</small></label>'
+    + '<small>No cadastro, você recebe um e-mail de confirmação antes do primeiro acesso.</small></label>'
     + '<label class="cac-check" style="margin-bottom:14px"><input id="cac-termos" type="checkbox">'
     + ' Tenho 13 anos ou mais e aceito as regras da comunidade</label>'
     + '<div class="cac-actions">'
     + '<button type="button" class="cac-btn" onclick="cacEntrar()">Entrar</button>'
     + '<button type="button" class="cac-btn cac-ghost" onclick="cacCadastrar()">Criar conta</button>'
-    + (CAC_DEMO ? '' : '<button type="button" class="cac-btn cac-ghost" onclick="cacEsqueciSenha()">Esqueci a senha</button>')
+    + '<button type="button" class="cac-btn cac-ghost" onclick="cacEsqueciSenha()">Esqueci a senha</button>'
     + '</div>'
     + '<div class="cac-or">ou</div>'
     + '<button type="button" class="cac-btn cac-block" onclick="cacEntrarGoogle()">Entrar com Google</button>'
-    + (CAC_DEMO ? '<div class="cac-actions"><button type="button" class="cac-btn cac-ghost cac-block" '
-        + 'onclick="cacEntrarDemo()">▶ Entrar direto na demonstração</button></div>' : '')
     + '</div>'
     + '<div class="cac-rules"><strong>Regras da comunidade</strong><ul>'
     + '<li>Respeite os outros caçadores: sem ofensas, assédio ou spam.</li>'
@@ -1802,16 +1724,8 @@ function cacExigeTermos() {
   if (t && !t.checked) { cacAviso('Confirme a idade e as regras da comunidade para continuar.', 'erro'); return false; }
   return true;
 }
-function cacEntrarDemo() {
-  var st = cacDemoLoad();
-  cacDemoLogin(st, cacVal('cac-email') || 'demo@exemplo.local');
-  cacState.user = st.user; cacState.profile = st.profile;
-  cacDemoPersist(); cacState.tab = 'perfil'; cacRender();
-  cacAviso('Você entrou na demonstração local. Este perfil é fictício e fica só neste aparelho.', 'ok');
-}
 function cacEntrar() {
   if (!cacExigeTermos()) return;
-  if (CAC_DEMO) return cacEntrarDemo();
   var email = cacVal('cac-email'), senha = cacVal('cac-senha');
   if (!email || !senha) return cacAviso('Preencha e-mail e senha.', 'erro');
   cacState.sb.auth.signInWithPassword({ email: email, password: senha })
@@ -1820,7 +1734,6 @@ function cacEntrar() {
 }
 function cacCadastrar() {
   if (!cacExigeTermos()) return;
-  if (CAC_DEMO) return cacEntrarDemo();
   var email = cacVal('cac-email'), senha = cacVal('cac-senha');
   if (!email || senha.length < 6) return cacAviso('Preencha o e-mail e uma senha com pelo menos 6 caracteres.', 'erro');
   cacState.sb.auth.signUp({ email: email, password: senha,
@@ -1833,9 +1746,6 @@ function cacCadastrar() {
     .catch(function (e) { cacErro(e, 'Não consegui cadastrar'); });
 }
 function cacEntrarGoogle() {
-  if (CAC_DEMO) {
-    return cacAviso('Login com Google só funciona depois de ligar o Supabase. Na demonstração, use o botão de entrar direto.', 'info');
-  }
   if (!cacExigeTermos()) return;
   cacState.sb.auth.signInWithOAuth({ provider: 'google',
     options: { redirectTo: window.location.origin + window.location.pathname } })
@@ -1855,24 +1765,12 @@ function cacEsqueciSenha() {
 }
 function cacSair() {
   cacLeaveRoom();
-  if (CAC_DEMO) {
-    var st = cacDemoLoad(); st.user = null;
-    cacState.user = null; cacState.profile = null; cacDemoPersist();
-    cacState.tab = 'perfil'; cacRender();
-    return cacAviso('Você saiu da demonstração. O perfil fictício continua salvo neste aparelho.', 'info');
-  }
   cacState.sb.auth.signOut().then(function () {
     cacState.user = null; cacState.profile = null; cacState.tab = 'perfil'; cacRender();
   });
 }
 function cacExcluirConta() {
   if (!window.confirm('Excluir sua conta e todos os dados dos Caçadores? Não dá para desfazer.')) return;
-  if (CAC_DEMO) {
-    cacState.demo = cacDemoCreateState();
-    cacState.user = null; cacState.profile = null; cacState.blocked = {};
-    cacDemoPersist(); cacState.tab = 'perfil'; cacRender();
-    return cacAviso('Demonstração apagada deste aparelho.', 'ok');
-  }
   cacState.sb.rpc('delete_my_account')
     .then(function (r) { if (r.error) throw r.error; return cacState.sb.auth.signOut(); })
     .then(function () {
@@ -1961,12 +1859,6 @@ function cacSalvarPerfil() {
     hr: num('cac-f-hr'), mr: num('cac-f-mr'),
     timezone: cacVal('cac-f-fuso') || null, discord: cacVal('cac-f-discord') || null
   };
-  if (CAC_DEMO) {
-    var st = cacDemoLoad();
-    cacState.profile = cacDemoSaveProfile(st, dados);
-    cacDemoPersist(); cacState.tab = 'perfil'; cacRender();
-    return cacAviso('Perfil fictício salvo neste aparelho (demonstração).', 'ok');
-  }
   var payload = Object.assign({ id: cacState.user.id }, dados);
   cacState.sb.from('profiles').upsert(payload).select().single()
     .then(function (r) {
@@ -2003,7 +1895,6 @@ function cacBuscar() {
       ? lista.map(function (p) { return cacHunterCard(p, true); }).join('')
       : '<div class="cac-empty">Nenhum caçador encontrado com esses filtros. Tente afrouxar a busca.</div>';
   }
-  if (CAC_DEMO) return mostrar(cacDemoSearch(cacDemoLoad(), filtros));
   var q = cacState.sb.from('profiles_public').select('*')
     .order('updated_at', { ascending: false }).limit(50);
   if (filtros.texto) q = q.ilike('hunter_name', '%' + filtros.texto + '%');
@@ -2046,10 +1937,6 @@ function cacVerCacador(id) {
     html += '</div>';
     cacCorpo(html);
   }
-  if (CAC_DEMO) {
-    var st = cacDemoLoad();
-    return mostrar(cacDemoSearch(st, {}).filter(function (h) { return h.id === id; })[0]);
-  }
   cacState.sb.from('profiles_public').select('*').eq('id', id).maybeSingle()
     .then(function (r) { if (r.error) throw r.error; mostrar(r.data); })
     .catch(function (e) { cacErro(e, 'Abrir perfil'); });
@@ -2062,7 +1949,6 @@ function cacMostrarDiscord() {
       ? 'Discord: <strong>' + cacEsc(discord) + '</strong>'
       : 'Este caçador não liberou o Discord.') + '</p>';
   }
-  if (CAC_DEMO) return exibir(p.discord || '');
   cacState.sb.rpc('profile_discord', { p_profile_id: p.id })
     .then(function (r) { if (r.error) throw r.error; exibir(r.data || ''); })
     .catch(function (e) { cacErro(e, 'Ver Discord'); });
@@ -2074,11 +1960,6 @@ function cacBloquear(id) {
     cacAviso(bloqueado ? 'Caçador desbloqueado.' : 'Caçador bloqueado: você não verá mais as mensagens dele.', 'ok');
     if (cacState.viewing && cacState.viewing.id === id) cacVerCacador(id);
     if (cacState.room) cacRenderMensagens();
-  }
-  if (CAC_DEMO) {
-    var st = cacDemoLoad();
-    st.blocks = bloqueado ? st.blocks.filter(function (x) { return x !== id; }) : st.blocks.concat([id]);
-    cacDemoPersist(); return feito();
   }
   var q = bloqueado
     ? cacState.sb.from('blocks').delete().eq('blocker_id', cacState.user.id).eq('blocked_id', id)
@@ -2093,13 +1974,6 @@ function cacDenunciar(reportedId, messageId) {
   var reason = (CAC_REASONS[parseInt(escolha, 10) - 1] || [])[0];
   if (!reason) return cacAviso('Motivo inválido. Denúncia não enviada.', 'erro');
   var details = window.prompt('Detalhes (opcional):') || null;
-  if (CAC_DEMO) {
-    var st = cacDemoLoad();
-    st.reports.push({ reporter_id: 'demo-eu', reported_id: reportedId,
-      message_id: messageId, reason: reason, details: details, status: 'open' });
-    cacDemoPersist();
-    return cacAviso('Denúncia fictícia registrada na demonstração. Com o Supabase ligado, ela cai na fila da moderação.', 'ok');
-  }
   cacState.sb.from('reports').insert({ reporter_id: cacState.user.id,
       reported_id: reportedId, message_id: messageId || null,
       reason: reason, details: details })
@@ -2130,15 +2004,6 @@ function cacModerar(acao, horas) {
 }
 function cacRenderDenuncias() {
   cacCorpo('<div id="cac-denuncias"><div class="cac-empty">Carregando denúncias…</div></div>');
-  if (CAC_DEMO) {
-    var st = cacDemoLoad();
-    cacEl('cac-denuncias').innerHTML = st.reports.length
-      ? st.reports.map(function (r) {
-          return '<div class="cac-card">Denúncia fictícia: ' + cacEsc(cacLabel(CAC_REASONS, r.reason))
-            + ' contra ' + cacEsc(r.reported_id) + '</div>'; }).join('')
-      : '<div class="cac-empty">Nenhuma denúncia na demonstração.</div>';
-    return;
-  }
   cacState.sb.from('reports').select('*').eq('status', 'open')
     .order('created_at', { ascending: true }).limit(50)
     .then(function (r) {
@@ -2188,7 +2053,6 @@ function cacRenderSalas() {
         }).join('') + '</div>'
     );
   }
-  if (CAC_DEMO) return mostrar(CAC_ROOMS_PADRAO);
   cacState.sb.from('rooms').select('*').eq('is_public', true)
     .order('sort_order', { ascending: true })
     .then(function (r) {
@@ -2234,10 +2098,6 @@ function cacLeaveRoom() {
 function cacNomeAutor(id) {
   if (cacState.profile && cacState.profile.id === id) return cacState.profile.hunter_name;
   if (cacState.names[id]) return cacState.names[id];
-  if (CAC_DEMO) {
-    var h = cacDemoLoad().hunters.filter(function (x) { return x.id === id; })[0];
-    if (h) return h.hunter_name;
-  }
   return 'Caçador';
 }
 function cacRenderMensagens() {
@@ -2252,7 +2112,7 @@ function cacRenderMensagens() {
     if (!minha) {
       tools += '<button type="button" class="cac-tool" onclick="cacVerCacador(' + CAC_Q + '' + cacEsc(m.author_id) + '' + CAC_Q + ')">Perfil</button>'
         + '<button type="button" class="cac-tool" onclick="cacDenunciar(' + CAC_Q + '' + cacEsc(m.author_id) + '' + CAC_Q + ','
-        + (CAC_DEMO ? 'null' : m.id) + ')">⚠ Denunciar</button>'
+        + m.id + ')">⚠ Denunciar</button>'
         + '<button type="button" class="cac-tool" onclick="cacBloquear(' + CAC_Q + '' + cacEsc(m.author_id) + '' + CAC_Q + ')">🚫 Bloquear</button>';
     }
     if (minha || cacIsMod()) {
@@ -2260,7 +2120,7 @@ function cacRenderMensagens() {
     }
     return '<div class="cac-msgrow' + (minha ? ' cac-minha' : '') + '">'
       + '<div class="cac-msgmeta"><strong>' + cacEsc(cacNomeAutor(m.author_id)) + '</strong> · '
-      + cacEsc(cacHora(m.created_at)) + (CAC_DEMO ? ' · fictício' : '') + '</div>'
+      + cacEsc(cacHora(m.created_at)) + '</div>'
       + '<div class="cac-msgbody">' + cacEsc(m.body) + '</div>'
       + (tools ? '<div class="cac-msgtools">' + tools + '</div>' : '') + '</div>';
   }).join('') : '<div class="cac-empty">Nenhuma mensagem ainda. Seja o primeiro a saudar a guilda!</div>';
@@ -2268,12 +2128,6 @@ function cacRenderMensagens() {
 }
 function cacCarregarMensagens() {
   var roomId = cacState.room.id;
-  if (CAC_DEMO) {
-    cacState.messages = cacDemoLoad().messages
-      .filter(function (m) { return m.room_id === roomId; })
-      .slice(-100);
-    return cacRenderMensagens();
-  }
   cacState.sb.from('messages').select('*').eq('room_id', roomId)
     .is('deleted_at', null).order('created_at', { ascending: false }).limit(100)
     .then(function (r) {
@@ -2321,27 +2175,6 @@ function cacEnviar() {
   var texto = input ? input.value.trim() : '';
   if (!texto || !cacState.room) return;
   if (texto.length > 500) return cacAviso('Mensagem com no máximo 500 caracteres.', 'erro');
-  if (CAC_DEMO) {
-    try {
-      var msg = cacDemoSendMessage(cacDemoLoad(), cacState.room.id, texto);
-      cacState.messages.push(msg);
-      if (input) input.value = '';
-      cacDemoPersist(); cacRenderMensagens();
-      // Resposta fictícia para a demonstração parecer viva (rotulada na tela).
-      if (cacState.room.id === 'geral') {
-        setTimeout(function () {
-          if (!cacState.room || cacState.room.id !== 'geral') return;
-          var st = cacDemoLoad();
-          var resp = { id: 'demo-m' + (++st.seq), room_id: 'geral', author_id: 'demo-2',
-            body: 'Boa! (resposta fictícia da demonstração — no chat real, quem responde são caçadores de verdade)',
-            created_at: new Date().toISOString(), deleted_at: null };
-          st.messages.push(resp); cacState.messages.push(resp);
-          cacDemoPersist(); cacRenderMensagens();
-        }, 1200);
-      }
-    } catch (e) { cacErro(e); }
-    return;
-  }
   cacState.sb.from('messages')
     .insert({ room_id: cacState.room.id, author_id: cacState.user.id, body: texto })
     .select().single()
@@ -2356,12 +2189,6 @@ function cacEnviar() {
 }
 function cacApagarMensagem(id) {
   if (!window.confirm('Apagar esta mensagem?')) return;
-  if (CAC_DEMO) {
-    var st = cacDemoLoad();
-    st.messages.forEach(function (m) { if (String(m.id) === String(id)) m.deleted_at = new Date().toISOString(); });
-    cacState.messages = cacState.messages.filter(function (m) { return String(m.id) !== String(id); });
-    cacDemoPersist(); return cacRenderMensagens();
-  }
   cacState.sb.from('messages')
     .update({ deleted_at: new Date().toISOString(), deleted_by: cacState.user.id })
     .eq('id', id)
@@ -2433,7 +2260,7 @@ if (typeof document !== 'undefined') {
   Object.assign(window, {
     cacOpen: cacOpen, cacTab: cacTab, cacEntrar: cacEntrar,
     cacCadastrar: cacCadastrar, cacEntrarGoogle: cacEntrarGoogle,
-    cacEntrarDemo: cacEntrarDemo, cacEsqueciSenha: cacEsqueciSenha,
+    cacEsqueciSenha: cacEsqueciSenha,
     cacSair: cacSair, cacExcluirConta: cacExcluirConta,
     cacEditarPerfil: cacEditarPerfil, cacSalvarPerfil: cacSalvarPerfil,
     cacBuscar: cacBuscar, cacVerCacador: cacVerCacador,
@@ -2445,10 +2272,8 @@ if (typeof document !== 'undefined') {
   });
 }
 if (typeof module !== 'undefined' && module.exports) {
-  module.exports = { CAC_DEMO: CAC_DEMO, CAC_GAMES: CAC_GAMES, CAC_ROOMS_PADRAO: CAC_ROOMS_PADRAO,
-    cacDemoCreateState: cacDemoCreateState, cacDemoLogin: cacDemoLogin,
-    cacDemoSaveProfile: cacDemoSaveProfile, cacDemoSearch: cacDemoSearch,
-    cacDemoSendMessage: cacDemoSendMessage, cacEsc: cacEsc };
+  module.exports = { CAC_SEM_SERVIDOR: CAC_SEM_SERVIDOR, CAC_GAMES: CAC_GAMES,
+    CAC_ROOMS_PADRAO: CAC_ROOMS_PADRAO, cacEsc: cacEsc };
 }
 /* Se o painel já estava visível (clique antes deste script), abre agora. */
 if(document.getElementById('cacadoresPanel')&&!document.getElementById('cacadoresPanel').classList.contains('hidden'))cacOpen();
