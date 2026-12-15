@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v5.9 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v6.0 • Sua jornada em Monster Hunter</title>
 <style id="home-critical">
 html{background:#000}
 body.home-ativa{overflow:hidden}
@@ -17,7 +17,7 @@ body.home-ativa{overflow:hidden}
 body[data-view="armas"] .hero,body[data-view="armas"] .stats,body[data-view="armas"] .toolbar,body[data-view="armas"] .subbar,body[data-view="armas"] #monsterGrid,body[data-view="armaduras"] .hero,body[data-view="armaduras"] .stats,body[data-view="armaduras"] .toolbar,body[data-view="armaduras"] .subbar,body[data-view="armaduras"] #monsterGrid,body[data-view="cacadores"] .hero,body[data-view="cacadores"] .stats,body[data-view="cacadores"] .toolbar,body[data-view="cacadores"] .subbar,body[data-view="cacadores"] #monsterGrid,body[data-view="calculadora"] .hero,body[data-view="calculadora"] .stats,body[data-view="calculadora"] .toolbar,body[data-view="calculadora"] .subbar,body[data-view="calculadora"] #monsterGrid{display:none!important}
 body:not([data-view="calculadora"]) #calculatorPanel{display:none!important}
 
-/* v5.9: franquias escondidas atrás do botão Trocar de jogo */
+/* v6.0: franquias escondidas atrás do botão Trocar de jogo */
 .app{grid-template-columns:minmax(0,1fr)!important}
 .sidebar{position:fixed!important;top:0;left:0;bottom:0;height:100dvh;width:min(330px,88vw);z-index:760;transform:translateX(-105%);transition:transform .22s ease;box-shadow:18px 0 45px #000b;padding-top:20px!important}
 .sidebar.open{transform:translateX(0)}
@@ -28,7 +28,7 @@ body:not([data-view="calculadora"]) #calculatorPanel{display:none!important}
 main{padding-top:82px}
 @media(max-width:760px){.sidebar{display:block}}
 @media(prefers-reduced-motion:reduce){.sidebar,.jogos-overlay{transition:none}}
-/* v5.9: login primeiro — conteúdo só abre depois de entrar */
+/* v6.0: login primeiro — conteúdo só abre depois de entrar */
 body.auth-bloqueado{overflow:hidden}
 body.auth-bloqueado .app,body.auth-bloqueado #menuFab,body.auth-bloqueado #mainDrawer,body.auth-bloqueado #drawerOverlay,body.auth-bloqueado #splash{display:none!important}
 #authGate{position:fixed;inset:0;z-index:900;background:#000;color:#fff;overflow-y:auto;display:none}
@@ -41,6 +41,21 @@ body.auth-bloqueado #authGate{display:block}
 .auth-gate-box .cac-card{margin-bottom:12px}
 .auth-gate-status{color:#b9cdd2;font-weight:700;text-align:center;padding:18px 10px}
 
+
+/* v6.0: visualização Simples / Detalhado */
+.modo-box{margin-top:16px;border-top:1px solid var(--border);padding-top:14px}
+.modo-box strong{font-size:15px}.modo-box p{margin:5px 0 10px;color:var(--muted);font-size:12px;line-height:1.5}
+.modo-toggle{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.modo-toggle button{padding:13px 8px;border-radius:12px;border:2px solid #27424c;background:#102a36;color:#e8f4f8;font-size:16px;font-weight:850;cursor:pointer}
+.modo-toggle button[aria-pressed="true"]{background:#14532d;border-color:#7ee2a8}
+.modo-toggle button:focus-visible{outline:3px solid #7ee2a8;outline-offset:2px}
+.simples-resumo{display:none}
+html[data-modo="simples"] .detalhe-extra{display:none!important}
+html[data-modo="simples"] .simples-resumo{display:block}
+html[data-modo="simples"] .monster .meta,html[data-modo="simples"] .monster [data-seticon]{display:none!important}
+html[data-modo="simples"] .weakbar .sourcechip,html[data-modo="simples"] .weakbar .weakchip:not(.principal){display:none!important}
+html[data-modo="simples"] #snsPanel .sns-mats2,html[data-modo="simples"] #snsPanel .sns-fonte{display:none!important}
+html[data-modo="simples"] #equipPanel .eq-peca-detalhe,html[data-modo="simples"] #equipPanel .eq-card-deco,html[data-modo="simples"] #equipPanel .eq-card-talisman,html[data-modo="simples"] #equipPanel .eq-set-numeros,html[data-modo="simples"] #equipPanel .eq-farm,html[data-modo="simples"] #equipPanel .eq-skill-inativa{display:none!important}
 </style>
 <noscript><style>#splash{display:none!important}#authGate{display:none!important}body.auth-bloqueado .app{display:grid!important}</style></noscript>
 <style>
@@ -317,6 +332,38 @@ button.cac-hunter:hover{border-color:#4f957d}
 @media (prefers-reduced-motion:reduce){.cac-wrap *{transition:none!important}}
 
 </style>
+<script>
+/* v6.0: modo de visualização — padrão Simples p/ quem chega;
+   quem já tinha progresso salvo continua no Detalhado. */
+(function(){
+ var CHAVE='dsant-modo-visualizacao-v1';
+ function ler(){try{var v=JSON.parse(localStorage.getItem(CHAVE)||'null');return (v==='simples'||v==='detalhado')?v:null;}catch(e){return null;}}
+ function padrao(){
+  try{
+   var antigas=['dsant-monster-dex-v1','dsant-armas-progresso-v2','dsant-monster-dex-equip-v1','dsant-sns-progresso-v1'];
+   for(var i=0;i<antigas.length;i++)if(localStorage.getItem(antigas[i]))return 'detalhado';
+  }catch(e){}
+  return 'simples';
+ }
+ function aplicar(modo){
+  document.documentElement.setAttribute('data-modo',modo);
+  document.querySelectorAll('[data-modo-btn]').forEach(function(b){
+   b.setAttribute('aria-pressed',b.getAttribute('data-modo-btn')===modo?'true':'false');
+  });
+ }
+ window.modoAtual=function(){return document.documentElement.getAttribute('data-modo')||'simples';};
+ window.modoDefinir=function(modo){
+  if(modo!=='simples'&&modo!=='detalhado')return;
+  try{localStorage.setItem(CHAVE,JSON.stringify(modo));}catch(e){}
+  aplicar(modo);
+  if(window.__dsantDex&&window.__dsantDex.render)window.__dsantDex.render();
+  if(typeof arvRenderConteudo==='function'&&typeof arvData!=='undefined'&&arvData)arvRenderConteudo();
+  if(typeof eqRender==='function'&&typeof eqData!=='undefined'&&eqData)eqRender();
+ };
+ document.documentElement.setAttribute('data-modo',ler()||padrao());
+ document.addEventListener('DOMContentLoaded',function(){aplicar(window.modoAtual());});
+})();
+</script>
 </head>
 <body class="home-ativa auth-bloqueado" data-view="inicio">
 <div id="splash" role="main" aria-label="Página inicial — emblema da guilda, Monster Dex">
@@ -337,7 +384,7 @@ button.cac-hunter:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V5.9</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V6.0</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -345,6 +392,14 @@ button.cac-hunter:hover{border-color:#4f957d}
   <button type="button" class="drawer-option" data-nav="armaduras" onclick="navIr('armaduras')">🛡 Armaduras<small>Peças, habilidades e montador de sets</small></button>
   <button type="button" class="drawer-option" data-nav="calculadora" onclick="navIr('calculadora')">🧮 Calculadora de dano<small>Dano por golpe no MHFU, com sua arma e seu set</small></button>
   <button type="button" class="drawer-option" data-nav="cacadores" onclick="navIr('cacadores')">👥 Caçadores<small>Perfil, busca de parceiros e salas de chat</small></button>
+ </div>
+ <div class="modo-box" aria-label="Modo de visualização">
+  <strong>👁 Visualização</strong>
+  <p><strong>Simples</strong> mostra só o essencial. <strong>Detalhado</strong> mostra tabelas, drops, materiais e pontos.</p>
+  <div class="modo-toggle" role="group" aria-label="Simples ou detalhado">
+   <button type="button" data-modo-btn="simples" aria-pressed="false" onclick="modoDefinir('simples')">Simples</button>
+   <button type="button" data-modo-btn="detalhado" aria-pressed="false" onclick="modoDefinir('detalhado')">Detalhado</button>
+  </div>
  </div>
  <p class="drawer-foot">Toque numa opção para ir direto à tela. Feche tocando fora, no ✕ ou apertando Esc.</p>
 </nav>
@@ -441,7 +496,7 @@ function navIr(view){
 </section>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v5.9 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v6.0 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -501,7 +556,7 @@ function portrait(n,g){
   return p?{url:DATA.portraitIcons[p][n],game:p,label:p==='mhfu'&&g!=='mhfu'?'Ícone ilustrativo de MHFU':'Ícone do jogo',source:DATA.portraitSources[p]}:null;
 }
 function avatarHtml(n,g,small){const photo=portrait(n,g);return `<div class="avatar">${photo?`<img loading="lazy" src="${e(photo.url)}" alt="Ícone de ${e(n)}" title="${e(photo.label)}" onerror="this.style.display='none';this.nextElementSibling.hidden=false"/><span class="fallback" hidden>${small?'◈':'♜'}</span>`:`<span class="fallback">${small?'◈':'♜'}</span>`}</div>`}
-function weaknessHtml(g,n){const d=hitData(g,n);return d?`<div class="weakbar"><span class="sourcechip">Fraqueza conferida:</span>${d.weak.map(x=>`<span class="weakchip">${e(x)}</span>`).join('')}</div>`:`<div class="weakbar"><span class="weakchip unknown">Fraqueza não conferida neste jogo</span></div>`}
+function weaknessHtml(g,n){const d=hitData(g,n);return d?`<div class="weakbar"><span class="sourcechip">Fraqueza conferida:</span>${d.weak.map((x,i)=>`<span class="weakchip${i===0?' principal':''}">${e(x)}</span>`).join('')}</div>`:`<div class="weakbar"><span class="weakchip unknown">Fraqueza não conferida neste jogo</span></div>`}
 function hitzoneTable(d){let hdr=ZONE_NAMES.map(n=>`<th>${n}</th>`).join('');let rows=d.parts.map(r=>'<tr>'+r.map((v,i)=>`<td class="${i>0&&v!==null&&v>=50?'hzbest':''}">${v===null?'—':e(v)}</td>`).join('')+'</tr>').join('');return `<div class="hitzone-scroll"><table class="hitzone-table"><thead><tr>${hdr}</tr></thead><tbody>${rows}</tbody></table></div>`}
 const WEAPON_SCALE={hammer:5.2,greatsword:4.8,longsword:4.8,sns:1.4,duals:1.4,horn:5.2,lance:2.3,gunlance:2.3};
 const SHARP_RAW={red:.5,orange:.75,yellow:1,green:1.125,blue:1.25,white:1.30,purple:1.50};
@@ -554,11 +609,11 @@ function verifiedDetails(n,g){const d=hitData(g,n),v=(DATA.verifiedDrops[g]||{})
  return html+'<div class="proofbox">A seção seguinte é a <strong>lista editável herdada da v1</strong>: contém amostras não auditadas e materiais que você adicionou. Não confunda esta lista com as recompensas verificadas acima.</div>';
 }
 
-function details(n,gid,global){const pk=progressKey(gid,n),drops=getDrops(gid,n),col=new Set(state.collected[pk]||[]),notes=state.notes[pk]||'';return `<div class="more">${verifiedDetails(n,gid)}<h4>🎒 Materiais / drops ${global?'— escolha um jogo para editar':''}</h4><div class="muted">Lista editável do v1, não auditada integralmente. Os dados conferidos com chances e origem estão na tabela acima.</div>
+function details(n,gid,global){const pk=progressKey(gid,n),drops=getDrops(gid,n),col=new Set(state.collected[pk]||[]),notes=state.notes[pk]||'',hd=hitData(gid,n),vd=(DATA.verifiedDrops[gid]||{})[n];const simples=`<div class="simples-resumo"><h4>⭐ Essencial</h4><p class="hint" style="font-size:13px">${hd?`Fraqueza principal: <strong>${e(hd.weak[0]||'—')}</strong>${hd.weak.length>1?` (também: ${e(hd.weak.slice(1).join(' / '))})`:''}.`:'Fraqueza ainda não conferida neste jogo.'} ${vd?`${vd.rows.length} drops conferidos com chance.`:'Sem tabela de drops conferida neste jogo.'}<br>Troque para <strong>Detalhado</strong> no menu ☰ para ver zonas de dano, drops e notas.</p></div>`;return `<div class="more">${simples}<div class="detalhe-extra">${verifiedDetails(n,gid)}<h4>🎒 Materiais / drops ${global?'— escolha um jogo para editar':''}</h4><div class="muted">Lista editável do v1, não auditada integralmente. Os dados conferidos com chances e origem estão na tabela acima.</div>
 ${drops.length?drops.map((v,i)=>`<label class="dropitem"><input type="checkbox" data-checkdrop="${e(attr(n))}" data-item="${e(attr(v))}" ${col.has(v)?'checked':''} ${global?'disabled':''}/><span class="itemname">${e(v)}</span><button type="button" data-deletedrop="${e(attr(n))}" data-item="${e(attr(v))}" title="Ocultar material" ${global?'disabled':''}>×</button></label>`).join(''):'<p class="hint">Nenhum material cadastrado para este monstro neste jogo.</p>'}
 ${global?'':`<form class="dropform" data-adddrop="${e(attr(n))}"><input name="material" maxlength="120" placeholder="Ex.: Rathalos Scale" required aria-label="Nome do material"/><button class="btn small primary" type="submit">＋ Material</button></form>`}
 <div class="morefoot"><a class="btn small ghost" href="${e(guideFor(gid,n))}" target="_blank" rel="noopener">↗ Consultar drops na internet</a>${!global?'<span class="hint">Materiais marcados = já obtidos</span>':''}</div>
-${global?'':`<h4 style="margin-top:16px">📝 Notas da caçada</h4><textarea class="note" data-notes="${e(attr(n))}" placeholder="Ex.: capturei no pântano; preciso quebrar a cabeça...">${e(notes)}</textarea><div class="morefoot"><button class="btn small" data-clearmarks="${e(attr(n))}">Zerar abates/capturas</button><span class="hint">Notas salvas automaticamente ao sair do campo</span></div>`}</div>`}
+${global?'':`<h4 style="margin-top:16px">📝 Notas da caçada</h4><textarea class="note" data-notes="${e(attr(n))}" placeholder="Ex.: capturei no pântano; preciso quebrar a cabeça...">${e(notes)}</textarea><div class="morefoot"><button class="btn small" data-clearmarks="${e(attr(n))}">Zerar abates/capturas</button><span class="hint">Notas salvas automaticamente ao sair do campo</span></div>`}</div></div>`}
 function guideFor(g,n){const code=gameMap[g]?.guide;if(['mhf','mhfu','mhp3'].includes(code)){let slug=n.toLowerCase().replace(/[^a-z0-9 -]/g,'').replace(/\s+/g,'-');return 'https://mh.mtwildwood.net/'+code+'/monsters/'+slug+'/'}return 'https://www.google.com/search?q='+encodeURIComponent(gameMap[g]?.name+' '+n+' drops materials guide')}
 function openCatalog(){if(core.global){toast('Escolha um jogo primeiro');return}$('catalogGame').textContent='Adicionar monstros a '+gameMap[core.selected].name;$('catalogSearch').value='';$('customMonsterName').value='';drawCatalog();$('catalogDialog').showModal()}
 function drawCatalog(){let q=$('catalogSearch').value.toLocaleLowerCase('pt-BR').trim(),existing=new Set(roster(core.selected).map(x=>x.name)),arr=DATA.allMonsters.filter(x=>x.toLocaleLowerCase('pt-BR').includes(q));$('catalogList').innerHTML=arr.length?arr.slice(0,150).map(n=>`<div class="catalogentry"><span>${e(n)}</span>${existing.has(n)?'<span class="tag good">Incluído</span>':`<button class="btn small" data-catalogadd="${e(attr(n))}">＋ Incluir</button>`}</div>`).join(''):'<p class="hint" style="padding:8px">Nenhum nome encontrado. Cadastre um nome personalizado.</p>'}
@@ -767,7 +822,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v5.9';
+const EQ_VERSION='v6.0';
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};
@@ -778,7 +833,7 @@ const EQ_CACHE={};
 function eqFetch(game){
  if(EQ_CACHE[game])return EQ_CACHE[game];
  EQ_CACHE[game]=(async()=>{
-  const r=await fetch('data/'+game+'.json?v=23');
+  const r=await fetch('data/'+game+'.json?v=24');
   if(!r.ok)throw new Error('HTTP '+r.status);
   return await r.json();
  })();
@@ -843,20 +898,20 @@ function eqArmorHtml(){
    +pieces.map(a=>'<option value="'+a.id+'"'+(String(set.pieces[part])===String(a.id)?' selected':'')+'>'+eqEsc(a.name)+' (Def '+a.defense+(a.class?', '+eqEsc(a.class):'')+')</option>').join('')
    +'</select></label>';
   const sel=set.pieces[part]?eqArmorById(set.pieces[part]):null;
-  if(sel)h+='<p class="hint">Def '+sel.defense+(sel.defenseMax?'–'+sel.defenseMax:'')+' · Res F/Á/T/G/D: '+(sel.res||[]).join('/')+' · Slots: '+((sel.slots||[]).join('+')||'0')
+  if(sel)h+='<p class="hint eq-peca-detalhe">Def '+sel.defense+(sel.defenseMax?'–'+sel.defenseMax:'')+' · Res F/Á/T/G/D: '+(sel.res||[]).join('/')+' · Slots: '+((sel.slots||[]).join('+')||'0')
    +'<br>'+(sel.skills||[]).map(s=>eqEsc(s[0])+' '+(eqData.skillSystem==='points'?(s[1]>0?'+':'')+s[1]:'Lv'+s[1])).join(' · ')+'</p>';
   h+='</div>';
  }
  // Decorações
  const decos=eqData.decorations||[];
- h+='<div class="eq-card"><strong>Decorações</strong><div class="eq-row"><select id="eqDecoPick">'
+ h+='<div class="eq-card eq-card-deco"><strong>Decorações</strong><div class="eq-row"><select id="eqDecoPick">'
   +decos.map(d=>'<option value="'+d.id+'">'+eqEsc(d.name)+' ('+d.slots+' slot'+(d.slots>1?'s':'')+(d.kind?', '+d.kind:'')+') — '+(d.skills||[]).map(s=>eqEsc(s[0])+' '+(eqData.skillSystem==='points'?(s[1]>0?'+':'')+s[1]:'Lv'+s[1])).join(', ')+'</option>').join('')
   +'</select><button class="btn small" data-eq-deco-add="1">Adicionar</button></div>'
   +set.decos.map((id,i)=>{const d=eqDecoById(id);return d?'<div class="eq-wrow">'+eqEsc(d.name)+' <button class="btn small ghost" data-eq-deco-del="'+i+'">remover</button></div>':''}).join('')
   +'</div>';
  // Talismã manual
  const ch=set.charm;
- h+='<div class="eq-card"><strong>Talismã (manual)</strong><p class="hint">Talismãs aleatórios: digite o que o seu tem.</p>'
+ h+='<div class="eq-card eq-card-talisman"><strong>Talismã (manual)</strong><p class="hint">Talismãs aleatórios: digite o que o seu tem.</p>'
   +'<div class="eq-row"><input placeholder="Habilidade 1" value="'+eqEsc(ch.s1)+'" onchange="eqSet().charm.s1=this.value;eqSave();eqRender()">'
   +'<input type="number" style="width:70px" value="'+ch.p1+'" onchange="eqSet().charm.p1=+this.value||0;eqSave();eqRender()">'
   +'<input placeholder="Habilidade 2" value="'+eqEsc(ch.s2)+'" onchange="eqSet().charm.s2=this.value;eqSave();eqRender()">'
@@ -897,13 +952,13 @@ function eqSetSummaryHtml(){
    const pos=th.filter(t=>t[0]>pts&&t[0]>0).sort((a,b)=>a[0]-b[0])[0];
    if(pos)next='faltam '+(pos[0]-pts)+' p/ '+pos[1];
    const cls=active?(active[0]>0?'eq-on':'eq-off'):'';
-   return '<div class="eq-wrow"><span class="'+cls+'">'+eqEsc(name)+' '+(pts>0?'+':'')+pts+'</span>'+(active?' <strong>'+eqEsc(active[1])+'</strong>':'')+(next?' <span class="hint">('+next+')</span>':'')+'</div>';
+   return '<div class="eq-wrow '+(active?'eq-skill-ativa':'eq-skill-inativa')+'"><span class="'+cls+'">'+eqEsc(name)+'<span class="detalhe-extra"> '+(pts>0?'+':'')+pts+'</span></span>'+(active?' <strong>'+eqEsc(active[1])+'</strong>':'')+(next?' <span class="hint detalhe-extra">('+next+')</span>':'')+'</div>';
   }).join('');
  }else{
   skillRows=entries.map(([name,lvl])=>{
    const max=((eqData.skills||{})[name]||{}).max;
    const eff=max?Math.min(lvl,max):lvl;
-   return '<div class="eq-wrow"><span class="eq-on">'+eqEsc(name)+' Lv'+eff+'</span>'+(max&&lvl>max?' <span class="hint">(soma '+lvl+', teto '+max+')</span>':max?' <span class="hint">/ '+max+'</span>':'')+'</div>';
+   return '<div class="eq-wrow eq-skill-ativa"><span class="eq-on">'+eqEsc(name)+' Lv'+eff+'</span>'+(max&&lvl>max?' <span class="hint detalhe-extra">(soma '+lvl+', teto '+max+')</span>':max?' <span class="hint detalhe-extra">/ '+max+'</span>':'')+'</div>';
   }).join('');
   // set/group bonus
   const setCount={};
@@ -911,7 +966,7 @@ function eqSetSummaryHtml(){
   const bonusRows=Object.entries(setCount).map(([name,count])=>{
    const reqs=[...new Set(pieces.flatMap(a=>(a.setSkills||[]).filter(x=>x.name===name).map(x=>x.piecesRequired)))].sort((x,y)=>x-y);
    const on=reqs.filter(r=>count>=r);
-   return '<div class="eq-wrow"><span class="'+(on.length?'eq-on':'')+'">'+eqEsc(name)+'</span> <span class="hint">'+count+' peça(s); ativa com '+reqs.join('/')+'</span></div>';
+   return '<div class="eq-wrow '+(on.length?'eq-skill-ativa':'eq-skill-inativa')+'"><span class="'+(on.length?'eq-on':'')+'">'+eqEsc(name)+'</span> <span class="hint detalhe-extra">'+count+' peça(s); ativa com '+reqs.join('/')+'</span></div>';
   }).join('');
   if(bonusRows)skillRows+='<h4>Bônus de conjunto</h4>'+bonusRows;
  }
@@ -920,11 +975,12 @@ function eqSetSummaryHtml(){
  for(const a of pieces){(a.mats||[]).forEach(m=>farm[m[0]]=(farm[m[0]]||0)+m[1]);cost+=a.cost||0}
  for(const d of decos){(d.mats||[]).forEach(m=>farm[m[0]]=(farm[m[0]]||0)+m[1]);cost+=d.cost||0}
  return '<div class="eq-card"><h3>Set montado</h3>'
-  +'<p>Defesa <strong>'+defense+(defenseMax!==defense?'–'+defenseMax:'')+'</strong> · Resistências F/Á/T/G/D: '+res.join('/')
+  +'<div class="simples-resumo">'+(pieces.length?pieces.map(a=>'<div class="eq-wrow">'+eqEsc(a.name)+'</div>').join(''):'<p class="hint">Escolha as peças do set.</p>')+'</div>'
+  +'<p class="eq-set-numeros">Defesa <strong>'+defense+(defenseMax!==defense?'–'+defenseMax:'')+'</strong> · Resistências F/Á/T/G/D: '+res.join('/')
   +'<br>Slots: '+slotUsed+'/'+slotCap+(slotUsed>slotCap?' <span class="eq-off">⚠ decorações não cabem</span>':'')
   +(torsoMult>1?'<br><span class="hint">Torso Inc: pontos do peito ×'+torsoMult+'</span>':'')+'</p>'
   +'<h4>Habilidades</h4>'+(skillRows||'<p class="hint">Escolha peças para ver as habilidades.</p>')
-  +'<h4>Lista de farm</h4>'+(Object.keys(farm).length?'<p>'+eqMatsHtml(Object.entries(farm).sort())+(cost?'<br><span class="hint">Custo total: '+cost+'z</span>':'')+'</p>':'<p class="hint">Sem materiais listados para as peças escolhidas.</p>')
+  +'<div class="eq-farm"><h4>Lista de farm</h4>'+(Object.keys(farm).length?'<p>'+eqMatsHtml(Object.entries(farm).sort())+(cost?'<br><span class="hint">Custo total: '+cost+'z</span>':'')+'</p>':'<p class="hint">Sem materiais listados para as peças escolhidas.</p>')+'</div>'
   +'</div>';
 }
 function eqOpenEquip(){
@@ -1030,10 +1086,17 @@ function arvEfeito(w){
  if(!e)return '';
  return ' · '+arvEsc(e.type)+' '+arvEsc(e.value)+(e.hidden?' (oculto)':'');
 }
+function arvAfiacao(w){
+ const barra=w.sharpness||w.sharpnessPlus;
+ if(!Array.isArray(barra)||!barra.some(function(v){return v>0;}))return '';
+ let melhor=-1;barra.forEach(function(v,i){if(v>0)melhor=i;});
+ return ' · Afiação até '+(EQ_COLOR_NAMES[melhor]||('nível '+(melhor+1)));
+}
 function arvResumo(w){
- return 'Atq '+arvEsc(w.attack==null?'?':w.attack)+' · Raridade '+arvEsc(w.rarity==null?'?':w.rarity)
-  +(w.affinity?(' · Afinidade '+arvEsc(w.affinity)+'%'):'')+arvEfeito(w)
-  +(((w.slots||[]).length)?(' · Slots '+(w.slots.join('+'))):'');
+ return 'Atq '+arvEsc(w.attack==null?'?':w.attack)
+  +'<span class="detalhe-extra"> · Raridade '+arvEsc(w.rarity==null?'?':w.rarity)
+  +(w.affinity?(' · Afinidade '+arvEsc(w.affinity)+'%'):'')+arvEfeito(w)+arvAfiacao(w)
+  +(((w.slots||[]).length)?(' · Slots '+(w.slots.join('+'))):'')+'</span>';
 }
 function arvMatsHtml(rec,rotulo){
  if(!rec||!rec.mats||!rec.mats.length)return '';
@@ -1442,7 +1505,7 @@ if(_equipBtnBig)_equipBtnBig.addEventListener('click',function(){const home=docu
 
 </script>
 <script>
-/* ===== Calculadora de dano — sincronização com arma e set do caçador (v5.9) =====
+/* ===== Calculadora de dano — sincronização com arma e set do caçador (v6.0) =====
    Lê o que já está salvo neste aparelho:
    - armas marcadas no Meu progresso (dsant-armas-progresso-v2; atual = fim da trilha)
      e a arma atual ★ salva de versões anteriores (dsant-monster-dex-equip-v1);
@@ -2427,7 +2490,7 @@ function cacCarregarMeuPerfil() {
    Nada é apagado do aparelho: restaurar guarda antes um backup local
    (chave + '-backup-nuvem') e só então aplica a cópia da nuvem. */
 var CAC_NUVEM_CHAVES = ['dsant-monster-dex-v1', 'dsant-armas-progresso-v2',
-  'dsant-monster-dex-equip-v1', 'dsant-sns-progresso-v1'];
+  'dsant-monster-dex-equip-v1', 'dsant-sns-progresso-v1', 'dsant-modo-visualizacao-v1'];
 function cacNuvemColetar() {
   var dados = {};
   CAC_NUVEM_CHAVES.forEach(function (k) {
@@ -2435,7 +2498,7 @@ function cacNuvemColetar() {
   });
   return dados;
 }
-function cacNuvemTemLocal() { return Object.keys(cacNuvemColetar()).length > 0; }
+function cacNuvemTemLocal() { return Object.keys(cacNuvemColetar()).some(function (k) { return k !== 'dsant-modo-visualizacao-v1'; }); }
 function cacNuvemSalvar(silencioso) {
   if (!cacState.user || !cacState.profile) {
     if (!silencioso) cacAviso('Entre e crie seu perfil de caçador antes de salvar na nuvem.', 'erro');
