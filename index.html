@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v6.0 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v6.1 • Sua jornada em Monster Hunter</title>
 <style id="home-critical">
 html{background:#000}
 body.home-ativa{overflow:hidden}
@@ -56,6 +56,30 @@ html[data-modo="simples"] .monster .meta,html[data-modo="simples"] .monster [dat
 html[data-modo="simples"] .weakbar .sourcechip,html[data-modo="simples"] .weakbar .weakchip:not(.principal){display:none!important}
 html[data-modo="simples"] #snsPanel .sns-mats2,html[data-modo="simples"] #snsPanel .sns-fonte{display:none!important}
 html[data-modo="simples"] #equipPanel .eq-peca-detalhe,html[data-modo="simples"] #equipPanel .eq-card-deco,html[data-modo="simples"] #equipPanel .eq-card-talisman,html[data-modo="simples"] #equipPanel .eq-set-numeros,html[data-modo="simples"] #equipPanel .eq-farm,html[data-modo="simples"] #equipPanel .eq-skill-inativa{display:none!important}
+
+/* v6.1: tela Monster Dex limpa; ferramentas recolhidas no menu */
+.ferramentas-box{margin-top:16px;border-top:1px solid var(--border);padding-top:14px}
+.ferramentas-box>strong{font-size:15px}.ferramentas-box p{margin:5px 0 10px;color:var(--muted);font-size:12px;line-height:1.5}
+.ferramentas-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ferramentas-grid .btn,.ferramentas-grid a.btn{display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;min-height:44px;padding:10px 8px;font-size:13px;line-height:1.25}
+.ferramentas-grid .btn:disabled{opacity:.45}
+#gameTitleBtn{display:block;width:100%;max-width:100%;padding:2px 0 0;margin:0;border:0;background:transparent;color:inherit;font:inherit;text-align:left;cursor:pointer}
+#gameTitleBtn #gameTitle{display:inline}
+#gameTitleBtn .game-title-chevron{display:inline-block;margin-left:8px;color:var(--mint);font-size:.72em;vertical-align:.08em}
+#gameTitleBtn small{display:block;margin-top:3px;color:var(--mint);font-size:11px;font-weight:750;letter-spacing:.04em}
+#gameTitleBtn:hover #gameTitle,#gameTitleBtn:focus-visible #gameTitle{text-decoration:underline;text-underline-offset:4px}
+#gameTitleBtn:focus-visible{outline:3px solid #7ee2a8;outline-offset:4px;border-radius:8px}
+html[data-modo="simples"] .topline .subtitle,html[data-modo="simples"] .hero .hint,html[data-modo="simples"] #gameDesc{display:none!important}
+html[data-modo="simples"] .topline{margin-bottom:16px!important}
+html[data-modo="simples"] .hero{padding-top:17px!important;padding-bottom:17px!important}
+@media(max-width:760px){
+ body .stats{gap:8px!important;margin:12px 0!important}
+ body .stats .stat{padding:11px 12px!important}
+ body .stats .stat .val{font-size:22px!important}
+ body .stats .stat .lab{font-size:11px!important}
+ body .topline{margin-bottom:14px!important}
+ body .hero{padding:16px!important}
+}
 </style>
 <noscript><style>#splash{display:none!important}#authGate{display:none!important}body.auth-bloqueado .app{display:grid!important}</style></noscript>
 <style>
@@ -384,7 +408,7 @@ button.cac-hunter:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V6.0</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V6.1</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -401,13 +425,27 @@ button.cac-hunter:hover{border-color:#4f957d}
    <button type="button" data-modo-btn="detalhado" aria-pressed="false" onclick="modoDefinir('detalhado')">Detalhado</button>
   </div>
  </div>
+  <div class="ferramentas-box" aria-label="Ferramentas do diário">
+   <strong>⚙ Ferramentas do diário</strong>
+   <p>Backup, ícones e ajustes do Monster Dex, fora da tela principal.</p>
+   <div class="ferramentas-grid">
+    <button type="button" class="btn" id="addMonster" onclick="navIr('dex')">＋ Adicionar monstro</button>
+    <button type="button" class="btn" id="globalBtn" onclick="navIr('dex')">☷ Catálogo da franquia</button>
+    <button type="button" class="btn" id="iconGalleryBtn" onclick="drawerFechar()">🖼 Ícones offline</button>
+    <a class="btn" id="guideBtn" href="https://www.monsterhunterwiki.org/wiki/Monsters" target="_blank" rel="noopener" onclick="drawerFechar()">↗ Guia de monstros</a>
+    <button type="button" class="btn" id="exportBtn" onclick="drawerFechar()">↓ Backup JSON</button>
+    <button type="button" class="btn" id="importBtn" onclick="drawerFechar()">↑ Importar</button>
+    <input class="hiddenfile" id="importFile" type="file" accept="application/json,.json"/>
+    <button type="button" class="btn warn" id="resetBtn" onclick="drawerFechar()">↺ Zerar</button>
+   </div>
+  </div>
  <p class="drawer-foot">Toque numa opção para ir direto à tela. Feche tocando fora, no ✕ ou apertando Esc.</p>
 </nav>
 <div class="app">
 <div class="jogos-overlay" id="jogosOverlay" onclick="jogosFechar()" aria-hidden="true"></div>
 <aside class="sidebar" id="jogosSidebar" aria-label="Jogos da franquia"><button type="button" class="jogos-close" onclick="jogosFechar()" aria-label="Fechar lista de jogos">✕</button><div class="brand"><div class="emblem">✦</div><div><strong>DSant Monster Dex</strong><small>SEU DIÁRIO DE CAÇADAS</small></div></div><nav id="sidebarNav"></nav><div class="sidelinks">Dados salvos neste aparelho.<br>Faça backup regularmente.<br><a href="https://www.monsterhunterwiki.org/wiki/Monsters" target="_blank" rel="noopener">Referência de monstros ↗</a></div></aside>
 <main>
-<div class="topline"><div><div class="tiny">DSant • Hunter's journal</div><h1 class="title">Seu diário de caçadas<span style="color:var(--mint)">.</span></h1><p class="subtitle">Escolha um jogo, marque caçadas, consulte fraquezas e veja miniaturas do bestiário.</p></div><div class="buttons"><button class="btn" id="iconGalleryBtn">🖼 Ícones offline</button><button class="btn" id="exportBtn">↓ Backup JSON</button><button class="btn" id="importBtn">↑ Importar</button><input class="hiddenfile" id="importFile" type="file" accept="application/json,.json"/><button class="btn warn" id="resetBtn">↺ Zerar</button></div></div>
+<div class="topline"><div><div class="tiny">DSant • Hunter's journal</div><h1 class="title">Seu diário de caçadas<span style="color:var(--mint)">.</span></h1><p class="subtitle">Escolha um jogo, marque caçadas, consulte fraquezas e veja miniaturas do bestiário.</p></div></div>
 <select class="mobilegame" id="mobileGame" aria-label="Selecionar jogo"></select>
 <script>
 function drawerAbrir(){if(document.body.classList.contains('auth-bloqueado'))return;var d=document.getElementById('mainDrawer'),o=document.getElementById('drawerOverlay'),f=document.getElementById('menuFab');if(d)d.classList.add('open');if(o)o.classList.add('open');if(f)f.setAttribute('aria-expanded','true');}
@@ -415,8 +453,8 @@ function drawerFechar(){if(typeof jogosFechar==='function')jogosFechar();var d=d
 </script>
 
 <script>
-function jogosAbrir(){var s=document.querySelector('.sidebar'),o=document.getElementById('jogosOverlay'),b=document.getElementById('jogosBtn');if(s)s.classList.add('open');if(o)o.classList.add('open');if(b)b.setAttribute('aria-expanded','true');}
-function jogosFechar(){var s=document.querySelector('.sidebar'),o=document.getElementById('jogosOverlay'),b=document.getElementById('jogosBtn');if(s)s.classList.remove('open');if(o)o.classList.remove('open');if(b)b.setAttribute('aria-expanded','false');}
+function jogosAbrir(){var s=document.querySelector('.sidebar'),o=document.getElementById('jogosOverlay'),b=document.getElementById('gameTitleBtn');if(s)s.classList.add('open');if(o)o.classList.add('open');if(b)b.setAttribute('aria-expanded','true');}
+function jogosFechar(){var s=document.querySelector('.sidebar'),o=document.getElementById('jogosOverlay'),b=document.getElementById('gameTitleBtn');if(s)s.classList.remove('open');if(o)o.classList.remove('open');if(b)b.setAttribute('aria-expanded','false');}
 document.addEventListener('keydown',function(e){if(e.key==='Escape')jogosFechar();});
 </script>
 <script>
@@ -435,7 +473,7 @@ function navIr(view){
   else if(view==='cacadores'){if(sp)sp.classList.add('hidden');if(eq)eq.classList.add('hidden');if(calc)calc.classList.add('hidden');if(typeof cacOpen==='function'){cacOpen();}else if(cac){cac.classList.remove('hidden');cac.scrollIntoView();}}
 }
 </script>
-<section class="hero"><div><span id="quality" class="statuspill">BASE CONFERIDA</span><h2 id="gameTitle">Monster Hunter Freedom</h2><p id="gameDesc"></p><div class="tabline"><button type="button" class="btn small primary" id="jogosBtn" onclick="jogosAbrir()" aria-haspopup="true" aria-expanded="false" aria-controls="jogosSidebar">🎮 Trocar de jogo</button><button class="btn small primary" id="addMonster">＋ Adicionar monstro</button><button class="btn small ghost" id="globalBtn">☷ Catálogo da franquia</button><a class="btn small ghost" id="guideBtn" href="https://www.monsterhunterwiki.org/wiki/Monsters" target="_blank" rel="noopener">↗ Guia de monstros</a></div><p class="hint" style="max-width:290px">Fraquezas, zonas de dano e drops conferidos por jogo. Quando a tabela é de uma versão correspondente, isso fica avisado no monstro.</p><div class="seal" aria-hidden="true">⚔</div></section>
+<section class="hero"><div><span id="quality" class="statuspill">BASE CONFERIDA</span><h2><button type="button" id="gameTitleBtn" onclick="jogosAbrir()" aria-haspopup="true" aria-expanded="false" aria-controls="jogosSidebar" aria-label="Trocar de jogo"><span id="gameTitle">Monster Hunter Freedom</span><span class="game-title-chevron" aria-hidden="true">▾</span><small>toque para trocar de jogo</small></button></h2><p id="gameDesc"></p><p class="hint detalhe-extra" style="max-width:290px">Fraquezas, zonas de dano e drops conferidos por jogo. Quando a tabela é de uma versão correspondente, isso fica avisado no monstro.</p><div class="seal" aria-hidden="true">⚔</div></section>
 <section class="stats" aria-label="Estatísticas"><div class="stat"><div class="val" id="statTotal">0</div><div class="lab">Monstros no jogo</div></div><div class="stat"><div class="val" id="statDone">0</div><div class="lab">Já enfrentados</div></div><div class="stat"><div class="val" id="statKills">0</div><div class="lab">Abates registrados</div></div><div class="stat"><div class="val" id="statCap">0</div><div class="lab">Capturas registradas</div><div class="progress"><span id="statProgress" style="width:0%"></span></div></div></section>
 <div class="toolbar"><div class="searchwrap"><span>⌕</span><input id="search" type="search" placeholder="Buscar monstro..." autocomplete="off" aria-label="Buscar monstro" /></div><select id="sizeFilter" aria-label="Categoria"><option value="all">Todos os tamanhos</option><option value="L">Monstros grandes</option><option value="S">Monstros pequenos</option></select><select id="statusFilter" aria-label="Progresso"><option value="all">Todo o progresso</option><option value="pending">Não enfrentados</option><option value="done">Já enfrentados</option><option value="captured">Já capturados</option></select></div>
 <div class="subbar"><div><strong id="resultCount" style="color:#d7f5e9">0 monstros</strong> <span id="rosterNotice"></span></div><div class="chips"><button class="chip active" id="sortAlpha">A–Z</button><button class="chip" id="sortRecent">Mais caçados</button></div></div>
@@ -496,7 +534,7 @@ function navIr(view){
 </section>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v6.0 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v6.1 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -822,7 +860,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v6.0';
+const EQ_VERSION='v6.1';
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};
@@ -833,7 +871,7 @@ const EQ_CACHE={};
 function eqFetch(game){
  if(EQ_CACHE[game])return EQ_CACHE[game];
  EQ_CACHE[game]=(async()=>{
-  const r=await fetch('data/'+game+'.json?v=24');
+  const r=await fetch('data/'+game+'.json?v=25');
   if(!r.ok)throw new Error('HTTP '+r.status);
   return await r.json();
  })();
