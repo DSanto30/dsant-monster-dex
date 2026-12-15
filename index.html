@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v5.8 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v5.9 • Sua jornada em Monster Hunter</title>
 <style id="home-critical">
 html{background:#000}
 body.home-ativa{overflow:hidden}
@@ -17,7 +17,7 @@ body.home-ativa{overflow:hidden}
 body[data-view="armas"] .hero,body[data-view="armas"] .stats,body[data-view="armas"] .toolbar,body[data-view="armas"] .subbar,body[data-view="armas"] #monsterGrid,body[data-view="armaduras"] .hero,body[data-view="armaduras"] .stats,body[data-view="armaduras"] .toolbar,body[data-view="armaduras"] .subbar,body[data-view="armaduras"] #monsterGrid,body[data-view="cacadores"] .hero,body[data-view="cacadores"] .stats,body[data-view="cacadores"] .toolbar,body[data-view="cacadores"] .subbar,body[data-view="cacadores"] #monsterGrid,body[data-view="calculadora"] .hero,body[data-view="calculadora"] .stats,body[data-view="calculadora"] .toolbar,body[data-view="calculadora"] .subbar,body[data-view="calculadora"] #monsterGrid{display:none!important}
 body:not([data-view="calculadora"]) #calculatorPanel{display:none!important}
 
-/* v5.8: franquias escondidas atrás do botão Trocar de jogo */
+/* v5.9: franquias escondidas atrás do botão Trocar de jogo */
 .app{grid-template-columns:minmax(0,1fr)!important}
 .sidebar{position:fixed!important;top:0;left:0;bottom:0;height:100dvh;width:min(330px,88vw);z-index:760;transform:translateX(-105%);transition:transform .22s ease;box-shadow:18px 0 45px #000b;padding-top:20px!important}
 .sidebar.open{transform:translateX(0)}
@@ -28,8 +28,21 @@ body:not([data-view="calculadora"]) #calculatorPanel{display:none!important}
 main{padding-top:82px}
 @media(max-width:760px){.sidebar{display:block}}
 @media(prefers-reduced-motion:reduce){.sidebar,.jogos-overlay{transition:none}}
+/* v5.9: login primeiro — conteúdo só abre depois de entrar */
+body.auth-bloqueado{overflow:hidden}
+body.auth-bloqueado .app,body.auth-bloqueado #menuFab,body.auth-bloqueado #mainDrawer,body.auth-bloqueado #drawerOverlay,body.auth-bloqueado #splash{display:none!important}
+#authGate{position:fixed;inset:0;z-index:900;background:#000;color:#fff;overflow-y:auto;display:none}
+body.auth-bloqueado #authGate{display:block}
+.auth-gate-inner{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:28px 18px 40px;text-align:center;box-sizing:border-box}
+#authGate img{width:min(46vw,220px);height:auto;max-height:30vh;object-fit:contain;display:block}
+#authGate .splash-brand{font-size:clamp(12px,3vw,16px);letter-spacing:.42em;text-transform:uppercase;color:#f3c1c1;font-weight:800;margin-left:.42em}
+#authGate h1{margin:0;font-size:clamp(34px,9vw,64px);line-height:1;letter-spacing:.02em;font-weight:900;text-transform:uppercase;text-shadow:0 0 28px rgba(220,0,0,.45)}
+.auth-gate-box{width:min(480px,100%);text-align:left}
+.auth-gate-box .cac-card{margin-bottom:12px}
+.auth-gate-status{color:#b9cdd2;font-weight:700;text-align:center;padding:18px 10px}
+
 </style>
-<noscript><style>#splash{display:none!important}</style></noscript>
+<noscript><style>#splash{display:none!important}#authGate{display:none!important}body.auth-bloqueado .app{display:grid!important}</style></noscript>
 <style>
 :root{color-scheme:dark;--bg:#071217;--panel:#101e25;--panel2:#162832;--border:#27424c;--text:#eaf5f3;--muted:#96b0b5;--mint:#6ee7bd;--amber:#f0bf76;--red:#f28e86;--blue:#8bbce7;--r:16px;--shadow:0 12px 35px #0003}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(circle at 85% -10%,#12362f 0,transparent 31rem),var(--bg);color:var(--text)}button,input,select,textarea{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.42}a{color:var(--mint)}.hidden{display:none!important}.app{min-height:100vh;display:grid;grid-template-columns:272px minmax(0,1fr)}
@@ -305,7 +318,7 @@ button.cac-hunter:hover{border-color:#4f957d}
 
 </style>
 </head>
-<body class="home-ativa">
+<body class="home-ativa auth-bloqueado" data-view="inicio">
 <div id="splash" role="main" aria-label="Página inicial — emblema da guilda, Monster Dex">
 <img src="data:image/jpeg;base64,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" alt="Emblema da guilda" width="288" height="288">
 <div class="splash-brand">DSant</div>
@@ -313,10 +326,18 @@ button.cac-hunter:hover{border-color:#4f957d}
 <button type="button" onclick="drawerAbrir()" style="margin-top:10px;padding:18px 34px;font-size:22px;font-weight:900;border-radius:16px;border:2px solid #7ee2a8;background:#14532d;color:#fff;cursor:pointer">☰ Abrir menu</button>
 <div class="splash-hint">Toque no menu ☰ para começar</div>
 </div>
+<div id="authGate" role="main" aria-label="Entrar no Monster Dex">
+<div class="auth-gate-inner">
+<img id="authEmblema" alt="Emblema da guilda">
+<div class="splash-brand">DSant</div>
+<h1>Monster Dex</h1>
+<div class="auth-gate-box" id="authGateBox"><div class="auth-gate-status" role="status">Verificando sua sessão…</div></div>
+</div>
+</div>
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V5.8</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V5.9</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -334,7 +355,7 @@ button.cac-hunter:hover{border-color:#4f957d}
 <div class="topline"><div><div class="tiny">DSant • Hunter's journal</div><h1 class="title">Seu diário de caçadas<span style="color:var(--mint)">.</span></h1><p class="subtitle">Escolha um jogo, marque caçadas, consulte fraquezas e veja miniaturas do bestiário.</p></div><div class="buttons"><button class="btn" id="iconGalleryBtn">🖼 Ícones offline</button><button class="btn" id="exportBtn">↓ Backup JSON</button><button class="btn" id="importBtn">↑ Importar</button><input class="hiddenfile" id="importFile" type="file" accept="application/json,.json"/><button class="btn warn" id="resetBtn">↺ Zerar</button></div></div>
 <select class="mobilegame" id="mobileGame" aria-label="Selecionar jogo"></select>
 <script>
-function drawerAbrir(){var d=document.getElementById('mainDrawer'),o=document.getElementById('drawerOverlay'),f=document.getElementById('menuFab');if(d)d.classList.add('open');if(o)o.classList.add('open');if(f)f.setAttribute('aria-expanded','true');}
+function drawerAbrir(){if(document.body.classList.contains('auth-bloqueado'))return;var d=document.getElementById('mainDrawer'),o=document.getElementById('drawerOverlay'),f=document.getElementById('menuFab');if(d)d.classList.add('open');if(o)o.classList.add('open');if(f)f.setAttribute('aria-expanded','true');}
 function drawerFechar(){if(typeof jogosFechar==='function')jogosFechar();var d=document.getElementById('mainDrawer'),o=document.getElementById('drawerOverlay'),f=document.getElementById('menuFab');if(d)d.classList.remove('open');if(o)o.classList.remove('open');if(f)f.setAttribute('aria-expanded','false');}
 </script>
 
@@ -345,6 +366,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')jogosFechar(
 </script>
 <script>
 function navIr(view){
+  if(document.body.classList.contains('auth-bloqueado'))return;
   document.body.setAttribute('data-view',view);
   drawerFechar();
   var home=document.getElementById('splash'),sp=document.getElementById('snsPanel'),eq=document.getElementById('equipPanel'),cac=document.getElementById('cacadoresPanel'),calc=document.getElementById('calculatorPanel');
@@ -353,7 +375,7 @@ function navIr(view){
   if(home)home.classList.add('hidden');document.body.classList.remove('home-ativa');
   if(view==='dex'){if(sp)sp.classList.add('hidden');if(eq)eq.classList.add('hidden');if(cac)cac.classList.add('hidden');if(calc)calc.classList.add('hidden');window.scrollTo(0,0);}
   else if(view==='armas'){if(eq)eq.classList.add('hidden');if(cac)cac.classList.add('hidden');if(calc)calc.classList.add('hidden');if(typeof snsOpen==='function'){snsOpen();}else if(sp){sp.classList.remove('hidden');sp.scrollIntoView();}}
-  else if(view==='armaduras'){if(sp)sp.classList.add('hidden');if(cac)cac.classList.add('hidden');if(calc)calc.classList.add('hidden');if(eq){eq.classList.remove('hidden');eq.scrollIntoView();}if(typeof eqLoad==='function'){try{eqTab='armor';eqLoad(eqGame||'mhfu');}catch(e){}}}
+  else if(view==='armaduras'){if(sp)sp.classList.add('hidden');if(cac)cac.classList.add('hidden');if(calc)calc.classList.add('hidden');if(eq){eq.classList.remove('hidden');eq.scrollIntoView();}if(typeof eqLoad==='function'){try{eqLoad(eqGame||'mhfu');}catch(e){}}}
   else if(view==='calculadora'){if(sp)sp.classList.add('hidden');if(eq)eq.classList.add('hidden');if(cac)cac.classList.add('hidden');if(calc){calc.classList.remove('hidden');calc.scrollIntoView();}if(typeof calcSyncRefresh==='function')calcSyncRefresh();}
   else if(view==='cacadores'){if(sp)sp.classList.add('hidden');if(eq)eq.classList.add('hidden');if(calc)calc.classList.add('hidden');if(typeof cacOpen==='function'){cacOpen();}else if(cac){cac.classList.remove('hidden');cac.scrollIntoView();}}
 }
@@ -411,17 +433,15 @@ function navIr(view){
 </section>
 <button type="button" class="sns-all" onclick="navIr('armaduras')">Ver armaduras e montador de sets →</button>
 </section>
-<section id="equipPanel" class="calc-panel hidden" aria-label="Árvores de armas e armaduras">
+<section id="equipPanel" class="calc-panel hidden" aria-label="Armaduras e montador de sets">
 <div class="tiny">ARMADURAS · 16 JOGOS</div><h2>Armaduras e montador de sets</h2>
-<p class="calc-intro">Peças, habilidades e montador de sets dos <strong>16 jogos</strong> (⚠ = fonte parcial, veja o aviso de cada jogo). A árvore simples de todas as armas fica no menu <strong>🌳 Árvore de armas</strong>; aqui a aba ⚔ Armas mostra detalhes, alvo de evolução e envio à calculadora.</p>
-<div class="eq-row"><label>Jogo <select id="equipGame"></select></label>
-<button class="btn small" id="eqTabWeapons">⚔ Armas</button>
-<button class="btn small" id="eqTabArmor">🛡 Armaduras / Montador de sets</button></div>
+<p class="calc-intro">Peças, habilidades e montador de sets dos <strong>16 jogos</strong> (⚠ = fonte parcial, veja o aviso de cada jogo). As armas ficam na aba <strong>🌳 Árvore de armas</strong> do menu; aqui é só armadura e montador de sets.</p>
+<div class="eq-row"><label>Jogo <select id="equipGame"></select></label></div>
 <div id="equipBody"></div>
 </section>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v5.8 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v5.9 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -747,8 +767,8 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v5.8';
-let eqData=null,eqGame='mhfu',eqTab='weapons',eqType='sword-and-shield',eqQuery='',eqSelWeapon=null,eqArmorQuery='';
+const EQ_VERSION='v5.9';
+let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};
 function eqSave(){try{localStorage.setItem(EQ_STORE,JSON.stringify(eqState))}catch(e){}}
@@ -758,7 +778,7 @@ const EQ_CACHE={};
 function eqFetch(game){
  if(EQ_CACHE[game])return EQ_CACHE[game];
  EQ_CACHE[game]=(async()=>{
-  const r=await fetch('data/'+game+'.json?v=22');
+  const r=await fetch('data/'+game+'.json?v=23');
   if(!r.ok)throw new Error('HTTP '+r.status);
   return await r.json();
  })();
@@ -772,20 +792,16 @@ const EQ_TYPE_LABELS={
  'charge-blade':'Lâmina dínamo','insect-glaive':'Glaive inseto',
  'light-bowgun':'Fuzilarco leve','heavy-bowgun':'Fuzilarco pesado','bow':'Arco'
 };
-function eqTypeLabel(t){return EQ_TYPE_LABELS[t.id]||t.label||t.id;}
 async function eqLoad(game){
- eqGame=game;eqData=null;eqSelWeapon=null;
+ eqGame=game;eqData=null;
  const box=$('equipBody');box.innerHTML='<div class="emptybox">Carregando dados de equipamentos…</div>';
  try{
   eqData=await eqFetch(game);
-  const _types=eqData.weaponTypes||[];
-  if(!_types.some(t=>t.id===eqType))eqType=(_types.find(t=>t.id==='sword-and-shield')||_types[0]||{}).id||null;
   eqRender();
  }catch(e){
   box.innerHTML='<div class="emptybox"><strong>⚠ Dados de equipamentos indisponíveis</strong><br>Não foi possível carregar <code>data/'+eqEsc(game)+'.json</code> ('+eqEsc(e.message)+').<br>Se você abriu o app como arquivo local (offline), essa seção precisa do site publicado ou dos arquivos <code>data/</code> ao lado do HTML. O restante do Dex continua funcionando normalmente.<br><button class="btn small" data-eq-retry="1">↻ Tentar de novo</button></div>';
  }
 }
-function eqWeaponById(id){return eqData.weapons.find(w=>String(w.id)===String(id))}
 function eqArmorById(id){return eqData.armor.find(a=>String(a.id)===String(id))}
 function eqDecoById(id){return (eqData.decorations||[]).find(d=>String(d.id)===String(id))}
 function eqSources(item){
@@ -804,131 +820,16 @@ function eqMatsHtml(mats){
  if(!mats||!mats.length)return '<span class="hint">sem materiais listados na fonte</span>';
  return mats.map(m=>eqEsc(m[0])+' ×'+m[1]+eqSources(m[0])).join('<br>');
 }
-function eqSharpHtml(w){
- const bar=arr=>{if(!arr)return '';const tot=arr.reduce((a,b)=>a+b,0)||1;return '<span class="eq-sharp">'+arr.map((v,i)=>v>0?'<span title="'+EQ_COLOR_NAMES[i]+': '+v+'" style="background:'+EQ_COLORS[i]+';width:'+Math.max(3,100*v/tot)+'%"></span>':'').join('')+'</span>'};
- let h=bar(w.sharpness);
- if(w.sharpnessPlus)h+=' <span class="hint">c/ Artisan:</span> '+bar(w.sharpnessPlus);
- return h||'<span class="hint">afiação não listada na fonte</span>';
-}
 function eqRender(){
  if(!eqData)return;
  $('equipGame').value=eqGame;
- $('eqTabWeapons').classList.toggle('primary',eqTab==='weapons');
- $('eqTabArmor').classList.toggle('primary',eqTab==='armor');
  let head='';
  if(eqData.note||eqData.credit){
   head='<div class="eq-card"><strong>⚠ Sobre os dados de '+eqEsc(eqData.title||eqGame)+'</strong>'
    +(eqData.note?'<br>'+eqEsc(eqData.note):'')
    +(eqData.credit?'<br><span class="hint">'+eqEsc(eqData.credit)+'</span>':'')+'</div>';
  }
- $('equipBody').innerHTML=head+(eqTab==='weapons'?eqWeaponsHtml():eqArmorHtml());
-}
-function eqWeaponsHtml(){
- const types=eqData.weaponTypes||[];
- let h='<div class="eq-row"><label>Tipo <select onchange="eqType=this.value;eqRender()">'+types.map(t=>'<option value="'+eqEsc(t.id)+'"'+(t.id===eqType?' selected':'')+'>'+eqEsc(eqTypeLabel(t))+' ('+eqData.weapons.filter(w=>w.type===t.id).length+')</option>').join('')+'</select></label>'
- +'<input type="search" placeholder="Buscar arma…" value="'+eqEsc(eqQuery)+'" oninput="eqQuery=this.value;eqRenderTree()">'
- +'<span class="hint">'+eqData.weapons.filter(w=>w.type===eqType).length+' armas deste tipo. Toque numa arma para ver detalhes, marcar a atual (★) e o alvo (◎).</span></div>'
- +'<div class="eq-cols"><div id="eqTree">'+eqTreeHtml()+'</div><div id="eqWeaponDetail">'+eqWeaponDetailHtml()+'</div></div>';
- return h;
-}
-function eqRenderTree(){const t=$('eqTree');if(t)t.innerHTML=eqTreeHtml()}
-function eqTreeHtml(){
- const list=eqData.weapons.filter(w=>w.type===eqType);
- const ids=new Set(list.map(w=>String(w.id)));
- const q=eqQuery.trim().toLowerCase();
- const match=w=>!q||w.name.toLowerCase().includes(q);
- const cur=eqState.current[eqGame],tgt=eqState.target[eqGame];
- const visited=new Set();
- const row=(w,depth)=>{
-  const wid=String(w.id);
-  if(visited.has(wid))return '';
-  visited.add(wid);
-  const marks=(cur!=null&&wid===String(cur)?' <span class="eq-mark">★ atual</span>':'')+(tgt!=null&&wid===String(tgt)?' <span class="eq-mark tgt">◎ alvo</span>':'');
-  const el=w.element?' · '+eqEsc(w.element.type)+' '+w.element.value:(w.status?' · '+eqEsc(w.status.type)+' '+w.status.value:'');
-  let s='<div class="eq-wrow" style="margin-left:'+(depth*16)+'px"><button class="eq-wname" data-eq-weapon="'+wid+'">'+eqEsc(w.name)+'</button>'
-   +'<span class="hint">ATK '+w.attack+el+(w.affinity?' · afin. '+w.affinity+'%':'')+' · R'+(w.rarity??'?')+'</span>'+marks+'</div>';
-  for(const n of (w.next||[])){
-   const c=eqWeaponById(n);
-   if(!c)continue;
-   if(ids.has(String(n)))s+=row(c,depth+1);
-   else s+='<div class="eq-wrow" style="margin-left:'+((depth+1)*16)+'px"><span class="hint">↪ evolui para <strong>'+eqEsc(c.name)+'</strong> (muda de tipo: '+eqEsc(EQ_TYPE_LABELS[c.type]||c.type)+')</span></div>';
-  }
-  return s;
- };
- if(q){
-  const hits=list.filter(match);
-  return hits.length?hits.map(w=>{visited.clear();return row(w,0)}).join(''):'<div class="emptybox">Nenhuma arma encontrada.</div>';
- }
- const roots=list.filter(w=>!w.prev||!ids.has(String(w.prev)));
- let h=roots.map(w=>row(w,0)).join('');
- const orfas=list.filter(w=>!visited.has(String(w.id)));
- if(orfas.length)h+='<div class="eq-wrow"><strong>Outras armas deste tipo</strong> <span class="hint">(a fonte não ligou na árvore principal)</span></div>'+orfas.map(w=>row(w,0)).join('');
- return h||'<div class="emptybox">Sem armas deste tipo na fonte.</div>';
-}
-function eqPathTo(fromId,toId){
- if(!fromId||!toId)return null;
- fromId=String(fromId);toId=String(toId);
- const prev={};const queue=[fromId];prev[fromId]=null;
- while(queue.length){const id=queue.shift();if(id===toId)break;const w=eqWeaponById(id);if(!w)continue;
-  for(const n of (w.next||[])){const ns=String(n);if(!(ns in prev)){prev[ns]=id;queue.push(ns)}}}
- if(!(toId in prev))return null;
- const path=[];let c=toId;while(c){path.unshift(c);c=prev[c]}return path;
-}
-function eqWeaponDetailHtml(){
- const w=eqSelWeapon?eqWeaponById(eqSelWeapon):null;
- const cur=eqState.current[eqGame],tgt=eqState.target[eqGame];
- let h='';
- if(w){
-  const ranged=['bow','light-bowgun','heavy-bowgun'].includes(w.type);
-  h+='<div class="eq-card"><h3>'+eqEsc(w.name)+'</h3>'
-  +'<p>Ataque <strong>'+w.attack+'</strong>'+(w.element?' · '+eqEsc(w.element.type)+' '+w.element.value:'')+(w.status?' · '+eqEsc(w.status.type)+' '+w.status.value:'')
-  +(w.affinity?' · Afinidade '+w.affinity+'%':'')+' · Raridade '+(w.rarity??'?')+' · Slots: '+((w.slots||[]).length?(w.slots.join('+')):'nenhum')
-  +(w.defenseBonus?' · Defesa +'+w.defenseBonus:'')+'</p>'
-  +'<p>Afiação: '+eqSharpHtml(w)+'</p>'
-  +(w.skills&&w.skills.length?'<p>Habilidades: '+w.skills.map(s=>eqEsc(s[0])+' Lv'+s[1]).join(', ')+'</p>':'')
-  +'<p><strong>Criar</strong>'+(w.create&&w.create.cost?' ('+w.create.cost+'z)':'')+':<br>'+eqMatsHtml(w.create&&w.create.mats)+'</p>'
-  +'<p><strong>Melhorar</strong>'+(w.upgrade&&w.upgrade.cost?' ('+w.upgrade.cost+'z)':'')+':<br>'+eqMatsHtml(w.upgrade&&w.upgrade.mats)+'</p>'
-  +'<div class="eq-row"><button class="btn small" data-eq-current="'+w.id+'">★ É minha arma atual</button>'
-  +'<button class="btn small" data-eq-target="'+w.id+'">◎ Quero evoluir até aqui</button>'
-  +(eqGame==='mhfu'&&!ranged?'<button class="btn small primary" data-eq-calc="'+w.id+'">⚔ Enviar à calculadora</button>':'')
-  +'</div>'
-  +(ranged?'<p class="hint">Arma à distância: a calculadora atual modela só corpo a corpo do MHFU.</p>':'')
-  +(eqGame!=='mhfu'?'<p class="hint">Calculadora de dano: por enquanto só MHFU (fórmulas variam por geração).</p>':'')
-  +'</div>';
- }
- // Caminho de evolução atual -> alvo
- if(cur&&tgt&&cur!==tgt){
-  const path=eqPathTo(cur,tgt);
-  h+='<div class="eq-card"><h3>Caminho de evolução</h3>';
-  if(!path){h+='<p>O alvo não é evolução direta da sua arma atual nesta árvore. Marque como atual uma arma anterior ao alvo.</p>'}
-  else{
-   const total={};let cost=0;
-   h+='<ol>'+path.slice(1).map(id=>{const s=eqWeaponById(id);const mats=(s.upgrade&&s.upgrade.mats)||[];
-     mats.forEach(m=>total[m[0]]=(total[m[0]]||0)+m[1]);cost+=(s.upgrade&&s.upgrade.cost)||0;
-     return '<li><strong>'+eqEsc(s.name)+'</strong>'+(s.upgrade&&s.upgrade.cost?' ('+s.upgrade.cost+'z)':'')+'<br>'+eqMatsHtml(mats)+'</li>'}).join('')+'</ol>'
-    +'<p><strong>Total para chegar lá</strong>'+(cost?' ('+cost+'z)':'')+':<br>'+eqMatsHtml(Object.entries(total))+'</p>';
-  }
-  h+='</div>';
- }else if(cur||tgt){
-  h+='<div class="eq-card"><h3>Caminho de evolução</h3><p class="hint">Marque a arma atual (★) e o alvo (◎) para ver os passos, materiais e monstros.</p></div>';
- }
- return h||'<div class="emptybox">Selecione uma arma na árvore.</div>';
-}
-function eqSendCalc(id){
- const w=eqWeaponById(id);if(!w)return;
- const map={'great-sword':'greatsword','long-sword':'longsword','sword-and-shield':'sns','dual-blades':'duals','hammer':'hammer','hunting-horn':'horn','lance':'lance','gunlance':'gunlance'};
- if(!map[w.type])return;
- if(typeof navIr==='function')navIr('calculadora');
- const selMinha=document.getElementById('calcMinhaArma');if(selMinha)selMinha.value='';
- $('calcWeapon').value=map[w.type];$('calcRaw').value=w.attack;
- const affEl=document.getElementById('calcAffinity');if(affEl)affEl.value=w.affinity||0;
- $('calcCrit').value='avg';
- if(w.element){$('calcElement').value=w.element.type.toLowerCase();$('calcElementValue').value=w.element.value}
- else{$('calcElement').value='none';$('calcElementValue').value=0}
- if(w.sharpness){let best=0;w.sharpness.forEach((v,i)=>{if(v>0)best=i});
-  $('calcSharp').value=['red','orange','yellow','green','blue','white','purple'][best]}
- const dex=window.__dsantDex;
- if(dex&&typeof dex.calculateDamage==='function')dex.calculateDamage();
+ $('equipBody').innerHTML=head+eqArmorHtml();
 }
 function eqArmorHtml(){
  const set=eqSet();
@@ -1033,27 +934,21 @@ function eqOpenEquip(){
  const panel=$('equipPanel');
  panel.classList.remove('hidden');
  const btn=$('equipBtn');if(btn)btn.classList.add('primary');
- if(!eqData){eqGame='mhfu';eqTab='weapons';eqType='sword-and-shield';eqLoad('mhfu')}
+ if(!eqData){eqGame='mhfu';eqLoad('mhfu')}
  panel.scrollIntoView({behavior:'smooth',block:'start'});
 }
 function eqInit(){
  const sel=$('equipGame');
  sel.innerHTML=EQ_GAMES.map(g=>'<option value="'+g.id+'">'+eqEsc(g.label)+'</option>').join('');
  sel.addEventListener('change',()=>eqLoad(sel.value));
- $('eqTabWeapons').addEventListener('click',()=>{eqTab='weapons';if(!eqData)eqLoad(eqGame);else eqRender()});
- $('eqTabArmor').addEventListener('click',()=>{eqTab='armor';if(!eqData)eqLoad(eqGame);else eqRender()});
  document.addEventListener('change',ev=>{
   const sel=ev.target&&ev.target.closest?ev.target.closest('[data-eq-part]'):null;
   if(sel){eqSet().pieces[sel.getAttribute('data-eq-part')]=sel.value||null;eqSave();eqRender();}
  });
  document.addEventListener('click',ev=>{
-  const t=ev.target&&ev.target.closest?ev.target.closest('[data-eq-monster],[data-eq-retry],[data-eq-weapon],[data-eq-current],[data-eq-target],[data-eq-calc],[data-eq-deco-add],[data-eq-deco-del]'):null;
+  const t=ev.target&&ev.target.closest?ev.target.closest('[data-eq-monster],[data-eq-retry],[data-eq-deco-add],[data-eq-deco-del]'):null;
   if(!t)return;
   if(t.hasAttribute('data-eq-retry')){delete EQ_CACHE[eqGame];eqLoad(eqGame);}
-  else if(t.hasAttribute('data-eq-weapon')){eqSelWeapon=t.getAttribute('data-eq-weapon');eqRender();}
-  else if(t.hasAttribute('data-eq-current')){eqState.current[eqGame]=t.getAttribute('data-eq-current');eqSave();eqRender();}
-  else if(t.hasAttribute('data-eq-target')){eqState.target[eqGame]=t.getAttribute('data-eq-target');eqSave();eqRender();}
-  else if(t.hasAttribute('data-eq-calc')){eqSendCalc(t.getAttribute('data-eq-calc'));}
   else if(t.hasAttribute('data-eq-deco-add')){const pick=document.getElementById('eqDecoPick');if(pick&&pick.value){eqSet().decos.push(pick.value);eqSave();eqRender();}}
   else if(t.hasAttribute('data-eq-deco-del')){eqSet().decos.splice(Number(t.getAttribute('data-eq-deco-del')),1);eqSave();eqRender();}
   else eqGoMonster(t.getAttribute('data-eq-monster'));
@@ -1341,6 +1236,7 @@ function arvRenderProgresso(busca){
  }
  h+='<div class="sns-acoes">'
   +(trilha.length>1?'<button type="button" class="sns-acao" data-arv-voltar="1">← Voltar um passo</button>':'')
+  +'<button type="button" class="sns-acao" data-arv-calc="1">⚔ Enviar à calculadora</button>'
   +'<button type="button" class="sns-acao" data-arv-trocar="1">Trocar minha arma</button></div>';
  app.innerHTML=h;
 }
@@ -1405,7 +1301,7 @@ function arvInit(){
  if(btnArvore)btnArvore.addEventListener('click',function(){snsMostrarAba(false);});
  if(btnProg)btnProg.addEventListener('click',function(){snsMostrarAba(true);});
  if(panel)panel.addEventListener('click',function(ev){
-  const t=ev.target&&ev.target.closest?ev.target.closest('[data-arv-retry],[data-arv-marcar],[data-arv-escolher],[data-arv-avancar],[data-arv-passo],[data-arv-voltar],[data-arv-trocar],[data-arv-gotype]'):null;
+  const t=ev.target&&ev.target.closest?ev.target.closest('[data-arv-retry],[data-arv-marcar],[data-arv-escolher],[data-arv-avancar],[data-arv-passo],[data-arv-voltar],[data-arv-trocar],[data-arv-gotype],[data-arv-calc]'):null;
   if(!t)return;
   if(t.hasAttribute('data-arv-retry')){
    if(typeof EQ_CACHE!=='undefined')delete EQ_CACHE[arvGame];
@@ -1421,6 +1317,8 @@ function arvInit(){
    arvRenderProgresso();
   }else if(t.hasAttribute('data-arv-voltar')){
    const trilha=arvTrilha();trilha.pop();arvDefinirTrilha(trilha);arvRenderProgresso();
+  }else if(t.hasAttribute('data-arv-calc')){
+   if(typeof navIr==='function')navIr('calculadora');
   }else if(t.hasAttribute('data-arv-trocar')){
    arvDefinirTrilha([]);arvRenderProgresso();
   }else if(t.hasAttribute('data-arv-gotype')){
@@ -1456,6 +1354,7 @@ function navMarcar(view){
  });
 }
 function drawerAbrir(){
+ if(document.body.classList.contains('auth-bloqueado'))return;
  const d=document.getElementById('mainDrawer'),o=document.getElementById('drawerOverlay'),f=document.getElementById('menuFab');
  d.classList.add('open');o.classList.add('open');
  d.setAttribute('aria-hidden','false');o.setAttribute('aria-hidden','false');f.setAttribute('aria-expanded','true');
@@ -1470,6 +1369,7 @@ function drawerFechar(devolverFoco){
  if(estavaAberto&&devolverFoco!==false)f.focus();
 }
 function navIr(view){
+ if(document.body.classList.contains('auth-bloqueado'))return;
  document.body.setAttribute('data-view',view);
  navMarcar(view);
  drawerFechar(false);
@@ -1509,7 +1409,6 @@ function navIr(view){
   if(calc)calc.classList.add('hidden');
   const panel=document.getElementById('equipPanel');panel.classList.remove('hidden');
   if(btn)btn.classList.add('primary');
-  eqTab='armor';
   if(!eqData){eqLoad(eqGame||'mhfu');}
   else{eqRender();}
   panel.scrollIntoView({behavior:'smooth',block:'start'});
@@ -1543,10 +1442,10 @@ if(_equipBtnBig)_equipBtnBig.addEventListener('click',function(){const home=docu
 
 </script>
 <script>
-/* ===== Calculadora de dano — sincronização com arma e set do caçador (v5.8) =====
+/* ===== Calculadora de dano — sincronização com arma e set do caçador (v5.9) =====
    Lê o que já está salvo neste aparelho:
    - armas marcadas no Meu progresso (dsant-armas-progresso-v2; atual = fim da trilha)
-     e a arma atual ★ do painel de equipamentos (dsant-monster-dex-equip-v1);
+     e a arma atual ★ salva de versões anteriores (dsant-monster-dex-equip-v1);
    - set montado do MHFU no montador (peças + decorações + talismã manual).
    A fórmula continua sendo a do MHFU corpo a corpo. Habilidades aplicadas
    (valores do guia de dano do MHFU): Attack Up/Down +10/+15/+20 e -5/-10/-15
@@ -1824,7 +1723,9 @@ function cacChecked(nome) {
     function (i) { return i.value; });
 }
 function cacAviso(texto, tipo) {
-  var box = cacEl('cac-aviso');
+  var box = document.body.classList.contains('auth-bloqueado')
+    ? cacEl('auth-aviso') : cacEl('cac-aviso');
+  if (!box) box = cacEl('cac-aviso') || cacEl('auth-aviso');
   if (!box) return;
   box.className = 'cac-msg cac-show cac-' + (tipo || 'info');
   box.textContent = texto;
@@ -1852,6 +1753,7 @@ function cacIsMod() {
 
 /* ------------------------------- renderização ---------------------------- */
 function cacOpen() {
+  if (document.body.classList.contains('auth-bloqueado')) return;
   var panel = cacEl('cacadoresPanel');
   if (!panel) return;
   panel.classList.remove('hidden');
@@ -1865,7 +1767,10 @@ function cacInit() {
   cacRenderLoading('Conectando aos Caçadores…');
   cacLoadSupabase().then(function () { return cacRefreshSession(); })
     .then(cacRender)
-    .catch(function (e) { cacRender(); cacErro(e, 'Não consegui conectar'); });
+    .catch(function (e) {
+      if (document.body.classList.contains('auth-bloqueado')) authRenderErro(e);
+      else { cacRender(); cacErro(e, 'Não consegui conectar'); }
+    });
 }
 function cacRenderLoading(texto) {
   var panel = cacEl('cacadoresPanel');
@@ -1898,7 +1803,7 @@ function cacRender() {
     + '<h2>👥 Caçadores</h2>'
     + '<p class="cac-sub">Crie seu perfil de caçador, encontre parceiros de caçada '
     + 'por jogo, plataforma e horário, e converse nas salas da guilda. '
-    + 'O Dex continua funcionando sem conta; login só destrava esta parte.</p>';
+    + 'Seu login libera o Dex inteiro e guarda seu progresso na nuvem.</p>';
   html += '<div id="cac-aviso" class="cac-msg" role="status"></div>'
     + '<div class="cac-tabs" role="tablist">'
     + tabs.map(function (t) {
@@ -1941,20 +1846,21 @@ function cacRenderPerfil() {
     + '<button type="button" class="cac-btn cac-danger" onclick="cacExcluirConta()">Excluir minha conta</button></div>'
   );
 }
-function cacRenderLogin() {
-  cacCorpo(
-    '<div class="cac-card"><h3 style="margin-top:0">Entrar na guilda</h3>'
+function cacLoginHtml(prefixo) {
+  var p = prefixo || 'cac';
+  var arg = CAC_Q + p + CAC_Q;
+  return '<div class="cac-card"><h3 style="margin-top:0">Entrar na guilda</h3>'
     + '<label class="cac-field"><span>E-mail</span>'
-    + '<input id="cac-email" class="cac-input" type="email" autocomplete="email" placeholder="voce@exemplo.com"></label>'
+    + '<input id="' + p + '-email" class="cac-input" type="email" autocomplete="email" placeholder="voce@exemplo.com"></label>'
     + '<label class="cac-field"><span>Senha</span>'
-    + '<input id="cac-senha" class="cac-input" type="password" autocomplete="current-password" placeholder="Sua senha">'
+    + '<input id="' + p + '-senha" class="cac-input" type="password" autocomplete="current-password" placeholder="Sua senha">'
     + '<small>No cadastro, você recebe um e-mail de confirmação antes do primeiro acesso.</small></label>'
-    + '<label class="cac-check" style="margin-bottom:14px"><input id="cac-termos" type="checkbox">'
+    + '<label class="cac-check" style="margin-bottom:14px"><input id="' + p + '-termos" type="checkbox">'
     + ' Tenho 13 anos ou mais e aceito as regras da comunidade</label>'
     + '<div class="cac-actions">'
-    + '<button type="button" class="cac-btn" onclick="cacEntrar()">Entrar</button>'
-    + '<button type="button" class="cac-btn cac-ghost" onclick="cacCadastrar()">Criar conta</button>'
-    + '<button type="button" class="cac-btn cac-ghost" onclick="cacEsqueciSenha()">Esqueci a senha</button>'
+    + '<button type="button" class="cac-btn" onclick="cacEntrar(' + arg + ')">Entrar</button>'
+    + '<button type="button" class="cac-btn cac-ghost" onclick="cacCadastrar(' + arg + ')">Criar conta</button>'
+    + '<button type="button" class="cac-btn cac-ghost" onclick="cacEsqueciSenha(' + arg + ')">Esqueci a senha</button>'
     + '</div>'
     + '<div class="cac-or">ou</div>'
     + '<button type="button" class="cac-btn cac-block" disabled title="Login com Google em breve">Entrar com Google (em breve)</button>'
@@ -1963,25 +1869,27 @@ function cacRenderLogin() {
     + '<li>Respeite os outros caçadores: sem ofensas, assédio ou spam.</li>'
     + '<li>Nada de conteúdo impróprio nem dados pessoais de terceiros.</li>'
     + '<li>Use denúncia e bloqueio quando precisar; a moderação apaga e silencia.</li>'
-    + '</ul></div>'
-  );
+    + '</ul></div>';
 }
-function cacExigeTermos() {
-  var t = cacEl('cac-termos');
+function cacRenderLogin() { cacCorpo(cacLoginHtml('cac')); }
+function cacExigeTermos(prefixo) {
+  var t = cacEl((prefixo || 'cac') + '-termos');
   if (t && !t.checked) { cacAviso('Confirme a idade e as regras da comunidade para continuar.', 'erro'); return false; }
   return true;
 }
-function cacEntrar() {
-  if (!cacExigeTermos()) return;
-  var email = cacVal('cac-email'), senha = cacVal('cac-senha');
+function cacEntrar(prefixo) {
+  if (!cacExigeTermos(prefixo)) return;
+  if (!cacState.sb) return cacAviso('Sem conexão com o servidor. Toque em "Tentar de novo".', 'erro');
+  var email = cacVal((prefixo || 'cac') + '-email'), senha = cacVal((prefixo || 'cac') + '-senha');
   if (!email || !senha) return cacAviso('Preencha e-mail e senha.', 'erro');
   cacState.sb.auth.signInWithPassword({ email: email, password: senha })
     .then(function (r) { if (r.error) throw r.error; return cacAposLogin(); })
     .catch(function (e) { cacErro(e, 'Não consegui entrar'); });
 }
-function cacCadastrar() {
-  if (!cacExigeTermos()) return;
-  var email = cacVal('cac-email'), senha = cacVal('cac-senha');
+function cacCadastrar(prefixo) {
+  if (!cacExigeTermos(prefixo)) return;
+  if (!cacState.sb) return cacAviso('Sem conexão com o servidor. Toque em "Tentar de novo".', 'erro');
+  var email = cacVal((prefixo || 'cac') + '-email'), senha = cacVal((prefixo || 'cac') + '-senha');
   if (!email || senha.length < 6) return cacAviso('Preencha o e-mail e uma senha com pelo menos 6 caracteres.', 'erro');
   cacState.sb.auth.signUp({ email: email, password: senha,
       options: { emailRedirectTo: window.location.origin + window.location.pathname } })
@@ -1999,8 +1907,9 @@ function cacEntrarGoogle() {
     .then(function (r) { if (r.error) throw r.error; })
     .catch(function (e) { cacErro(e, 'Login com Google'); });
 }
-function cacEsqueciSenha() {
-  var email = cacVal('cac-email');
+function cacEsqueciSenha(prefixo) {
+  if (!cacState.sb) return cacAviso('Sem conexão com o servidor. Toque em "Tentar de novo".', 'erro');
+  var email = cacVal((prefixo || 'cac') + '-email');
   if (!email) return cacAviso('Digite seu e-mail acima e toque em "Esqueci a senha" de novo.', 'erro');
   cacState.sb.auth.resetPasswordForEmail(email,
     { redirectTo: window.location.origin + window.location.pathname })
@@ -2013,15 +1922,17 @@ function cacEsqueciSenha() {
 function cacSair() {
   cacLeaveRoom();
   cacState.sb.auth.signOut().then(function () {
-    cacState.user = null; cacState.profile = null; cacState.tab = 'perfil'; cacRender();
-  });
+    cacState.user = null; cacState.profile = null; cacState.tab = 'perfil';
+    authMostrarLogin(); cacRender();
+  }).catch(function (e) { cacErro(e, 'Sair da conta'); });
 }
 function cacExcluirConta() {
   if (!window.confirm('Excluir sua conta e todos os dados dos Caçadores? Não dá para desfazer.')) return;
   cacState.sb.rpc('delete_my_account')
     .then(function (r) { if (r.error) throw r.error; return cacState.sb.auth.signOut(); })
     .then(function () {
-      cacState.user = null; cacState.profile = null; cacState.tab = 'perfil'; cacRender();
+      cacState.user = null; cacState.profile = null; cacState.tab = 'perfil';
+      authMostrarLogin(); cacRender();
       cacAviso('Conta excluída. Boa caçada!', 'ok');
     })
     .catch(function (e) { cacErro(e, 'Excluir conta'); });
@@ -2467,20 +2378,31 @@ function cacLoadSupabase() {
 }
 function cacRefreshSession() {
   return cacState.sb.auth.getSession().then(function (r) {
+    if (r.error) throw r.error;
     cacState.user = (r.data.session && r.data.session.user) || null;
-    cacState.sb.auth.onAuthStateChange(function (_evento, session) {
-      var novo = (session && session.user) || null;
-      if ((novo && novo.id) !== (cacState.user && cacState.user.id)) {
-        cacState.user = novo;
-        if (novo) cacAposLogin(); else { cacState.profile = null; cacRender(); }
-      }
-    });
+    if (!cacState._authListener) {
+      cacState._authListener = true;
+      cacState.sb.auth.onAuthStateChange(function (_evento, session) {
+        var novo = (session && session.user) || null;
+        if ((novo && novo.id) !== (cacState.user && cacState.user.id)) {
+          cacState.user = novo;
+          if (novo) cacAposLogin();
+          else { cacState.profile = null; authMostrarLogin(); cacRender(); }
+        }
+      });
+    }
     return cacState.user ? cacCarregarMeuPerfil() : null;
   });
 }
 function cacAposLogin() {
+  var estavaBloqueado = document.body.classList.contains('auth-bloqueado');
   return cacCarregarMeuPerfil().then(function () {
-    cacState.tab = 'perfil'; cacRender();
+    cacState.tab = 'perfil';
+    authLiberar();
+    cacRender();
+    if (estavaBloqueado && typeof navIr === 'function') {
+      navIr(cacState.profile ? 'inicio' : 'cacadores');
+    }
     if (!cacState.profile) cacAviso('Login feito! Agora crie seu perfil de caçador.', 'ok');
   });
 }
@@ -2573,13 +2495,81 @@ function cacNuvemSincronizar() {
     .catch(function () {});
 }
 
+/* --------------------- portão de login (login primeiro) ------------------
+   O site nasce bloqueado (body.auth-bloqueado): quem não está logado vê
+   só emblema + Monster Dex + formulário. Sessão salva entra direto.
+   Servidor fora do ar mostra aviso com "Tentar de novo" — sem travar
+   numa tela branca e sem apagar o progresso local de ninguém. */
+function authRenderCarregando() {
+  var box = cacEl('authGateBox');
+  if (box) box.innerHTML = '<div class="auth-gate-status" role="status">Verificando sua sessão…</div>';
+}
+function authRenderLogin() {
+  var box = cacEl('authGateBox');
+  if (!box) return;
+  box.innerHTML = '<div id="auth-aviso" class="cac-msg" role="status"></div>'
+    + '<p class="auth-gate-status" style="padding:0 0 14px">Entre ou crie sua conta para acessar o Dex. '
+    + 'Seu progresso deste aparelho é guardado e sincronizado na sua conta.</p>'
+    + cacLoginHtml('auth');
+}
+function authRenderErro(e) {
+  var box = cacEl('authGateBox');
+  if (!box) return;
+  var msg = (e && e.message) ? e.message : String(e || 'erro desconhecido');
+  box.innerHTML = '<div class="cac-card"><h3 style="margin-top:0">⚠ Não consegui conectar ao servidor</h3>'
+    + '<p class="cac-sub">O login precisa do servidor dos Caçadores, que não respondeu agora '
+    + '(' + cacEsc(msg) + '). Confira sua internet e tente de novo — '
+    + 'seu progresso salvo neste aparelho continua guardado.</p>'
+    + '<div class="cac-actions"><button type="button" class="cac-btn" '
+    + 'onclick="authTentarNovamente()">↻ Tentar de novo</button></div></div>';
+}
+function authMostrarLogin() {
+  document.body.classList.add('auth-bloqueado');
+  document.body.setAttribute('data-view', 'inicio');
+  if (typeof drawerFechar === 'function') drawerFechar(false);
+  if (typeof jogosFechar === 'function') jogosFechar();
+  authRenderLogin();
+  var gate = cacEl('authGate');
+  if (gate) gate.scrollTop = 0;
+}
+function authLiberar() {
+  document.body.classList.remove('auth-bloqueado');
+}
+function authGateInit() {
+  var emblema = cacEl('authEmblema');
+  var splashImg = document.querySelector('#splash img');
+  if (emblema && splashImg) emblema.src = splashImg.src;
+  if (CAC_SEM_SERVIDOR) {
+    authRenderErro(new Error('servidor não configurado'));
+    return;
+  }
+  cacState.ready = true;
+  authRenderCarregando();
+  var terminou = false;
+  var timer = setTimeout(function () {
+    if (!terminou) authRenderErro(new Error('a conexão demorou demais'));
+  }, 15000);
+  cacLoadSupabase()
+    .then(function () { return cacRefreshSession(); })
+    .then(function () {
+      terminou = true; clearTimeout(timer);
+      if (cacState.user) {
+        authLiberar();
+        if (typeof navIr === 'function') navIr('inicio');
+        cacRender();
+      } else {
+        authRenderLogin();
+      }
+    })
+    .catch(function (e) {
+      terminou = true; clearTimeout(timer);
+      authRenderErro(e);
+    });
+}
+function authTentarNovamente() { authGateInit(); }
+
 /* ------------------------------ inicialização ---------------------------- */
 if (typeof document !== 'undefined') {
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', function () {
-      if (cacEl('cacadoresPanel') && !cacEl('cacadoresPanel').classList.contains('hidden')) cacOpen();
-    });
-  }
   Object.assign(window, {
     cacOpen: cacOpen, cacTab: cacTab, cacEntrar: cacEntrar,
     cacCadastrar: cacCadastrar, cacEntrarGoogle: cacEntrarGoogle,
@@ -2592,15 +2582,15 @@ if (typeof document !== 'undefined') {
     cacResolverDenuncia: cacResolverDenuncia, cacEntrarSala: cacEntrarSala,
     cacVoltarSalas: cacVoltarSalas, cacEnviar: cacEnviar,
     cacApagarMensagem: cacApagarMensagem, cacRender: cacRender,
-    cacNuvemSalvar: cacNuvemSalvar, cacNuvemRestaurar: cacNuvemRestaurar
+    cacNuvemSalvar: cacNuvemSalvar, cacNuvemRestaurar: cacNuvemRestaurar,
+    authTentarNovamente: authTentarNovamente
   });
+  authGateInit();
 }
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = { CAC_SEM_SERVIDOR: CAC_SEM_SERVIDOR, CAC_GAMES: CAC_GAMES,
     CAC_ROOMS_PADRAO: CAC_ROOMS_PADRAO, cacEsc: cacEsc };
 }
-/* Se o painel já estava visível (clique antes deste script), abre agora. */
-if(document.getElementById('cacadoresPanel')&&!document.getElementById('cacadoresPanel').classList.contains('hidden'))cacOpen();
 </script>
 </body>
 </html>
