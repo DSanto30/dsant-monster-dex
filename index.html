@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v4.0 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v4.1 • Sua jornada em Monster Hunter</title>
 <style>
 :root{color-scheme:dark;--bg:#071217;--panel:#101e25;--panel2:#162832;--border:#27424c;--text:#eaf5f3;--muted:#96b0b5;--mint:#6ee7bd;--amber:#f0bf76;--red:#f28e86;--blue:#8bbce7;--r:16px;--shadow:0 12px 35px #0003}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(circle at 85% -10%,#12362f 0,transparent 31rem),var(--bg);color:var(--text)}button,input,select,textarea{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.42}a{color:var(--mint)}.hidden{display:none!important}.app{min-height:100vh;display:grid;grid-template-columns:272px minmax(0,1fr)}
@@ -82,6 +82,9 @@ dialog{border:1px solid #56756d;border-radius:17px;background:#10232b;color:var(
 .eq-sharp{display:inline-flex;width:150px;height:10px;border:1px solid #0008;border-radius:3px;overflow:hidden;vertical-align:middle;background:#222}
 .eq-sharp span{display:block;height:100%}
 .eq-on{color:var(--mint);font-weight:750}.eq-off{color:var(--red);font-weight:750}
+.equip-cta{display:block;width:100%;margin:14px 0 4px;padding:18px 16px;border:0;border-radius:16px;background:linear-gradient(135deg,var(--mint),#1f9d74);color:#06251b;font-size:20px;font-weight:850;cursor:pointer;box-shadow:0 10px 28px #0007}
+.equip-cta small{display:block;font-size:13px;font-weight:650;margin-top:4px;opacity:.85}
+.equip-cta:active{transform:scale(.99)}
 #equipPanel select,#equipPanel input{background:#0e2129;border:1px solid #3a5861;color:var(--text);border-radius:9px;padding:8px 10px;font-size:13px}
 </style>
 </head>
@@ -91,6 +94,7 @@ dialog{border:1px solid #56756d;border-radius:17px;background:#10232b;color:var(
 <main>
 <div class="topline"><div><div class="tiny">DSant • Hunter's journal</div><h1 class="title">Seu diário de caçadas<span style="color:var(--mint)">.</span></h1><p class="subtitle">Escolha um jogo, marque caçadas, consulte fraquezas e veja miniaturas do bestiário.</p></div><div class="buttons"><button class="btn" id="iconGalleryBtn">🖼 Ícones offline</button><button class="btn" id="exportBtn">↓ Backup JSON</button><button class="btn" id="importBtn">↑ Importar</button><input class="hiddenfile" id="importFile" type="file" accept="application/json,.json"/><button class="btn warn" id="resetBtn">↺ Zerar</button></div></div>
 <select class="mobilegame" id="mobileGame" aria-label="Selecionar jogo"></select>
+<button class="equip-cta" id="equipBtnBig" onclick="eqOpenEquip()">⚔️ Armas e armaduras<small>Comece pelas Espadas e Escudos do MHFU · versão v4.1</small></button>
 <section class="hero"><div><span id="quality" class="statuspill">BASE CONFERIDA</span><h2 id="gameTitle">Monster Hunter Freedom</h2><p id="gameDesc"></p><div class="tabline"><button class="btn small primary" id="addMonster">＋ Adicionar monstro</button><button class="btn small ghost" id="globalBtn">☷ Catálogo da franquia</button><button class="btn small ghost" id="calculatorBtn">⚔ Calculadora de dano</button><button class="btn small ghost" id="equipBtn">🛡 Armas e armaduras</button><a class="btn small ghost" id="guideBtn" href="https://www.monsterhunterwiki.org/wiki/Monsters" target="_blank" rel="noopener">↗ Guia de monstros</a></div><p class="hint" style="max-width:290px">Fraquezas, zonas de dano e drops conferidos por jogo. Quando a tabela é de uma versão correspondente, isso fica avisado no monstro.</p><div class="seal" aria-hidden="true">⚔</div></section>
 <section class="stats" aria-label="Estatísticas"><div class="stat"><div class="val" id="statTotal">0</div><div class="lab">Monstros no jogo</div></div><div class="stat"><div class="val" id="statDone">0</div><div class="lab">Já enfrentados</div></div><div class="stat"><div class="val" id="statKills">0</div><div class="lab">Abates registrados</div></div><div class="stat"><div class="val" id="statCap">0</div><div class="lab">Capturas registradas</div><div class="progress"><span id="statProgress" style="width:0%"></span></div></div></section>
 <div class="toolbar"><div class="searchwrap"><span>⌕</span><input id="search" type="search" placeholder="Buscar monstro..." autocomplete="off" aria-label="Buscar monstro" /></div><select id="sizeFilter" aria-label="Categoria"><option value="all">Todos os tamanhos</option><option value="L">Monstros grandes</option><option value="S">Monstros pequenos</option></select><select id="statusFilter" aria-label="Progresso"><option value="all">Todo o progresso</option><option value="pending">Não enfrentados</option><option value="done">Já enfrentados</option><option value="captured">Já capturados</option></select></div>
@@ -119,14 +123,14 @@ dialog{border:1px solid #56756d;border-radius:17px;background:#10232b;color:var(
 
 <section id="equipPanel" class="calc-panel hidden" aria-label="Árvores de armas e armaduras">
 <div class="tiny">ARMAS E ARMADURAS</div><h2>Árvore de criação e montador de sets</h2>
-<p class="calc-intro">Acompanhe a evolução da sua arma, veja o que falta e contra quem caçar, e teste sets de armadura antes de farmar as peças. Os dados de cada jogo carregam sob demanda.</p>
+<p class="calc-intro"><strong>Começando simples: Espada e escudo do MHFU.</strong> Toque numa arma para ver detalhes e evolução. Quando quiser, troque o jogo, o tipo de arma ou abra as armaduras nos botões abaixo.</p>
 <div class="eq-row"><label>Jogo <select id="equipGame"></select></label>
 <button class="btn small" id="eqTabWeapons">⚔ Armas</button>
 <button class="btn small" id="eqTabArmor">🛡 Armaduras / Montador de sets</button></div>
 <div id="equipBody"></div>
 </section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v2.0 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v4.1 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -440,7 +444,8 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-let eqData=null,eqGame='mhfu',eqTab='weapons',eqType=null,eqQuery='',eqSelWeapon=null,eqArmorQuery='';
+const EQ_VERSION='v4.1';
+let eqData=null,eqGame='mhfu',eqTab='weapons',eqType='sword-and-shield',eqQuery='',eqSelWeapon=null,eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};
 function eqSave(){try{localStorage.setItem(EQ_STORE,JSON.stringify(eqState))}catch(e){}}
@@ -450,10 +455,10 @@ async function eqLoad(game){
  eqGame=game;eqData=null;eqSelWeapon=null;
  const box=$('equipBody');box.innerHTML='<div class="emptybox">Carregando dados de equipamentos…</div>';
  try{
-  const r=await fetch('data/'+game+'.json');
+  const r=await fetch('data/'+game+'.json?v=5');
   if(!r.ok)throw new Error('HTTP '+r.status);
   eqData=await r.json();
-  eqType=(eqData.weaponTypes&&eqData.weaponTypes[0]&&eqData.weaponTypes[0].id)||null;
+  const _types=eqData.weaponTypes||[];eqType=(_types.find(t=>t.id==='sword-and-shield')||_types[0]||{}).id||null;
   eqRender();
  }catch(e){
   box.innerHTML='<div class="emptybox"><strong>Dados de equipamentos indisponíveis</strong><br>Não foi possível carregar <code>data/'+eqEsc(game)+'.json</code> ('+eqEsc(e.message)+').<br>Se você abriu o app como arquivo local (offline), essa seção precisa do site publicado ou dos arquivos <code>data/</code> ao lado do HTML. O restante do Dex continua funcionando normalmente.<br><button class="btn small primary" style="margin-top:12px" onclick="eqLoad(eqGame)">Tentar de novo</button></div>';
@@ -495,7 +500,7 @@ function eqWeaponsHtml(){
  const types=eqData.weaponTypes||[];
  let h='<div class="eq-row"><label>Tipo <select onchange="eqType=this.value;eqRender()">'+types.map(t=>'<option value="'+eqEsc(t.id)+'"'+(t.id===eqType?' selected':'')+'>'+eqEsc(t.label)+'</option>').join('')+'</select></label>'
  +'<input type="search" placeholder="Buscar arma…" value="'+eqEsc(eqQuery)+'" oninput="eqQuery=this.value;eqRenderTree()">'
- +'<span class="hint">Marque sua arma atual e o alvo para ver o caminho de evolução e contra quem caçar.</span></div>'
+ +'<span class="hint">'+eqData.weapons.filter(w=>w.type===eqType).length+' armas deste tipo. Toque numa arma para ver detalhes, marcar a atual (★) e o alvo (◎).</span></div>'
  +'<div class="eq-cols"><div id="eqTree">'+eqTreeHtml()+'</div><div id="eqWeaponDetail">'+eqWeaponDetailHtml()+'</div></div>';
  return h;
 }
@@ -677,6 +682,13 @@ function eqSetSummaryHtml(){
   +'<h4>Habilidades</h4>'+(skillRows||'<p class="hint">Escolha peças para ver as habilidades.</p>')
   +'<h4>Lista de farm</h4>'+(Object.keys(farm).length?'<p>'+eqMatsHtml(Object.entries(farm).sort())+(cost?'<br><span class="hint">Custo total: '+cost+'z</span>':'')+'</p>':'<p class="hint">Sem materiais listados para as peças escolhidas.</p>')
   +'</div>';
+}
+function eqOpenEquip(){
+ const panel=$('equipPanel');
+ panel.classList.remove('hidden');
+ const btn=$('equipBtn');if(btn)btn.classList.add('primary');
+ if(!eqData){eqGame='mhfu';eqTab='weapons';eqType='sword-and-shield';eqLoad('mhfu')}
+ panel.scrollIntoView({behavior:'smooth',block:'start'});
 }
 function eqInit(){
  const sel=$('equipGame');
