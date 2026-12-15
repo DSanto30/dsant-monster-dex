@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v5.1 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v5.2 • Sua jornada em Monster Hunter</title>
 <style id="home-critical">
 html{background:#000}
 body.home-ativa{overflow:hidden}
@@ -388,7 +388,7 @@ function navIr(view){
 </section>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v5.1 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v5.2 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -711,7 +711,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v5.1';
+const EQ_VERSION='v5.2';
 let eqData=null,eqGame='mhfu',eqTab='weapons',eqType='sword-and-shield',eqQuery='',eqSelWeapon=null,eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};
@@ -722,7 +722,7 @@ const EQ_CACHE={};
 function eqFetch(game){
  if(EQ_CACHE[game])return EQ_CACHE[game];
  EQ_CACHE[game]=(async()=>{
-  const r=await fetch('data/'+game+'.json?v=15');
+  const r=await fetch('data/'+game+'.json?v=16');
   if(!r.ok)throw new Error('HTTP '+r.status);
   return await r.json();
  })();
@@ -1213,6 +1213,7 @@ function arvNoHtml(w,visitados,comFilhos){
   +(atual?' <span class="arv-atual-tag">⭐ sua arma atual</span>':'')+'</summary>'
   +'<div class="mats">'+arvMatsHtml(w.create,'Criar')+arvMatsHtml(w.upgrade,'Melhorar para esta')
   +((!w.create&&!w.upgrade)?'<div class="sns-fonte">Sem materiais listados na fonte.</div>':'')
+  +((w.prevAlt&&w.prevAlt.length)?'<div class="sns-fonte">↪ Também pode evoluir de: '+w.prevAlt.map(function(p){const a=arvArma(p);return '<strong>'+arvEsc(a?a.name:p)+'</strong>';}).join(', ')+' (dois caminhos de evolução).</div>':'')
   +'<button type="button" class="arv-marcar" data-arv-marcar="'+arvEsc(id)+'">⭐ Marcar como minha arma atual</button></div>';
  const filhos=(w.next||[]).map(arvArma).filter(Boolean);
  const mesmoTipo=filhos.filter(function(c){return c.type===w.type;});
