@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v5.7 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v5.8 • Sua jornada em Monster Hunter</title>
 <style id="home-critical">
 html{background:#000}
 body.home-ativa{overflow:hidden}
@@ -17,7 +17,7 @@ body.home-ativa{overflow:hidden}
 body[data-view="armas"] .hero,body[data-view="armas"] .stats,body[data-view="armas"] .toolbar,body[data-view="armas"] .subbar,body[data-view="armas"] #monsterGrid,body[data-view="armaduras"] .hero,body[data-view="armaduras"] .stats,body[data-view="armaduras"] .toolbar,body[data-view="armaduras"] .subbar,body[data-view="armaduras"] #monsterGrid,body[data-view="cacadores"] .hero,body[data-view="cacadores"] .stats,body[data-view="cacadores"] .toolbar,body[data-view="cacadores"] .subbar,body[data-view="cacadores"] #monsterGrid,body[data-view="calculadora"] .hero,body[data-view="calculadora"] .stats,body[data-view="calculadora"] .toolbar,body[data-view="calculadora"] .subbar,body[data-view="calculadora"] #monsterGrid{display:none!important}
 body:not([data-view="calculadora"]) #calculatorPanel{display:none!important}
 
-/* v5.7: franquias escondidas atrás do botão Trocar de jogo */
+/* v5.8: franquias escondidas atrás do botão Trocar de jogo */
 .app{grid-template-columns:minmax(0,1fr)!important}
 .sidebar{position:fixed!important;top:0;left:0;bottom:0;height:100dvh;width:min(330px,88vw);z-index:760;transform:translateX(-105%);transition:transform .22s ease;box-shadow:18px 0 45px #000b;padding-top:20px!important}
 .sidebar.open{transform:translateX(0)}
@@ -316,7 +316,7 @@ button.cac-hunter:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V5.7</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V5.8</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -421,7 +421,7 @@ function navIr(view){
 </section>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v5.7 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v5.8 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -747,7 +747,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v5.7';
+const EQ_VERSION='v5.8';
 let eqData=null,eqGame='mhfu',eqTab='weapons',eqType='sword-and-shield',eqQuery='',eqSelWeapon=null,eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};
@@ -758,7 +758,7 @@ const EQ_CACHE={};
 function eqFetch(game){
  if(EQ_CACHE[game])return EQ_CACHE[game];
  EQ_CACHE[game]=(async()=>{
-  const r=await fetch('data/'+game+'.json?v=21');
+  const r=await fetch('data/'+game+'.json?v=22');
   if(!r.ok)throw new Error('HTTP '+r.status);
   return await r.json();
  })();
@@ -1543,7 +1543,7 @@ if(_equipBtnBig)_equipBtnBig.addEventListener('click',function(){const home=docu
 
 </script>
 <script>
-/* ===== Calculadora de dano — sincronização com arma e set do caçador (v5.7) =====
+/* ===== Calculadora de dano — sincronização com arma e set do caçador (v5.8) =====
    Lê o que já está salvo neste aparelho:
    - armas marcadas no Meu progresso (dsant-armas-progresso-v2; atual = fim da trilha)
      e a arma atual ★ do painel de equipamentos (dsant-monster-dex-equip-v1);
@@ -1753,8 +1753,8 @@ document.addEventListener('change',function(ev){
 /* ===== CONFIGURAÇÃO: cole aqui os dados do projeto Supabase =====
    Painel do Supabase -> Settings -> API Keys (ver supabase-passo-a-passo.md).
    Exemplo: const SUPABASE_URL = 'https://abcdefgh.supabase.co';            */
-const SUPABASE_URL = '';
-const SUPABASE_ANON_KEY = '';
+const SUPABASE_URL = 'https://ozcypkesuvfgicbqottn.supabase.co';
+const SUPABASE_ANON_KEY = 'sb_publishable_dEpq6Uf9itTIMqVTsIBYqQ_EmaCRrAC';
 /* ================================================================= */
 
 const CAC_SEM_SERVIDOR = !(SUPABASE_URL && SUPABASE_ANON_KEY);
@@ -1930,6 +1930,12 @@ function cacRenderPerfil() {
     + '<button type="button" class="cac-btn" onclick="cacEditarPerfil()">✏ Editar meu perfil</button>'
     + '<button type="button" class="cac-btn cac-ghost" onclick="cacSair()">Sair da conta</button>'
     + '</div>'
+    + '<div class="cac-card" style="margin-top:16px"><h3 style="margin-top:0">☁ Progresso na nuvem</h3>'
+    + '<p class="cac-sub">Guarda na sua conta uma cópia do progresso deste aparelho (monstros, armas e sets). Restaurar traz a cópia de volta, guardando antes um backup do progresso atual.</p>'
+    + '<div class="cac-actions">'
+    + '<button type="button" class="cac-btn" onclick="cacNuvemSalvar()">☁ Salvar progresso na nuvem</button>'
+    + '<button type="button" class="cac-btn cac-ghost" onclick="cacNuvemRestaurar()">Restaurar da nuvem</button>'
+    + '</div></div>'
     + '<div class="cac-card" style="margin-top:16px"><h3 style="margin-top:0">Excluir conta</h3>'
     + '<p class="cac-sub">Apaga seu perfil, mensagens e dados dos Caçadores. Não dá para desfazer.</p>'
     + '<button type="button" class="cac-btn cac-danger" onclick="cacExcluirConta()">Excluir minha conta</button></div>'
@@ -1951,7 +1957,7 @@ function cacRenderLogin() {
     + '<button type="button" class="cac-btn cac-ghost" onclick="cacEsqueciSenha()">Esqueci a senha</button>'
     + '</div>'
     + '<div class="cac-or">ou</div>'
-    + '<button type="button" class="cac-btn cac-block" onclick="cacEntrarGoogle()">Entrar com Google</button>'
+    + '<button type="button" class="cac-btn cac-block" disabled title="Login com Google em breve">Entrar com Google (em breve)</button>'
     + '</div>'
     + '<div class="cac-rules"><strong>Regras da comunidade</strong><ul>'
     + '<li>Respeite os outros caçadores: sem ofensas, assédio ou spam.</li>'
@@ -2486,9 +2492,85 @@ function cacCarregarMeuPerfil() {
   ]).then(function (res) {
     if (res[0].error) throw res[0].error;
     cacState.profile = res[0].data || null;
+    if (cacState.profile) cacNuvemSincronizar();
     cacState.blocked = {};
     ((res[1] && res[1].data) || []).forEach(function (b) { cacState.blocked[b.blocked_id] = true; });
   });
+}
+
+
+/* --------------------- salvamento em nuvem (dex_progress) ----------------
+   Guarda na conta (tabela dex_progress, RLS só-do-dono) uma cópia do
+   progresso local: monstros, armas (Meu progresso) e sets/equipamentos.
+   Nada é apagado do aparelho: restaurar guarda antes um backup local
+   (chave + '-backup-nuvem') e só então aplica a cópia da nuvem. */
+var CAC_NUVEM_CHAVES = ['dsant-monster-dex-v1', 'dsant-armas-progresso-v2',
+  'dsant-monster-dex-equip-v1', 'dsant-sns-progresso-v1'];
+function cacNuvemColetar() {
+  var dados = {};
+  CAC_NUVEM_CHAVES.forEach(function (k) {
+    try { var v = localStorage.getItem(k); if (v) dados[k] = JSON.parse(v); } catch (e) {}
+  });
+  return dados;
+}
+function cacNuvemTemLocal() { return Object.keys(cacNuvemColetar()).length > 0; }
+function cacNuvemSalvar(silencioso) {
+  if (!cacState.user || !cacState.profile) {
+    if (!silencioso) cacAviso('Entre e crie seu perfil de caçador antes de salvar na nuvem.', 'erro');
+    return Promise.resolve(false);
+  }
+  var dados = cacNuvemColetar();
+  return cacState.sb.from('dex_progress')
+    .upsert({ user_id: cacState.user.id, data: dados }, { onConflict: 'user_id' })
+    .then(function (r) {
+      if (r.error) throw r.error;
+      if (!silencioso) cacAviso('Progresso salvo na nuvem ✓ (monstros, armas e sets).', 'ok');
+      return true;
+    })
+    .catch(function (e) { if (!silencioso) cacErro(e, 'Salvar na nuvem'); return false; });
+}
+function cacNuvemRestaurar() {
+  if (!cacState.user) return cacAviso('Entre na sua conta primeiro.', 'erro');
+  cacState.sb.from('dex_progress').select('data,updated_at')
+    .eq('user_id', cacState.user.id).maybeSingle()
+    .then(function (r) {
+      if (r.error) throw r.error;
+      var dados = (r.data && r.data.data) || null;
+      if (!dados || !Object.keys(dados).length) {
+        return cacAviso('Ainda não há progresso salvo na nuvem nesta conta.', 'erro');
+      }
+      if (!window.confirm('Restaurar o progresso da nuvem neste aparelho? O progresso atual fica guardado como backup local antes.')) return;
+      CAC_NUVEM_CHAVES.forEach(function (k) {
+        try {
+          var atual = localStorage.getItem(k);
+          if (atual) localStorage.setItem(k + '-backup-nuvem', atual);
+          if (dados[k] !== undefined) localStorage.setItem(k, JSON.stringify(dados[k]));
+        } catch (e) {}
+      });
+      cacAviso('Progresso restaurado da nuvem ✓ Recarregando o Dex…', 'ok');
+      setTimeout(function () { window.location.reload(); }, 900);
+    })
+    .catch(function (e) { cacErro(e, 'Restaurar da nuvem'); });
+}
+/* Ao logar: se a nuvem está vazia e há progresso local, sobe uma cópia.
+   Se a nuvem tem dados e o aparelho está vazio, desce a cópia.
+   Se os dois têm dados, não mexe em nada — os botões do perfil decidem. */
+function cacNuvemSincronizar() {
+  if (!cacState.user || !cacState.profile) return Promise.resolve();
+  return cacState.sb.from('dex_progress').select('data')
+    .eq('user_id', cacState.user.id).maybeSingle()
+    .then(function (r) {
+      if (r.error) return;
+      var dados = (r.data && r.data.data) || null;
+      var nuvemTem = !!(dados && Object.keys(dados).length);
+      if (!nuvemTem && cacNuvemTemLocal()) return cacNuvemSalvar(true);
+      if (nuvemTem && !cacNuvemTemLocal()) {
+        CAC_NUVEM_CHAVES.forEach(function (k) {
+          try { if (dados[k] !== undefined) localStorage.setItem(k, JSON.stringify(dados[k])); } catch (e) {}
+        });
+      }
+    })
+    .catch(function () {});
 }
 
 /* ------------------------------ inicialização ---------------------------- */
@@ -2509,7 +2591,8 @@ if (typeof document !== 'undefined') {
     cacDenunciar: cacDenunciar, cacModerar: cacModerar,
     cacResolverDenuncia: cacResolverDenuncia, cacEntrarSala: cacEntrarSala,
     cacVoltarSalas: cacVoltarSalas, cacEnviar: cacEnviar,
-    cacApagarMensagem: cacApagarMensagem, cacRender: cacRender
+    cacApagarMensagem: cacApagarMensagem, cacRender: cacRender,
+    cacNuvemSalvar: cacNuvemSalvar, cacNuvemRestaurar: cacNuvemRestaurar
   });
 }
 if (typeof module !== 'undefined' && module.exports) {
