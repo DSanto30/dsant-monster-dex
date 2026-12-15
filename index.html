@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v5.3 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v5.4 • Sua jornada em Monster Hunter</title>
 <style id="home-critical">
 html{background:#000}
 body.home-ativa{overflow:hidden}
@@ -13,6 +13,8 @@ body.home-ativa{overflow:hidden}
 #splash .splash-brand{font-size:clamp(13px,3vw,17px);letter-spacing:.42em;text-transform:uppercase;color:#f3c1c1;font-weight:800;margin-left:.42em}
 #splash h1{margin:0;font-size:clamp(42px,11vw,82px);line-height:1;letter-spacing:.02em;font-weight:900;text-transform:uppercase;text-shadow:0 0 28px rgba(220,0,0,.45)}
 #splash .splash-hint{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8f8f8f}
+
+body[data-view="armas"] .hero,body[data-view="armas"] .stats,body[data-view="armas"] .toolbar,body[data-view="armas"] .subbar,body[data-view="armas"] #monsterGrid,body[data-view="armaduras"] .hero,body[data-view="armaduras"] .stats,body[data-view="armaduras"] .toolbar,body[data-view="armaduras"] .subbar,body[data-view="armaduras"] #monsterGrid,body[data-view="cacadores"] .hero,body[data-view="cacadores"] .stats,body[data-view="cacadores"] .toolbar,body[data-view="cacadores"] .subbar,body[data-view="cacadores"] #monsterGrid{display:none!important}
 </style>
 <noscript><style>#splash{display:none!important}</style></noscript>
 <style>
@@ -301,7 +303,7 @@ button.cac-hunter:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V5.3</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V5.4</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas, drops e calculadora</small></button>
@@ -322,6 +324,7 @@ function drawerFechar(){var d=document.getElementById('mainDrawer'),o=document.g
 </script>
 <script>
 function navIr(view){
+  document.body.setAttribute('data-view',view);
   drawerFechar();
   var home=document.getElementById('splash'),sp=document.getElementById('snsPanel'),eq=document.getElementById('equipPanel'),cac=document.getElementById('cacadoresPanel');
   document.querySelectorAll('.drawer-option').forEach(function(b){b.classList.toggle('ativa',b.getAttribute('data-nav')===view);});
@@ -389,7 +392,7 @@ function navIr(view){
 </section>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v5.3 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v5.4 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -712,7 +715,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v5.3';
+const EQ_VERSION='v5.4';
 let eqData=null,eqGame='mhfu',eqTab='weapons',eqType='sword-and-shield',eqQuery='',eqSelWeapon=null,eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};
@@ -723,7 +726,7 @@ const EQ_CACHE={};
 function eqFetch(game){
  if(EQ_CACHE[game])return EQ_CACHE[game];
  EQ_CACHE[game]=(async()=>{
-  const r=await fetch('data/'+game+'.json?v=17');
+  const r=await fetch('data/'+game+'.json?v=18');
   if(!r.ok)throw new Error('HTTP '+r.status);
   return await r.json();
  })();
@@ -1431,6 +1434,7 @@ function drawerFechar(devolverFoco){
  if(estavaAberto&&devolverFoco!==false)f.focus();
 }
 function navIr(view){
+ document.body.setAttribute('data-view',view);
  navMarcar(view);
  drawerFechar(false);
  const home=document.getElementById('splash');
