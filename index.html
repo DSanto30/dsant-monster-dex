@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v5.4 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v5.5 • Sua jornada em Monster Hunter</title>
 <style id="home-critical">
 html{background:#000}
 body.home-ativa{overflow:hidden}
@@ -14,7 +14,8 @@ body.home-ativa{overflow:hidden}
 #splash h1{margin:0;font-size:clamp(42px,11vw,82px);line-height:1;letter-spacing:.02em;font-weight:900;text-transform:uppercase;text-shadow:0 0 28px rgba(220,0,0,.45)}
 #splash .splash-hint{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8f8f8f}
 
-body[data-view="armas"] .hero,body[data-view="armas"] .stats,body[data-view="armas"] .toolbar,body[data-view="armas"] .subbar,body[data-view="armas"] #monsterGrid,body[data-view="armaduras"] .hero,body[data-view="armaduras"] .stats,body[data-view="armaduras"] .toolbar,body[data-view="armaduras"] .subbar,body[data-view="armaduras"] #monsterGrid,body[data-view="cacadores"] .hero,body[data-view="cacadores"] .stats,body[data-view="cacadores"] .toolbar,body[data-view="cacadores"] .subbar,body[data-view="cacadores"] #monsterGrid{display:none!important}
+body[data-view="armas"] .hero,body[data-view="armas"] .stats,body[data-view="armas"] .toolbar,body[data-view="armas"] .subbar,body[data-view="armas"] #monsterGrid,body[data-view="armaduras"] .hero,body[data-view="armaduras"] .stats,body[data-view="armaduras"] .toolbar,body[data-view="armaduras"] .subbar,body[data-view="armaduras"] #monsterGrid,body[data-view="cacadores"] .hero,body[data-view="cacadores"] .stats,body[data-view="cacadores"] .toolbar,body[data-view="cacadores"] .subbar,body[data-view="cacadores"] #monsterGrid,body[data-view="calculadora"] .hero,body[data-view="calculadora"] .stats,body[data-view="calculadora"] .toolbar,body[data-view="calculadora"] .subbar,body[data-view="calculadora"] #monsterGrid{display:none!important}
+body:not([data-view="calculadora"]) #calculatorPanel{display:none!important}
 </style>
 <noscript><style>#splash{display:none!important}</style></noscript>
 <style>
@@ -303,12 +304,13 @@ button.cac-hunter:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V5.4</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V5.5</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
-  <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas, drops e calculadora</small></button>
+  <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
   <button type="button" class="drawer-option" data-nav="armas" onclick="navIr('armas')">🌳 Árvore de armas<small>Todos os jogos e tipos, com acompanhamento de progresso</small></button>
   <button type="button" class="drawer-option" data-nav="armaduras" onclick="navIr('armaduras')">🛡 Armaduras<small>Peças, habilidades e montador de sets</small></button>
+  <button type="button" class="drawer-option" data-nav="calculadora" onclick="navIr('calculadora')">🧮 Calculadora de dano<small>Dano por golpe no MHFU, com sua arma e seu set</small></button>
   <button type="button" class="drawer-option" data-nav="cacadores" onclick="navIr('cacadores')">👥 Caçadores<small>Perfil, busca de parceiros e salas de chat</small></button>
  </div>
  <p class="drawer-foot">Toque numa opção para ir direto à tela. Feche tocando fora, no ✕ ou apertando Esc.</p>
@@ -326,34 +328,42 @@ function drawerFechar(){var d=document.getElementById('mainDrawer'),o=document.g
 function navIr(view){
   document.body.setAttribute('data-view',view);
   drawerFechar();
-  var home=document.getElementById('splash'),sp=document.getElementById('snsPanel'),eq=document.getElementById('equipPanel'),cac=document.getElementById('cacadoresPanel');
+  var home=document.getElementById('splash'),sp=document.getElementById('snsPanel'),eq=document.getElementById('equipPanel'),cac=document.getElementById('cacadoresPanel'),calc=document.getElementById('calculatorPanel');
   document.querySelectorAll('.drawer-option').forEach(function(b){b.classList.toggle('ativa',b.getAttribute('data-nav')===view);});
-  if(view==='inicio'){if(sp)sp.classList.add('hidden');if(eq)eq.classList.add('hidden');if(cac)cac.classList.add('hidden');if(home)home.classList.remove('hidden');document.body.classList.add('home-ativa');window.scrollTo(0,0);return;}
+  if(view==='inicio'){if(sp)sp.classList.add('hidden');if(eq)eq.classList.add('hidden');if(cac)cac.classList.add('hidden');if(calc)calc.classList.add('hidden');if(home)home.classList.remove('hidden');document.body.classList.add('home-ativa');window.scrollTo(0,0);return;}
   if(home)home.classList.add('hidden');document.body.classList.remove('home-ativa');
-  if(view==='dex'){if(sp)sp.classList.add('hidden');if(eq)eq.classList.add('hidden');if(cac)cac.classList.add('hidden');window.scrollTo(0,0);}
-  else if(view==='armas'){if(eq)eq.classList.add('hidden');if(cac)cac.classList.add('hidden');if(typeof snsOpen==='function'){snsOpen();}else if(sp){sp.classList.remove('hidden');sp.scrollIntoView();}}
-  else if(view==='armaduras'){if(sp)sp.classList.add('hidden');if(cac)cac.classList.add('hidden');if(eq){eq.classList.remove('hidden');eq.scrollIntoView();}if(typeof eqLoad==='function'){try{eqTab='armor';eqLoad(eqGame||'mhfu');}catch(e){}}}
-  else if(view==='cacadores'){if(sp)sp.classList.add('hidden');if(eq)eq.classList.add('hidden');if(typeof cacOpen==='function'){cacOpen();}else if(cac){cac.classList.remove('hidden');cac.scrollIntoView();}}
+  if(view==='dex'){if(sp)sp.classList.add('hidden');if(eq)eq.classList.add('hidden');if(cac)cac.classList.add('hidden');if(calc)calc.classList.add('hidden');window.scrollTo(0,0);}
+  else if(view==='armas'){if(eq)eq.classList.add('hidden');if(cac)cac.classList.add('hidden');if(calc)calc.classList.add('hidden');if(typeof snsOpen==='function'){snsOpen();}else if(sp){sp.classList.remove('hidden');sp.scrollIntoView();}}
+  else if(view==='armaduras'){if(sp)sp.classList.add('hidden');if(cac)cac.classList.add('hidden');if(calc)calc.classList.add('hidden');if(eq){eq.classList.remove('hidden');eq.scrollIntoView();}if(typeof eqLoad==='function'){try{eqTab='armor';eqLoad(eqGame||'mhfu');}catch(e){}}}
+  else if(view==='calculadora'){if(sp)sp.classList.add('hidden');if(eq)eq.classList.add('hidden');if(cac)cac.classList.add('hidden');if(calc){calc.classList.remove('hidden');calc.scrollIntoView();}if(typeof calcSyncRefresh==='function')calcSyncRefresh();}
+  else if(view==='cacadores'){if(sp)sp.classList.add('hidden');if(eq)eq.classList.add('hidden');if(calc)calc.classList.add('hidden');if(typeof cacOpen==='function'){cacOpen();}else if(cac){cac.classList.remove('hidden');cac.scrollIntoView();}}
 }
 </script>
-<section class="hero"><div><span id="quality" class="statuspill">BASE CONFERIDA</span><h2 id="gameTitle">Monster Hunter Freedom</h2><p id="gameDesc"></p><div class="tabline"><button class="btn small primary" id="addMonster">＋ Adicionar monstro</button><button class="btn small ghost" id="globalBtn">☷ Catálogo da franquia</button><button class="btn small ghost" id="calculatorBtn">⚔ Calculadora de dano</button><a class="btn small ghost" id="guideBtn" href="https://www.monsterhunterwiki.org/wiki/Monsters" target="_blank" rel="noopener">↗ Guia de monstros</a></div><p class="hint" style="max-width:290px">Fraquezas, zonas de dano e drops conferidos por jogo. Quando a tabela é de uma versão correspondente, isso fica avisado no monstro.</p><div class="seal" aria-hidden="true">⚔</div></section>
+<section class="hero"><div><span id="quality" class="statuspill">BASE CONFERIDA</span><h2 id="gameTitle">Monster Hunter Freedom</h2><p id="gameDesc"></p><div class="tabline"><button class="btn small primary" id="addMonster">＋ Adicionar monstro</button><button class="btn small ghost" id="globalBtn">☷ Catálogo da franquia</button><a class="btn small ghost" id="guideBtn" href="https://www.monsterhunterwiki.org/wiki/Monsters" target="_blank" rel="noopener">↗ Guia de monstros</a></div><p class="hint" style="max-width:290px">Fraquezas, zonas de dano e drops conferidos por jogo. Quando a tabela é de uma versão correspondente, isso fica avisado no monstro.</p><div class="seal" aria-hidden="true">⚔</div></section>
 <section class="stats" aria-label="Estatísticas"><div class="stat"><div class="val" id="statTotal">0</div><div class="lab">Monstros no jogo</div></div><div class="stat"><div class="val" id="statDone">0</div><div class="lab">Já enfrentados</div></div><div class="stat"><div class="val" id="statKills">0</div><div class="lab">Abates registrados</div></div><div class="stat"><div class="val" id="statCap">0</div><div class="lab">Capturas registradas</div><div class="progress"><span id="statProgress" style="width:0%"></span></div></div></section>
 <div class="toolbar"><div class="searchwrap"><span>⌕</span><input id="search" type="search" placeholder="Buscar monstro..." autocomplete="off" aria-label="Buscar monstro" /></div><select id="sizeFilter" aria-label="Categoria"><option value="all">Todos os tamanhos</option><option value="L">Monstros grandes</option><option value="S">Monstros pequenos</option></select><select id="statusFilter" aria-label="Progresso"><option value="all">Todo o progresso</option><option value="pending">Não enfrentados</option><option value="done">Já enfrentados</option><option value="captured">Já capturados</option></select></div>
 <div class="subbar"><div><strong id="resultCount" style="color:#d7f5e9">0 monstros</strong> <span id="rosterNotice"></span></div><div class="chips"><button class="chip active" id="sortAlpha">A–Z</button><button class="chip" id="sortRecent">Mais caçados</button></div></div>
 
 <section id="calculatorPanel" class="calc-panel hidden" aria-label="Calculadora de dano de Monster Hunter Freedom Unite">
 <div class="tiny">CALCULADORA DE DANO · MHFU</div><h2>Estime o dano de um golpe</h2>
-<p class="calc-intro">Somente ataques corpo a corpo de <strong>Monster Hunter Freedom Unite</strong>. Use os atributos que aparecem na sua arma e o valor de movimento do golpe. O resultado é uma <strong>estimativa por acerto</strong> — a missão, múltiplos acertos, acúmulo elemental e arredondamentos podem alterar o resultado real.</p>
+<p class="calc-intro">Somente ataques corpo a corpo de <strong>Monster Hunter Freedom Unite</strong>. Escolha uma arma que você já marcou como sua e o set montado entra no cálculo — ou preencha tudo na mão. O resultado é uma <strong>estimativa por acerto</strong> — a missão, múltiplos acertos, acúmulo elemental e arredondamentos podem alterar o resultado real.</p>
+<div class="proofbox" id="calcSyncBox">
+ <div class="field two"><label for="calcMinhaArma">⭐ Minha arma (do Meu progresso)</label><select id="calcMinhaArma"><option value="">Preencher na mão (manual)</option></select></div>
+ <div id="calcSyncInfo" class="hint" role="status">Procurando armas marcadas neste aparelho…</div>
+ <label style="display:block;margin-top:10px"><input type="checkbox" id="calcUsarSet" checked> Aplicar as habilidades do meu set montado (Armaduras → montador, MHFU)</label>
+ <div id="calcSetInfo" class="hint" role="status"></div>
+</div>
 <div class="calc-grid">
  <div class="field two"><label for="calcMonster">Monstro (dados conferidos)</label><select id="calcMonster"></select></div>
- <div class="field two"><label for="calcPart">Parte atingida</label><select id="calcPart"></select></div>
+ <div class="field two"><label for="calcPart">Nome da parte atingida</label><select id="calcPart"></select></div>
  <div class="field two"><label for="calcWeapon">Tipo da arma</label><select id="calcWeapon"><option value="hammer">Martelo (×5,2)</option><option value="greatsword">Espadão (×4,8)</option><option value="longsword">Espada longa (×4,8)</option><option value="sns">Espada e escudo (×1,4)</option><option value="duals">Lâminas duplas (×1,4)</option><option value="horn">Corneta (×5,2)</option><option value="lance">Lança (×2,3)</option><option value="gunlance">Lançarma (×2,3)</option></select></div>
  <div class="field"><label for="calcRaw">Ataque mostrado no jogo</label><input id="calcRaw" type="number" min="0" max="100000" step="1" value="520"></div>
  <div class="field"><label for="calcMotion">Valor do movimento (%)</label><input id="calcMotion" type="number" min="1" max="500" step="1" value="45"></div>
  <div class="field"><label for="calcSharp">Afiação</label><select id="calcSharp"><option value="red">Vermelha</option><option value="orange">Laranja</option><option value="yellow">Amarela</option><option value="green" selected>Verde</option><option value="blue">Azul</option><option value="white">Branca</option><option value="purple">Roxa</option></select></div>
  <div class="field"><label for="calcElement">Elemento da arma</label><select id="calcElement"><option value="none">Sem elemento</option><option value="fire">Fogo</option><option value="water">Água</option><option value="thunder">Trovão</option><option value="ice">Gelo</option><option value="dragon">Dragão</option></select></div>
  <div class="field"><label for="calcElementValue">Valor elemental mostrado</label><input id="calcElementValue" type="number" min="0" max="10000" step="10" value="0"></div>
- <div class="field"><label for="calcCrit">Tipo de acerto</label><select id="calcCrit"><option value="1">Normal</option><option value="1.25">Crítico positivo (+25% físico)</option><option value="0.75">Crítico negativo (-25% físico)</option></select></div>
+ <div class="field"><label for="calcAffinity">Afinidade da arma (%)</label><input id="calcAffinity" type="number" min="-100" max="100" step="1" value="0"></div>
+ <div class="field"><label for="calcCrit">Tipo de acerto</label><select id="calcCrit"><option value="avg">Média pela afinidade</option><option value="1">Normal (sem crítico)</option><option value="1.25">Crítico positivo (+25% físico)</option><option value="0.75">Crítico negativo (-25% físico)</option></select></div>
  <div class="field"><label for="calcDef">Multiplicador da missão</label><input id="calcDef" type="number" min="0.01" max="2" step="0.05" value="1"></div>
  <div class="field"><label for="calcRage">Multiplicador de dano (fúria)</label><input id="calcRage" type="number" min="0.01" max="2" step="0.05" value="1"></div>
 </div>
@@ -392,7 +402,7 @@ function navIr(view){
 </section>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v5.4 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v5.5 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -460,17 +470,20 @@ const SHARP_ELEMENT={red:.25,orange:.5,yellow:.75,green:1,blue:1.0625,white:1.12
 const E_IDX={fire:4,water:5,thunder:6,ice:7,dragon:8};
 const nValue=id=>Number($(id).value);
 function resetCalcMonsters(){let all=DATA.verifiedHitzones.mhfu;$('calcMonster').innerHTML=Object.keys(all).sort((a,b)=>a.localeCompare(b)).map(n=>`<option value="${e(n)}">${e(n)}</option>`).join('');$('calcMonster').value='Blangonga';resetCalcParts()}
-function resetCalcParts(){let d=hitData('mhfu',$('calcMonster').value),part=$('calcPart'),old=part.value;part.innerHTML=(d?.parts||[]).map((row,i)=>`<option value="${i}">${e(row[0])}</option>`).join('');part.value=[...part.options].some(o=>o.value===old)?old:'0';calculateDamage()}
+function resetCalcParts(){let d=hitData('mhfu',$('calcMonster').value),part=$('calcPart'),oldName=part.options[part.selectedIndex]?.dataset?.part||'';part.innerHTML=(d?.parts||[]).map((row,i)=>`<option value="${i}" data-part="${e(row[0])}">${e(row[0])} — corte ${row[1]??'—'} · impacto ${row[2]??'—'}</option>`).join('');let keep=[...part.options].find(o=>o.dataset.part===oldName);part.value=keep?keep.value:'0';calculateDamage()}
 function calculateDamage(){const monster=$('calcMonster').value,d=hitData('mhfu',monster),idx=nValue('calcPart'),r=d?.parts?.[idx];if(!r){$('outRaw').textContent=$('outElement').textContent=$('outTotal').textContent='—';return}
  const raw=nValue('calcRaw'),mv=nValue('calcMotion'),el=nValue('calcElementValue'),df=nValue('calcDef'),rage=nValue('calcRage');
  if(![raw,mv,el,df,rage].every(Number.isFinite)||raw<0||raw>100000||mv<=0||mv>500||el<0||el>10000||df<=0||df>2||rage<=0||rage>2){for(let k of ['outRaw','outElement','outTotal'])$(k).textContent='Inválido';return}
- const wa=$('calcWeapon').value,sharp=$('calcSharp').value,crit=nValue('calcCrit'),element=$('calcElement').value, phys=(raw/WEAPON_SCALE[wa])*(mv/100)*SHARP_RAW[sharp]*(r[wa==='hammer'||wa==='horn'?'2':'1']/100)*df*rage*crit;
+ const wa=$('calcWeapon').value,sharp=$('calcSharp').value,element=$('calcElement').value;
+ const bonus=window.__calcBonus||{trueRaw:0,elemMult:1,affinity:0};
+ let crit;if($('calcCrit').value==='avg'){const aff=Math.max(-100,Math.min(100,(Number($('calcAffinity').value)||0)+(bonus.affinity||0)));crit=1+0.25*aff/100}else crit=nValue('calcCrit');
+ const phys=((raw/WEAPON_SCALE[wa])+(bonus.trueRaw||0))*(mv/100)*SHARP_RAW[sharp]*(r[wa==='hammer'||wa==='horn'?'2':'1']/100)*df*rage*crit;
  // Impact is for hammer/horn, cut for all other supported categories including gunlance non-shelling melee hits.
- const eIdx=E_IDX[element];const elem=eIdx===undefined?0:(el/10)*SHARP_ELEMENT[sharp]*(r[eIdx]??0)/100*df*rage;
+ const eIdx=E_IDX[element];const elem=eIdx===undefined?0:(el/10)*SHARP_ELEMENT[sharp]*(r[eIdx]??0)/100*df*rage*(bonus.elemMult||1);
  $('outRaw').textContent=phys.toFixed(1);$('outElement').textContent=elem.toFixed(1);$('outTotal').textContent=(phys+elem).toFixed(1);
 }
 
-function gameSelect(id){if(!gameMap[id])return;core.selected=id;core.global=false;core.calculator=false;core.openKey=null;$('search').value='';$('statusFilter').value='all';$('sizeFilter').value='all';render();}
+function gameSelect(id){if(!gameMap[id])return;core.selected=id;core.global=false;core.openKey=null;$('search').value='';$('statusFilter').value='all';$('sizeFilter').value='all';render();}
 function visibleRoster(){const gid=core.selected;let base=core.global?DATA.allMonsters.map(name=>({name,size:kind(name,gid)})):roster(gid);let q=$('search').value.trim().toLocaleLowerCase('pt-BR'),sz=$('sizeFilter').value,st=$('statusFilter').value;
 base=base.filter(x=>x.name.toLocaleLowerCase('pt-BR').includes(q));if(sz!=='all')base=base.filter(x=>x.size===sz);
 if(!core.global){if(st==='pending')base=base.filter(x=>!isDone(gid,x.name));if(st==='done')base=base.filter(x=>isDone(gid,x.name));if(st==='captured')base=base.filter(x=>prog(gid,x.name).captures>0)}
@@ -479,9 +492,9 @@ function drawSidebar(){const selected=core.selected;let html='<div class="nav-ti
 for(const group of ['Principal','Expansão','Stories','Spin-off','Futuro']){html+='<div class="nav-title">'+e(group)+'</div>';for(const g of DATA.games.filter(x=>x.group===group)){let len=roster(g.id).length,mode=DATA.verified.includes(g.id)?'ready':len?'partial':'';html+='<button class="navbtn '+mode+' '+(!core.global&&selected===g.id?'active':'')+'" data-game="'+e(g.id)+'"><span class="dot"></span><span>'+e(g.name)+'</span><span class="count">'+(len||'＋')+'</span></button>'}}
 $('sidebarNav').innerHTML=html;
 $('mobileGame').innerHTML='<option value="__global" '+(core.global?'selected':'')+'>Catálogo geral ('+DATA.allMonsters.length+')</option>'+DATA.games.map(g=>'<option value="'+e(g.id)+'" '+(!core.global&&g.id===selected?'selected':'')+'>'+e(g.name)+(DATA.verified.includes(g.id)?' ✓':'')+'</option>').join('')}
-function render(){drawSidebar();$('calculatorPanel').classList.toggle('hidden',!core.calculator);$('monsterGrid').classList.toggle('hidden',core.calculator);$('calculatorBtn').classList.toggle('primary',core.calculator);let gid=core.selected,g=gameMap[gid],list=roster(gid),done=list.filter(x=>isDone(gid,x.name)).length,kills=list.reduce((s,x)=>s+(prog(gid,x.name).kills||0),0),caps=list.reduce((s,x)=>s+(prog(gid,x.name).captures||0),0);
+function render(){drawSidebar();let gid=core.selected,g=gameMap[gid],list=roster(gid),done=list.filter(x=>isDone(gid,x.name)).length,kills=list.reduce((s,x)=>s+(prog(gid,x.name).kills||0),0),caps=list.reduce((s,x)=>s+(prog(gid,x.name).captures||0),0);
 let quality=DATA.verified.includes(gid)?'Base de monstros conferida':list.length?'Lista inicial parcial':'Lista ainda não preenchida';if(core.global)quality='Catálogo geral de nomes';$('quality').textContent=quality;$('quality').className='statuspill '+(core.global?'':DATA.verified.includes(gid)?'':list.length?'partial':'empty');
-$('gameTitle').textContent=core.calculator?'Calculadora de dano • MHFU':core.global?'Monstros de toda a franquia':g.name;
+$('gameTitle').textContent=core.global?'Monstros de toda a franquia':g.name;
 $('gameDesc').textContent=core.global?'Busque qualquer espécie no catálogo geral. Para registrar abates, escolha um jogo na lista.':DATA.verified.includes(gid)?`Lista de monstros cadastrada a partir de um guia por jogo (${g.year}). Os materiais são uma amostra editável, e os drops podem variar por rank e método.`:list.length?`Lista inicial em ampliação para ${g.name}. Adicione outros monstros do catálogo geral para completar esse jogo.`:`${g.name} está no catálogo, mas a lista específica ainda não foi cadastrada nesta versão. Você pode adicionar monstros da franquia ou registrar os seus próprios.`;
 $('statTotal').textContent=core.global?DATA.allMonsters.length:list.length;$('statDone').textContent=core.global?'—':done;$('statKills').textContent=core.global?'—':kills;$('statCap').textContent=core.global?'—':caps;$('statProgress').style.width=core.global?'0%':(list.length?100*done/list.length:0)+'%';$('guideBtn').href=DATA.references[gid]||'https://www.monsterhunterwiki.org/wiki/Monsters';$('addMonster').disabled=core.global;$('globalBtn').textContent=core.global?'← Voltar ao jogo':'☷ Catálogo da franquia';
 $('sizeFilter').disabled=false;$('statusFilter').disabled=core.global;$('sortRecent').classList.toggle('active',core.sort==='popular');$('sortAlpha').classList.toggle('active',core.sort==='alpha');
@@ -514,7 +527,7 @@ function addToGame(n,size){n=n.trim();if(!n)return;let existing=roster(core.sele
 function change(g,n,action){const pk=progressKey(g,n);let p=prog(g,n);p={kills:Math.max(0,Number(p.kills)||0),captures:Math.max(0,Number(p.captures)||0)};if(action==='kill')p.kills++;if(action==='capture')p.captures++;if(action==='subtract'){if(p.captures>0)p.captures--;else if(p.kills>0)p.kills--;}state.progress[pk]=p;save();render()}
 $('sidebarNav').addEventListener('click',ev=>{let b=ev.target.closest('[data-game], [data-global]');if(!b)return;if(b.dataset.global){core.global=true;core.openKey=null;render()}else gameSelect(b.dataset.game)});
 $('mobileGame').addEventListener('change',ev=>{if(ev.target.value==='__global'){core.global=true;core.openKey=null;render()}else gameSelect(ev.target.value)});
-$('globalBtn').addEventListener('click',()=>{core.global=!core.global;core.calculator=false;core.openKey=null;render()});$('addMonster').addEventListener('click',openCatalog);$('calculatorBtn').addEventListener('click',()=>{core.calculator=!core.calculator;core.global=false;core.openKey=null;render();if(core.calculator)$('calculatorPanel').scrollIntoView({behavior:'smooth',block:'start'});});$('calcMonster').addEventListener('change',resetCalcParts);$('calcPart').addEventListener('change',calculateDamage);for(const id of ['calcWeapon','calcRaw','calcMotion','calcSharp','calcElement','calcElementValue','calcCrit','calcDef','calcRage'])$(id).addEventListener('input',calculateDamage);
+$('globalBtn').addEventListener('click',()=>{core.global=!core.global;core.openKey=null;render()});$('addMonster').addEventListener('click',openCatalog);$('calcMonster').addEventListener('change',resetCalcParts);$('calcPart').addEventListener('change',calculateDamage);for(const id of ['calcWeapon','calcRaw','calcMotion','calcSharp','calcElement','calcElementValue','calcCrit','calcAffinity','calcDef','calcRage'])$(id).addEventListener('input',calculateDamage);
 for(const id of ['search','sizeFilter','statusFilter'])$(id).addEventListener(id==='search'?'input':'change',()=>{core.openKey=null;renderCardsOnly()});
 function renderCardsOnly(){let arr=visibleRoster();$('resultCount').textContent=arr.length+' monstros';$('monsterGrid').innerHTML=arr.length?arr.map(m=>monsterCard(m,core.selected,core.global)).join(''):'<div class="emptybox"><strong>Nenhum monstro encontrado</strong>Mude o filtro ou inclua um novo monstro.<br><button class="btn small primary" data-openadd="true">＋ Adicionar</button></div>'}
 $('sortAlpha').addEventListener('click',()=>{core.sort='alpha';render()});$('sortRecent').addEventListener('click',()=>{core.sort='popular';render()});
@@ -715,7 +728,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v5.4';
+const EQ_VERSION='v5.5';
 let eqData=null,eqGame='mhfu',eqTab='weapons',eqType='sword-and-shield',eqQuery='',eqSelWeapon=null,eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};
@@ -726,7 +739,7 @@ const EQ_CACHE={};
 function eqFetch(game){
  if(EQ_CACHE[game])return EQ_CACHE[game];
  EQ_CACHE[game]=(async()=>{
-  const r=await fetch('data/'+game+'.json?v=18');
+  const r=await fetch('data/'+game+'.json?v=19');
   if(!r.ok)throw new Error('HTTP '+r.status);
   return await r.json();
  })();
@@ -764,7 +777,7 @@ function eqSources(item){
 function eqGoMonster(name){
  try{
   const dex=window.__dsantDex;
-  if(dex&&dex.gameMap[eqGame]){dex.core.selected=eqGame;dex.core.global=false;dex.core.calculator=false;dex.core.query=name;const s=$('search');if(s)s.value=name;dex.render();const g=$('monsterGrid');if(g)g.scrollIntoView({behavior:'smooth'});}
+  if(dex&&dex.gameMap[eqGame]){dex.core.selected=eqGame;dex.core.global=false;dex.dex.core.query=name;const s=$('search');if(s)s.value=name;dex.render();const g=$('monsterGrid');if(g)g.scrollIntoView({behavior:'smooth'});}
  }catch(e){}
  return false;
 }
@@ -886,15 +899,17 @@ function eqSendCalc(id){
  const w=eqWeaponById(id);if(!w)return;
  const map={'great-sword':'greatsword','long-sword':'longsword','sword-and-shield':'sns','dual-blades':'duals','hammer':'hammer','hunting-horn':'horn','lance':'lance','gunlance':'gunlance'};
  if(!map[w.type])return;
- const dex=window.__dsantDex;
- if(dex){dex.core.calculator=true;dex.core.global=false;dex.render();}
+ if(typeof navIr==='function')navIr('calculadora');
+ const selMinha=document.getElementById('calcMinhaArma');if(selMinha)selMinha.value='';
  $('calcWeapon').value=map[w.type];$('calcRaw').value=w.attack;
+ const affEl=document.getElementById('calcAffinity');if(affEl)affEl.value=w.affinity||0;
+ $('calcCrit').value='avg';
  if(w.element){$('calcElement').value=w.element.type.toLowerCase();$('calcElementValue').value=w.element.value}
  else{$('calcElement').value='none';$('calcElementValue').value=0}
  if(w.sharpness){let best=0;w.sharpness.forEach((v,i)=>{if(v>0)best=i});
   $('calcSharp').value=['red','orange','yellow','green','blue','white','purple'][best]}
+ const dex=window.__dsantDex;
  if(dex&&typeof dex.calculateDamage==='function')dex.calculateDamage();
- $('calculatorPanel').scrollIntoView({behavior:'smooth',block:'start'});
 }
 function eqArmorHtml(){
  const set=eqSet();
@@ -995,6 +1010,7 @@ function eqSetSummaryHtml(){
 function eqOpenEquip(){
  const sp=$('snsPanel');if(sp)sp.classList.add('hidden');
  const cac=$('cacadoresPanel');if(cac)cac.classList.add('hidden');
+ const calc=$('calculatorPanel');if(calc)calc.classList.add('hidden');
  const panel=$('equipPanel');
  panel.classList.remove('hidden');
  const btn=$('equipBtn');if(btn)btn.classList.add('primary');
@@ -1402,6 +1418,7 @@ function snsOpen(){
  const panel=document.getElementById('snsPanel');
  const eq=document.getElementById('equipPanel');if(eq)eq.classList.add('hidden');
  const cac=document.getElementById('cacadoresPanel');if(cac)cac.classList.add('hidden');
+ const calc=document.getElementById('calculatorPanel');if(calc)calc.classList.add('hidden');
  if(panel)panel.classList.remove('hidden');
  arvInit();
  if(!arvData&&!arvCarregando&&!arvErro)arvLoad(arvGame);
@@ -1441,11 +1458,13 @@ function navIr(view){
  const sp=document.getElementById('snsPanel');
  const eq=document.getElementById('equipPanel');
  const cac=document.getElementById('cacadoresPanel');
+ const calc=document.getElementById('calculatorPanel');
  const btn=document.getElementById('equipBtn');
  if(view==='inicio'){
   if(sp)sp.classList.add('hidden');
   if(eq)eq.classList.add('hidden');
   if(cac)cac.classList.add('hidden');
+  if(calc)calc.classList.add('hidden');
   if(btn)btn.classList.remove('primary');
   if(home)home.classList.remove('hidden');
   document.body.classList.add('home-ativa');
@@ -1458,23 +1477,34 @@ function navIr(view){
   if(sp)sp.classList.add('hidden');
   if(eq)eq.classList.add('hidden');
   if(cac)cac.classList.add('hidden');
+  if(calc)calc.classList.add('hidden');
   if(btn)btn.classList.remove('primary');
   window.scrollTo({top:0,behavior:'smooth'});
  }else if(view==='armas'){
   if(cac)cac.classList.add('hidden');
+  if(calc)calc.classList.add('hidden');
   snsOpen();
  }else if(view==='armaduras'){
   if(sp)sp.classList.add('hidden');
   if(cac)cac.classList.add('hidden');
+  if(calc)calc.classList.add('hidden');
   const panel=document.getElementById('equipPanel');panel.classList.remove('hidden');
   if(btn)btn.classList.add('primary');
   eqTab='armor';
   if(!eqData){eqLoad(eqGame||'mhfu');}
   else{eqRender();}
   panel.scrollIntoView({behavior:'smooth',block:'start'});
+ }else if(view==='calculadora'){
+  if(sp)sp.classList.add('hidden');
+  if(eq)eq.classList.add('hidden');
+  if(cac)cac.classList.add('hidden');
+  if(btn)btn.classList.remove('primary');
+  if(calc){calc.classList.remove('hidden');calc.scrollIntoView({behavior:'smooth',block:'start'});}
+  if(typeof calcSyncRefresh==='function')calcSyncRefresh();
  }else if(view==='cacadores'){
   if(sp)sp.classList.add('hidden');
   if(eq)eq.classList.add('hidden');
+  if(calc)calc.classList.add('hidden');
   if(btn)btn.classList.remove('primary');
   if(typeof cacOpen==='function'){cacOpen();}
   else if(cac){cac.classList.remove('hidden');cac.scrollIntoView({behavior:'smooth',block:'start'});}
@@ -1492,6 +1522,194 @@ document.addEventListener('keydown',function(e){
 const _equipBtnBig=document.getElementById('equipBtnBig');
 if(_equipBtnBig)_equipBtnBig.addEventListener('click',function(){const home=document.getElementById('splash');if(home)home.classList.add('hidden');document.body.classList.remove('home-ativa');navMarcar('armas');});
 
+</script>
+<script>
+/* ===== Calculadora de dano — sincronização com arma e set do caçador (v5.5) =====
+   Lê o que já está salvo neste aparelho:
+   - armas marcadas no Meu progresso (dsant-armas-progresso-v2; atual = fim da trilha)
+     e a arma atual ★ do painel de equipamentos (dsant-monster-dex-equip-v1);
+   - set montado do MHFU no montador (peças + decorações + talismã manual).
+   A fórmula continua sendo a do MHFU corpo a corpo. Habilidades aplicadas
+   (valores do guia de dano do MHFU): Attack Up/Down +10/+15/+20 e -5/-10/-15
+   de ataque real; Stellar Hunter +20 (substitui Attack Up); Reckless Abandon
+   ±10/20/30% de afinidade; Element Attack Up ×1,2 no elemento; Sharpness +1
+   usa a barra de afiação estendida da arma sincronizada. Habilidades situacionais
+   ou sem efeito numérico neste cálculo são apenas avisadas, nunca chutadas. */
+var calcSyncArmas=[]; /* [{game,type,weapon,data}] resolvidas */
+var calcSyncSetBonus={trueRaw:0,elemMult:1,affinity:0};
+var calcSyncArtisan=0; /* +1 / -1 / 0 */
+function calcEsc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function calcLerJSON(chave,padrao){try{var v=JSON.parse(localStorage.getItem(chave)||'null');return v==null?padrao:v;}catch(e){return padrao;}}
+function calcRecalc(){var dex=window.__dsantDex;if(dex&&typeof dex.calculateDamage==='function')dex.calculateDamage();}
+function calcAplicarBonus(){
+ var usar=document.getElementById('calcUsarSet');
+ window.__calcBonus=(usar&&usar.checked)?calcSyncSetBonus:{trueRaw:0,elemMult:1,affinity:0};
+ calcRecalc();
+}
+async function calcSyncRefresh(){
+ var sel=document.getElementById('calcMinhaArma');
+ var info=document.getElementById('calcSyncInfo');
+ if(!sel||!info)return;
+ var anterior=sel.value;
+ /* 1) Coleta referências salvas (sem duplicar jogo+arma) */
+ var refs=[],vistos={};
+ function addRef(game,id,origem){
+  if(!game||id==null||id==='')return;
+  var k=game+'::'+id;
+  if(vistos[k])return;vistos[k]=1;
+  refs.push({game:game,id:String(id),origem:origem});
+ }
+ var prog=calcLerJSON('dsant-armas-progresso-v2',{});
+ Object.keys(prog||{}).forEach(function(chave){
+  var trilha=prog[chave];
+  if(Array.isArray(trilha)&&trilha.length)addRef(chave.split('/')[0],trilha[trilha.length-1],'Meu progresso');
+ });
+ var equip=calcLerJSON('dsant-monster-dex-equip-v1',{});
+ Object.keys((equip&&equip.current)||{}).forEach(function(game){addRef(game,equip.current[game],'arma atual ★');});
+ /* 2) Resolve nos dados de cada jogo (MHFU primeiro) */
+ refs.sort(function(a,b){return (a.game==='mhfu'?0:1)-(b.game==='mhfu'?0:1);});
+ calcSyncArmas=[];
+ var falhas=[];
+ for(var i=0;i<refs.length;i++){
+  try{
+   var data=await eqFetch(refs[i].game);
+   var w=(data.weapons||[]).find(function(x){return String(x.id)===refs[i].id;});
+   if(w)calcSyncArmas.push({game:refs[i].game,weapon:w,data:data,origem:refs[i].origem});
+   else falhas.push(refs[i].game);
+  }catch(e){falhas.push(refs[i].game);}
+ }
+ /* 3) Monta o seletor */
+ var rotuloJogo=function(id){var g=(typeof EQ_GAMES!=='undefined'?EQ_GAMES:[]).find(function(x){return x.id===id;});return g?g.label:id;};
+ sel.innerHTML='<option value="">Preencher na mão (manual)</option>'+calcSyncArmas.map(function(a,i){
+  var tipo=(typeof EQ_TYPE_LABELS!=='undefined'&&EQ_TYPE_LABELS[a.weapon.type])||a.weapon.type;
+  return '<option value="'+i+'">'+calcEsc(a.weapon.name)+' — '+calcEsc(tipo)+' · '+calcEsc(rotuloJogo(a.game))+(a.game!=='mhfu'?' (cálculo é do MHFU)':'')+'</option>';
+ }).join('');
+ if(anterior!==''&&calcSyncArmas[Number(anterior)])sel.value=anterior;
+ if(!calcSyncArmas.length){
+  info.innerHTML='Nenhuma arma marcada ainda neste aparelho. Marque a sua em <strong>🌳 Árvore de armas → ⭐ Meu progresso</strong> e ela aparece aqui, já com tipo, ataque, elemento, afiação e afinidade preenchidos. Por enquanto, a calculadora funciona manual, como antes.'
+   +(falhas.length?' <br>⚠ Não consegui carregar os dados de: '+calcEsc(falhas.join(', '))+' (precisa do site publicado ou da pasta data/).':'');
+ }else{
+  info.innerHTML=calcSyncArmas.length+' arma(s) sua(s) encontrada(s) ('+calcEsc(calcSyncArmas.map(function(a){return a.weapon.name;}).join(', '))+'). Escolha uma para preencher a calculadora.'
+   +(falhas.length?' <br>⚠ Dados indisponíveis para: '+calcEsc(falhas.join(', '))+'.':'');
+ }
+ await calcSyncSet();
+ if(sel.value!=='')calcSyncAplicarArma();
+ else calcAplicarBonus();
+}
+function calcSyncAplicarArma(){
+ var sel=document.getElementById('calcMinhaArma');
+ var info=document.getElementById('calcSyncInfo');
+ var a=calcSyncArmas[Number(sel.value)];
+ if(!a)return;
+ var w=a.weapon;
+ var mapa={'great-sword':'greatsword','long-sword':'longsword','sword-and-shield':'sns','dual-blades':'duals','hammer':'hammer','hunting-horn':'horn','lance':'lance','gunlance':'gunlance'};
+ if(!mapa[w.type]){
+  info.innerHTML='⚠ <strong>'+calcEsc(w.name)+'</strong> é arma à distância — esta calculadora modela só corpo a corpo do MHFU, então não preenchi nada. Escolha outra arma ou preencha na mão.';
+  return;
+ }
+ var avisos=[];
+ document.getElementById('calcWeapon').value=mapa[w.type];
+ document.getElementById('calcRaw').value=w.attack;
+ document.getElementById('calcAffinity').value=w.affinity||0;
+ document.getElementById('calcCrit').value='avg';
+ var elementos={fire:1,water:1,thunder:1,ice:1,dragon:1};
+ if(w.element&&elementos[String(w.element.type).toLowerCase()]){
+  document.getElementById('calcElement').value=String(w.element.type).toLowerCase();
+  document.getElementById('calcElementValue').value=w.element.value;
+ }else{
+  document.getElementById('calcElement').value='none';
+  document.getElementById('calcElementValue').value=0;
+  if(w.element)avisos.push('elemento "'+w.element.type+'" não entra nesta fórmula');
+  if(w.status)avisos.push('status '+w.status.type+' '+w.status.value+' não entra no dano por golpe (é acúmulo de status)');
+ }
+ var cores=['red','orange','yellow','green','blue','white','purple'];
+ var barra=w.sharpness;
+ if(calcSyncArtisan>0&&w.sharpnessPlus&&document.getElementById('calcUsarSet').checked){
+  barra=w.sharpnessPlus;
+  avisos.push('afiação estendida aplicada (Sharpness +1 do set)');
+ }
+ if(barra&&barra.length){
+  var melhor=0;barra.forEach(function(v,i){if(v>0)melhor=i;});
+  if(calcSyncArtisan<0&&document.getElementById('calcUsarSet').checked&&melhor>0){
+   melhor-=1;avisos.push('afiação reduzida em uma cor (Sharpness -1 do set)');
+  }
+  document.getElementById('calcSharp').value=cores[melhor];
+ }else avisos.push('afiação não listada na fonte para esta arma — confira o campo Afiação');
+ if(a.game!=='mhfu')avisos.push('esta arma é de outro jogo: preenchi os valores dela, mas a fórmula, as zonas e as habilidades são do MHFU — trate como estimativa');
+ info.innerHTML='⭐ <strong>'+calcEsc(w.name)+'</strong> aplicada: tipo, ataque '+calcEsc(w.attack)+', afinidade '+calcEsc(w.affinity||0)+'% (resultado em média pela afinidade), elemento e afiação preenchidos dos dados do jogo. Você ainda pode ajustar qualquer campo na mão.'
+  +(avisos.length?'<br>⚠ '+avisos.map(calcEsc).join('; ')+'.':'');
+ calcAplicarBonus();
+}
+async function calcSyncSet(){
+ var box=document.getElementById('calcSetInfo');
+ calcSyncSetBonus={trueRaw:0,elemMult:1,affinity:0};
+ calcSyncArtisan=0;
+ if(!box)return;
+ var equip=calcLerJSON('dsant-monster-dex-equip-v1',{});
+ var set=equip&&equip.sets&&equip.sets.mhfu;
+ var temPeca=set&&set.pieces&&Object.keys(set.pieces).some(function(p){return set.pieces[p];});
+ if(!temPeca&&!(set&&set.decos&&set.decos.length)){
+  box.innerHTML='Nenhum set montado no MHFU ainda. Monte o seu em <strong>🛡 Armaduras → montador de sets</strong> e as habilidades de dano (Attack Up, Reckless Abandon, Element Attack Up…) entram aqui automaticamente.';
+  return;
+ }
+ var data;
+ try{data=await eqFetch('mhfu');}
+ catch(e){box.innerHTML='⚠ Não consegui carregar os dados do MHFU para ler seu set ('+calcEsc(e.message||e)+'). O cálculo segue sem o set.';return;}
+ var porId=function(lista,id){return (lista||[]).find(function(x){return String(x.id)===String(id);});};
+ var pecas=['head','chest','arms','waist','legs'].map(function(p){return set.pieces[p]?porId(data.armor,set.pieces[p]):null;}).filter(Boolean);
+ var decos=(set.decos||[]).map(function(id){return porId(data.decorations,id);}).filter(Boolean);
+ var peito=set.pieces.chest?porId(data.armor,set.pieces.chest):null;
+ var torsoMult=1+pecas.filter(function(a){return a.part!=='chest'&&(a.skills||[]).some(function(s){return (s[0]==='Torso Inc'||s[0]==='Torso Up')&&s[1]>0;});}).length;
+ var tot={};
+ pecas.forEach(function(a){
+  var mult=(peito&&a.id===peito.id)?torsoMult:1;
+  (a.skills||[]).forEach(function(s){if(s[0]==='Torso Inc'||s[0]==='Torso Up')return;tot[s[0]]=(tot[s[0]]||0)+s[1]*mult;});
+ });
+ decos.forEach(function(d){(d.skills||[]).forEach(function(s){tot[s[0]]=(tot[s[0]]||0)+s[1];});});
+ var ch=set.charm||{};
+ if(ch.s1&&ch.p1)tot[ch.s1]=(tot[ch.s1]||0)+Number(ch.p1);
+ if(ch.s2&&ch.p2)tot[ch.s2]=(tot[ch.s2]||0)+Number(ch.p2);
+ function ativa(nome){
+  var pts=tot[nome]||0,limiares=((data.skills||{})[nome]||{}).thresholds||[],melhor=null;
+  limiares.forEach(function(t){if(t[0]>0&&pts>=t[0])melhor=t;if(t[0]<0&&pts<=t[0])melhor=t;});
+  return melhor?{pts:pts,rotulo:melhor[1],limiar:melhor[0]}:null;
+ }
+ var aplicadas=[],avisos=[];
+ var stellar=ativa('Edgemaster');
+ var attack=ativa('Attack');
+ if(stellar){calcSyncSetBonus.trueRaw=20;aplicadas.push('Stellar Hunter: +20 de ataque real (substitui Attack Up)');}
+ else if(attack){
+  var valores={'Attack Up (Small)':10,'Attack Up (Medium)':15,'Attack Up (Large)':20,'Attack Down (Small)':-5,'Attack Down (Medium)':-10,'Attack Down (Large)':-15};
+  if(attack.rotulo in valores){calcSyncSetBonus.trueRaw=valores[attack.rotulo];aplicadas.push(attack.rotulo+': '+(valores[attack.rotulo]>0?'+':'')+valores[attack.rotulo]+' de ataque real');}
+ }
+ var expert=ativa('Expert');
+ if(expert){
+  var m=/Reckless Abandon\s*([+-])\s*(\d)/.exec(expert.rotulo);
+  if(m){var v=(m[1]==='+'?1:-1)*Number(m[2])*10;calcSyncSetBonus.affinity=v;aplicadas.push(expert.rotulo+': '+(v>0?'+':'')+v+'% de afinidade (entra na média)');}
+ }
+ if(ativa('ElementAtk')){calcSyncSetBonus.elemMult=1.2;aplicadas.push('Element Attack Up: dano elemental ×1,2');}
+ var artisan=ativa('Artisan');
+ if(artisan){calcSyncArtisan=artisan.limiar>0?1:-1;aplicadas.push(artisan.rotulo+(calcSyncArtisan>0?': usa a afiação estendida da arma sincronizada':': afiação uma cor abaixo'));}
+ if(ativa('Spc Attack'))avisos.push('Abnormal Sts Atk Up aumenta acúmulo de status (×1,125), não o dano por golpe — não aplicado');
+ if(ativa('Sword Draw'))avisos.push('Art of Unsheathing só vale no golpe de desembainhar — não aplicado na média');
+ if(ativa('Sharpness'))avisos.push((ativa('Sharpness').rotulo)+' muda o gasto de afiação, não o dano do golpe — não aplicado');
+ if(ativa('Fencing'))avisos.push('ESP evita ricochete, sem mudar o número — não aplicado');
+ if(ativa('Potential'))avisos.push(ativa('Potential').rotulo+' é situacional (HP baixo) — não aplicado');
+ if(ativa('BombStrUp')||ativa('Gunnery')||ativa('Capacity'))avisos.push('habilidades de bomba/tiro/carga não entram no corpo a corpo — não aplicadas');
+ var nomesPecas=pecas.map(function(a){return a.name;}).join(', ');
+ box.innerHTML='🛡 Set do MHFU lido do montador'+(nomesPecas?' ('+calcEsc(nomesPecas)+(decos.length?' + '+decos.length+' decoração(ões)':'')+')':'')+'.'
+  +(aplicadas.length?'<br><strong>Aplicado no cálculo:</strong> '+aplicadas.map(calcEsc).join(' · ')+'.':'<br>Nenhuma habilidade de dano ativa neste set para aplicar.')
+  +(avisos.length?'<br>⚠ '+avisos.map(calcEsc).join('; ')+'.':'')
+  +'<br><span class="hint">Desmarque a caixa acima para calcular sem o set.</span>';
+}
+document.addEventListener('change',function(ev){
+ if(!ev.target)return;
+ if(ev.target.id==='calcMinhaArma'){if(ev.target.value==='')calcAplicarBonus();else calcSyncAplicarArma();}
+ if(ev.target.id==='calcUsarSet'){
+  var sel=document.getElementById('calcMinhaArma');
+  if(sel&&sel.value!=='')calcSyncAplicarArma();else calcAplicarBonus();
+ }
+});
 </script>
 <script>
 /* ===== Caçadores (cacadores-module.js) ===== */
