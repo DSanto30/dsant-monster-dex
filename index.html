@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v6.2 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v6.3 • Sua jornada em Monster Hunter</title>
 <style id="home-critical">
 html{background:#000}
 body.home-ativa{overflow:hidden}
@@ -314,6 +314,23 @@ button.cac-hunter:hover{border-color:#4f957d}
 .cac-tag{font-size:13px;font-weight:700;color:#c9f5da;background:#123528;
   border:1px solid #365852;border-radius:999px;padding:3px 10px}
 .cac-bio{color:var(--cac-muted);margin-top:6px;overflow-wrap:anywhere}
+.cac-avatar img{width:100%;height:100%;object-fit:cover;border-radius:14px;display:block}
+.cac-avatar.cac-avatar-sm{width:34px;height:34px;border-radius:10px;font-size:16px}
+.cac-avatar.cac-avatar-sm img{border-radius:8px}
+.cac-emblema{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;
+  border-radius:999px;background:#123528;border:1px solid #365852;font-size:14px;
+  margin-right:6px;vertical-align:-6px}
+.cac-foto-preview{width:96px;height:96px;border-radius:20px;object-fit:cover;
+  border:2px solid var(--cac-green);display:block;margin:8px 0}
+.cac-lista{display:flex;flex-direction:column;gap:10px}
+.cac-item{display:flex;gap:12px;align-items:center;border:1px solid var(--cac-border);
+  background:var(--cac-panel);border-radius:16px;padding:13px 15px;width:100%;text-align:left}
+button.cac-item{cursor:pointer;color:var(--cac-text);font:inherit}
+button.cac-item:hover{border-color:#4f957d}
+.cac-item .cac-item-main{flex:1;min-width:0}
+.cac-item small{display:block;color:var(--cac-muted);margin-top:2px;overflow-wrap:anywhere}
+.cac-sec-titulo{margin:20px 0 10px;font-size:17px}
+.cac-sec-titulo:first-child{margin-top:0}
 .cac-empty{border:1px dashed var(--cac-border);border-radius:16px;padding:22px;
   text-align:center;color:var(--cac-muted)}
 
@@ -408,7 +425,7 @@ button.cac-hunter:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V6.2</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V6.3</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -534,7 +551,7 @@ function navIr(view){
 </section>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v6.2 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v6.3 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -860,7 +877,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v6.2';
+const EQ_VERSION='v6.3';
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};
@@ -871,7 +888,7 @@ const EQ_CACHE={};
 function eqFetch(game){
  if(EQ_CACHE[game])return EQ_CACHE[game];
  EQ_CACHE[game]=(async()=>{
-  const r=await fetch('data/'+game+'.json?v=26');
+  const r=await fetch('data/'+game+'.json?v=27');
   if(!r.ok)throw new Error('HTTP '+r.status);
   return await r.json();
  })();
@@ -1809,6 +1826,32 @@ const CAC_WEAPONS = [
   ['insect-glaive', 'Glaive inseto'], ['light-bowgun', 'Fuzilarco leve'],
   ['heavy-bowgun', 'Fuzilarco pesado'], ['bow', 'Arco']
 ];
+const CAC_CLASS_ICONS = {
+  'great-sword': '🗡️', 'long-sword': '⚔️', 'sword-and-shield': '🛡️',
+  'dual-blades': '🌀', 'hammer': '🔨', 'hunting-horn': '📯',
+  'lance': '🔱', 'gunlance': '💥', 'switch-axe': '🪓',
+  'charge-blade': '⚡', 'insect-glaive': '🦋', 'light-bowgun': '🎯',
+  'heavy-bowgun': '💣', 'bow': '🏹'
+};
+function cacEmblemaHtml(classe) {
+  if (!classe || !CAC_CLASS_ICONS[classe]) return '';
+  return '<span class="cac-emblema" title="Classe principal: '
+    + cacEsc(cacLabel(CAC_WEAPONS, classe)) + '" aria-label="Classe principal: '
+    + cacEsc(cacLabel(CAC_WEAPONS, classe)) + '">' + CAC_CLASS_ICONS[classe] + '</span>';
+}
+function cacAvatarHtml(p, pequeno) {
+  var cls = 'cac-avatar' + (pequeno ? ' cac-avatar-sm' : '');
+  if (p && p.avatar_url)
+    return '<span class="' + cls + '"><img src="' + cacEsc(p.avatar_url)
+      + '" alt="Foto de ' + cacEsc(p.hunter_name || 'caçador') + '" loading="lazy"></span>';
+  var inicial = cacEsc(((p && p.hunter_name) || '?').slice(0, 1).toUpperCase());
+  return '<span class="' + cls + '" aria-hidden="true">' + inicial + '</span>';
+}
+function cacNomeHtml(p) {
+  if (!p) return 'Caçador';
+  return cacEmblemaHtml(p.main_weapon_class || p.favorite_weapon)
+    + cacEsc(p.hunter_name || 'Caçador');
+}
 const CAC_TIMES = [
   ['manha', 'Manhã'], ['tarde', 'Tarde'], ['noite', 'Noite'],
   ['madrugada', 'Madrugada'], ['variado', 'Variado']
@@ -1877,7 +1920,11 @@ function cacErro(e, contexto) {
 var cacState = {
   tab: 'perfil', sb: null, ready: false, user: null, profile: null,
   room: null, messages: [], names: {}, blocked: {}, viewing: null,
-  channel: null, busy: false
+  channel: null, busy: false,
+  socialAtivo: null, amizades: [], perfisCache: {},
+  dmAtual: null, dmMensagens: [], dmChannel: null,
+  grupoAtual: null, grupoMensagens: [], grupoMembros: [], grupoChannel: null,
+  fotoRemover: false
 };
 function cacIsMod() {
   return !!(cacState.profile && (cacState.profile.role === 'mod' || cacState.profile.role === 'admin'));
@@ -1930,11 +1977,16 @@ function cacRender() {
     ['buscar', '🔎 Buscar caçadores'],
     ['salas', '💬 Salas de chat']
   ];
+  if (cacState.user) {
+    tabs.push(['amigos', '🤝 Amigos'], ['conversas', '✉ Conversas'],
+      ['grupos', '👥 Grupos']);
+  }
   if (cacIsMod()) tabs.push(['denuncias', '🛡 Denúncias']);
   var html = '<div class="cac-wrap">'
     + '<h2>👥 Caçadores</h2>'
     + '<p class="cac-sub">Crie seu perfil de caçador, encontre parceiros de caçada '
-    + 'por jogo, plataforma e horário, e converse nas salas da guilda. '
+    + 'por jogo, plataforma e horário, adicione amigos, converse no privado, '
+    + 'crie grupos e fale nas salas da guilda. '
     + 'Seu login libera o Dex inteiro e guarda seu progresso na nuvem.</p>';
   html += '<div id="cac-aviso" class="cac-msg" role="status"></div>'
     + '<div class="cac-tabs" role="tablist">'
@@ -1945,6 +1997,9 @@ function cacRender() {
     + '</div><div id="cac-corpo"></div></div>';
   panel.innerHTML = html;
   if (cacState.tab === 'buscar') cacRenderBuscar();
+  else if (cacState.tab === 'amigos') cacRenderAmigos();
+  else if (cacState.tab === 'conversas') cacRenderConversas();
+  else if (cacState.tab === 'grupos') cacRenderGrupos();
   else if (cacState.tab === 'salas') cacRenderSalas();
   else if (cacState.tab === 'denuncias') cacRenderDenuncias();
   else cacRenderPerfil();
@@ -1952,6 +2007,8 @@ function cacRender() {
 function cacTab(tab) {
   cacState.tab = tab;
   if (tab !== 'salas') cacLeaveRoom();
+  if (tab !== 'conversas') cacLeaveDm();
+  if (tab !== 'grupos') cacLeaveGrupo();
   cacRender();
 }
 function cacCorpo(html) { var c = cacEl('cac-corpo'); if (c) c.innerHTML = html; }
@@ -2075,15 +2132,15 @@ function cacHunterCard(p, clicavel) {
   var tags = []
     .concat((p.games || []).map(function (g) { return cacLabel(CAC_GAMES, g); }))
     .concat((p.platforms || []).map(function (x) { return cacLabel(CAC_PLATFORMS, x); }));
-  if (p.favorite_weapon) tags.push('⚔ ' + cacLabel(CAC_WEAPONS, p.favorite_weapon));
+  var classe = p.main_weapon_class || p.favorite_weapon;
+  if (classe) tags.push('⚔ Classe: ' + cacLabel(CAC_WEAPONS, classe));
   if (p.play_time || p.timezone) tags.push('🕐 '
     + [p.play_time ? cacLabel(CAC_TIMES, p.play_time) : '',
        p.timezone ? cacFusoLabel(p.timezone) : ''].filter(Boolean).join(' · '));
   if (p.hr != null) tags.push('HR ' + p.hr);
   if (p.mr != null) tags.push('MR ' + p.mr);
-  var inicial = cacEsc((p.hunter_name || '?').slice(0, 1).toUpperCase());
-  var inner = '<span class="cac-avatar" aria-hidden="true">' + inicial + '</span><span>'
-    + '<span class="cac-hunter-name">' + cacEsc(p.hunter_name) + '</span>'
+  var inner = cacAvatarHtml(p, false) + '<span>'
+    + '<span class="cac-hunter-name">' + cacNomeHtml(p) + '</span>'
     + (p.role === 'admin' ? '<span class="cac-role">🛡 ADMIN</span>'
        : p.role === 'mod' ? '<span class="cac-role">🛡 MOD</span>' : '')
     + (p.avatar_monster ? '<div class="cac-bio">Monstro favorito: ' + cacEsc(p.avatar_monster) + '</div>' : '')
@@ -2158,7 +2215,7 @@ function cacRenderProfileForm(p, primeiro) {
     + '<small>De 3 a 24 caracteres, único na guilda (nome ocupado ou reservado é avisado ao salvar). Não use seu nome real se não quiser.</small></label>'
     + '<label class="cac-field"><span>Discord (opcional)</span>'
     + '<input id="cac-f-discord" class="cac-input" maxlength="64" value="' + cacEsc(p.discord || '') + '" placeholder="seu.usuario">'
-    + '<small>Só caçadores logados veem seu Discord — visitante deslogado não vê. É o contato fora do site (não há mensagem privada aqui).</small></label>'
+    + '<small>Só caçadores logados veem seu Discord — visitante deslogado não vê. É o contato fora do site; dentro do Dex, amigos conversam no chat privado.</small></label>'
     + '<label class="cac-field"><span>HR (opcional)</span><input id="cac-f-hr" class="cac-input" type="number" inputmode="numeric" min="0" max="9999" value="' + (p.hr == null ? '' : p.hr) + '" placeholder="Ex.: 120"></label>'
     + '<label class="cac-field"><span>MR (opcional)</span><input id="cac-f-mr" class="cac-input" type="number" inputmode="numeric" min="0" max="9999" value="' + (p.mr == null ? '' : p.mr) + '" placeholder="Ex.: 45"></label>'
     + '<label class="cac-field"><span>Horário que costuma jogar</span>' + cacSelectHtml('cac-f-horario', CAC_TIMES, p.play_time, 'Escolher…') + '</label>'
@@ -2174,11 +2231,73 @@ function cacRenderProfileForm(p, primeiro) {
     + '<label class="cac-field"><span>Monstro favorito (avatar)</span>'
     + '<input id="cac-f-monstro" class="cac-input" maxlength="60" value="' + cacEsc(p.avatar_monster || '') + '" placeholder="Ex.: Rathalos"></label>'
     + '<label class="cac-field"><span>Arma favorita</span>' + cacSelectHtml('cac-f-arma', CAC_WEAPONS, p.favorite_weapon, 'Escolher…') + '</label>'
+    + '<label class="cac-field"><span>Classe principal (emblema ao lado do nome)</span>'
+    + cacSelectHtml('cac-f-classe', CAC_WEAPONS, p.main_weapon_class || p.favorite_weapon, 'Escolher…')
+    + '<small>O emblema da classe aparece ao lado do seu nome no perfil, na busca e nos chats.</small></label>'
+    + '</div>'
+    + '<div class="cac-field"><span>Foto de perfil (opcional)</span>'
+    + (p.avatar_url ? '<img id="cac-f-foto-preview" class="cac-foto-preview" src="' + cacEsc(p.avatar_url) + '" alt="Sua foto de perfil">'
+       : '<img id="cac-f-foto-preview" class="cac-foto-preview" alt="Prévia da foto" style="display:none">')
+    + '<input id="cac-f-foto" class="cac-input" type="file" accept="image/jpeg,image/png,image/webp" onchange="cacFotoPreview(this)">'
+    + '<small>A foto é reduzida no seu aparelho antes de enviar. Sem foto, aparece seu monstro favorito/inicial.</small>'
+    + (p.avatar_url ? '<div class="cac-actions"><button type="button" class="cac-btn cac-ghost cac-small" onclick="cacFotoRemover()">Remover foto</button></div>' : '')
     + '</div>'
     + '<div class="cac-actions"><button type="button" class="cac-btn" onclick="cacSalvarPerfil()">💾 Salvar perfil</button>'
     + (primeiro ? '' : '<button type="button" class="cac-btn cac-ghost" onclick="cacRender()">Cancelar</button>')
     + '</div></div>'
   );
+}
+function cacFotoPreview(input) {
+  var arquivo = input && input.files && input.files[0];
+  var img = cacEl('cac-f-foto-preview');
+  if (!arquivo || !img) return;
+  cacState.fotoRemover = false;
+  try {
+    img.src = URL.createObjectURL(arquivo);
+    img.style.display = 'block';
+  } catch (e) {}
+}
+function cacFotoRemover() {
+  cacState.fotoRemover = true;
+  var img = cacEl('cac-f-foto-preview');
+  if (img) img.style.display = 'none';
+  var input = cacEl('cac-f-foto');
+  if (input) input.value = '';
+  cacAviso('Foto marcada para remoção. Toque em Salvar perfil para confirmar.', 'info');
+}
+/* Reduz a foto para 256x256 (corte central) e envia ao bucket 'avatars',
+   na pasta do próprio usuário. Resolve com a URL pública. */
+function cacEnviarFoto(arquivo) {
+  return new Promise(function (resolve, reject) {
+    var url = URL.createObjectURL(arquivo);
+    var img = new Image();
+    img.onload = function () {
+      try {
+        var lado = Math.min(img.naturalWidth, img.naturalHeight);
+        var canvas = document.createElement('canvas');
+        canvas.width = 256; canvas.height = 256;
+        var ctx = canvas.getContext('2d');
+        ctx.drawImage(img, (img.naturalWidth - lado) / 2,
+          (img.naturalHeight - lado) / 2, lado, lado, 0, 0, 256, 256);
+        canvas.toBlob(function (blob) {
+          URL.revokeObjectURL(url);
+          if (!blob) return reject(new Error('Não consegui preparar a foto.'));
+          var caminho = cacState.user.id + '/avatar.jpg';
+          cacState.sb.storage.from('avatars')
+            .upload(caminho, blob, { upsert: true, contentType: 'image/jpeg' })
+            .then(function (r) {
+              if (r.error) return reject(r.error);
+              var pub = cacState.sb.storage.from('avatars').getPublicUrl(caminho);
+              var publica = pub && pub.data && pub.data.publicUrl;
+              if (!publica) return reject(new Error('Foto enviada, mas sem URL pública.'));
+              resolve(publica + '?v=' + Date.now());
+            }).catch(reject);
+        }, 'image/jpeg', 0.85);
+      } catch (e) { reject(e); }
+    };
+    img.onerror = function () { reject(new Error('Não consegui ler essa imagem.')); };
+    img.src = url;
+  });
 }
 function cacSalvarPerfil() {
   if (!cacState.user || !cacState.sb) return cacAviso('Sem conexão com o servidor. Entre de novo e tente salvar.', 'erro');
@@ -2202,18 +2321,44 @@ function cacSalvarPerfil() {
     bio: cacVal('cac-f-bio') || null, games: cacChecked('cac-f-games'),
     platforms: cacChecked('cac-f-platforms'),
     favorite_weapon: cacVal('cac-f-arma') || null,
+    main_weapon_class: cacVal('cac-f-classe') || cacVal('cac-f-arma') || null,
+    avatar_url: cacState.fotoRemover ? null
+      : ((cacState.profile && cacState.profile.avatar_url) || null),
     play_time: cacVal('cac-f-horario') || null,
     hr: hr, mr: mr,
     timezone: fuso, discord: cacVal('cac-f-discord') || null
   };
-  var payload = Object.assign({ id: cacState.user.id }, dados);
-  cacState.sb.from('profiles').upsert(payload).select().single()
-    .then(function (r) {
-      if (r.error) throw r.error;
-      cacState.profile = r.data; cacState.tab = 'perfil'; cacRender();
-      cacAviso('Perfil salvo. Boa caçada, ' + dados.hunter_name + '!', 'ok');
-    })
-    .catch(function (e) { cacErro(e, 'Salvar perfil'); });
+  var fotoInput = cacEl('cac-f-foto');
+  var arquivo = fotoInput && fotoInput.files && fotoInput.files[0];
+  var preparar = arquivo
+    ? cacEnviarFoto(arquivo).then(function (urlFoto) { dados.avatar_url = urlFoto; })
+    : Promise.resolve();
+  return preparar.then(function () {
+    var payload = Object.assign({ id: cacState.user.id }, dados);
+    return cacState.sb.from('profiles').upsert(payload).select().single();
+  }).then(function (r) {
+    if (r.error) throw r.error;
+    cacState.profile = r.data; cacState.fotoRemover = false;
+    cacState.tab = 'perfil'; cacRender();
+    cacAviso('Perfil salvo. Boa caçada, ' + dados.hunter_name + '!', 'ok');
+  }).catch(function (e) {
+    /* Antes da migração social rodar, classe/foto ainda não têm coluna:
+       salva o resto do perfil e avisa, sem quebrar nada. */
+    if (cacSocialAusenteErro(e)) {
+      var semSocial = Object.assign({}, dados);
+      delete semSocial.main_weapon_class;
+      delete semSocial.avatar_url;
+      return cacState.sb.from('profiles')
+        .upsert(Object.assign({ id: cacState.user.id }, semSocial)).select().single()
+        .then(function (r2) {
+          if (r2.error) throw r2.error;
+          cacState.profile = r2.data; cacState.tab = 'perfil'; cacRender();
+          cacAviso('Perfil salvo. A classe principal e a foto estão sendo ativadas no servidor e entram em seguida.', 'info');
+        })
+        .catch(function (e2) { cacErro(e2, 'Salvar perfil'); });
+    }
+    cacErro(e, 'Salvar perfil');
+  });
 }
 
 /* --------------------------- buscar caçadores ---------------------------- */
@@ -2265,10 +2410,11 @@ function cacVerCacador(id) {
       + '<p class="cac-sub">'
       + (p.play_time ? 'Joga: ' + cacEsc(cacLabel(CAC_TIMES, p.play_time)) + '. ' : '')
       + (p.timezone ? 'Fuso: ' + cacEsc(cacFusoLabel(p.timezone)) + '. ' : '')
-      + 'Sem mensagem privada aqui: combine pelas salas ou pelo Discord (se a pessoa liberar).</p>'
+      + 'Amigos conversam no chat privado do Dex; também dá para combinar pelas salas ou pelo Discord (se a pessoa liberar).</p>'
       + '<div id="cac-discord-box"></div><div class="cac-actions">';
     if (!souEu && cacState.user) {
-      html += '<button type="button" class="cac-btn cac-ghost" onclick="cacMostrarDiscord()">Ver Discord</button>'
+      html += '<span id="cac-amizade-box"></span>'
+        + '<button type="button" class="cac-btn cac-ghost" onclick="cacMostrarDiscord()">Ver Discord</button>'
         + '<button type="button" class="cac-btn cac-ghost" onclick="cacBloquear(' + CAC_Q + '' + cacEsc(p.id) + '' + CAC_Q + ')">'
         + (bloqueado ? 'Desbloquear' : '🚫 Bloquear') + '</button>'
         + '<button type="button" class="cac-btn cac-ghost" onclick="cacDenunciar(' + CAC_Q + '' + cacEsc(p.id) + '' + CAC_Q + ',null)">⚠ Denunciar</button>';
@@ -2284,6 +2430,7 @@ function cacVerCacador(id) {
     }
     html += '</div>';
     cacCorpo(html);
+    if (!souEu && cacState.user) cacRenderAmizadeBox(p);
   }
   cacState.sb.from('profiles_public').select('*').eq('id', id).maybeSingle()
     .then(function (r) { if (r.error) throw r.error; mostrar(r.data); })
@@ -2314,7 +2461,11 @@ function cacBloquear(id) {
   var q = bloqueado
     ? cacState.sb.from('blocks').delete().eq('blocker_id', cacState.user.id).eq('blocked_id', id)
     : cacState.sb.from('blocks').insert({ blocker_id: cacState.user.id, blocked_id: id });
-  q.then(function (r) { if (r.error) throw r.error; feito(); })
+  return q.then(function (r) {
+      if (r.error) throw r.error;
+      if (!bloqueado) return cacMarcarAmizadeBloqueada(id).catch(function () {});
+    })
+    .then(feito)
     .catch(function (e) { cacErro(e, 'Bloquear'); });
 }
 function cacDenunciar(reportedId, messageId) {
@@ -2450,6 +2601,11 @@ function cacNomeAutor(id) {
   if (cacState.names[id]) return cacState.names[id];
   return 'Caçador';
 }
+function cacNomeAutorHtml(id) {
+  var p = (cacState.profile && cacState.profile.id === id)
+    ? cacState.profile : cacState.perfisCache[id];
+  return p ? cacNomeHtml(p) : cacEsc(cacNomeAutor(id));
+}
 function cacRenderMensagens() {
   var box = cacEl('cac-msgs');
   if (!box) return;
@@ -2469,7 +2625,7 @@ function cacRenderMensagens() {
       tools += '<button type="button" class="cac-tool" onclick="cacApagarMensagem(' + CAC_Q + '' + cacEsc(m.id) + '' + CAC_Q + ')">🗑 Apagar</button>';
     }
     return '<div class="cac-msgrow' + (minha ? ' cac-minha' : '') + '">'
-      + '<div class="cac-msgmeta"><strong>' + cacEsc(cacNomeAutor(m.author_id)) + '</strong> · '
+      + '<div class="cac-msgmeta"><strong>' + cacNomeAutorHtml(m.author_id) + '</strong> · '
       + cacEsc(cacHora(m.created_at)) + '</div>'
       + '<div class="cac-msgbody">' + cacEsc(m.body) + '</div>'
       + (tools ? '<div class="cac-msgtools">' + tools + '</div>' : '') + '</div>';
@@ -2494,10 +2650,7 @@ function cacCarregarNomes() {
     if (!cacState.names[m.author_id] && ids.indexOf(m.author_id) < 0) ids.push(m.author_id);
   });
   if (!ids.length) return Promise.resolve();
-  return cacState.sb.from('profiles_public').select('id,hunter_name').in('id', ids)
-    .then(function (r) {
-      (r.data || []).forEach(function (p) { cacState.names[p.id] = p.hunter_name; });
-    });
+  return cacCarregarPerfis(ids);
 }
 function cacAssinarRealtime(roomId) {
   if (cacState.channel) { try { cacState.sb.removeChannel(cacState.channel); } catch (e) {} }
@@ -2685,6 +2838,709 @@ function cacNuvemSincronizar() {
       }
     })
     .catch(function () {});
+}
+
+
+/* ---------------- pacote social: amigos, DM e grupos privados ----------
+   Depende da migração supabase-migracao-social.sql. Antes dela rodar, as
+   tabelas não existem: as áreas novas mostram "recurso sendo ativado" e o
+   resto do Dex continua funcionando. */
+function cacSocialAusenteErro(e) {
+  var msg = String((e && e.message) || e || '');
+  var code = String((e && e.code) || '');
+  return code === '42P01' || code === 'PGRST205' || code === 'PGRST204'
+    || /does not exist|schema cache|Could not find the table|Could not find the .* column|relation .* does not exist|Bucket not found/i.test(msg);
+}
+function cacAtivandoHtml(recurso) {
+  return '<div class="cac-breve"><h3>🚧 Recurso sendo ativado</h3>'
+    + '<p>' + cacEsc(recurso) + ' está sendo ligado no servidor da guilda. '
+    + 'Assim que a ativação terminar, ele aparece aqui — sem precisar atualizar nada.</p>'
+    + '<p>O restante do Dex (monstros, armas, armaduras, salas e perfil) '
+    + 'continua funcionando normalmente.</p></div>';
+}
+function cacSocialErro(e, contexto, recurso) {
+  if (cacSocialAusenteErro(e)) {
+    cacState.socialAtivo = false;
+    cacCorpo(cacAtivandoHtml(recurso || 'Este recurso'));
+    return true;
+  }
+  cacErro(e, contexto);
+  return false;
+}
+function cacExigePerfil(recurso) {
+  if (!cacState.user) {
+    cacCorpo('<div class="cac-empty">Entre na sua conta para usar ' + cacEsc(recurso) + '.</div>');
+    return false;
+  }
+  if (!cacState.profile) {
+    cacCorpo('<div class="cac-empty">Crie seu perfil de caçador (aba Meu perfil) para usar '
+      + cacEsc(recurso) + '.</div>');
+    return false;
+  }
+  return true;
+}
+function cacCarregarPerfis(ids) {
+  var faltam = (ids || []).filter(function (id, i) {
+    return id && ids.indexOf(id) === i && !cacState.perfisCache[id];
+  });
+  if (cacState.profile) cacState.perfisCache[cacState.profile.id] = cacState.profile;
+  if (!faltam.length) return Promise.resolve(cacState.perfisCache);
+  return cacState.sb.from('profiles_public').select('*').in('id', faltam)
+    .then(function (r) {
+      if (r.error) throw r.error;
+      (r.data || []).forEach(function (p) {
+        cacState.perfisCache[p.id] = p;
+        cacState.names[p.id] = p.hunter_name;
+      });
+      return cacState.perfisCache;
+    })
+    .catch(function () { return cacState.perfisCache; });
+}
+function cacOutroDaAmizade(f) {
+  return f.requester_id === cacState.user.id ? f.addressee_id : f.requester_id;
+}
+function cacAmizadeCom(id) {
+  return (cacState.amizades || []).filter(function (f) {
+    return cacOutroDaAmizade(f) === id;
+  })[0] || null;
+}
+function cacCarregarAmizades() {
+  var meu = cacState.user.id;
+  return cacState.sb.from('friendships').select('*')
+    .or('requester_id.eq.' + meu + ',addressee_id.eq.' + meu)
+    .order('updated_at', { ascending: false })
+    .then(function (r) {
+      if (r.error) throw r.error;
+      cacState.socialAtivo = true;
+      cacState.amizades = r.data || [];
+      return cacCarregarPerfis(cacState.amizades.map(cacOutroDaAmizade));
+    })
+    .then(function () { return cacState.amizades; });
+}
+function cacItemCacadorHtml(p, botoesHtml, detalhe) {
+  if (!p) return '';
+  return '<div class="cac-item">' + cacAvatarHtml(p, true)
+    + '<span class="cac-item-main"><strong>' + cacNomeHtml(p) + '</strong>'
+    + (detalhe ? '<small>' + cacEsc(detalhe) + '</small>' : '')
+    + '</span>' + (botoesHtml || '') + '</div>';
+}
+function cacBtn(rotulo, fn, ghost) {
+  return '<button type="button" class="cac-btn cac-small' + (ghost ? ' cac-ghost' : '')
+    + '" onclick="' + fn + '">' + rotulo + '</button>';
+}
+function cacQ(id) { return CAC_Q + cacEsc(id) + CAC_Q; }
+
+/* --------------------------------- amigos -------------------------------- */
+function cacRenderAmigos() {
+  if (!cacExigePerfil('os amigos')) return;
+  cacCorpo('<div class="cac-empty">Carregando amigos…</div>');
+  return cacCarregarAmizades().then(function () {
+    var meu = cacState.user.id;
+    var recebidos = cacState.amizades.filter(function (f) {
+      return f.status === 'pending' && f.addressee_id === meu; });
+    var enviados = cacState.amizades.filter(function (f) {
+      return f.status === 'pending' && f.requester_id === meu; });
+    var amigos = cacState.amizades.filter(function (f) { return f.status === 'accepted'; });
+    function item(f, botoes, detalhe) {
+      return cacItemCacadorHtml(cacState.perfisCache[cacOutroDaAmizade(f)], botoes, detalhe);
+    }
+    var html = '<p class="cac-sub">Amigos podem conversar no chat privado e entrar nos seus '
+      + 'grupos. Para adicionar alguém, abra o perfil da pessoa na busca de caçadores.</p>';
+    if (recebidos.length) {
+      html += '<h3 class="cac-sec-titulo">📩 Pedidos recebidos</h3><div class="cac-lista">'
+        + recebidos.map(function (f) {
+            var outro = cacOutroDaAmizade(f);
+            return item(f, cacBtn('Aceitar', 'cacResponderPedido(' + cacQ(outro) + ',true)')
+              + cacBtn('Recusar', 'cacResponderPedido(' + cacQ(outro) + ',false)', true),
+              'quer ser seu amigo');
+          }).join('') + '</div>';
+    }
+    html += '<h3 class="cac-sec-titulo">🤝 Meus amigos (' + amigos.length + ')</h3>';
+    html += amigos.length
+      ? '<div class="cac-lista">' + amigos.map(function (f) {
+          var outro = cacOutroDaAmizade(f);
+          return item(f, cacBtn('✉ Conversar', 'cacAbrirDm(' + cacQ(outro) + ')')
+            + cacBtn('Perfil', 'cacVerCacador(' + cacQ(outro) + ')', true)
+            + cacBtn('Desfazer', 'cacDesfazerAmizade(' + cacQ(outro) + ')', true));
+        }).join('') + '</div>'
+      : '<div class="cac-empty">Nenhum amigo ainda. Busque um caçador e envie um pedido!</div>';
+    if (enviados.length) {
+      html += '<h3 class="cac-sec-titulo">⏳ Pedidos enviados</h3><div class="cac-lista">'
+        + enviados.map(function (f) {
+            var outro = cacOutroDaAmizade(f);
+            return item(f, cacBtn('Cancelar pedido', 'cacCancelarPedido(' + cacQ(outro) + ')', true),
+              'aguardando resposta');
+          }).join('') + '</div>';
+    }
+    cacCorpo(html);
+  }).catch(function (e) { cacSocialErro(e, 'Amigos', 'Amigos, chat privado e grupos'); });
+}
+function cacPedirAmizade(id) {
+  return cacState.sb.from('friendships')
+    .insert({ requester_id: cacState.user.id, addressee_id: id, status: 'pending' })
+    .then(function (r) {
+      if (r.error) throw r.error;
+      cacAviso('Pedido de amizade enviado! 🤝', 'ok');
+      return cacCarregarAmizades();
+    })
+    .then(function () {
+      if (cacState.viewing && cacState.viewing.id === id) return cacRenderAmizadeBox(cacState.viewing);
+    })
+    .catch(function (e) {
+      if (!cacSocialErro(e, 'Pedir amizade', 'Amigos')) cacErro(e, 'Pedir amizade');
+    });
+}
+function cacAtualizarAmizade(id, status, mensagem) {
+  var f = cacAmizadeCom(id);
+  if (!f) return Promise.resolve();
+  return cacState.sb.from('friendships').update({ status: status }).eq('id', f.id)
+    .then(function (r) {
+      if (r.error) throw r.error;
+      if (mensagem) cacAviso(mensagem, 'ok');
+      return cacCarregarAmizades();
+    });
+}
+function cacResponderPedido(id, aceitar) {
+  return cacAtualizarAmizade(id, aceitar ? 'accepted' : 'declined',
+    aceitar ? 'Amizade aceita! Já dá para conversar no privado. 🎉' : 'Pedido recusado.')
+    .then(function () {
+      if (cacState.tab === 'amigos') cacRenderAmigos();
+      if (cacState.viewing && cacState.viewing.id === id) cacRenderAmizadeBox(cacState.viewing);
+    })
+    .catch(function (e) { cacErro(e, 'Responder pedido'); });
+}
+function cacCancelarPedido(id) {
+  var f = cacAmizadeCom(id);
+  if (!f) return Promise.resolve();
+  return cacState.sb.from('friendships').delete().eq('id', f.id)
+    .then(function (r) {
+      if (r.error) throw r.error;
+      cacAviso('Pedido cancelado.', 'ok');
+      return cacCarregarAmizades();
+    })
+    .then(function () {
+      if (cacState.tab === 'amigos') cacRenderAmigos();
+      if (cacState.viewing && cacState.viewing.id === id) cacRenderAmizadeBox(cacState.viewing);
+    })
+    .catch(function (e) { cacErro(e, 'Cancelar pedido'); });
+}
+function cacDesfazerAmizade(id) {
+  var p = cacState.perfisCache[id];
+  if (!window.confirm('Desfazer a amizade com ' + ((p && p.hunter_name) || 'este caçador')
+      + '? O chat privado entre vocês fecha.')) return Promise.resolve();
+  return cacAtualizarAmizade(id, 'declined', 'Amizade desfeita.')
+    .then(function () { if (cacState.tab === 'amigos') cacRenderAmigos(); })
+    .catch(function (e) { cacErro(e, 'Desfazer amizade'); });
+}
+function cacMarcarAmizadeBloqueada(id) {
+  return cacCarregarAmizades().then(function () {
+    var f = cacAmizadeCom(id);
+    if (f) {
+      return cacState.sb.from('friendships').update({ status: 'blocked' }).eq('id', f.id)
+        .then(function (r) { if (r.error) throw r.error; });
+    }
+    return cacState.sb.from('friendships')
+      .insert({ requester_id: cacState.user.id, addressee_id: id, status: 'blocked' })
+      .then(function (r) { if (r.error) throw r.error; });
+  }).then(function () { return cacCarregarAmizades(); });
+}
+/* Botões de amizade dentro do perfil de outro caçador. */
+function cacRenderAmizadeBox(p) {
+  var box = cacEl('cac-amizade-box');
+  if (!box || !cacState.user || !cacState.profile) return Promise.resolve();
+  return cacCarregarAmizades().then(function () {
+    box = cacEl('cac-amizade-box');
+    if (!box) return;
+    var f = cacAmizadeCom(p.id);
+    var meu = cacState.user.id;
+    if (!f || f.status === 'declined') {
+      box.innerHTML = cacBtn('🤝 Adicionar amigo', 'cacPedirAmizade(' + cacQ(p.id) + ')');
+    } else if (f.status === 'blocked') {
+      box.innerHTML = '<span class="cac-tag">🚫 Bloqueado</span>';
+    } else if (f.status === 'pending' && f.requester_id === meu) {
+      box.innerHTML = '<span class="cac-tag">⏳ Pedido enviado</span> '
+        + cacBtn('Cancelar', 'cacCancelarPedido(' + cacQ(p.id) + ')', true);
+    } else if (f.status === 'pending') {
+      box.innerHTML = cacBtn('🤝 Aceitar pedido', 'cacResponderPedido(' + cacQ(p.id) + ',true)')
+        + ' ' + cacBtn('Recusar', 'cacResponderPedido(' + cacQ(p.id) + ',false)', true);
+    } else if (f.status === 'accepted') {
+      box.innerHTML = '<span class="cac-tag">🤝 Amigos</span> '
+        + cacBtn('✉ Conversar', 'cacAbrirDm(' + cacQ(p.id) + ')')
+        + ' ' + cacBtn('Desfazer amizade', 'cacDesfazerAmizade(' + cacQ(p.id) + ')', true);
+    }
+  }).catch(function (e) {
+    if (cacSocialAusenteErro(e)) {
+      cacState.socialAtivo = false;
+      var b = cacEl('cac-amizade-box');
+      if (b) b.innerHTML = '<span class="cac-tag">🤝 Amigos: sendo ativado</span>';
+    }
+  });
+}
+
+/* ------------------------------ chat privado ----------------------------- */
+function cacLeaveDm() {
+  cacState.dmAtual = null; cacState.dmMensagens = [];
+  if (cacState.dmChannel && cacState.sb) {
+    try { cacState.sb.removeChannel(cacState.dmChannel); } catch (e) {}
+  }
+  cacState.dmChannel = null;
+}
+function cacRenderConversas() {
+  if (!cacExigePerfil('as conversas privadas')) return;
+  if (cacState.dmAtual) return cacRenderDm();
+  cacCorpo('<div class="cac-empty">Carregando conversas…</div>');
+  var meu = cacState.user.id;
+  return cacState.sb.from('dm_conversations').select('*')
+    .or('user_a.eq.' + meu + ',user_b.eq.' + meu)
+    .order('updated_at', { ascending: false }).limit(50)
+    .then(function (r) {
+      if (r.error) throw r.error;
+      cacState.socialAtivo = true;
+      var conversas = r.data || [];
+      var outros = conversas.map(function (c) {
+        return c.user_a === meu ? c.user_b : c.user_a; });
+      return cacCarregarPerfis(outros).then(function () { return conversas; });
+    })
+    .then(function (conversas) {
+      if (!conversas.length) {
+        cacCorpo('<div class="cac-empty">Nenhuma conversa privada ainda. '
+          + 'Adicione um amigo e toque em ✉ Conversar.</div>');
+        return;
+      }
+      cacCorpo('<div class="cac-lista">' + conversas.map(function (c) {
+        var outro = c.user_a === meu ? c.user_b : c.user_a;
+        var p = cacState.perfisCache[outro];
+        if (!p) return '';
+        return '<button type="button" class="cac-item" onclick="cacAbrirDm(' + cacQ(outro) + ')">'
+          + cacAvatarHtml(p, true)
+          + '<span class="cac-item-main"><strong>' + cacNomeHtml(p) + '</strong>'
+          + '<small>Última atividade: ' + cacEsc(cacHora(c.updated_at)) + '</small></span>'
+          + '<span aria-hidden="true">›</span></button>';
+      }).join('') + '</div>');
+    })
+    .catch(function (e) { cacSocialErro(e, 'Conversas', 'O chat privado'); });
+}
+function cacAbrirDm(outroId) {
+  if (!cacExigePerfil('o chat privado')) return Promise.resolve();
+  return cacState.sb.rpc('get_or_create_dm', { p_other: outroId })
+    .then(function (r) {
+      if (r.error) throw r.error;
+      cacState.socialAtivo = true;
+      return cacCarregarPerfis([outroId]).then(function () {
+        cacState.dmAtual = { id: r.data, outroId: outroId };
+        cacState.tab = 'conversas';
+        cacRender();
+        return cacCarregarDmMensagens();
+      });
+    })
+    .catch(function (e) {
+      if (cacSocialAusenteErro(e)) {
+        cacState.tab = 'conversas'; cacRender();
+        cacCorpo(cacAtivandoHtml('O chat privado'));
+      } else cacErro(e, 'Abrir conversa');
+    });
+}
+function cacRenderDm() {
+  var p = cacState.perfisCache[cacState.dmAtual.outroId] || {};
+  cacCorpo(
+    '<div class="cac-chat-head"><button type="button" class="cac-btn cac-small cac-ghost" '
+    + 'onclick="cacVoltarConversas()">← Conversas</button>'
+    + cacAvatarHtml(p, true) + '<h3>' + cacNomeHtml(p) + '</h3>'
+    + cacBtn('Perfil', 'cacVerCacador(' + cacQ(cacState.dmAtual.outroId) + ')', true)
+    + cacBtn('⚠ Denunciar', 'cacDenunciar(' + cacQ(cacState.dmAtual.outroId) + ',null)', true)
+    + cacBtn('🚫 Bloquear', 'cacBloquear(' + cacQ(cacState.dmAtual.outroId) + ')', true)
+    + '</div>'
+    + '<div id="cac-dm-msgs" class="cac-msgs"><div class="cac-empty">Carregando mensagens…</div></div>'
+    + '<div class="cac-composer"><input id="cac-dm-texto" class="cac-input" maxlength="500" '
+    + 'placeholder="Mensagem privada… (máx. 500 caracteres)" '
+    + 'onkeydown="if(event.key===' + CAC_Q + 'Enter' + CAC_Q + ')cacEnviarDm()">'
+    + '<button type="button" class="cac-btn" onclick="cacEnviarDm()">Enviar</button></div>'
+  );
+}
+function cacVoltarConversas() { cacLeaveDm(); cacRender(); }
+function cacMsgsPrivadasHtml(mensagens, apagarFn) {
+  var visiveis = mensagens.filter(function (m) {
+    return !m.deleted_at && !cacState.blocked[m.author_id]; });
+  if (!visiveis.length)
+    return '<div class="cac-empty">Nenhuma mensagem ainda. Manda um oi! 👋</div>';
+  return visiveis.map(function (m) {
+    var minha = cacState.profile && m.author_id === cacState.profile.id;
+    var tools = (minha || cacIsMod())
+      ? '<div class="cac-msgtools"><button type="button" class="cac-tool" onclick="'
+        + apagarFn + '(' + cacQ(m.id) + ')">🗑 Apagar</button></div>' : '';
+    return '<div class="cac-msgrow' + (minha ? ' cac-minha' : '') + '">'
+      + '<div class="cac-msgmeta"><strong>' + cacNomeAutorHtml(m.author_id) + '</strong> · '
+      + cacEsc(cacHora(m.created_at)) + '</div>'
+      + '<div class="cac-msgbody">' + cacEsc(m.body) + '</div>' + tools + '</div>';
+  }).join('');
+}
+function cacRenderDmMensagens() {
+  var box = cacEl('cac-dm-msgs');
+  if (!box) return;
+  box.innerHTML = cacMsgsPrivadasHtml(cacState.dmMensagens, 'cacApagarDm');
+  box.scrollTop = box.scrollHeight;
+}
+function cacCarregarDmMensagens() {
+  var convId = cacState.dmAtual.id;
+  return cacState.sb.from('dm_messages').select('*').eq('conversation_id', convId)
+    .is('deleted_at', null).order('created_at', { ascending: false }).limit(100)
+    .then(function (r) {
+      if (r.error) throw r.error;
+      cacState.dmMensagens = (r.data || []).reverse();
+      cacRenderDmMensagens();
+      cacAssinarDm(convId);
+    })
+    .catch(function (e) { cacSocialErro(e, 'Carregar conversa', 'O chat privado'); });
+}
+function cacAssinarDm(convId) {
+  if (cacState.dmChannel) { try { cacState.sb.removeChannel(cacState.dmChannel); } catch (e) {} }
+  cacState.dmChannel = cacState.sb.channel('cac-dm-' + convId)
+    .on('postgres_changes',
+      { event: 'INSERT', schema: 'public', table: 'dm_messages',
+        filter: 'conversation_id=eq.' + convId },
+      function (payload) {
+        var m = payload.new;
+        if (!cacState.dmAtual || cacState.dmAtual.id !== convId) return;
+        if (cacState.dmMensagens.some(function (x) { return x.id === m.id; })) return;
+        cacState.dmMensagens.push(m);
+        cacRenderDmMensagens();
+      })
+    .on('postgres_changes',
+      { event: 'UPDATE', schema: 'public', table: 'dm_messages',
+        filter: 'conversation_id=eq.' + convId },
+      function (payload) {
+        var m = payload.new;
+        cacState.dmMensagens = cacState.dmMensagens.map(function (x) {
+          return x.id === m.id ? m : x; });
+        cacRenderDmMensagens();
+      })
+    .subscribe();
+}
+function cacEnviarDm() {
+  var input = cacEl('cac-dm-texto');
+  var texto = input ? input.value.trim() : '';
+  if (!texto || !cacState.dmAtual) return Promise.resolve();
+  if (texto.length > 500) return cacAviso('Mensagem com no máximo 500 caracteres.', 'erro');
+  return cacState.sb.from('dm_messages')
+    .insert({ conversation_id: cacState.dmAtual.id, author_id: cacState.user.id, body: texto })
+    .select().single()
+    .then(function (r) {
+      if (r.error) throw r.error;
+      if (input) input.value = '';
+      if (!cacState.dmMensagens.some(function (x) { return x.id === r.data.id; })) {
+        cacState.dmMensagens.push(r.data); cacRenderDmMensagens();
+      }
+    })
+    .catch(function (e) { cacErro(e, 'Enviar mensagem'); });
+}
+function cacApagarDm(id) {
+  if (!window.confirm('Apagar esta mensagem?')) return Promise.resolve();
+  return cacState.sb.from('dm_messages')
+    .update({ deleted_at: new Date().toISOString(), deleted_by: cacState.user.id })
+    .eq('id', id)
+    .then(function (r) {
+      if (r.error) throw r.error;
+      cacState.dmMensagens = cacState.dmMensagens.filter(function (m) {
+        return String(m.id) !== String(id); });
+      cacRenderDmMensagens();
+    })
+    .catch(function (e) { cacErro(e, 'Apagar mensagem'); });
+}
+
+/* ------------------------------ grupos privados -------------------------- */
+function cacLeaveGrupo() {
+  cacState.grupoAtual = null; cacState.grupoMensagens = []; cacState.grupoMembros = [];
+  if (cacState.grupoChannel && cacState.sb) {
+    try { cacState.sb.removeChannel(cacState.grupoChannel); } catch (e) {}
+  }
+  cacState.grupoChannel = null;
+}
+function cacRenderGrupos() {
+  if (!cacExigePerfil('os grupos privados')) return;
+  if (cacState.grupoAtual) return cacRenderGrupo();
+  cacCorpo('<div class="cac-empty">Carregando grupos…</div>');
+  var meu = cacState.user.id;
+  return cacState.sb.from('group_members').select('*').eq('user_id', meu)
+    .then(function (r) {
+      if (r.error) throw r.error;
+      cacState.socialAtivo = true;
+      var vinculos = r.data || [];
+      if (!vinculos.length) return { vinculos: vinculos, grupos: [] };
+      return cacState.sb.from('private_groups').select('*')
+        .in('id', vinculos.map(function (v) { return v.group_id; }))
+        .order('updated_at', { ascending: false })
+        .then(function (r2) {
+          if (r2.error) throw r2.error;
+          return { vinculos: vinculos, grupos: r2.data || [] };
+        });
+    })
+    .then(function (res) {
+      var porId = {};
+      res.grupos.forEach(function (g) { porId[g.id] = g; });
+      var convites = res.vinculos.filter(function (v) { return v.status === 'invited'; });
+      var ativos = res.vinculos.filter(function (v) { return v.status === 'active'; });
+      var html = '<div class="cac-card"><h3 style="margin-top:0">👥 Criar grupo privado</h3>'
+        + '<p class="cac-sub">Só quem você convidar (amigos) vê e conversa no grupo — '
+        + 'bom para montar party e guilda.</p>'
+        + '<label class="cac-field"><span>Nome do grupo *</span>'
+        + '<input id="cac-g-nome" class="cac-input" maxlength="60" placeholder="Ex.: Party do Tigrex"></label>'
+        + '<label class="cac-field"><span>Descrição (opcional)</span>'
+        + '<input id="cac-g-desc" class="cac-input" maxlength="200" placeholder="Para que é o grupo?"></label>'
+        + '<div class="cac-actions"><button type="button" class="cac-btn" '
+        + 'onclick="cacCriarGrupo()">Criar grupo</button></div></div>';
+      if (convites.length) {
+        html += '<h3 class="cac-sec-titulo">📩 Convites para você</h3><div class="cac-lista">'
+          + convites.map(function (v) {
+              var g = porId[v.group_id];
+              if (!g) return '';
+              return '<div class="cac-item"><span class="cac-item-main"><strong>👥 '
+                + cacEsc(g.name) + '</strong>'
+                + (g.description ? '<small>' + cacEsc(g.description) + '</small>' : '')
+                + '</span>'
+                + cacBtn('Aceitar', 'cacResponderConviteGrupo(' + cacQ(g.id) + ',true)')
+                + cacBtn('Recusar', 'cacResponderConviteGrupo(' + cacQ(g.id) + ',false)', true)
+                + '</div>';
+            }).join('') + '</div>';
+      }
+      html += '<h3 class="cac-sec-titulo">Meus grupos (' + ativos.length + ')</h3>';
+      html += ativos.length
+        ? '<div class="cac-lista">' + ativos.map(function (v) {
+            var g = porId[v.group_id];
+            if (!g) return '';
+            return '<button type="button" class="cac-item" onclick="cacAbrirGrupo(' + cacQ(g.id) + ')">'
+              + '<span class="cac-item-main"><strong>👥 ' + cacEsc(g.name) + '</strong>'
+              + '<small>' + (g.owner_id === meu ? 'Você é o dono · ' : '')
+              + cacEsc(g.description || 'Grupo privado') + '</small></span>'
+              + '<span aria-hidden="true">›</span></button>';
+          }).join('') + '</div>'
+        : '<div class="cac-empty">Você ainda não está em nenhum grupo. Crie o primeiro acima!</div>';
+      cacCorpo(html);
+    })
+    .catch(function (e) { cacSocialErro(e, 'Grupos', 'Os grupos privados'); });
+}
+function cacCriarGrupo() {
+  var nome = cacVal('cac-g-nome');
+  if (nome.length < 2) return cacAviso('O nome do grupo precisa ter pelo menos 2 caracteres.', 'erro');
+  return cacState.sb.rpc('create_private_group',
+      { p_name: nome, p_description: cacVal('cac-g-desc') || null })
+    .then(function (r) {
+      if (r.error) throw r.error;
+      cacAviso('Grupo criado! 👥 Convide seus amigos dentro dele.', 'ok');
+      return cacAbrirGrupo(r.data);
+    })
+    .catch(function (e) {
+      if (cacSocialAusenteErro(e)) cacCorpo(cacAtivandoHtml('Os grupos privados'));
+      else cacErro(e, 'Criar grupo');
+    });
+}
+function cacResponderConviteGrupo(groupId, aceitar) {
+  var meu = cacState.user.id;
+  var q = aceitar
+    ? cacState.sb.from('group_members').update({ status: 'active' })
+        .eq('group_id', groupId).eq('user_id', meu)
+    : cacState.sb.from('group_members').delete()
+        .eq('group_id', groupId).eq('user_id', meu);
+  return q.then(function (r) {
+      if (r.error) throw r.error;
+      cacAviso(aceitar ? 'Você entrou no grupo! 🎉' : 'Convite recusado.', 'ok');
+      if (aceitar) return cacAbrirGrupo(groupId);
+      cacRenderGrupos();
+    })
+    .catch(function (e) { cacErro(e, 'Convite do grupo'); });
+}
+function cacAbrirGrupo(groupId) {
+  return cacState.sb.from('private_groups').select('*').eq('id', groupId).maybeSingle()
+    .then(function (r) {
+      if (r.error) throw r.error;
+      if (!r.data) throw new Error('Grupo não encontrado (ou você não é membro).');
+      cacState.grupoAtual = r.data;
+      cacState.tab = 'grupos';
+      cacRender();
+      return cacCarregarGrupo();
+    })
+    .catch(function (e) {
+      if (cacSocialAusenteErro(e)) {
+        cacState.tab = 'grupos'; cacRender();
+        cacCorpo(cacAtivandoHtml('Os grupos privados'));
+      } else cacErro(e, 'Abrir grupo');
+    });
+}
+function cacCarregarGrupo() {
+  var gid = cacState.grupoAtual.id;
+  return Promise.all([
+    cacState.sb.from('group_members').select('*').eq('group_id', gid),
+    cacState.sb.from('group_messages').select('*').eq('group_id', gid)
+      .is('deleted_at', null).order('created_at', { ascending: false }).limit(100),
+    cacCarregarAmizades().catch(function () { return []; })
+  ]).then(function (res) {
+    if (res[0].error) throw res[0].error;
+    if (res[1].error) throw res[1].error;
+    cacState.grupoMembros = res[0].data || [];
+    cacState.grupoMensagens = (res[1].data || []).reverse();
+    var ids = cacState.grupoMembros.map(function (m) { return m.user_id; })
+      .concat(cacState.grupoMensagens.map(function (m) { return m.author_id; }))
+      .concat(cacState.amizades.map(cacOutroDaAmizade));
+    return cacCarregarPerfis(ids);
+  }).then(function () {
+    cacRenderGrupo();
+    cacAssinarGrupo(gid);
+  }).catch(function (e) { cacSocialErro(e, 'Carregar grupo', 'Os grupos privados'); });
+}
+function cacRenderGrupo() {
+  var g = cacState.grupoAtual;
+  if (!g) return cacRenderGrupos();
+  var meu = cacState.user.id;
+  var souDono = g.owner_id === meu;
+  var ativos = cacState.grupoMembros.filter(function (m) { return m.status === 'active'; });
+  var convidados = cacState.grupoMembros.filter(function (m) { return m.status === 'invited'; });
+  var idsMembros = cacState.grupoMembros.map(function (m) { return m.user_id; });
+  var amigosFora = cacState.amizades
+    .filter(function (f) { return f.status === 'accepted'; })
+    .map(cacOutroDaAmizade)
+    .filter(function (id) { return idsMembros.indexOf(id) < 0; });
+  var html = '<div class="cac-chat-head"><button type="button" class="cac-btn cac-small cac-ghost" '
+    + 'onclick="cacVoltarGrupos()">← Grupos</button><h3>👥 ' + cacEsc(g.name) + '</h3></div>'
+    + (g.description ? '<p class="cac-sub">' + cacEsc(g.description) + '</p>' : '')
+    + '<div id="cac-grupo-msgs" class="cac-msgs"></div>'
+    + '<div class="cac-composer"><input id="cac-grupo-texto" class="cac-input" maxlength="500" '
+    + 'placeholder="Mensagem para o grupo… (máx. 500 caracteres)" '
+    + 'onkeydown="if(event.key===' + CAC_Q + 'Enter' + CAC_Q + ')cacEnviarGrupo()">'
+    + '<button type="button" class="cac-btn" onclick="cacEnviarGrupo()">Enviar</button></div>'
+    + '<h3 class="cac-sec-titulo">Membros (' + ativos.length + ')</h3><div class="cac-lista">'
+    + ativos.map(function (m) {
+        var p = cacState.perfisCache[m.user_id];
+        var botoes = '';
+        if (souDono && m.user_id !== meu)
+          botoes = cacBtn('Remover', 'cacRemoverMembro(' + cacQ(m.user_id) + ')', true);
+        return cacItemCacadorHtml(p, botoes,
+          m.role === 'owner' ? '👑 Dono do grupo' : 'Membro');
+      }).join('')
+    + convidados.map(function (m) {
+        return cacItemCacadorHtml(cacState.perfisCache[m.user_id], '', '⏳ Convite enviado');
+      }).join('')
+    + '</div>';
+  if (souDono) {
+    html += '<h3 class="cac-sec-titulo">Convidar amigos</h3>';
+    html += amigosFora.length
+      ? '<div class="cac-lista">' + amigosFora.map(function (id) {
+          return cacItemCacadorHtml(cacState.perfisCache[id],
+            cacBtn('Convidar', 'cacConvidarGrupo(' + cacQ(id) + ')'));
+        }).join('') + '</div>'
+      : '<div class="cac-empty">Todos os seus amigos já estão no grupo (ou você ainda não tem amigos para convidar).</div>';
+    html += '<div class="cac-actions"><button type="button" class="cac-btn cac-danger" '
+      + 'onclick="cacApagarGrupo()">Apagar grupo</button></div>';
+  } else {
+    html += '<div class="cac-actions"><button type="button" class="cac-btn cac-ghost" '
+      + 'onclick="cacSairGrupo()">Sair do grupo</button></div>';
+  }
+  cacCorpo(html);
+  cacRenderGrupoMensagens();
+}
+function cacVoltarGrupos() { cacLeaveGrupo(); cacRender(); }
+function cacRenderGrupoMensagens() {
+  var box = cacEl('cac-grupo-msgs');
+  if (!box) return;
+  box.innerHTML = cacMsgsPrivadasHtml(cacState.grupoMensagens, 'cacApagarGrupoMsg');
+  box.scrollTop = box.scrollHeight;
+}
+function cacAssinarGrupo(gid) {
+  if (cacState.grupoChannel) { try { cacState.sb.removeChannel(cacState.grupoChannel); } catch (e) {} }
+  cacState.grupoChannel = cacState.sb.channel('cac-grupo-' + gid)
+    .on('postgres_changes',
+      { event: 'INSERT', schema: 'public', table: 'group_messages',
+        filter: 'group_id=eq.' + gid },
+      function (payload) {
+        var m = payload.new;
+        if (!cacState.grupoAtual || cacState.grupoAtual.id !== gid) return;
+        if (cacState.grupoMensagens.some(function (x) { return x.id === m.id; })) return;
+        cacState.grupoMensagens.push(m);
+        cacCarregarPerfis([m.author_id]).then(cacRenderGrupoMensagens);
+      })
+    .on('postgres_changes',
+      { event: 'UPDATE', schema: 'public', table: 'group_messages',
+        filter: 'group_id=eq.' + gid },
+      function (payload) {
+        var m = payload.new;
+        cacState.grupoMensagens = cacState.grupoMensagens.map(function (x) {
+          return x.id === m.id ? m : x; });
+        cacRenderGrupoMensagens();
+      })
+    .subscribe();
+}
+function cacEnviarGrupo() {
+  var input = cacEl('cac-grupo-texto');
+  var texto = input ? input.value.trim() : '';
+  if (!texto || !cacState.grupoAtual) return Promise.resolve();
+  if (texto.length > 500) return cacAviso('Mensagem com no máximo 500 caracteres.', 'erro');
+  return cacState.sb.from('group_messages')
+    .insert({ group_id: cacState.grupoAtual.id, author_id: cacState.user.id, body: texto })
+    .select().single()
+    .then(function (r) {
+      if (r.error) throw r.error;
+      if (input) input.value = '';
+      if (!cacState.grupoMensagens.some(function (x) { return x.id === r.data.id; })) {
+        cacState.grupoMensagens.push(r.data); cacRenderGrupoMensagens();
+      }
+    })
+    .catch(function (e) { cacErro(e, 'Enviar mensagem'); });
+}
+function cacApagarGrupoMsg(id) {
+  if (!window.confirm('Apagar esta mensagem?')) return Promise.resolve();
+  return cacState.sb.from('group_messages')
+    .update({ deleted_at: new Date().toISOString(), deleted_by: cacState.user.id })
+    .eq('id', id)
+    .then(function (r) {
+      if (r.error) throw r.error;
+      cacState.grupoMensagens = cacState.grupoMensagens.filter(function (m) {
+        return String(m.id) !== String(id); });
+      cacRenderGrupoMensagens();
+    })
+    .catch(function (e) { cacErro(e, 'Apagar mensagem'); });
+}
+function cacConvidarGrupo(userId) {
+  return cacState.sb.rpc('invite_to_group',
+      { p_group: cacState.grupoAtual.id, p_user: userId })
+    .then(function (r) {
+      if (r.error) throw r.error;
+      cacAviso('Convite enviado! A pessoa aceita na aba Grupos. 📩', 'ok');
+      return cacCarregarGrupo();
+    })
+    .catch(function (e) { cacErro(e, 'Convidar para o grupo'); });
+}
+function cacRemoverMembro(userId) {
+  var p = cacState.perfisCache[userId];
+  if (!window.confirm('Remover ' + ((p && p.hunter_name) || 'este membro') + ' do grupo?'))
+    return Promise.resolve();
+  return cacState.sb.from('group_members').delete()
+    .eq('group_id', cacState.grupoAtual.id).eq('user_id', userId)
+    .then(function (r) {
+      if (r.error) throw r.error;
+      cacAviso('Membro removido.', 'ok');
+      return cacCarregarGrupo();
+    })
+    .catch(function (e) { cacErro(e, 'Remover membro'); });
+}
+function cacSairGrupo() {
+  if (!window.confirm('Sair deste grupo?')) return Promise.resolve();
+  return cacState.sb.from('group_members').delete()
+    .eq('group_id', cacState.grupoAtual.id).eq('user_id', cacState.user.id)
+    .then(function (r) {
+      if (r.error) throw r.error;
+      cacAviso('Você saiu do grupo.', 'ok');
+      cacLeaveGrupo(); cacRender();
+    })
+    .catch(function (e) { cacErro(e, 'Sair do grupo'); });
+}
+function cacApagarGrupo() {
+  if (!window.confirm('Apagar o grupo "' + cacState.grupoAtual.name
+      + '" e todas as mensagens dele? Não dá para desfazer.')) return Promise.resolve();
+  return cacState.sb.from('private_groups').delete().eq('id', cacState.grupoAtual.id)
+    .then(function (r) {
+      if (r.error) throw r.error;
+      cacAviso('Grupo apagado.', 'ok');
+      cacLeaveGrupo(); cacRender();
+    })
+    .catch(function (e) { cacErro(e, 'Apagar grupo'); });
 }
 
 /* --------------------- portão de login (login primeiro) ------------------
