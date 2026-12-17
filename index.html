@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v6.5 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v6.6 • Sua jornada em Monster Hunter</title>
 <style id="home-critical">
 html{background:#000}
 body.home-ativa{overflow:hidden}
@@ -112,6 +112,14 @@ dialog{border:1px solid #56756d;border-radius:17px;background:#10232b;color:var(
 .hitzone-table th{color:#a9c6c7;background:#193038;position:sticky;top:0}
 .hitzone-table td:first-child,.hitzone-table th:first-child{text-align:left;padding-left:12px}
 .hitzone-table tbody tr:last-child td{border-bottom:0}
+.hz-diagram{border:1px solid #2d4d55;border-radius:10px;margin:10px 0;padding:10px;background:#0e2129}
+.hz-diagram svg{width:100%;height:auto;display:block}
+.hz-diagram .hz-title{font-size:12px;font-weight:700;color:#cfe8e2;margin:0 0 4px}
+.hz-diagram .hz-note{font-size:11px;color:#93b3b8;line-height:1.45;margin:4px 0 0}
+.hz-legend{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:11px;color:#b9d2d0;margin-top:6px}
+.hz-legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+.hz-other{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}
+.hz-other span{font-size:11px;border:1px solid #36575d;border-radius:999px;padding:2px 8px;color:#cfe8e2}
 .hzbest{background:#21443b;color:#a9f2d3;font-weight:700}
 .proofbox{border:1px solid #36575d;background:#142a31;padding:12px 13px;border-radius:11px;font-size:12px;color:#c1dcda;line-height:1.5;margin-top:10px}
 .proofbox strong{color:#e5f9ed}.proofbox a{font-weight:700}
@@ -425,7 +433,7 @@ button.cac-item:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V6.5</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V6.6</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -551,7 +559,7 @@ function navIr(view){
 </section>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v6.5 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v6.6 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -612,6 +620,59 @@ function portrait(n,g){
 }
 function avatarHtml(n,g,small){const photo=portrait(n,g);return `<div class="avatar">${photo?`<img loading="lazy" src="${e(photo.url)}" alt="Ícone de ${e(n)}" title="${e(photo.label)}" onerror="this.style.display='none';this.nextElementSibling.hidden=false"/><span class="fallback" hidden>${small?'◈':'♜'}</span>`:`<span class="fallback">${small?'◈':'♜'}</span>`}</div>`}
 function weaknessHtml(g,n){const d=hitData(g,n);return d?`<div class="weakbar"><span class="sourcechip">Fraqueza conferida:</span>${d.weak.map((x,i)=>`<span class="weakchip${i===0?' principal':''}">${e(x)}</span>`).join('')}</div>`:`<div class="weakbar"><span class="weakchip unknown">Fraqueza não conferida neste jogo</span></div>`}
+function hzNorm(t){return String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+function hzPos(name){
+ const n=hzNorm(name).replace(/\s*\(.*\)\s*$/,'');
+ const rules=[
+  [/ponta da cauda|tail tip|tail-tip/,[30,58],'Ponta da cauda'],
+  [/ferrao|stinger/,[34,96],'Ferrão'],
+  [/cauda|tail/,[66,84],'Cauda'],
+  [/asa|wing/,[176,40],'Asa'],
+  [/nadadeira|fin|dorsal/,[150,48],'Nadadeira'],
+  [/costas|back|casco|shell|carapaca|spine|espinha/,[172,62],'Costas'],
+  [/cabeca|head|bico|beak|chifre|horn|boca|mouth|presa|tusk|antena|antenna|olho|eye|orelha|ear|presa|fang|lingua|tongue|nariz|nose|focinho|snout|tromba|trunk|garganta|throat|queixo|chin|face|rosto|crista|crest|lanterna|lantern/,[320,56],'Cabeça'],
+  [/pescoco|neck|juba|mane/,[280,72],'Pescoço'],
+  [/peito|chest|breast/,[240,110],'Peito'],
+  [/barriga|belly|estomago|stomach|abdomen|abdome/,[180,120],'Barriga'],
+  [/pata dianteira|front leg|foreleg|forelimb|forearm|braco|arm|garra|claw|mao|hand|pulso|wrist/,[254,158],'Pata dianteira'],
+  [/pata traseira|hind ?leg|hindleg|hindlimb|coxa|thigh|quadril|hip|traseiro|butt/,[126,158],'Pata traseira'],
+  [/perna|leg|pe\b|foot|feet|pata/,[192,166],'Pernas'],
+  [/upper half|metade superior/,[190,64],'Costas'],
+  [/lower half|metade inferior/,[190,122],'Barriga'],
+  [/weak point|ponto fraco/,[214,92],'Ponto fraco'],
+  [/corpo|body|tronco|torso|hide/,[196,92],'Corpo']
+ ];
+ for(const [re,pos] of rules)if(re.test(n))return pos;
+ return null;
+}
+function hzColor(v){return v>=65?'#e5484d':v>=45?'#f08c2e':v>=30?'#e8c832':'#3e7cb1'}
+function hitzoneDiagram(d,monster){
+ if(!d||!Array.isArray(d.parts)||!d.parts.length)return '';
+ const used={},markers=[],other=[];
+ for(const r of d.parts){
+  const vals=[r[1],r[2],r[3]].filter(v=>typeof v==='number');
+  const best=vals.length?Math.max(...vals):null;
+  let pos=hzPos(r[0]);
+  if(!pos||best===null){other.push(r);continue}
+  let [x,y]=pos;
+  const key=x+','+y,idx=used[key]||0;used[key]=idx+1;
+  if(idx){const a=idx*2.4;x+=Math.round(Math.cos(a)*22);y+=Math.round(Math.sin(a)*18)}
+  const label=String(r[0]);
+  markers.push(`<g><title>${e(label)} — corte ${r[1]??'—'} · impacto ${r[2]??'—'} · tiro ${r[3]??'—'}</title><circle cx="${x}" cy="${y}" r="13" fill="${hzColor(best)}" fill-opacity=".92" stroke="#0b1c22" stroke-width="2"/><text x="${x}" y="${y+4}" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">${best}</text><text x="${x}" y="${y+26}" text-anchor="middle" font-size="10" fill="#d7ece8" stroke="#0b1c22" stroke-width="3" paint-order="stroke">${e(label.length>18?label.slice(0,17)+'…':label)}</text></g>`);
+ }
+ if(!markers.length)return '';
+ const otherHtml=other.length?`<div class="hz-other">${other.map(r=>`<span>${e(r[0])}: corte ${r[1]??'—'} · impacto ${r[2]??'—'} · tiro ${r[3]??'—'}</span>`).join('')}</div>`:'';
+ return `<figure class="hz-diagram" aria-label="Diagrama esquemático dos pontos de dano de ${e(monster)}">
+ <p class="hz-title">🎯 Pontos de dano — onde bater</p>
+ <svg viewBox="0 0 360 210" role="img" aria-label="Silhueta esquemática com as partes coloridas pela maior absorção física">
+  <path d="M18 52 Q70 66 118 78 Q150 52 205 58 L262 66 Q292 40 326 44 L348 58 L326 74 Q300 78 288 94 L268 142 L252 142 L240 108 Q190 126 140 112 L132 146 L116 146 L108 104 Q58 96 24 72 Z" fill="#1d3a43" stroke="#4a7078" stroke-width="2"/>
+  <path d="M150 66 Q176 8 238 18 Q214 44 206 72 Q178 82 150 66Z" fill="#24454f" stroke="#4a7078" stroke-width="2"/>
+  ${markers.join('')}
+ </svg>
+ <div class="hz-legend"><span><i style="background:#e5484d"></i>65+ ponto fraco</span><span><i style="background:#f08c2e"></i>45–64 bom</span><span><i style="background:#e8c832"></i>30–44 médio</span><span><i style="background:#3e7cb1"></i>abaixo de 30 duro</span></div>
+ <p class="hz-note">Diagrama esquemático desenhado pelo Dex (não é a arte do monstro): o número é a maior absorção física da parte entre corte, impacto e tiro. Toque/passe o dedo num ponto para ver os três valores; a tabela abaixo traz também os elementos.</p>
+ ${otherHtml}</figure>`;
+}
 function hitzoneTable(d){let hdr=ZONE_NAMES.map(n=>`<th>${n}</th>`).join('');let rows=d.parts.map(r=>'<tr>'+r.map((v,i)=>`<td class="${i>0&&v!==null&&v>=50?'hzbest':''}">${v===null?'—':e(v)}</td>`).join('')+'</tr>').join('');return `<div class="hitzone-scroll"><table class="hitzone-table"><thead><tr>${hdr}</tr></thead><tbody>${rows}</tbody></table></div>`}
 const WEAPON_SCALE={hammer:5.2,greatsword:4.8,longsword:4.8,sns:1.4,duals:1.4,horn:5.2,lance:2.3,gunlance:2.3};
 const SHARP_RAW={red:.5,orange:.75,yellow:1,green:1.125,blue:1.25,white:1.30,purple:1.50};
@@ -655,7 +716,7 @@ ${isOpen?details(n,gid,global):''}</article>`}
 function getDrops(g,n){const pk=progressKey(g,n);const removed=new Set(state.removedDrops[pk]||[]);return [...(DATA.seedDrops[g]?.[n]||[]).filter(x=>!removed.has(x)),...(state.drops[pk]||[]).filter(x=>!removed.has(x))]}
 
 function verifiedDetails(n,g){const d=hitData(g,n),v=(DATA.verifiedDrops[g]||{})[n],photo=portrait(n,g);let html='<h4>🛡 Fraquezas e partes do corpo</h4>';
- if(d){html+=`<div class="proofbox"><strong>Dados específicos de ${e(gameMap[g].name)}.</strong> Elementos mais úteis: ${e(d.weak.join(' / '))}. A tabela mostra a absorção por parte (100 = 100%). ${d.note?e(d.note):''}<br><a href="${e(d.url)}" target="_blank" rel="noopener">↗ Fonte das zonas de dano</a></div>${hitzoneTable(d)}`}
+ if(d){html+=`<div class="proofbox"><strong>Dados específicos de ${e(gameMap[g].name)}.</strong> Elementos mais úteis: ${e(d.weak.join(' / '))}. A tabela mostra a absorção por parte (100 = 100%). ${d.note?e(d.note):''}<br><a href="${e(d.url)}" target="_blank" rel="noopener">↗ Fonte das zonas de dano</a></div>${hitzoneDiagram(d,n)}${hitzoneTable(d)}`}
  else html+='<p class="hint">Fraquezas e zonas de dano ainda não conferidas para este monstro neste jogo. Nenhum valor é apresentado por aproximação.</p>';
  if(photo)html+=`<div class="sourcechip">Retrato: ${e(photo.label)} · ${photo.source?`<a href="${e(photo.source)}" target="_blank" rel="noopener">origem do ícone</a> (Capcom via Monster Hunter Wiki)`:"Imagem incorporada ao arquivo pelo usuário"}.</div>`;
  html+='<h4 style="margin-top:16px">📚 Materiais com origem e chance verificadas</h4>';
@@ -877,7 +938,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v6.5';
+const EQ_VERSION='v6.6';
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};
@@ -888,7 +949,7 @@ const EQ_CACHE={};
 function eqFetch(game){
  if(EQ_CACHE[game])return EQ_CACHE[game];
  EQ_CACHE[game]=(async()=>{
-  const r=await fetch('data/'+game+'.json?v=29');
+  const r=await fetch('data/'+game+'.json?v=30');
   if(!r.ok)throw new Error('HTTP '+r.status);
   return await r.json();
  })();
