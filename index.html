@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v7.1 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v7.2 • Sua jornada em Monster Hunter</title>
 <style id="home-critical">
 html{background:#000}
 body.home-ativa{overflow:hidden}
@@ -120,7 +120,10 @@ dialog{border:1px solid #56756d;border-radius:17px;background:#10232b;color:var(
 .hz-legend{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:11px;color:#b9d2d0;margin-top:6px}
 .hz-legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}
 .hz-other{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}
-.hz-other span{font-size:11px;border:1px solid #36575d;border-radius:999px;padding:2px 8px;color:#cfe8e2}
+.hz-other span,.hz-other button{font-size:11px;border:1px solid #36575d;border-radius:999px;padding:2px 8px;color:#cfe8e2;background:transparent;font-family:inherit;cursor:pointer;text-align:left}
+.hz-point-click{cursor:pointer}
+.hz-calc-cta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
+.hz-calc-btn{font-size:12px;padding:3px 9px}
 .hz-diagram .hz-img{image-rendering:pixelated}
 .hz-diagram .hz-shadow{filter:brightness(0) saturate(0);opacity:.94;image-rendering:auto}
 .hz-diagram .hz-leader{stroke:#7fb0b8;stroke-width:1.2;opacity:.75;fill:none}
@@ -144,6 +147,7 @@ dialog{border:1px solid #56756d;border-radius:17px;background:#10232b;color:var(
 .calctab button.active{color:#102d2c;background:#a4efcc;border-color:#a3f3c8}
 .badge-source{font-size:10px;border:1px solid #4d6b5b;color:#b8efc8;padding:3px 7px;border-radius:100px}
 .calc-source{margin-top:13px;color:#b0c8ca;font-size:11px;line-height:1.6}
+#calcPointInfo{margin-top:14px;line-height:1.55}
 @media(max-width:700px){.calc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.calc-grid .field.two{grid-column:span 2}.calc-result{grid-template-columns:1fr 1fr}.calc-num.total{grid-column:span 2}.avatar{width:60px;height:60px}}
 @media(max-width:400px){.calc-grid{grid-template-columns:1fr}.calc-grid .field.two{grid-column:span 1}}
 
@@ -438,13 +442,13 @@ button.cac-item:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.0</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.2</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
   <button type="button" class="drawer-option" data-nav="armas" onclick="navIr('armas')">🌳 Árvore de armas<small>Todos os jogos e tipos, com acompanhamento de progresso</small></button>
   <button type="button" class="drawer-option" data-nav="armaduras" onclick="navIr('armaduras')">🛡 Armaduras<small>Peças, habilidades e montador de sets</small></button>
-  <button type="button" class="drawer-option" data-nav="calculadora" onclick="navIr('calculadora')">🧮 Calculadora de dano<small>Dano por golpe no MHFU, com sua arma e seu set</small></button>
+  <button type="button" class="drawer-option" data-nav="calculadora" onclick="navIr('calculadora')">🧮 Calculadora de dano<small>Pontos de dano de todos os jogos, com sua arma e seu set</small></button>
   <button type="button" class="drawer-option" data-nav="cacadores" onclick="navIr('cacadores')">👥 Caçadores<small>Perfil, busca de parceiros e salas de chat</small></button>
  </div>
  <div class="modo-box" aria-label="Modo de visualização">
@@ -508,9 +512,9 @@ function navIr(view){
 <div class="toolbar"><div class="searchwrap"><span>⌕</span><input id="search" type="search" placeholder="Buscar monstro..." autocomplete="off" aria-label="Buscar monstro" /></div><select id="sizeFilter" aria-label="Categoria"><option value="all">Todos os tamanhos</option><option value="L">Monstros grandes</option><option value="S">Monstros pequenos</option></select><select id="statusFilter" aria-label="Progresso"><option value="all">Todo o progresso</option><option value="pending">Não enfrentados</option><option value="done">Já enfrentados</option><option value="captured">Já capturados</option></select></div>
 <div class="subbar"><div><strong id="resultCount" style="color:#d7f5e9">0 monstros</strong> <span id="rosterNotice"></span></div><div class="chips"><button class="chip active" id="sortAlpha">A–Z</button><button class="chip" id="sortRecent">Mais caçados</button></div></div>
 
-<section id="calculatorPanel" class="calc-panel hidden" aria-label="Calculadora de dano de Monster Hunter Freedom Unite">
-<div class="tiny">CALCULADORA DE DANO · MHFU</div><h2>Estime o dano de um golpe</h2>
-<p class="calc-intro">Somente ataques corpo a corpo de <strong>Monster Hunter Freedom Unite</strong>. Escolha uma arma que você já marcou como sua e o set montado entra no cálculo — ou preencha tudo na mão. O resultado é uma <strong>estimativa por acerto</strong> — a missão, múltiplos acertos, acúmulo elemental e arredondamentos podem alterar o resultado real.</p>
+<section id="calculatorPanel" class="calc-panel hidden" aria-label="Calculadora de dano com pontos de dano de todos os jogos">
+<div class="tiny">CALCULADORA DE DANO · PONTOS DE TODOS OS JOGOS · FÓRMULA DO MHFU</div><h2>Estime o dano de um golpe</h2>
+<p class="calc-intro">Os <strong>pontos de dano de todos os jogos</strong> do Dex estão sincronizados aqui: escolha <strong>jogo → monstro → parte/estado</strong> e a absorção (corte, impacto e tiro) vem da <strong>mesma tabela da ficha e da sombra do monstro</strong>. A <strong>fórmula continua sendo a do corpo a corpo do Monster Hunter Freedom Unite</strong> — para monstro de outro jogo, o ponto é daquele jogo e o cálculo é uma estimativa com a fórmula do MHFU. Escolha uma arma que você já marcou como sua e o set montado entra no cálculo — ou preencha tudo na mão. O resultado é uma <strong>estimativa por acerto</strong>.</p>
 <div class="proofbox" id="calcSyncBox">
  <div class="field two"><label for="calcMinhaArma">⭐ Minha arma (do Meu progresso)</label><select id="calcMinhaArma"><option value="">Preencher na mão (manual)</option></select></div>
  <div id="calcSyncInfo" class="hint" role="status">Procurando armas marcadas neste aparelho…</div>
@@ -518,9 +522,11 @@ function navIr(view){
  <div id="calcSetInfo" class="hint" role="status"></div>
 </div>
 <div class="calc-grid">
+ <div class="field two"><label for="calcGame">Jogo dos pontos de dano</label><select id="calcGame"></select></div>
  <div class="field two"><label for="calcMonster">Monstro (dados conferidos)</label><select id="calcMonster"></select></div>
- <div class="field two"><label for="calcPart">Nome da parte atingida</label><select id="calcPart"></select></div>
+ <div class="field two"><label for="calcPart">Ponto de dano (parte / estado)</label><select id="calcPart"></select></div>
  <div class="field two"><label for="calcWeapon">Tipo da arma</label><select id="calcWeapon"><option value="hammer">Martelo (×5,2)</option><option value="greatsword">Espadão (×4,8)</option><option value="longsword">Espada longa (×4,8)</option><option value="sns">Espada e escudo (×1,4)</option><option value="duals">Lâminas duplas (×1,4)</option><option value="horn">Corneta (×5,2)</option><option value="lance">Lança (×2,3)</option><option value="gunlance">Lançarma (×2,3)</option></select></div>
+ <div class="field two"><label for="calcDamageType">Tipo de dano usado no ponto</label><select id="calcDamageType"><option value="auto" selected>Automático pela arma (corte/impacto)</option><option value="cut">Corte</option><option value="impact">Impacto</option><option value="shot">Tiro (só a absorção; sem fórmula de arma à distância)</option></select></div>
  <div class="field"><label for="calcRaw">Ataque mostrado no jogo</label><input id="calcRaw" type="number" min="0" max="100000" step="1" value="520"></div>
  <div class="field"><label for="calcMotion">Valor do movimento (%)</label><input id="calcMotion" type="number" min="1" max="500" step="1" value="45"></div>
  <div class="field"><label for="calcSharp">Afiação</label><select id="calcSharp"><option value="red">Vermelha</option><option value="orange">Laranja</option><option value="yellow">Amarela</option><option value="green" selected>Verde</option><option value="blue">Azul</option><option value="white">Branca</option><option value="purple">Roxa</option></select></div>
@@ -531,9 +537,10 @@ function navIr(view){
  <div class="field"><label for="calcDef">Multiplicador da missão</label><input id="calcDef" type="number" min="0.01" max="2" step="0.05" value="1"></div>
  <div class="field"><label for="calcRage">Multiplicador de dano (fúria)</label><input id="calcRage" type="number" min="0.01" max="2" step="0.05" value="1"></div>
 </div>
+<div class="proofbox" id="calcPointInfo" role="status">Escolha jogo, monstro e ponto de dano.</div>
 <div class="calc-result"><div class="calc-num"><strong id="outRaw">—</strong><span>Dano físico estimado</span></div><div class="calc-num"><strong id="outElement">—</strong><span>Dano elemental estimado</span></div><div class="calc-num total"><strong id="outTotal">—</strong><span>Por acerto (soma aproximada)</span></div></div>
 <div class="proofbox"><strong>Importante:</strong> valores 1,00 para missão e fúria são hipóteses neutras, não os multiplicadores reais de todas as missões. O valor de movimento precisa ser informado pelo usuário; não corresponde automaticamente ao nome da arma. Afiação vermelha/laranja/amarela pode incluir ajustes adicionais de golpe no jogo que não são modelados aqui.</div>
-<div class="calc-source">Fórmula e multiplicadores: <a href="https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/78652/damage-formula" target="_blank" rel="noopener">guia de cálculo de MHFU</a>. Zonas de acerto: páginas por monstro de <a href="https://mh.mtwildwood.net/mhfu/monsters/" target="_blank" rel="noopener">Mt. Wildwood</a> (com referências ao guia oficial de MHFU). Modelo: dano bruto/5,2 etc. × movimento × afiação × zona × modificadores, mais dano elemental/10 × afiação elemental × zona elemental × modificadores.</div>
+<div class="calc-source">Fórmula e multiplicadores: <a href="https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/78652/damage-formula" target="_blank" rel="noopener">guia de cálculo de MHFU</a>. Os pontos de dano (corte, impacto, tiro e elementos, incluindo estados) vêm da <strong>mesma base da ficha e do diagrama de sombra</strong> de cada monstro — a fonte de cada tabela está na ficha dele. Modelo: dano bruto/escala da arma × movimento × afiação × absorção do ponto × modificadores, mais dano elemental/10 × afiação elemental × zona elemental × modificadores.</div>
 </section>
 
 
@@ -564,7 +571,7 @@ function navIr(view){
 </section>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v7.1 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v7.2 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -927,7 +934,7 @@ function hitzoneDiagram(d,monster,game){
  for(const k of [(game||'')+'::'+monster,'global::'+monster,'mhfu::'+monster,'mhp3::'+monster])if(bundled[k]){img=bundled[k];break}
  const corpoDim=HZ_CORPO[hzSlug(monster)]||null; // sombra de corpo inteiro, se houver
  const other=[],vistos=new Map(),pontos=[];
- for(const r of d.parts){
+ for(const [idx,r] of d.parts.entries()){
   const vals=[r[1],r[2],r[3]].filter(v=>typeof v==='number');
   const best=vals.length?Math.max(...vals):null;
   const cat=hzCat(r[0]);
@@ -935,12 +942,12 @@ function hitzoneDiagram(d,monster,game){
   // quebrado...) continuam na tabela abaixo, para não empilhar pontos.
   const repetivel=['foreleg','hindleg','leg','wing','fin'].includes(cat)&&!/\(/.test(String(r[0]));
   const nCat=vistos.get(cat)||0;
-  if(!cat||best===null||nCat>=(repetivel?2:1)){if(!cat||best===null)other.push(r);continue}
+  if(!cat||best===null||nCat>=(repetivel?2:1)){if(!cat||best===null)other.push({r,idx});continue}
   vistos.set(cat,nCat+1);
-  pontos.push({r,best,cat,espelho:nCat===1});
+  pontos.push({r,best,cat,espelho:nCat===1,idx});
  }
  if(!pontos.length)return '';
- const otherHtml=other.length?`<div class="hz-other">${other.map(r=>`<span>${e(r[0])}: corte ${r[1]??'—'} · impacto ${r[2]??'—'} · tiro ${r[3]??'—'}</span>`).join('')}</div>`:'';
+ const otherHtml=other.length?`<div class="hz-other">${other.map(o=>`<button type="button" data-calc-ponto data-calc-game="${e(game||'')}" data-calc-monster="${e(attr(monster))}" data-calc-part="${o.idx}" title="Calcular dano neste ponto">${e(o.r[0])}: corte ${o.r[1]??'—'} · impacto ${o.r[2]??'—'} · tiro ${o.r[3]??'—'} 🧮</button>`).join('')}</div>`:'';
  const legenda=`<div class="hz-legend"><span><i style="background:#e5484d"></i>65+ ponto fraco</span><span><i style="background:#f08c2e"></i>45–64 bom</span><span><i style="background:#e8c832"></i>30–44 médio</span><span><i style="background:#3e7cb1"></i>abaixo de 30 duro</span></div>`;
  if(img||corpoDim){
   // Sombra do monstro ao centro (imagem real com filtro de silhueta),
@@ -959,7 +966,7 @@ function hitzoneDiagram(d,monster,game){
    return {...p,px,py,x:RX+px/100*RW,y:RY+py/100*RH};
   }).filter(Boolean);
   const semAncora=pontos.filter(p=>!(corpoDim?hzCorpoAncora(monster,tipoKey,p.cat):hzImgAncora(monster,tipoKey,p.cat)));
-  for(const p of semAncora)other.push(p.r);
+  for(const p of semAncora)other.push({r:p.r,idx:p.idx});
   if(itens.length){
    // Espelha repetições de categoria vizinha (garra/braço) para os dois lados.
    const porCat={};
@@ -979,16 +986,16 @@ function hitzoneDiagram(d,monster,game){
     const lx=esq?IX-8:IX+IS+8, anchor=esq?'end':'start';
     const cotovelo=esq?IX-4:IX+IS+4;
     const rot=hzRotuloCurto(it.r[0]);
-    return `<g><title>${e(it.r[0])} — corte ${it.r[1]??'—'} · impacto ${it.r[2]??'—'} · tiro ${it.r[3]??'—'}</title>`
+    return `<g class="hz-point-click" data-calc-ponto data-calc-game="${e(game||'')}" data-calc-monster="${e(attr(monster))}" data-calc-part="${it.idx}"><title>${e(it.r[0])} — corte ${it.r[1]??'—'} · impacto ${it.r[2]??'—'} · tiro ${it.r[3]??'—'} · toque para calcular o dano neste ponto</title>`
      +`<polyline class="hz-leader" points="${lx},${it.ly} ${cotovelo},${it.ly} ${it.x},${it.y}"/>`
      +`<circle cx="${it.x}" cy="${it.y}" r="11.5" fill="${hzColor(it.best)}" fill-opacity=".95" stroke="#0b1c22" stroke-width="2"/>`
      +`<text x="${it.x}" y="${it.y+3.5}" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">${it.best}</text>`
      +`<text class="hz-label" x="${lx}" y="${it.ly+3.5}" text-anchor="${anchor}">${e(rot.length>15?rot.slice(0,14)+'…':rot)}</text></g>`;
    }).join('');
-   const otherHtml2=other.length?`<div class="hz-other">${other.map(r=>`<span>${e(r[0])}: corte ${r[1]??'—'} · impacto ${r[2]??'—'} · tiro ${r[3]??'—'}</span>`).join('')}</div>`:'';
+   const otherHtml2=other.length?`<div class="hz-other">${other.map(o=>`<button type="button" data-calc-ponto data-calc-game="${e(game||'')}" data-calc-monster="${e(attr(monster))}" data-calc-part="${o.idx}" title="Calcular dano neste ponto">${e(o.r[0])}: corte ${o.r[1]??'—'} · impacto ${o.r[2]??'—'} · tiro ${o.r[3]??'—'} 🧮</button>`).join('')}</div>`:'';
    return `<figure class="hz-diagram" aria-label="Pontos de dano sobre a sombra de ${e(monster)}">
  <p class="hz-title">🎯 Pontos de dano — onde bater</p>
- <p class="hz-sub">Os pontos estão <strong>sobre a sombra ${corpoDim?'do corpo inteiro do monstro':'do monstro'}</strong> — <strong>vermelho = ponto fraco</strong>. O número é a maior absorção física da parte; o nome da parte está ao lado, ligado pela linha. Toque num ponto para ver corte, impacto e tiro.</p>
+ <p class="hz-sub">Os pontos estão <strong>sobre a sombra ${corpoDim?'do corpo inteiro do monstro':'do monstro'}</strong> — <strong>vermelho = ponto fraco</strong>. O número é a maior absorção física da parte; o nome da parte está ao lado, ligado pela linha. Toque num ponto para <strong>calcular o dano nele</strong> na calculadora.</p>
  <svg viewBox="0 0 360 212" role="img" aria-label="Sombra de ${e(monster)} com as partes do corpo coloridas pela maior absorção física">
   <rect x="${IX-4}" y="${IY-4}" width="${IS+8}" height="${IH+8}" rx="10" fill="#e9dfc8" stroke="#8a7a55" stroke-width="1.5"/>
   ${corpoDim?`<image href="data/sombras/${hzSlug(monster)}.png" x="${RX}" y="${RY}" width="${RW}" height="${RH}" preserveAspectRatio="xMidYMid meet"/>`:`<image class="hz-shadow" href="${e(img)}" x="${IX}" y="${IY}" width="${IS}" height="${IS}" preserveAspectRatio="xMidYMid meet"/>`}
@@ -1002,21 +1009,21 @@ function hitzoneDiagram(d,monster,game){
  // Sem imagem embutida (ou sem âncora confiável): silhueta esquemática do tipo.
  const used={},markers=[];
  for(const p of pontos){
-  const pos=tipo.pos[p.cat];if(!pos){other.push(p.r);continue}
+  const pos=tipo.pos[p.cat];if(!pos){other.push({r:p.r,idx:p.idx});continue}
   let [x,y]=pos;
   const key=x+','+y,idx=used[key]||0;used[key]=idx+1;
   if(idx){const a=idx*2.4;x+=Math.round(Math.cos(a)*24);y+=Math.round(Math.sin(a)*19)}
   x=Math.max(16,Math.min(344,x));y=Math.max(16,Math.min(196,y));
   const label=hzRotuloCurto(p.r[0]);
-  markers.push(`<g><title>${e(p.r[0])} — corte ${p.r[1]??'—'} · impacto ${p.r[2]??'—'} · tiro ${p.r[3]??'—'}</title><circle cx="${x}" cy="${y}" r="13" fill="${hzColor(p.best)}" fill-opacity=".94" stroke="#0b1c22" stroke-width="2"/><text x="${x}" y="${y+4}" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">${p.best}</text><text x="${x}" y="${y+27}" text-anchor="middle" font-size="10.5" font-weight="600" fill="#e6f4f0" stroke="#0b1c22" stroke-width="3.5" paint-order="stroke">${e(label.length>20?label.slice(0,19)+'…':label)}</text></g>`);
+  markers.push(`<g class="hz-point-click" data-calc-ponto data-calc-game="${e(game||'')}" data-calc-monster="${e(attr(monster))}" data-calc-part="${p.idx}"><title>${e(p.r[0])} — corte ${p.r[1]??'—'} · impacto ${p.r[2]??'—'} · tiro ${p.r[3]??'—'} · toque para calcular o dano neste ponto</title><circle cx="${x}" cy="${y}" r="13" fill="${hzColor(p.best)}" fill-opacity=".94" stroke="#0b1c22" stroke-width="2"/><text x="${x}" y="${y+4}" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">${p.best}</text><text x="${x}" y="${y+27}" text-anchor="middle" font-size="10.5" font-weight="600" fill="#e6f4f0" stroke="#0b1c22" stroke-width="3.5" paint-order="stroke">${e(label.length>20?label.slice(0,19)+'…':label)}</text></g>`);
  }
  if(!markers.length)return '';
- const otherHtml3=other.length?`<div class="hz-other">${other.map(r=>`<span>${e(r[0])}: corte ${r[1]??'—'} · impacto ${r[2]??'—'} · tiro ${r[3]??'—'}</span>`).join('')}</div>`:'';
+ const otherHtml3=other.length?`<div class="hz-other">${other.map(o=>`<button type="button" data-calc-ponto data-calc-game="${e(game||'')}" data-calc-monster="${e(attr(monster))}" data-calc-part="${o.idx}" title="Calcular dano neste ponto">${e(o.r[0])}: corte ${o.r[1]??'—'} · impacto ${o.r[2]??'—'} · tiro ${o.r[3]??'—'} 🧮</button>`).join('')}</div>`:'';
  const desenho=tipo.p.map(p=>`<path d="${p}" fill="#264653" stroke="#7fb0b8" stroke-width="2" stroke-linejoin="round"/>`).join('')
   +tipo.d.map(p=>`<path d="${p}" fill="none" stroke="#7fb0b8" stroke-width="1.6" stroke-linecap="round" opacity=".65"/>`).join('');
  return `<figure class="hz-diagram" aria-label="Diagrama esquemático dos pontos de dano de ${e(monster)}">
  <p class="hz-title">🎯 Pontos de dano — onde bater</p>
- <p class="hz-sub">Este monstro não tem imagem embutida no app, então o desenho é a <strong>silhueta esquemática</strong> do tipo (${e(tipo.nome)}) — <strong>vermelho = ponto fraco</strong>. O número é a maior absorção física da parte; toque num ponto para ver corte, impacto e tiro.</p>
+ <p class="hz-sub">Este monstro não tem imagem embutida no app, então o desenho é a <strong>silhueta esquemática</strong> do tipo (${e(tipo.nome)}) — <strong>vermelho = ponto fraco</strong>. O número é a maior absorção física da parte; toque num ponto para <strong>calcular o dano nele</strong> na calculadora.</p>
  <svg viewBox="0 0 360 220" role="img" aria-label="Silhueta esquemática de ${e(tipo.nome)} com as partes do corpo coloridas pela maior absorção física">
   ${desenho}
   ${markers.join('')}
@@ -1025,24 +1032,46 @@ function hitzoneDiagram(d,monster,game){
  <p class="hz-note">Silhueta desenhada pelo Dex para indicar onde fica cada parte — não é a arte oficial do monstro. Só o estado base entra no desenho; a tabela abaixo traz todos os valores, inclusive estados e elementos.</p>
  ${otherHtml3}</figure>`;
 }
-function hitzoneTable(d){let hdr=ZONE_NAMES.map(n=>`<th>${n}</th>`).join('');let rows=d.parts.map(r=>'<tr>'+r.map((v,i)=>`<td class="${i>0&&v!==null&&v>=50?'hzbest':''}">${v===null?'—':e(v)}</td>`).join('')+'</tr>').join('');return `<div class="hitzone-scroll"><table class="hitzone-table"><thead><tr>${hdr}</tr></thead><tbody>${rows}</tbody></table></div>`}
+function hitzoneTable(d,monster,game){let hdr=ZONE_NAMES.map(n=>`<th>${n}</th>`).join('')+'<th>Calculadora</th>';let rows=d.parts.map((r,i)=>'<tr>'+r.map((v,j)=>`<td class="${j>0&&v!==null&&v>=50?'hzbest':''}">${v===null?'—':e(v)}</td>`).join('')+`<td><button type="button" class="btn small hz-calc-btn" data-calc-ponto data-calc-game="${e(game||'')}" data-calc-monster="${e(attr(monster||''))}" data-calc-part="${i}" title="Calcular dano neste ponto">🧮</button></td></tr>`).join('');return `<div class="hitzone-scroll"><table class="hitzone-table"><thead><tr>${hdr}</tr></thead><tbody>${rows}</tbody></table></div>`}
 const WEAPON_SCALE={hammer:5.2,greatsword:4.8,longsword:4.8,sns:1.4,duals:1.4,horn:5.2,lance:2.3,gunlance:2.3};
 const SHARP_RAW={red:.5,orange:.75,yellow:1,green:1.125,blue:1.25,white:1.30,purple:1.50};
 const SHARP_ELEMENT={red:.25,orange:.5,yellow:.75,green:1,blue:1.0625,white:1.125,purple:1.2};
 const E_IDX={fire:4,water:5,thunder:6,ice:7,dragon:8};
 const nValue=id=>Number($(id).value);
-function resetCalcMonsters(){let all=DATA.verifiedHitzones.mhfu;$('calcMonster').innerHTML=Object.keys(all).sort((a,b)=>a.localeCompare(b)).map(n=>`<option value="${e(n)}">${e(n)}</option>`).join('');$('calcMonster').value='Blangonga';resetCalcParts()}
-function resetCalcParts(){let d=hitData('mhfu',$('calcMonster').value),part=$('calcPart'),oldName=part.options[part.selectedIndex]?.dataset?.part||'';part.innerHTML=(d?.parts||[]).map((row,i)=>`<option value="${i}" data-part="${e(row[0])}">${e(row[0])} — corte ${row[1]??'—'} · impacto ${row[2]??'—'}</option>`).join('');let keep=[...part.options].find(o=>o.dataset.part===oldName);part.value=keep?keep.value:'0';calculateDamage()}
-function calculateDamage(){const monster=$('calcMonster').value,d=hitData('mhfu',monster),idx=nValue('calcPart'),r=d?.parts?.[idx];if(!r){$('outRaw').textContent=$('outElement').textContent=$('outTotal').textContent='—';return}
+// ===== Calculadora sincronizada com TODOS os pontos de dano (v7.2) =====
+// Fonte única: DATA.verifiedHitzones — a mesma da ficha e do diagrama de
+// sombra. Nada de tabela duplicada: trocar jogo/monstro/parte aqui lê o
+// mesmo valor que a ficha mostra, incluindo estados (enfurecido, quebrado…).
+const CALC_TIPO_DANO={cut:{idx:1,nome:'corte'},impact:{idx:2,nome:'impacto'},shot:{idx:3,nome:'tiro'}};
+const CALC_ELEMENTO_NOME={fire:'fogo',water:'água',thunder:'trovão',ice:'gelo',dragon:'dragão'};
+function calcJogosComPontos(){return DATA.games.filter(g=>DATA.verifiedHitzones[g.id]&&Object.keys(DATA.verifiedHitzones[g.id]).length)}
+function calcMelhorParte(d){let bi=0,bv=-1;(d?.parts||[]).forEach((r,i)=>{const vals=[r[1],r[2],r[3]].filter(v=>typeof v==='number');const v=vals.length?Math.max(...vals):-1;if(v>bv){bv=v;bi=i}});return bi}
+function calcTipoDanoAtual(){const sel=$('calcDamageType')?.value||'auto';if(sel!=='auto')return sel;const wa=$('calcWeapon').value;return (wa==='hammer'||wa==='horn')?'impact':'cut'}
+function resetCalcGames(jogoSel){const sel=$('calcGame');if(!sel)return;const atual=jogoSel||sel.value||'mhfu';sel.innerHTML=calcJogosComPontos().map(g=>`<option value="${e(g.id)}">${e(g.name)} (${Object.keys(DATA.verifiedHitzones[g.id]).length} monstros)</option>`).join('');sel.value=DATA.verifiedHitzones[atual]?atual:'mhfu'}
+function resetCalcMonsters(jogoSel,monstroSel){resetCalcGames(jogoSel);const gid=$('calcGame').value,all=DATA.verifiedHitzones[gid]||{},sel=$('calcMonster'),atual=monstroSel||sel.value;sel.innerHTML=Object.keys(all).sort((a,b)=>a.localeCompare(b)).map(n=>`<option value="${e(n)}">${e(n)}${all[n].parts&&all[n].parts.length?'':' (sem pontos conferidos)'}</option>`).join('');sel.value=all[atual]?atual:(all['Blangonga']?'Blangonga':Object.keys(all).sort((a,b)=>a.localeCompare(b))[0]||'');resetCalcParts()}
+function resetCalcParts(parteSel){const gid=$('calcGame').value,d=hitData(gid,$('calcMonster').value),part=$('calcPart'),oldName=part.options[part.selectedIndex]?.dataset?.part||'';part.innerHTML=(d?.parts||[]).map((row,i)=>`<option value="${i}" data-part="${e(row[0])}">${e(row[0])} — corte ${row[1]??'—'} · impacto ${row[2]??'—'} · tiro ${row[3]??'—'}</option>`).join('');if(parteSel!==undefined&&parteSel!==null&&part.options[Number(parteSel)])part.value=String(Number(parteSel));else{const keep=[...part.options].find(o=>o.dataset.part===oldName);part.value=keep?keep.value:'0'}calculateDamage()}
+function calcAbrirComPonto(gid,monster,partIdx){if(!hitData(gid,monster))return false;resetCalcMonsters(gid,monster);resetCalcParts(partIdx);if(typeof navIr==='function')navIr('calculadora');else{const calc=$('calculatorPanel');if(calc){calc.classList.remove('hidden');calc.scrollIntoView({behavior:'smooth',block:'start'})}}return true}
+window.calcAbrirComPonto=calcAbrirComPonto;
+function calculateDamage(){const gid=$('calcGame')?.value||'mhfu',monster=$('calcMonster').value,d=hitData(gid,monster),idx=nValue('calcPart'),r=d?.parts?.[idx],info=$('calcPointInfo');
+ if(!r){for(const k of ['outRaw','outElement','outTotal'])$(k).textContent='—';if(info)info.innerHTML='Sem pontos de dano conferidos para este monstro neste jogo — nada é calculado por aproximação.';return}
+ const wa=$('calcWeapon').value,sharp=$('calcSharp').value,element=$('calcElement').value;
+ const tipo=calcTipoDanoAtual(),tipoInfo=CALC_TIPO_DANO[tipo],absFis=r[tipoInfo.idx];
+ const eIdx=E_IDX[element],absEle=eIdx===undefined?null:r[eIdx];
+ const avisos=[];
+ if(gid!=='mhfu')avisos.push('os pontos são de <strong>'+e(gameMap[gid]?.name||gid)+'</strong>, mas a fórmula é a do corpo a corpo do <strong>MHFU</strong> — trate como estimativa, não como a fórmula daquele jogo');
+ if(tipo==='shot')avisos.push('você escolheu a absorção de <strong>tiro</strong>; a fórmula de arma à distância (distância, munição) não é modelada aqui — só a absorção do ponto entra no lugar da de corte/impacto');
+ if(absFis===null||absFis===undefined)avisos.push('esta fonte não traz valor de <strong>'+tipoInfo.nome+'</strong> para esta parte (— na tabela), então o dano físico não é calculado por aproximação — escolha outro tipo de dano ou outra parte');
+ if(eIdx!==undefined&&(absEle===null||absEle===undefined))avisos.push('esta fonte não traz zona de <strong>'+CALC_ELEMENTO_NOME[element]+'</strong> para esta parte — o total abaixo é só o dano físico');
+ if(info)info.innerHTML='🎯 <strong>Ponto sincronizado:</strong> '+e(gameMap[gid]?.name||gid)+' · <strong>'+e(monster)+'</strong> · <strong>'+e(r[0])+'</strong> — corte '+(r[1]??'—')+' · impacto '+(r[2]??'—')+' · tiro '+(r[3]??'—')+'.<br>Usando <strong>'+tipoInfo.nome+' '+(absFis??'—')+'</strong> no dano físico ('+($('calcDamageType').value==='auto'?'automático pela arma':'escolhido em Tipo de dano')+')'+(eIdx!==undefined?' e zona de '+CALC_ELEMENTO_NOME[element]+' '+(absEle??'—')+' no elemental':'')+'. É o mesmo valor da ficha e da sombra deste monstro.'+(avisos.length?'<br>⚠ '+avisos.join('; ')+'.':'');
  const raw=nValue('calcRaw'),mv=nValue('calcMotion'),el=nValue('calcElementValue'),df=nValue('calcDef'),rage=nValue('calcRage');
  if(![raw,mv,el,df,rage].every(Number.isFinite)||raw<0||raw>100000||mv<=0||mv>500||el<0||el>10000||df<=0||df>2||rage<=0||rage>2){for(let k of ['outRaw','outElement','outTotal'])$(k).textContent='Inválido';return}
- const wa=$('calcWeapon').value,sharp=$('calcSharp').value,element=$('calcElement').value;
  const bonus=window.__calcBonus||{trueRaw:0,elemMult:1,affinity:0};
  let crit;if($('calcCrit').value==='avg'){const aff=Math.max(-100,Math.min(100,(Number($('calcAffinity').value)||0)+(bonus.affinity||0)));crit=1+0.25*aff/100}else crit=nValue('calcCrit');
- const phys=((raw/WEAPON_SCALE[wa])+(bonus.trueRaw||0))*(mv/100)*SHARP_RAW[sharp]*(r[wa==='hammer'||wa==='horn'?'2':'1']/100)*df*rage*crit;
- // Impact is for hammer/horn, cut for all other supported categories including gunlance non-shelling melee hits.
- const eIdx=E_IDX[element];const elem=eIdx===undefined?0:(el/10)*SHARP_ELEMENT[sharp]*(r[eIdx]??0)/100*df*rage*(bonus.elemMult||1);
- $('outRaw').textContent=phys.toFixed(1);$('outElement').textContent=elem.toFixed(1);$('outTotal').textContent=(phys+elem).toFixed(1);
+ const phys=(absFis===null||absFis===undefined)?null:((raw/WEAPON_SCALE[wa])+(bonus.trueRaw||0))*(mv/100)*SHARP_RAW[sharp]*(absFis/100)*df*rage*crit;
+ const elem=eIdx===undefined?0:(absEle===null||absEle===undefined)?null:(el/10)*SHARP_ELEMENT[sharp]*(absEle/100)*df*rage*(bonus.elemMult||1);
+ $('outRaw').textContent=phys===null?'—':phys.toFixed(1);
+ $('outElement').textContent=elem===null?'—':elem.toFixed(1);
+ $('outTotal').textContent=phys===null?'—':(phys+(elem||0)).toFixed(1);
 }
 
 function gameSelect(id){if(!gameMap[id])return;core.selected=id;core.global=false;core.openKey=null;$('search').value='';$('statusFilter').value='all';$('sizeFilter').value='all';render();}
@@ -1068,7 +1097,8 @@ ${isOpen?details(n,gid,global):''}</article>`}
 function getDrops(g,n){const pk=progressKey(g,n);const removed=new Set(state.removedDrops[pk]||[]);return [...(DATA.seedDrops[g]?.[n]||[]).filter(x=>!removed.has(x)),...(state.drops[pk]||[]).filter(x=>!removed.has(x))]}
 
 function verifiedDetails(n,g){const d=hitData(g,n),v=(DATA.verifiedDrops[g]||{})[n],photo=portrait(n,g);let html='<h4>🛡 Fraquezas e partes do corpo</h4>';
- if(d){html+=`<div class="proofbox"><strong>Dados específicos de ${e(gameMap[g].name)}.</strong> Elementos mais úteis: ${e(d.weak.join(' / '))}. A tabela mostra a absorção por parte (100 = 100%). ${d.note?e(d.note):''}<br><a href="${e(d.url)}" target="_blank" rel="noopener">↗ Fonte das zonas de dano</a></div>${hitzoneDiagram(d,n,g)}${hitzoneTable(d)}`}
+ if(d&&d.parts&&d.parts.length){const bi=calcMelhorParte(d);html+=`<div class="proofbox"><strong>Dados específicos de ${e(gameMap[g].name)}.</strong> Elementos mais úteis: ${e(d.weak.join(' / '))}. A tabela mostra a absorção por parte (100 = 100%). ${d.note?e(d.note):''}<br><a href="${e(d.url)}" target="_blank" rel="noopener">↗ Fonte das zonas de dano</a></div>${hitzoneDiagram(d,n,g)}<div class="hz-calc-cta"><button type="button" class="btn small primary" data-calc-ponto data-calc-game="${e(g)}" data-calc-monster="${e(attr(n))}" data-calc-part="${bi}">🧮 Calcular dano neste monstro</button><span class="hint">Abre a calculadora já neste jogo/monstro, no ponto mais fraco (${e(d.parts[bi][0])}). Ou toque num ponto da sombra, ou no 🧮 de cada linha da tabela, para calcular naquele ponto exato — todos os pontos e estados estão sincronizados.</span></div>${hitzoneTable(d,n,g)}`}
+ else if(d)html+='<p class="hint">Fraqueza conferida: '+e((d.weak||[]).join(' / ')||'—')+'. As zonas de dano por parte ainda não foram conferidas para este monstro neste jogo, então ele não entra na calculadora — nenhum valor é apresentado por aproximação.</p>';
  else html+='<p class="hint">Fraquezas e zonas de dano ainda não conferidas para este monstro neste jogo. Nenhum valor é apresentado por aproximação.</p>';
  if(photo)html+=`<div class="sourcechip">Retrato: ${e(photo.label)} · ${photo.source?`<a href="${e(photo.source)}" target="_blank" rel="noopener">origem do ícone</a> (Capcom via Monster Hunter Wiki)`:"Imagem incorporada ao arquivo pelo usuário"}.</div>`;
  html+='<h4 style="margin-top:16px">📚 Materiais com origem e chance verificadas</h4>';
@@ -1089,7 +1119,7 @@ function addToGame(n,size){n=n.trim();if(!n)return;let existing=roster(core.sele
 function change(g,n,action){const pk=progressKey(g,n);let p=prog(g,n);p={kills:Math.max(0,Number(p.kills)||0),captures:Math.max(0,Number(p.captures)||0)};if(action==='kill')p.kills++;if(action==='capture')p.captures++;if(action==='subtract'){if(p.captures>0)p.captures--;else if(p.kills>0)p.kills--;}state.progress[pk]=p;save();render()}
 $('sidebarNav').addEventListener('click',ev=>{let b=ev.target.closest('[data-game], [data-global]');if(!b)return;if(typeof jogosFechar==='function')jogosFechar();if(b.dataset.global){core.global=true;core.openKey=null;render()}else gameSelect(b.dataset.game)});
 $('mobileGame').addEventListener('change',ev=>{if(ev.target.value==='__global'){core.global=true;core.openKey=null;render()}else gameSelect(ev.target.value)});
-$('globalBtn').addEventListener('click',()=>{core.global=!core.global;core.openKey=null;render()});$('addMonster').addEventListener('click',openCatalog);$('calcMonster').addEventListener('change',resetCalcParts);$('calcPart').addEventListener('change',calculateDamage);for(const id of ['calcWeapon','calcRaw','calcMotion','calcSharp','calcElement','calcElementValue','calcCrit','calcAffinity','calcDef','calcRage'])$(id).addEventListener('input',calculateDamage);
+$('globalBtn').addEventListener('click',()=>{core.global=!core.global;core.openKey=null;render()});$('addMonster').addEventListener('click',openCatalog);$('calcGame').addEventListener('change',()=>resetCalcMonsters());$('calcMonster').addEventListener('change',()=>resetCalcParts());$('calcPart').addEventListener('change',calculateDamage);for(const id of ['calcWeapon','calcDamageType','calcRaw','calcMotion','calcSharp','calcElement','calcElementValue','calcCrit','calcAffinity','calcDef','calcRage'])$(id).addEventListener('input',calculateDamage);document.addEventListener('click',ev=>{const b=ev.target.closest?ev.target.closest('[data-calc-ponto]'):null;if(!b)return;calcAbrirComPonto(b.dataset.calcGame,decodeURIComponent(b.dataset.calcMonster||''),Number(b.dataset.calcPart))});
 for(const id of ['search','sizeFilter','statusFilter'])$(id).addEventListener(id==='search'?'input':'change',()=>{core.openKey=null;renderCardsOnly()});
 function renderCardsOnly(){let arr=visibleRoster();$('resultCount').textContent=arr.length+' monstros';$('monsterGrid').innerHTML=arr.length?arr.map(m=>monsterCard(m,core.selected,core.global)).join(''):'<div class="emptybox"><strong>Nenhum monstro encontrado</strong>Mude o filtro ou inclua um novo monstro.<br><button class="btn small primary" data-openadd="true">＋ Adicionar</button></div>'}
 $('sortAlpha').addEventListener('click',()=>{core.sort='alpha';render()});$('sortRecent').addEventListener('click',()=>{core.sort='popular';render()});
@@ -1261,7 +1291,7 @@ new MutationObserver(records=>{
 refreshIconLibrary();
 
 resetCalcMonsters();render();save();
-window.__dsantDex={core:core,render:render,gameMap:gameMap,calculateDamage:calculateDamage};
+window.__dsantDex={core:core,render:render,gameMap:gameMap,calculateDamage:calculateDamage,calcAbrirComPonto:calcAbrirComPonto,resetCalcMonsters:resetCalcMonsters,resetCalcParts:resetCalcParts,hitData:hitData};
 })();
 
 /* ===== DSant Monster Dex — Armas e armaduras (Etapa 2) =====
@@ -1290,7 +1320,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v7.1';
+const EQ_VERSION='v7.2';
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};
@@ -1301,7 +1331,7 @@ const EQ_CACHE={};
 function eqFetch(game){
  if(EQ_CACHE[game])return EQ_CACHE[game];
  EQ_CACHE[game]=(async()=>{
-  const r=await fetch('data/'+game+'.json?v=35');
+  const r=await fetch('data/'+game+'.json?v=36');
   if(!r.ok)throw new Error('HTTP '+r.status);
   return await r.json();
  })();
