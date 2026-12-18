@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v6.7 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v6.8 • Sua jornada em Monster Hunter</title>
 <style id="home-critical">
 html{background:#000}
 body.home-ativa{overflow:hidden}
@@ -114,7 +114,8 @@ dialog{border:1px solid #56756d;border-radius:17px;background:#10232b;color:var(
 .hitzone-table tbody tr:last-child td{border-bottom:0}
 .hz-diagram{border:1px solid #2d4d55;border-radius:10px;margin:10px 0;padding:10px;background:#0e2129}
 .hz-diagram svg{width:100%;height:auto;display:block}
-.hz-diagram .hz-title{font-size:12px;font-weight:700;color:#cfe8e2;margin:0 0 4px}
+.hz-diagram .hz-title{font-size:13px;font-weight:700;color:#cfe8e2;margin:0 0 2px}
+.hz-diagram .hz-sub{font-size:11.5px;color:#b9d2d0;line-height:1.45;margin:0 0 4px}
 .hz-diagram .hz-note{font-size:11px;color:#93b3b8;line-height:1.45;margin:4px 0 0}
 .hz-legend{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:11px;color:#b9d2d0;margin-top:6px}
 .hz-legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}
@@ -433,7 +434,7 @@ button.cac-item:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V6.7</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V6.8</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -559,7 +560,7 @@ function navIr(view){
 </section>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v6.7 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v6.8 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -621,56 +622,175 @@ function portrait(n,g){
 function avatarHtml(n,g,small){const photo=portrait(n,g);return `<div class="avatar">${photo?`<img loading="lazy" src="${e(photo.url)}" alt="Ícone de ${e(n)}" title="${e(photo.label)}" onerror="this.style.display='none';this.nextElementSibling.hidden=false"/><span class="fallback" hidden>${small?'◈':'♜'}</span>`:`<span class="fallback">${small?'◈':'♜'}</span>`}</div>`}
 function weaknessHtml(g,n){const d=hitData(g,n);return d?`<div class="weakbar"><span class="sourcechip">Fraqueza conferida:</span>${d.weak.map((x,i)=>`<span class="weakchip${i===0?' principal':''}">${e(x)}</span>`).join('')}</div>`:`<div class="weakbar"><span class="weakchip unknown">Fraqueza não conferida neste jogo</span></div>`}
 function hzNorm(t){return String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
-function hzPos(name){
- const n=hzNorm(name).replace(/\s*\(.*\)\s*$/,'');
+// Silhuetas esquemáticas desenhadas pelo Dex (sem arte da Capcom), uma por tipo de corpo.
+// Cada tipo traz o desenho (p = formas cheias, d = detalhes) e onde fica cada parte
+// do corpo [x,y] num viewBox 360x220, com a cabeça sempre à direita.
+const HZ_TIPOS={
+ wyvern:{nome:'wyvern voador',pos:{head:[302,60],neck:[262,78],back:[198,70],shell:[198,70],wing:[186,40],fin:[198,52],chest:[238,104],belly:[190,120],body:[200,96],tail:[78,106],tailtip:[34,86],stinger:[34,86],foreleg:[260,144],hindleg:[132,148],leg:[260,144],weak:[200,96]},
+  p:['M34 86 Q86 96 128 92 Q158 66 210 66 L252 72 Q278 44 306 46 L338 60 L310 76 Q292 84 284 102 L272 150 L254 150 L242 112 Q196 132 150 116 L140 156 L122 156 L116 108 Q70 112 34 86Z',
+     'M150 72 Q168 8 246 10 Q222 38 214 74 Q182 88 150 72Z'],
+  d:['M306 46 L296 28 M318 50 L316 30','M186 40 Q200 58 198 76','M128 92 Q104 100 78 106','M242 112 L254 150 M150 116 L140 156']},
+ pseudo:{nome:'wyvern quadrúpede (tipo Tigrex)',pos:{head:[304,86],neck:[264,92],back:[196,72],shell:[196,72],wing:[190,44],fin:[196,56],chest:[244,116],belly:[192,128],body:[198,104],tail:[70,98],tailtip:[30,80],stinger:[30,80],foreleg:[252,158],hindleg:[140,158],leg:[196,162],weak:[198,104]},
+  p:['M30 80 Q82 92 124 88 Q150 62 206 62 L250 70 Q282 58 306 70 L336 88 L308 102 Q292 108 286 124 L274 164 L254 164 L242 126 Q196 142 152 128 L142 164 L122 164 L114 118 Q66 112 30 80Z',
+     'M158 68 Q182 14 248 22 Q224 46 216 78 Q186 88 158 68Z'],
+  d:['M306 70 L322 58 M312 78 L330 72','M190 44 Q204 60 202 78','M124 88 Q96 96 70 98','M242 126 L254 164 M152 128 L142 164']},
+ brute:{nome:'wyvern bruto bípede',pos:{head:[300,64],neck:[258,82],back:[190,70],shell:[190,70],wing:[190,52],fin:[190,54],chest:[240,110],belly:[192,126],body:[198,100],tail:[66,94],tailtip:[28,76],stinger:[28,76],foreleg:[246,140],hindleg:[176,162],leg:[186,162],weak:[198,100]},
+  p:['M28 76 Q84 88 128 84 Q154 58 208 58 L248 66 Q276 40 304 44 L336 60 L308 78 Q292 88 286 108 L268 150 L250 150 L238 116 Q200 138 162 124 L156 168 L136 168 L128 116 Q72 108 28 76Z'],
+  d:['M304 44 L296 26 M316 50 L318 30','M240 108 Q256 122 252 140','M128 84 Q96 92 66 94','M162 124 L156 168']},
+ fanged:{nome:'fera de presas quadrúpede',pos:{head:[302,84],neck:[262,92],back:[194,76],shell:[194,76],wing:[194,58],fin:[194,60],chest:[242,116],belly:[192,130],body:[198,106],tail:[64,84],tailtip:[28,64],stinger:[28,64],foreleg:[250,160],hindleg:[138,160],leg:[194,164],weak:[198,106]},
+  p:['M28 64 Q76 78 118 88 Q142 64 198 64 L246 72 Q274 54 300 62 L332 80 L306 96 Q292 104 286 122 L274 166 L254 166 L242 128 Q196 146 152 132 L142 166 L122 166 L114 118 Q64 104 28 64Z'],
+  d:['M288 62 L282 40 L300 54 M306 60 L310 38 L320 58','M250 78 Q262 96 258 118','M118 88 Q88 88 64 84','M242 128 L254 166 M152 132 L142 166']},
+ leviathan:{nome:'leviatã (corpo longo e nadadeiras)',pos:{head:[306,78],neck:[266,88],back:[196,72],shell:[196,72],wing:[196,48],fin:[196,48],chest:[246,112],belly:[196,128],body:[198,102],tail:[62,112],tailtip:[26,130],stinger:[26,130],foreleg:[240,146],hindleg:[146,146],leg:[206,148],weak:[198,102]},
+  p:['M26 130 Q70 104 122 96 Q150 68 208 68 L252 76 Q282 58 308 66 L338 82 L310 98 Q294 106 288 122 Q250 146 196 140 Q120 146 62 130 Q40 138 26 130Z',
+     'M150 74 Q180 34 232 44 Q214 64 208 80 Q178 88 150 74Z'],
+  d:['M308 66 L322 50','M196 48 Q204 62 200 76','M122 96 Q92 106 62 112','M232 132 L248 152 M152 136 L140 152']},
+ piscine:{nome:'wyvern peixe (piscine)',pos:{head:[304,92],neck:[264,98],back:[194,78],shell:[194,78],wing:[194,54],fin:[194,54],chest:[244,120],belly:[194,134],body:[198,108],tail:[64,104],tailtip:[28,92],stinger:[28,92],foreleg:[244,150],hindleg:[142,150],leg:[194,154],weak:[198,108]},
+  p:['M64 104 L24 66 Q44 104 24 142 Q48 128 70 124 Q110 142 178 140 L252 130 Q292 126 312 106 L338 92 L310 78 Q286 66 250 72 L178 76 Q112 78 70 92 Q50 96 64 104Z',
+     'M150 80 Q178 40 228 50 Q212 68 206 84 Q178 92 150 80Z'],
+  d:['M286 84 Q276 104 286 124','M210 128 Q228 140 244 150','M150 136 L142 150','M70 104 L64 104']},
+ bird:{nome:'wyvern pássaro',pos:{head:[292,52],neck:[258,78],back:[196,82],shell:[196,82],wing:[188,74],fin:[196,64],chest:[240,116],belly:[196,132],body:[200,108],tail:[86,98],tailtip:[48,84],stinger:[48,84],foreleg:[206,160],hindleg:[206,160],leg:[206,160],weak:[200,108]},
+  p:['M48 84 Q92 92 128 98 Q146 72 198 72 L240 80 Q252 52 282 44 L322 54 L292 70 Q278 82 278 104 Q268 138 224 146 L214 182 L198 182 L192 148 Q150 146 128 124 Q84 116 48 84Z',
+     'M150 84 Q188 58 228 82 Q214 112 184 120 Q156 112 150 84Z'],
+  d:['M282 44 L272 22 L292 34 L296 16 L306 38','M188 74 Q196 96 188 114','M128 98 Q106 100 86 98','M214 146 L214 182']},
+ raptor:{nome:'wyvern pássaro pequeno (raptor)',pos:{head:[300,62],neck:[262,84],back:[196,84],shell:[196,84],wing:[202,98],fin:[196,68],chest:[242,116],belly:[198,130],body:[202,108],tail:[62,88],tailtip:[26,72],stinger:[26,72],foreleg:[240,138],hindleg:[180,164],leg:[204,166],weak:[202,108]},
+  p:['M26 72 Q82 86 126 94 Q150 70 204 70 L246 78 Q272 52 300 52 L334 66 L306 82 Q290 92 284 112 L262 152 L244 152 L234 120 Q196 140 160 128 L154 170 L134 170 L126 120 Q70 108 26 72Z'],
+  d:['M292 52 L284 30 L302 44 L308 26 L316 48','M238 112 Q252 124 248 138','M126 94 Q94 94 62 88','M160 128 L154 170']},
+ crab:{nome:'caranguejo (carapaçon)',pos:{head:[282,118],neck:[248,116],back:[180,78],shell:[180,78],wing:[180,58],fin:[180,58],chest:[232,128],belly:[188,138],body:[190,112],tail:[96,122],tailtip:[62,122],stinger:[62,122],foreleg:[304,84],hindleg:[126,162],leg:[180,166],weak:[190,112]},
+  p:['M84 128 Q84 62 180 54 Q268 58 274 118 Q276 148 232 154 L128 154 Q86 150 84 128Z',
+     'M262 108 Q300 66 332 78 Q322 112 288 124 Q268 124 262 108Z',
+     'M252 132 Q286 118 310 134 Q292 158 262 152 Q248 146 252 132Z'],
+  d:['M110 84 Q180 66 248 86','M120 150 L104 176 M168 154 L160 180 M216 154 L224 180','M304 84 Q316 92 322 104']},
+ insect:{nome:'inseto (neopteron)',pos:{head:[296,76],neck:[260,88],back:[196,78],shell:[196,78],wing:[196,40],fin:[196,58],chest:[242,112],belly:[196,126],body:[150,112],tail:[78,120],tailtip:[42,134],stinger:[42,134],foreleg:[248,156],hindleg:[148,160],leg:[198,164],weak:[150,112]},
+  p:['M66 96 Q118 78 168 92 L226 84 Q252 62 284 62 L320 76 L292 94 Q278 104 272 122 Q240 142 196 136 L150 140 Q96 142 70 122 Q56 108 66 96Z',
+     'M150 86 Q176 22 252 26 Q228 56 214 88 Q180 100 150 86Z'],
+  d:['M284 62 Q300 40 324 34 M296 66 Q318 52 338 54','M120 92 Q116 116 124 138 M158 90 Q154 116 162 138','M232 128 L248 156 M196 136 L198 164 M150 138 L148 160','M70 120 L42 134']},
+ spider:{nome:'aracnídeo (oito pernas)',pos:{head:[292,110],neck:[256,112],back:[196,84],shell:[196,84],wing:[196,64],fin:[196,64],chest:[238,126],belly:[168,132],body:[140,104],tail:[70,96],tailtip:[40,84],stinger:[40,84],foreleg:[286,156],hindleg:[114,162],leg:[196,168],weak:[140,104]},
+  p:['M62 104 Q62 62 132 58 Q196 60 204 100 L252 92 Q286 92 300 112 Q292 136 252 140 L206 138 Q196 154 140 154 Q70 152 62 104Z'],
+  d:['M252 108 L300 78 M258 124 L314 112 M252 138 L300 162 M226 142 L252 176','M196 128 L196 168 M150 148 L132 178 M104 140 L72 168 M76 116 L36 132','M292 110 L322 100 M292 120 L320 128']},
+ frog:{nome:'anfíbio (sapo)',pos:{head:[292,92],neck:[254,102],back:[190,82],shell:[190,82],wing:[190,64],fin:[190,64],chest:[240,126],belly:[196,142],body:[198,116],tail:[96,130],tailtip:[64,130],stinger:[64,130],foreleg:[252,160],hindleg:[126,158],leg:[192,166],weak:[198,116]},
+  p:['M78 132 Q78 84 158 74 L238 76 Q282 72 308 92 L332 108 L304 124 Q292 148 248 154 L150 156 Q88 154 78 132Z'],
+  d:['M262 76 Q262 56 282 56 Q300 56 300 76','M238 118 Q276 116 304 108','M110 118 Q92 140 108 162 L142 162','M240 150 L252 166']},
+ primate:{nome:'primata (braços longos)',pos:{head:[286,56],neck:[252,82],back:[192,78],shell:[192,78],wing:[192,60],fin:[192,60],chest:[238,114],belly:[200,134],body:[202,108],tail:[82,84],tailtip:[46,62],stinger:[46,62],foreleg:[262,144],hindleg:[176,168],leg:[206,170],weak:[202,108]},
+  p:['M150 96 Q150 62 204 58 L248 64 Q262 38 290 40 L318 56 L296 76 Q284 88 282 108 L274 158 L254 158 L246 118 Q224 146 196 144 L190 182 L170 182 L164 140 Q146 126 150 96Z'],
+  d:['M286 56 Q300 50 312 56','M246 92 Q264 116 262 144','M164 104 Q116 96 82 84 Q62 76 46 62','M196 144 L190 182']},
+ bear:{nome:'fera robusta quadrúpede',pos:{head:[296,78],neck:[258,90],back:[192,74],shell:[192,74],wing:[192,56],fin:[192,56],chest:[242,118],belly:[196,134],body:[198,108],tail:[104,104],tailtip:[78,100],stinger:[78,100],foreleg:[250,160],hindleg:[142,160],leg:[196,164],weak:[198,108]},
+  p:['M96 116 Q96 66 178 60 L240 66 Q266 48 296 56 L330 76 L304 94 Q290 104 286 124 L274 166 L254 166 L242 130 Q196 148 152 134 L142 166 L122 166 L114 124 Q98 128 96 116Z'],
+  d:['M278 58 Q272 40 290 38 Q304 40 300 56','M242 130 L254 166 M152 134 L142 166','M104 104 L78 100']},
+ herbivore:{nome:'herbívoro quadrúpede',pos:{head:[300,88],neck:[262,96],back:[194,80],shell:[194,80],wing:[194,62],fin:[194,62],chest:[242,120],belly:[196,134],body:[198,110],tail:[84,106],tailtip:[52,94],stinger:[52,94],foreleg:[248,160],hindleg:[142,160],leg:[196,164],weak:[198,110]},
+  p:['M84 106 Q110 84 150 82 Q172 64 220 66 L252 76 Q278 64 302 74 L334 92 L306 106 Q292 114 288 128 L276 166 L256 166 L244 132 Q198 148 154 134 L144 166 L124 166 L116 124 Q96 120 84 106Z'],
+  d:['M302 74 L292 52 M316 80 L316 56','M262 84 Q272 102 266 122','M116 106 Q98 108 84 106','M244 132 L256 166 M154 134 L144 166']},
+ elder:{nome:'dragão ancião',pos:{head:[304,58],neck:[262,78],back:[196,72],shell:[196,72],wing:[188,34],fin:[196,50],chest:[242,110],belly:[194,126],body:[198,100],tail:[66,102],tailtip:[28,84],stinger:[28,84],foreleg:[252,158],hindleg:[140,158],leg:[196,162],weak:[198,100]},
+  p:['M28 84 Q82 96 124 92 Q150 64 206 64 L250 72 Q278 44 306 46 L338 62 L310 78 Q294 88 288 106 L276 164 L256 164 L244 126 Q198 144 152 130 L142 164 L122 164 L114 118 Q66 112 28 84Z',
+     'M152 70 Q174 6 252 12 Q226 42 216 76 Q184 88 152 70Z'],
+  d:['M306 46 L292 22 M320 52 L322 26','M188 34 Q202 54 200 74','M124 92 Q94 100 66 102','M244 126 L256 164 M152 130 L142 164']},
+ snake:{nome:'serpente (corpo enrolado)',pos:{head:[308,70],neck:[268,84],back:[200,76],shell:[200,76],wing:[200,54],fin:[200,54],chest:[248,108],belly:[198,126],body:[198,104],tail:[58,142],tailtip:[28,164],stinger:[28,164],foreleg:[248,144],hindleg:[148,148],leg:[198,152],weak:[198,104]},
+  p:['M28 164 Q70 128 140 128 Q96 104 140 84 Q190 62 252 78 Q282 54 308 58 L340 72 L312 88 Q296 98 292 116 Q286 146 238 154 L120 158 Q56 160 28 164Z'],
+  d:['M308 58 L322 42','M140 128 Q190 112 248 124','M140 84 Q190 96 240 92','M292 116 Q282 132 262 142']},
+ octopus:{nome:'cefalópode (tentáculos)',pos:{head:[210,66],neck:[210,96],back:[210,56],shell:[210,66],wing:[210,44],fin:[210,44],chest:[210,112],belly:[210,128],body:[210,96],tail:[118,152],tailtip:[78,170],stinger:[78,170],foreleg:[270,156],hindleg:[148,164],leg:[210,168],weak:[210,96]},
+  p:['M142 118 Q138 48 210 40 Q282 48 278 118 Q276 142 244 148 L176 148 Q144 142 142 118Z'],
+  d:['M176 148 Q160 172 132 176 M200 150 Q196 176 176 184 M224 150 Q230 176 252 182 M248 146 Q268 164 292 162','M186 92 Q210 82 234 92']},
+ bat:{nome:'wyvern morcego',pos:{head:[292,74],neck:[256,92],back:[194,84],shell:[194,84],wing:[182,38],fin:[194,62],chest:[240,118],belly:[196,132],body:[198,108],tail:[84,116],tailtip:[50,128],stinger:[50,128],foreleg:[244,152],hindleg:[168,160],leg:[204,162],weak:[198,108]},
+  p:['M84 116 Q120 96 156 96 Q176 74 222 76 L252 84 Q268 58 294 60 L326 76 L300 92 Q288 102 284 120 L266 158 L248 158 L238 124 Q198 142 158 128 L148 160 L130 160 L124 122 Q100 126 84 116Z',
+     'M142 92 Q150 24 238 22 Q216 52 210 92 Q176 106 142 92Z'],
+  d:['M280 62 L272 36 L292 52 M300 60 L306 34 L318 56','M182 38 Q196 62 192 86','M238 124 L248 158']},
+ felino:{nome:'felino bípede pequeno',pos:{head:[268,54],neck:[240,82],back:[196,92],shell:[196,92],wing:[196,72],fin:[196,72],chest:[232,116],belly:[204,134],body:[206,112],tail:[104,120],tailtip:[66,104],stinger:[66,104],foreleg:[252,142],hindleg:[190,168],leg:[212,170],weak:[206,112]},
+  p:['M164 116 Q164 82 210 78 L238 84 Q246 52 272 50 L302 64 L280 82 Q270 94 270 112 L262 152 L244 152 L236 122 Q220 146 198 144 L194 180 L176 180 L170 140 Q160 132 164 116Z'],
+  d:['M256 54 L248 30 L268 44 M282 52 L288 28 L300 48','M236 104 Q252 120 252 142','M170 124 Q128 130 104 120 Q82 114 66 104']}
+};
+// Qual silhueta usar para cada monstro: nomes-base conhecidos; o resto cai na
+// heurística pelas partes (asa = wyvern, garra/casco = caranguejo...) ou no genérico.
+const HZ_MAPA=[
+ ['crab',['daimyo','shogun','ceanataur','hermitaur','shen gaoren']],
+ ['spider',['nerscylla','rakna','lala barina','rachnoid','pyrantula','omega']],
+ ['insect',['vespoid','bnahabra','hornetaur','seltas','ahtal','altaroth','konchu','bulaqchi','comaqchi','great thunderbug']],
+ ['octopus',['nu udra','xu wu','yama tsukami','nakarkos']],
+ ['snake',['dalamadur','najarala','remobra']],
+ ['frog',['tetranadon','tetsucabra','chatacabra','zamtrios','zamite','gobul']],
+ ['primate',['congalala','conga','blangonga','blango','rajang','kecha','bishaten','garangolm','ajarakan','shakalaka','boaboa','gajalaka']],
+ ['felino',['felyne','melynx','grimalkyne']],
+ ['bat',['paolumu','hirabami','noios','barnos','mernos','raphinos','cortos']],
+ ['bird',['yian kut','yian garuga','gypceros','qurupeco','aknosom','kulu','tzitzi','hypnocatrice','malfestio','seikret','gargwa']],
+ ['raptor',['velocidrome','velociprey','gendrome','genprey','giadrome','giaprey','iodrome','ioprey','jaggi','jaggia','jagras','baggi','boggi','wroggi','maccao','izuchi','girros','shamos','ludroth']],
+ ['piscine',['cephalos','cephadrome','plesioth','lavasioth','jyuratodus','beotodus','balahara','delex','gajau','gajios','uroktor','epioth','piragill','gelidron','baunos','harpios']],
+ ['leviathan',['lagiacrus','mizutsune','agnaktor','almudron','somnacanth','gigginox','giggi','nibelsnarf','ceadeus','uth duna','jin dahaad','ludroth']],
+ ['pseudo',['tigrex','barioth','nargacuga','akantor','ukanlos']],
+ ['elder',['fatalis','kushala','teostra','lunastra','chameleos','kirin','alatreon','amatsu','valstrax','velkhana','namielle','nergigante','vaal hazak','xeno','safi','shara','kulve','zorah','gaismagorm','malzeno','shagaru','gore magala','arkveld','zoh shia','gogmazios','dire miralis','guran','lao-shan','jhen','dah\'ren','ibushi','narwa','leshen','behemoth','omega planetes']],
+ ['brute',['anjanath','glavenus','deviljho','barroth','uragaan','radobaan','brachydios','duramboros','banbaro','dodogama','quematrice','rompopolo','pukei','tobi','odogaron','magnamalo','lunagaron','espinas','gammoth','doshaguma']],
+ ['bear',['arzuros','lagombi','goss harag','volvidon','bombadgy']],
+ ['fanged',['zinogre','wulg','tigrex']],
+ ['herbivore',['aptonoth','apceros','anteka','kelbi','popo','mosswine','bullfango','bulldrome','slagtoth','gastodon','kestodon','rhenoplos','ceratonoth','larinoth','moofah','dalthydon','kranodath','talioth','gowngoat','porkeplume','rafma']],
+ ['wyvern',['rathalos','rathian','diablos','monoblos','basarios','gravios','khezu','astalos','seregios','legiana','bazelgeuse','rey dau']]
+];
+function hzTipo(monster,parts){
+ const n=hzNorm(monster);
+ for(const [tipo,nomes] of HZ_MAPA)if(nomes.some(x=>n.includes(x)))return tipo;
+ const txt=parts.map(r=>hzNorm(r[0])).join(' ');
+ if(/garra|claw|casco|shell/.test(txt))return 'crab';
+ if(/nadadeira|fin/.test(txt))return 'leviathan';
+ if(/asa|wing/.test(txt))return 'wyvern';
+ if(/ferrao|stinger|antena|antenna/.test(txt))return 'insect';
+ return 'fanged';
+}
+function hzCat(name){
+ let n=hzNorm(name).replace(/\s*\(.*\)\s*$/,'').trim();
+ const seg=n.split('/')[0].trim();
  const rules=[
-  [/ponta da cauda|tail tip|tail-tip/,[30,58],'Ponta da cauda'],
-  [/ferrao|stinger/,[34,96],'Ferrão'],
-  [/cauda|tail/,[66,84],'Cauda'],
-  [/asa|wing/,[176,40],'Asa'],
-  [/nadadeira|fin|dorsal/,[150,48],'Nadadeira'],
-  [/costas|back|casco|shell|carapaca|spine|espinha/,[172,62],'Costas'],
-  [/cabeca|head|bico|beak|chifre|horn|boca|mouth|presa|tusk|antena|antenna|olho|eye|orelha|ear|presa|fang|lingua|tongue|nariz|nose|focinho|snout|tromba|trunk|garganta|throat|queixo|chin|face|rosto|crista|crest|lanterna|lantern/,[320,56],'Cabeça'],
-  [/pescoco|neck|juba|mane/,[280,72],'Pescoço'],
-  [/peito|chest|breast/,[240,110],'Peito'],
-  [/barriga|belly|estomago|stomach|abdomen|abdome/,[180,120],'Barriga'],
-  [/pata dianteira|front leg|foreleg|forelimb|forearm|braco|arm|garra|claw|mao|hand|pulso|wrist/,[254,158],'Pata dianteira'],
-  [/pata traseira|hind ?leg|hindleg|hindlimb|coxa|thigh|quadril|hip|traseiro|butt/,[126,158],'Pata traseira'],
-  [/perna|leg|pe\b|foot|feet|pata/,[192,166],'Pernas'],
-  [/upper half|metade superior/,[190,64],'Costas'],
-  [/lower half|metade inferior/,[190,122],'Barriga'],
-  [/weak point|ponto fraco/,[214,92],'Ponto fraco'],
-  [/corpo|body|tronco|torso|hide/,[196,92],'Corpo']
+  [/ponta da cauda|tail tip|tail-tip/,'tailtip'],
+  [/ferrao|stinger/,'stinger'],
+  [/base da cauda|tail base|cauda|tail/,'tail'],
+  [/asa|wing|lamina/,'wing'],
+  [/nadadeira|dorsal|fin\b/,'fin'],
+  [/casco|shell|carapaca/,'shell'],
+  [/cabeca|head|bico|beak|chifre|horn|boca|mouth|presa|tusk|antena|antenna|olho|eye|orelha|ear|fang|lingua|tongue|nariz|nose|focinho|snout|tromba|trunk|garganta|throat|queixo|chin|face|rosto|crista|crest|lanterna|lantern/,'head'],
+  [/pescoco|neck|juba|mane/,'neck'],
+  [/peito|chest|breast/,'chest'],
+  [/barriga|belly|estomago|stomach|abdomen|abdome|cintura|waist/,'belly'],
+  [/pata dianteira|patas dianteiras|front leg|foreleg|forelimb|forearm|fore claw|braco|arm|garra|claw|mao|hand|pulso|wrist/,'foreleg'],
+  [/pata traseira|patas traseiras|hind ?leg|hindleg|hindlimb|coxa|thigh|quadril|hip|traseiro|butt/,'hindleg'],
+  [/costas|back|espinha|spine|espinhos|thorns|parte superior|upper/,'back'],
+  [/perna|leg|pe\b|foot|feet|pata/,'leg'],
+  [/metade superior|upper half/,'back'],
+  [/metade inferior|lower half/,'belly'],
+  [/ponto fraco|weak/,'weak'],
+  [/corpo|body|tronco|torso|hide/,'body']
  ];
- for(const [re,pos] of rules)if(re.test(n))return pos;
+ for(const [re,cat] of rules)if(re.test(seg))return cat;
+ for(const [re,cat] of rules)if(re.test(n))return cat;
  return null;
 }
 function hzColor(v){return v>=65?'#e5484d':v>=45?'#f08c2e':v>=30?'#e8c832':'#3e7cb1'}
 function hitzoneDiagram(d,monster){
  if(!d||!Array.isArray(d.parts)||!d.parts.length)return '';
- const used={},markers=[],other=[];
+ const tipo=HZ_TIPOS[hzTipo(monster,d.parts)]||HZ_TIPOS.fanged;
+ const used={},markers=[],other=[],rotulados=new Set(),vistos=new Set();
  for(const r of d.parts){
   const vals=[r[1],r[2],r[3]].filter(v=>typeof v==='number');
   const best=vals.length?Math.max(...vals):null;
-  let pos=hzPos(r[0]);
+  const cat=hzCat(r[0]);
+  const pos=cat?tipo.pos[cat]:null;
   if(!pos||best===null){other.push(r);continue}
+  const chave=cat+'|'+r[1]+'|'+r[2]+'|'+r[3];if(vistos.has(chave))continue;vistos.add(chave);
   let [x,y]=pos;
   const key=x+','+y,idx=used[key]||0;used[key]=idx+1;
-  if(idx){const a=idx*2.4;x+=Math.round(Math.cos(a)*22);y+=Math.round(Math.sin(a)*18)}
+  if(idx){const a=idx*2.4;x+=Math.round(Math.cos(a)*24);y+=Math.round(Math.sin(a)*19)}
+  x=Math.max(16,Math.min(344,x));y=Math.max(16,Math.min(196,y));
   const label=String(r[0]);
-  markers.push(`<g><title>${e(label)} — corte ${r[1]??'—'} · impacto ${r[2]??'—'} · tiro ${r[3]??'—'}</title><circle cx="${x}" cy="${y}" r="13" fill="${hzColor(best)}" fill-opacity=".92" stroke="#0b1c22" stroke-width="2"/><text x="${x}" y="${y+4}" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">${best}</text><text x="${x}" y="${y+26}" text-anchor="middle" font-size="10" fill="#d7ece8" stroke="#0b1c22" stroke-width="3" paint-order="stroke">${e(label.length>18?label.slice(0,17)+'…':label)}</text></g>`);
+  const mostrarRotulo=!rotulados.has(cat);rotulados.add(cat);
+  markers.push(`<g><title>${e(label)} — corte ${r[1]??'—'} · impacto ${r[2]??'—'} · tiro ${r[3]??'—'}</title><circle cx="${x}" cy="${y}" r="13" fill="${hzColor(best)}" fill-opacity=".94" stroke="#0b1c22" stroke-width="2"/><text x="${x}" y="${y+4}" text-anchor="middle" font-size="11" font-weight="700" fill="#fff">${best}</text>${mostrarRotulo?`<text x="${x}" y="${y+27}" text-anchor="middle" font-size="10.5" font-weight="600" fill="#e6f4f0" stroke="#0b1c22" stroke-width="3.5" paint-order="stroke">${e(label.length>20?label.slice(0,19)+'…':label)}</text>`:''}</g>`);
  }
  if(!markers.length)return '';
  const otherHtml=other.length?`<div class="hz-other">${other.map(r=>`<span>${e(r[0])}: corte ${r[1]??'—'} · impacto ${r[2]??'—'} · tiro ${r[3]??'—'}</span>`).join('')}</div>`:'';
+ const desenho=tipo.p.map(p=>`<path d="${p}" fill="#264653" stroke="#7fb0b8" stroke-width="2" stroke-linejoin="round"/>`).join('')
+  +tipo.d.map(p=>`<path d="${p}" fill="none" stroke="#7fb0b8" stroke-width="1.6" stroke-linecap="round" opacity=".65"/>`).join('');
  return `<figure class="hz-diagram" aria-label="Diagrama esquemático dos pontos de dano de ${e(monster)}">
  <p class="hz-title">🎯 Pontos de dano — onde bater</p>
- <svg viewBox="0 0 360 210" role="img" aria-label="Silhueta esquemática com as partes coloridas pela maior absorção física">
-  <path d="M18 52 Q70 66 118 78 Q150 52 205 58 L262 66 Q292 40 326 44 L348 58 L326 74 Q300 78 288 94 L268 142 L252 142 L240 108 Q190 126 140 112 L132 146 L116 146 L108 104 Q58 96 24 72 Z" fill="#1d3a43" stroke="#4a7078" stroke-width="2"/>
-  <path d="M150 66 Q176 8 238 18 Q214 44 206 72 Q178 82 150 66Z" fill="#24454f" stroke="#4a7078" stroke-width="2"/>
+ <p class="hz-sub">Diagrama esquemático do corpo (${e(tipo.nome)}) — <strong>vermelho = ponto fraco</strong>. O número é a maior absorção física da parte; toque num ponto para ver corte, impacto e tiro.</p>
+ <svg viewBox="0 0 360 220" role="img" aria-label="Silhueta esquemática de ${e(tipo.nome)} com as partes do corpo coloridas pela maior absorção física">
+  ${desenho}
   ${markers.join('')}
  </svg>
  <div class="hz-legend"><span><i style="background:#e5484d"></i>65+ ponto fraco</span><span><i style="background:#f08c2e"></i>45–64 bom</span><span><i style="background:#e8c832"></i>30–44 médio</span><span><i style="background:#3e7cb1"></i>abaixo de 30 duro</span></div>
- <p class="hz-note">Diagrama esquemático desenhado pelo Dex (não é a arte do monstro): o número é a maior absorção física da parte entre corte, impacto e tiro. Toque/passe o dedo num ponto para ver os três valores; a tabela abaixo traz também os elementos.</p>
+ <p class="hz-note">Silhueta desenhada pelo Dex para indicar onde fica cada parte — não é a arte oficial do monstro. A tabela abaixo traz todos os valores, inclusive os elementos.</p>
  ${otherHtml}</figure>`;
 }
 function hitzoneTable(d){let hdr=ZONE_NAMES.map(n=>`<th>${n}</th>`).join('');let rows=d.parts.map(r=>'<tr>'+r.map((v,i)=>`<td class="${i>0&&v!==null&&v>=50?'hzbest':''}">${v===null?'—':e(v)}</td>`).join('')+'</tr>').join('');return `<div class="hitzone-scroll"><table class="hitzone-table"><thead><tr>${hdr}</tr></thead><tbody>${rows}</tbody></table></div>`}
@@ -938,7 +1058,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v6.7';
+const EQ_VERSION='v6.8';
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};
@@ -949,7 +1069,7 @@ const EQ_CACHE={};
 function eqFetch(game){
  if(EQ_CACHE[game])return EQ_CACHE[game];
  EQ_CACHE[game]=(async()=>{
-  const r=await fetch('data/'+game+'.json?v=31');
+  const r=await fetch('data/'+game+'.json?v=32');
   if(!r.ok)throw new Error('HTTP '+r.status);
   return await r.json();
  })();
