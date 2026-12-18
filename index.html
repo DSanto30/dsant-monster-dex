@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v6.9 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v7.0 • Sua jornada em Monster Hunter</title>
 <style id="home-critical">
 html{background:#000}
 body.home-ativa{overflow:hidden}
@@ -122,6 +122,7 @@ dialog{border:1px solid #56756d;border-radius:17px;background:#10232b;color:var(
 .hz-other{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}
 .hz-other span{font-size:11px;border:1px solid #36575d;border-radius:999px;padding:2px 8px;color:#cfe8e2}
 .hz-diagram .hz-img{image-rendering:pixelated}
+.hz-diagram .hz-shadow{filter:brightness(0) saturate(0);opacity:.94;image-rendering:auto}
 .hz-diagram .hz-leader{stroke:#7fb0b8;stroke-width:1.2;opacity:.75;fill:none}
 .hz-diagram .hz-label{font-size:10px;font-weight:600;fill:#e6f4f0}
 .hzbest{background:#21443b;color:#a9f2d3;font-weight:700}
@@ -437,7 +438,7 @@ button.cac-item:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V6.9</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.0</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -563,7 +564,7 @@ function navIr(view){
 </section>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v6.9 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v7.0 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -889,9 +890,10 @@ function hitzoneDiagram(d,monster,game){
  const otherHtml=other.length?`<div class="hz-other">${other.map(r=>`<span>${e(r[0])}: corte ${r[1]??'—'} · impacto ${r[2]??'—'} · tiro ${r[3]??'—'}</span>`).join('')}</div>`:'';
  const legenda=`<div class="hz-legend"><span><i style="background:#e5484d"></i>65+ ponto fraco</span><span><i style="background:#f08c2e"></i>45–64 bom</span><span><i style="background:#e8c832"></i>30–44 médio</span><span><i style="background:#3e7cb1"></i>abaixo de 30 duro</span></div>`;
  if(img){
-  // Imagem real do monstro ao centro, pontos sobre a anatomia e o nome de
+  // Sombra do monstro ao centro (imagem real com filtro de silhueta),
+  // pontos sobre a anatomia e o nome de
   // cada parte fora da imagem, ligado por uma linha-guia.
-  const IX=92,IY=8,IS=176; // caixa da imagem no viewBox 360x212
+  const IX=84,IY=6,IS=192; // caixa da sombra no viewBox 360x212
   const itens=pontos.map(p=>{
    let a=hzImgAncora(monster,tipoKey,p.cat);
    if(!a)return null;
@@ -928,16 +930,16 @@ function hitzoneDiagram(d,monster,game){
      +`<text class="hz-label" x="${lx}" y="${it.ly+3.5}" text-anchor="${anchor}">${e(rot.length>15?rot.slice(0,14)+'…':rot)}</text></g>`;
    }).join('');
    const otherHtml2=other.length?`<div class="hz-other">${other.map(r=>`<span>${e(r[0])}: corte ${r[1]??'—'} · impacto ${r[2]??'—'} · tiro ${r[3]??'—'}</span>`).join('')}</div>`:'';
-   return `<figure class="hz-diagram" aria-label="Pontos de dano sobre a imagem de ${e(monster)}">
+   return `<figure class="hz-diagram" aria-label="Pontos de dano sobre a sombra de ${e(monster)}">
  <p class="hz-title">🎯 Pontos de dano — onde bater</p>
- <p class="hz-sub">Os pontos estão <strong>sobre a imagem do monstro</strong> — <strong>vermelho = ponto fraco</strong>. O número é a maior absorção física da parte; o nome da parte está ao lado, ligado pela linha. Toque num ponto para ver corte, impacto e tiro.</p>
- <svg viewBox="0 0 360 212" role="img" aria-label="Imagem de ${e(monster)} com as partes do corpo coloridas pela maior absorção física">
-  <rect x="${IX-4}" y="${IY-4}" width="${IS+8}" height="${IS+8}" rx="10" fill="#0b1c22" stroke="#2d4d55"/>
-  <image class="hz-img" href="${e(img)}" x="${IX}" y="${IY}" width="${IS}" height="${IS}" preserveAspectRatio="xMidYMid meet"/>
+ <p class="hz-sub">Os pontos estão <strong>sobre a sombra do monstro</strong> — <strong>vermelho = ponto fraco</strong>. O número é a maior absorção física da parte; o nome da parte está ao lado, ligado pela linha. Toque num ponto para ver corte, impacto e tiro.</p>
+ <svg viewBox="0 0 360 212" role="img" aria-label="Sombra de ${e(monster)} com as partes do corpo coloridas pela maior absorção física">
+  <rect x="${IX-4}" y="${IY-4}" width="${IS+8}" height="${IS+8}" rx="10" fill="#e9dfc8" stroke="#8a7a55" stroke-width="1.5"/>
+  <image class="hz-shadow" href="${e(img)}" x="${IX}" y="${IY}" width="${IS}" height="${IS}" preserveAspectRatio="xMidYMid meet"/>
   ${markers}
  </svg>
  ${legenda}
- <p class="hz-note">Posições aproximadas sobre o ícone do monstro (pose estilizada do jogo). Só o estado base entra no desenho; estados como enfurecido ou parte quebrada estão na tabela abaixo, com todos os valores e elementos.</p>
+ <p class="hz-note">A sombra é o contorno do próprio monstro, gerado da imagem dele no app; as posições são aproximadas sobre esse contorno (pose estilizada do jogo). Só o estado base entra no desenho; estados como enfurecido ou parte quebrada estão na tabela abaixo, com todos os valores e elementos.</p>
  ${otherHtml2}</figure>`;
   }
  }
@@ -1232,7 +1234,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v6.9';
+const EQ_VERSION='v7.0';
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};
@@ -1243,7 +1245,7 @@ const EQ_CACHE={};
 function eqFetch(game){
  if(EQ_CACHE[game])return EQ_CACHE[game];
  EQ_CACHE[game]=(async()=>{
-  const r=await fetch('data/'+game+'.json?v=33');
+  const r=await fetch('data/'+game+'.json?v=34');
   if(!r.ok)throw new Error('HTTP '+r.status);
   return await r.json();
  })();
