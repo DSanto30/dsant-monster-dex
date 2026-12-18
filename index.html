@@ -1493,9 +1493,22 @@ function vitrineAbrir(rota){
  dexCarregarBloco('pontos');dexCarregarBloco('icones');dexCarregarBloco('drops');
  if(box)box.scrollTop=0;
 }
+function vitrineSincronizarVoltar(){
+ // O login é desenhado uma vez na abertura: vindo da raiz, ele nasce sem
+ // o botão de voltar (a ficha pendente só surge depois, no hashchange).
+ // Ao sair da vitrine para o login, garante o botão se houver ficha
+ // pendente — e remove se não houver, sem redesenhar o formulário.
+ const wrap=document.getElementById('vitrineVoltarWrap');
+ const pendente=!!(rotaPendente&&rotaPendente.jogo&&rotaPendente.monstro);
+ if(pendente&&document.body.classList.contains('auth-bloqueado')){
+  const box=$('authGateBox');
+  if(box&&!wrap)box.insertAdjacentHTML('afterbegin','<p id="vitrineVoltarWrap" style="padding:0 0 10px"><button type="button" class="cac-btn" onclick="window.__dsantVitrineAbrir()">← Voltar à ficha compartilhada</button></p>');
+ }else if(wrap)wrap.remove();
+}
 function vitrineFechar(){
  vitrineRota=null;
  const box=$('vitrinePublica');if(box){box.classList.remove('show');box.innerHTML=''}
+ vitrineSincronizarVoltar();
 }
 function vitrineTalvez(){
  // Depois da checagem de sessão sem usuário: link de monstro abre a vitrine.
@@ -4248,7 +4261,7 @@ function authRenderLogin() {
   var box = cacEl('authGateBox');
   if (!box) return;
   box.innerHTML = (window.__dsantVitrinePendente && window.__dsantVitrinePendente()
-    ? '<p style="padding:0 0 10px"><button type="button" class="cac-btn" onclick="window.__dsantVitrineAbrir()">← Voltar à ficha compartilhada</button></p>' : '')
+    ? '<p id="vitrineVoltarWrap" style="padding:0 0 10px"><button type="button" class="cac-btn" onclick="window.__dsantVitrineAbrir()">← Voltar à ficha compartilhada</button></p>' : '')
     + '<div id="auth-aviso" class="cac-msg" role="status"></div>'
     + '<p class="auth-gate-status" style="padding:0 0 14px">Entre ou crie sua conta para acessar o Dex. '
     + 'Seu progresso deste aparelho é guardado e sincronizado na sua conta.</p>'
