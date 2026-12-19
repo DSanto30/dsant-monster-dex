@@ -881,12 +881,12 @@ function hzImgAncora(monster,tipoKey,cat){
  return t[cat]||null;
 }
 function hzRotuloCurto(label){
- const traducoes={breast:'Peito',head:'Cabeça',neck:'Pescoço',back:'Costas',belly:'Barriga',body:'Corpo',tail:'Cauda',wing:'Asa',leg:'Perna',legs:'Pernas',shell:'Casco',chest:'Peito',stomach:'Estômago','front legs':'P. dianteiras','hind legs':'P. traseiras','front leg':'P. dianteira','hind leg':'P. traseira',thigh:'Coxa',butt:'Traseiro','upper body':'Parte sup.','lower body':'Parte inf.','claw tip':'Ponta garra','leg tip':'Ponta perna','tail tip':'Ponta cauda','neck pouch':'Bolsa pescoço','left wing':'Asa esq.','right wing':'Asa dir.','left leg':'Perna esq.','right leg':'Perna dir.','belly/hind legs':'Barriga/P. tras.',fin:'Nadadeira',horn:'Chifre',beak:'Bico',claw:'Garra',claws:'Garras',arm:'Braço',arms:'Braços',weakpoint:'Ponto fraco','weak point':'Ponto fraco'};
+ const traducoes={breast:'Peito',head:'Cabeça',neck:'Pescoço',back:'Costas',belly:'Barriga',body:'Corpo',tail:'Cauda',wing:'Asa',leg:'Perna',legs:'Pernas',shell:'Casco',chest:'Peito',stomach:'Estômago','front legs':'P. diant.','hind legs':'P. tras.','front leg':'P. diant.','hind leg':'P. tras.',thigh:'Coxa',butt:'Traseiro','upper body':'Parte sup.','lower body':'Parte inf.','claw tip':'Ponta garra','leg tip':'Ponta perna','tail tip':'Ponta cauda','neck pouch':'Bolsa pescoço','left wing':'Asa esq.','right wing':'Asa dir.','left leg':'Perna esq.','right leg':'Perna dir.','belly/hind legs':'Barriga/P. tras.',fin:'Nadadeira',horn:'Chifre',beak:'Bico',claw:'Garra',claws:'Garras',arm:'Braço',arms:'Braços',weakpoint:'Ponto fraco','weak point':'Ponto fraco'};
  const limpo=String(label).replace(/\s*\(.*\)\s*$/,'');
  if(traducoes[hzNorm(limpo)])return traducoes[hzNorm(limpo)];
  return limpo
-  .replace(/^Patas dianteiras$/i,'P. dianteiras').replace(/^Patas traseiras$/i,'P. traseiras')
-  .replace(/^Pata dianteira$/i,'P. dianteira').replace(/^Pata traseira$/i,'P. traseira')
+  .replace(/^Patas dianteiras$/i,'P. diant.').replace(/^Patas traseiras$/i,'P. tras.')
+  .replace(/^Pata dianteira$/i,'P. diant.').replace(/^Pata traseira$/i,'P. tras.')
   .replace(/^Ponta da cauda$/i,'Ponta cauda').replace(/^Base da cauda$/i,'Base da cauda');
 }
 
