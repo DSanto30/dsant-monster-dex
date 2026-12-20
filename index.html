@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v7.9 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v7.10 • Sua jornada em Monster Hunter</title>
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
@@ -18,10 +18,12 @@ body.home-ativa{overflow:hidden}
 #splash h1{margin:0;font-size:clamp(42px,11vw,82px);line-height:1;letter-spacing:.02em;font-weight:900;text-transform:uppercase;text-shadow:0 0 28px rgba(220,0,0,.45)}
 #splash .splash-hint{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8f8f8f}
 
-body[data-view="armas"] .hero,body[data-view="armas"] .stats,body[data-view="armas"] .toolbar,body[data-view="armas"] .subbar,body[data-view="armas"] #monsterGrid,body[data-view="armaduras"] .hero,body[data-view="armaduras"] .stats,body[data-view="armaduras"] .toolbar,body[data-view="armaduras"] .subbar,body[data-view="armaduras"] #monsterGrid,body[data-view="cacadores"] .hero,body[data-view="cacadores"] .stats,body[data-view="cacadores"] .toolbar,body[data-view="cacadores"] .subbar,body[data-view="cacadores"] #monsterGrid,body[data-view="calculadora"] .hero,body[data-view="calculadora"] .stats,body[data-view="calculadora"] .toolbar,body[data-view="calculadora"] .subbar,body[data-view="calculadora"] #monsterGrid,body[data-view="receitas"] .hero,body[data-view="receitas"] .stats,body[data-view="receitas"] .toolbar,body[data-view="receitas"] .subbar,body[data-view="receitas"] #monsterGrid,body[data-view="ecologia"] .hero,body[data-view="ecologia"] .stats,body[data-view="ecologia"] .toolbar,body[data-view="ecologia"] .subbar,body[data-view="ecologia"] #monsterGrid{display:none!important}
+body[data-view="armas"] .hero,body[data-view="armas"] .stats,body[data-view="armas"] .toolbar,body[data-view="armas"] .subbar,body[data-view="armas"] #monsterGrid,body[data-view="armaduras"] .hero,body[data-view="armaduras"] .stats,body[data-view="armaduras"] .toolbar,body[data-view="armaduras"] .subbar,body[data-view="armaduras"] #monsterGrid,body[data-view="cacadores"] .hero,body[data-view="cacadores"] .stats,body[data-view="cacadores"] .toolbar,body[data-view="cacadores"] .subbar,body[data-view="cacadores"] #monsterGrid,body[data-view="calculadora"] .hero,body[data-view="calculadora"] .stats,body[data-view="calculadora"] .toolbar,body[data-view="calculadora"] .subbar,body[data-view="calculadora"] #monsterGrid,body[data-view="receitas"] .hero,body[data-view="receitas"] .stats,body[data-view="receitas"] .toolbar,body[data-view="receitas"] .subbar,body[data-view="receitas"] #monsterGrid,body[data-view="ecologia"] .hero,body[data-view="ecologia"] .stats,body[data-view="ecologia"] .toolbar,body[data-view="ecologia"] .subbar,body[data-view="ecologia"] #monsterGrid,body[data-view="amigatos"] .hero,body[data-view="amigatos"] .stats,body[data-view="amigatos"] .toolbar,body[data-view="amigatos"] .subbar,body[data-view="amigatos"] #monsterGrid{display:none!important}
 body:not([data-view="calculadora"]) #calculatorPanel{display:none!important}
 body:not([data-view="receitas"]) #receitasPanel{display:none!important}
 body:not([data-view="ecologia"]) #ecologiaPanel{display:none!important}
+body:not([data-view="amigatos"]) #amigatosPanel{display:none!important}
+.ami-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:10px}.ami-grid label{display:flex;flex-direction:column;gap:5px;font-size:13px}.ami-checks{border:1px solid #36575d;border-radius:10px;margin-top:12px;padding:10px;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:6px}.ami-checks legend{font-weight:700;padding:0 6px}.ami-checks label{font-size:13px;display:flex;gap:7px;align-items:center}.ami-checks input{min-height:0;accent-color:#70e6bd}
 
 /* v6.0: franquias escondidas atrás do botão Trocar de jogo */
 .app{grid-template-columns:minmax(0,1fr)!important}
@@ -502,7 +504,7 @@ button.cac-item:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.9</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.10</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -510,6 +512,7 @@ button.cac-item:hover{border-color:#4f957d}
   <button type="button" class="drawer-option" data-nav="armaduras" onclick="navIr('armaduras')">🛡 Armaduras<small>Peças, habilidades e montador de sets</small></button>
   <button type="button" class="drawer-option" data-nav="receitas" onclick="navIr('receitas')">🧪 Receitas<small>Combinações de itens — começando pelo MHFU</small></button>
   <button type="button" class="drawer-option" data-nav="ecologia" onclick="navIr('ecologia')">🌿 Ecologia<small>Biologia dos monstros — habitat, dieta e comportamento</small></button>
+  <button type="button" class="drawer-option" data-nav="amigatos" onclick="navIr('amigatos')">🐱 Amigatos<small>Felynes: treinamentos, habilidades e seus gatos salvos</small></button>
   <button type="button" class="drawer-option" data-nav="calculadora" onclick="navIr('calculadora')">🧮 Calculadora de dano<small>Pontos de dano de todos os jogos, com sua arma e seu set</small></button>
   <button type="button" class="drawer-option" data-nav="cacadores" onclick="navIr('cacadores')">👥 Caçadores<small>Perfil, busca de parceiros e salas de chat</small></button>
  </div>
@@ -649,9 +652,19 @@ function navIr(view){
 </div>
 <div id="ecoBody" role="status"><p class="hint">Abra a aba para carregar a ecologia…</p></div>
 </section>
+<section id="amigatosPanel" class="calc-panel hidden" aria-label="Amigatos, os gatos companheiros">
+<div class="tiny">AMIGATOS · FELYNES COMPANHEIROS</div><h2>🐱 Amigatos</h2>
+<p class="calc-intro">O espaço dos gatinhos que caçam com você: <strong>todos os treinamentos, o que cada habilidade faz na caçada, as características e personalidades</strong> — e o cadastro dos <strong>seus gatos</strong>, com habilidades aprendidas e treinamentos feitos, salvo aqui e na nuvem. Começando pelo <strong>Freedom Unite</strong> completo e pelo <strong>Portable 3rd</strong>; no Freedom 1 ainda não existia amigato de quest.</p>
+<div class="rec-controls">
+<label>Jogo <select id="amiJogo" aria-label="Jogo dos amigatos"></select></label>
+<label>Buscar treinamento ou habilidade <input type="search" id="amiBusca" placeholder="Ex.: Demon Flute, halteres, bomba…" autocomplete="off"></label>
+</div>
+<div class="rec-chips" id="amiSecoes" role="group" aria-label="Seção dos amigatos"></div>
+<div id="amiBody" role="status"><p class="hint">Abra a aba para carregar os amigatos…</p></div>
+</section>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v7.9 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v7.10 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -1438,7 +1451,7 @@ function dexDadosDaTela(view){
 }
 window.__dsantDadosDaTela=dexDadosDaTela;
 // --- Rotas por hash: #/mhfu/monoblos, #/mhfu, #/calculadora ... ---
-const ROTA_TELAS=['inicio','dex','armas','armaduras','receitas','ecologia','calculadora','cacadores'];
+const ROTA_TELAS=['inicio','dex','armas','armaduras','receitas','ecologia','amigatos','calculadora','cacadores'];
 let rotaPendente=null,rotaIgnorarHash=false;
 function rotaSlug(n){return String(n||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
 function rotaParse(hash){
@@ -1621,10 +1634,10 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v7.9';
+const EQ_VERSION='v7.10';
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
-eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};eqState.matsOwned=eqState.matsOwned||{};
+eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};eqState.matsOwned=eqState.matsOwned||{};eqState.amigatos=Array.isArray(eqState.amigatos)?eqState.amigatos:[];
 function eqSave(){try{localStorage.setItem(EQ_STORE,JSON.stringify(eqState))}catch(e){}}
 function eqEsc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function eqSet(){if(!eqState.sets[eqGame])eqState.sets[eqGame]={pieces:{},decos:[],charm:{s1:'',p1:0,s2:'',p2:0}};return eqState.sets[eqGame]}
@@ -2388,7 +2401,7 @@ function recRender(){
 }
 function recOpen(){
  const panel=document.getElementById('receitasPanel');
- ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','ecologiaPanel'].forEach(function(id){
+ ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','ecologiaPanel','amigatosPanel'].forEach(function(id){
   const el=document.getElementById(id);if(el)el.classList.add('hidden');
  });
  if(panel)panel.classList.remove('hidden');
@@ -2531,7 +2544,7 @@ function ecoRender(){
 }
 function ecoOpen(){
  const panel=document.getElementById('ecologiaPanel');
- ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','receitasPanel'].forEach(function(id){
+ ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','receitasPanel','amigatosPanel'].forEach(function(id){
   const el=document.getElementById(id);if(el)el.classList.add('hidden');
  });
  if(panel)panel.classList.remove('hidden');
@@ -2550,6 +2563,301 @@ window.__dsantEcoAbrir=function(nomeOuSlug){
  }
  return ecoAbrir(nomeOuSlug);
 };
+
+
+/* ===== Amigatos / Felynes (v7.10) =====
+   Treinamentos, habilidades e características dos gatos companheiros,
+   começando pelo MHFU completo e pelo Portable 3rd; MHF1 avisa que lá
+   só havia chef de cozinha. Dados sob demanda em data/amigatos.json.
+   Os gatos do caçador ficam em eqState.amigatos — mesmo localStorage
+   dos sets, então entram no salvamento em nuvem existente. */
+let amiData=null,amiJogo='mhfu',amiSecao='meus',amiBusca='',amiErro=null,amiCarregando=false,amiInitFeito=false,amiEditando=null;
+function amiEsc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function amiJogoAtual(){return amiData?amiData.jogos.find(function(j){return j.id===amiJogo;}):null;}
+function amiGatos(){if(!eqState.amigatos||!Array.isArray(eqState.amigatos))eqState.amigatos=[];return eqState.amigatos;}
+function amiInit(){
+ if(amiInitFeito)return;
+ amiInitFeito=true;
+ const sel=document.getElementById('amiJogo');
+ if(sel){
+  sel.innerHTML=EQ_GAMES.map(function(g){
+   const pronto=['mhfu','mhp3','mhf'].indexOf(g.id)>=0;
+   return '<option value="'+amiEsc(g.id)+'"'+(pronto?'':' disabled')+'>'+amiEsc(g.label)+(pronto?'':' — em breve')+'</option>';
+  }).join('');
+  sel.value=amiJogo;
+  sel.addEventListener('change',function(){amiJogo=sel.value;amiRender();});
+ }
+ const busca=document.getElementById('amiBusca');
+ if(busca)busca.addEventListener('input',function(){amiBusca=busca.value;amiRender();});
+ const secs=document.getElementById('amiSecoes');
+ if(secs)secs.addEventListener('click',function(ev){
+  const b=ev.target&&ev.target.closest?ev.target.closest('[data-ami-secao]'):null;
+  if(!b)return;
+  amiSecao=b.getAttribute('data-ami-secao');
+  amiRender();
+ });
+ const body=document.getElementById('amiBody');
+ if(body){
+  body.addEventListener('click',amiClique);
+  body.addEventListener('submit',function(ev){
+   if(ev.target&&ev.target.id==='amiForm'){ev.preventDefault();amiSalvarGato(ev.target);}
+  });
+ }
+}
+async function amiLoad(){
+ amiCarregando=true;amiErro=null;amiRender();
+ try{
+  const r=await fetch('data/amigatos.json?v=1');
+  if(!r.ok)throw new Error('HTTP '+r.status);
+  amiData=await r.json();
+  amiCarregando=false;
+  amiRender();
+ }catch(e){
+  amiCarregando=false;amiErro=e;
+  amiRender();
+ }
+}
+function amiClique(ev){
+ const t=ev.target&&ev.target.closest?ev.target.closest('[data-ami-retry],[data-ami-editar],[data-ami-apagar],[data-ami-novo],[data-ami-cancelar]'):null;
+ if(!t)return;
+ if(t.hasAttribute('data-ami-retry'))amiLoad();
+ else if(t.hasAttribute('data-ami-novo')){amiEditando='novo';amiSecao='meus';amiRender();}
+ else if(t.hasAttribute('data-ami-cancelar')){amiEditando=null;amiRender();}
+ else if(t.hasAttribute('data-ami-editar')){amiEditando=t.getAttribute('data-ami-editar');amiSecao='meus';amiRender();}
+ else if(t.hasAttribute('data-ami-apagar')){
+  const id=t.getAttribute('data-ami-apagar');
+  const gato=amiGatos().find(function(g){return g.id===id;});
+  if(gato&&window.confirm('Apagar o amigato "'+gato.nome+'" do seu cadastro? Isso não apaga nada no jogo, só aqui no Dex.')){
+   eqState.amigatos=amiGatos().filter(function(g){return g.id!==id;});
+   eqSave();
+   if(amiEditando===id)amiEditando=null;
+   amiRender();
+  }
+ }
+}
+function amiSalvarGato(form){
+ const fd=new FormData(form);
+ const nome=String(fd.get('nome')||'').trim();
+ if(!nome){window.alert('Dê um nome ao amigato para salvar.');return;}
+ const gato={
+  id:amiEditando&&amiEditando!=='novo'?amiEditando:'gato-'+Date.now().toString(36),
+  nome:nome,
+  jogo:String(fd.get('jogo')||'mhfu'),
+  nivel:String(fd.get('nivel')||'').trim(),
+  personalidade:String(fd.get('personalidade')||'').trim(),
+  preferencia:String(fd.get('preferencia')||'').trim(),
+  arma:String(fd.get('arma')||'').trim(),
+  cor:String(fd.get('cor')||'').trim(),
+  afeicao:String(fd.get('afeicao')||'').trim(),
+  ataque:String(fd.get('ataque')||'').trim(),
+  defesa:String(fd.get('defesa')||'').trim(),
+  vida:String(fd.get('vida')||'').trim(),
+  habilidades:fd.getAll('habilidades').map(String),
+  treinamentosFeitos:fd.getAll('treinamentosFeitos').map(String),
+  treinoAtual:String(fd.get('treinoAtual')||'').trim(),
+  notas:String(fd.get('notas')||'').trim()
+ };
+ const gatos=amiGatos();
+ const i=gatos.findIndex(function(g){return g.id===gato.id;});
+ if(i>=0)gatos[i]=gato;else gatos.push(gato);
+ eqSave();
+ amiEditando=null;
+ amiJogo=gato.jogo;
+ const sel=document.getElementById('amiJogo');if(sel)sel.value=amiJogo;
+ amiRender();
+}
+function amiOpcoes(lista,valor){
+ return '<option value="">— não sei / em branco —</option>'+lista.map(function(x){
+  const v=x.nome+(x.pt&&x.pt!==x.nome?' ('+x.pt+')':'');
+  return '<option value="'+amiEsc(v)+'"'+(v===valor?' selected':'')+'>'+amiEsc(v)+'</option>';
+ }).join('');
+}
+function amiFormHtml(gato){
+ const jogo=gato?gato.jogo:amiJogo;
+ const dados=amiData?amiData.jogos.find(function(j){return j.id===jogo;}):null;
+ const pers=dados&&dados.personalidades?dados.personalidades:[];
+ const habs=dados&&dados.habilidades?dados.habilidades:[];
+ const treinos=dados&&dados.treinamentos?dados.treinamentos:[];
+ const g=gato||{nome:'',nivel:'',personalidade:'',preferencia:'',arma:'',cor:'',afeicao:'',ataque:'',defesa:'',vida:'',habilidades:[],treinamentosFeitos:[],treinoAtual:'',notas:''};
+ let h='<form id="amiForm" class="rec-card"><h3>'+(gato?'✏️ Editar amigato':'➕ Cadastrar amigato')+'</h3>';
+ h+='<div class="ami-grid">';
+ h+='<label>Nome do gato <input name="nome" required maxlength="40" value="'+amiEsc(g.nome)+'" placeholder="Ex.: Mochi"></label>';
+ h+='<label>Jogo <select name="jogo" id="amiFormJogo">'
+   +'<option value="mhfu"'+(jogo==='mhfu'?' selected':'')+'>Monster Hunter Freedom Unite (MHFU)</option>'
+   +'<option value="mhp3"'+(jogo==='mhp3'?' selected':'')+'>Monster Hunter Portable 3rd</option></select></label>';
+ h+='<label>Nível <input name="nivel" inputmode="numeric" maxlength="3" value="'+amiEsc(g.nivel)+'" placeholder="1 a 20"></label>';
+ h+='<label>Personalidade <select name="personalidade">'+amiOpcoes(pers,g.personalidade)+'</select></label>';
+ h+='<label>Preferência de ataque <input name="preferencia" maxlength="60" value="'+amiEsc(g.preferencia)+'" placeholder="Ex.: Mainly Weapon"></label>';
+ h+='<label>Tipo de arma <input name="arma" maxlength="40" value="'+amiEsc(g.arma)+'" placeholder="Ex.: Slash (corte)"></label>';
+ h+='<label>Cor / pelagem <input name="cor" maxlength="40" value="'+amiEsc(g.cor)+'"></label>';
+ h+='<label>Afeição / lealdade <input name="afeicao" maxlength="30" value="'+amiEsc(g.afeicao)+'" placeholder="Ex.: 3 corações"></label>';
+ h+='<label>Ataque <input name="ataque" inputmode="numeric" maxlength="5" value="'+amiEsc(g.ataque)+'"></label>';
+ h+='<label>Defesa <input name="defesa" inputmode="numeric" maxlength="5" value="'+amiEsc(g.defesa)+'"></label>';
+ h+='<label>Vida <input name="vida" inputmode="numeric" maxlength="5" value="'+amiEsc(g.vida)+'"></label>';
+ h+='<label>Treino atual <input name="treinoAtual" maxlength="60" value="'+amiEsc(g.treinoAtual)+'" placeholder="Ex.: Dumbbells"></label>';
+ h+='</div>';
+ if(habs.length){
+  h+='<fieldset class="ami-checks"><legend>Habilidades aprendidas</legend>'+habs.map(function(x){
+   const v=x.nome;
+   return '<label><input type="checkbox" name="habilidades" value="'+amiEsc(v)+'"'+(g.habilidades.indexOf(v)>=0?' checked':'')+'> '+amiEsc(x.nome)+(x.pt?' <span class="hint">('+amiEsc(x.pt)+')</span>':'')+'</label>';
+  }).join('')+'</fieldset>';
+ }
+ if(treinos.length){
+  h+='<fieldset class="ami-checks"><legend>Treinamentos já feitos</legend>'+treinos.map(function(x){
+   const v=x.nome;
+   return '<label><input type="checkbox" name="treinamentosFeitos" value="'+amiEsc(v)+'"'+(g.treinamentosFeitos.indexOf(v)>=0?' checked':'')+'> '+amiEsc(x.nome)+(x.pt?' <span class="hint">('+amiEsc(x.pt)+')</span>':'')+'</label>';
+  }).join('')+'</fieldset>';
+ }
+ h+='<label style="display:block;margin-top:10px">Notas <textarea name="notas" rows="2" maxlength="300" style="width:100%">'+amiEsc(g.notas)+'</textarea></label>';
+ h+='<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button type="submit" class="sns-acao">💾 Salvar amigato</button>'
+   +'<button type="button" class="sns-acao" data-ami-cancelar="1">Cancelar</button></div>';
+ h+='<p class="hint">Salvo neste aparelho e no salvamento em nuvem da sua conta, junto com o resto do progresso.</p></form>';
+ return h;
+}
+function amiMeusHtml(){
+ const gatos=amiGatos().filter(function(g){return g.jogo===amiJogo;});
+ let h='';
+ if(amiEditando){
+  const gato=amiEditando==='novo'?null:amiGatos().find(function(g){return g.id===amiEditando;});
+  h+=amiFormHtml(gato);
+ }
+ if(!gatos.length&&!amiEditando){
+  h+='<div class="emptybox"><strong>🐱 Nenhum amigato cadastrado neste jogo ainda</strong>'
+   +'Cadastre os gatos que você já tem no jogo: nome, nível, personalidade, habilidades aprendidas e treinamentos feitos — fica salvo aqui e na nuvem.<br><br>'
+   +'<button type="button" class="sns-acao" data-ami-novo="1">➕ Cadastrar meu primeiro amigato</button></div>';
+  return h;
+ }
+ if(!amiEditando)h+='<p><button type="button" class="sns-acao" data-ami-novo="1">➕ Cadastrar outro amigato</button></p>';
+ h+=gatos.map(function(g){
+  const linhas=[];
+  if(g.nivel)linhas.push('Nível '+amiEsc(g.nivel));
+  if(g.personalidade)linhas.push(amiEsc(g.personalidade));
+  if(g.preferencia)linhas.push(amiEsc(g.preferencia));
+  if(g.arma)linhas.push('Arma: '+amiEsc(g.arma));
+  if(g.cor)linhas.push('Cor: '+amiEsc(g.cor));
+  if(g.afeicao)linhas.push('Afeição: '+amiEsc(g.afeicao));
+  const stats=[];
+  if(g.ataque)stats.push('Ataque '+amiEsc(g.ataque));
+  if(g.defesa)stats.push('Defesa '+amiEsc(g.defesa));
+  if(g.vida)stats.push('Vida '+amiEsc(g.vida));
+  return '<div class="rec-card"><h3>🐱 '+amiEsc(g.nome)+'</h3>'
+   +(linhas.length?'<div>'+linhas.join(' · ')+'</div>':'')
+   +(stats.length?'<div>'+stats.join(' · ')+'</div>':'')
+   +(g.treinoAtual?'<div>🏋 Treino atual: <strong>'+amiEsc(g.treinoAtual)+'</strong></div>':'')
+   +(g.treinamentosFeitos&&g.treinamentosFeitos.length?'<div>✅ Treinamentos feitos: '+g.treinamentosFeitos.map(amiEsc).join(', ')+'</div>':'')
+   +(g.habilidades&&g.habilidades.length?'<div>✨ Habilidades: '+g.habilidades.map(amiEsc).join(', ')+'</div>':'')
+   +(g.notas?'<p class="hint">'+amiEsc(g.notas)+'</p>':'')
+   +'<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">'
+   +'<button type="button" class="mini-btn" data-ami-editar="'+amiEsc(g.id)+'">✏️ Editar</button>'
+   +'<button type="button" class="mini-btn" data-ami-apagar="'+amiEsc(g.id)+'">🗑 Apagar</button></div></div>';
+ }).join('');
+ return h;
+}
+function amiCardHtml(x,extra){
+ let h='<div class="rec-card"><h3>'+amiEsc(x.nome)+(x.pt&&x.pt!==x.nome?' <span class="hint">— '+amiEsc(x.pt)+'</span>':'')+'</h3>';
+ if(x.detalhe)h+='<div class="hint">'+amiEsc(x.detalhe)+'</div>';
+ if(x.efeito)h+='<div>'+amiEsc(x.efeito)+'</div>';
+ const meta=[];
+ if(x.custo)meta.push('Custo: '+x.custo);
+ if(x.tipo)meta.push('Tipo: '+x.tipo);
+ if(x.duracao)meta.push(x.duracao);
+ if(meta.length)h+='<div class="hint">'+amiEsc(meta.join(' · '))+'</div>';
+ if(x.requisito)h+='<div class="hint">Requisito: '+amiEsc(x.requisito)+'</div>';
+ if(x.nota)h+='<p class="hint detalhe-extra">⚠ '+amiEsc(x.nota)+'</p>';
+ if(extra)h+=extra;
+ return h+'</div>';
+}
+function amiFiltrar(lista){
+ const q=amiBusca.trim().toLowerCase();
+ if(!q)return lista;
+ return lista.filter(function(x){
+  return ((x.nome||'')+' '+(x.pt||'')+' '+(x.efeito||'')+' '+(x.detalhe||'')).toLowerCase().indexOf(q)>=0;
+ });
+}
+function amiRender(){
+ const secsBox=document.getElementById('amiSecoes');
+ const body=document.getElementById('amiBody');
+ if(!body)return;
+ const secoes=[['meus','🐱 Meus gatos'],['como','📖 Como funciona'],['caracteristicas','🎭 Características'],['treinamentos','🏋 Treinamentos'],['habilidades','✨ Habilidades']];
+ if(secsBox)secsBox.innerHTML=secoes.map(function(s){
+  return '<button type="button" class="rec-chip'+(amiSecao===s[0]?' ativa':'')+'" data-ami-secao="'+s[0]+'">'+s[1]+'</button>';
+ }).join('');
+ if(amiCarregando){body.innerHTML='<p class="hint">Carregando os amigatos…</p>';return;}
+ if(amiErro){
+  body.innerHTML='<div class="arv-erro"><strong>⚠ Não consegui carregar os amigatos.</strong><br>'
+   +'Falha ao buscar <code>data/amigatos.json</code> ('+amiEsc(amiErro.message||amiErro)+'). '
+   +'O restante do Dex continua funcionando.<br>'
+   +'<button type="button" class="sns-acao" data-ami-retry="1">↻ Tentar de novo</button></div>';
+  return;
+ }
+ if(!amiData){body.innerHTML='<p class="hint">Abra a aba para carregar os amigatos…</p>';return;}
+ const jogo=amiJogoAtual();
+ if(!jogo){body.innerHTML='<p class="hint">Jogo ainda sem dados de amigatos — entra numa próxima atualização.</p>';return;}
+ let h='<p class="hint"><strong>'+amiEsc(jogo.label)+'</strong>'+(jogo.sistema?' · '+amiEsc(jogo.sistema):'')+'</p>';
+ if(jogo.semAmigato){
+  h+='<div class="rec-card"><h3>🐱 Sem amigato de quest neste jogo</h3><div>'+amiEsc(jogo.resumo)+'</div>'
+   +'<p class="hint">'+amiEsc(jogo.detalhe||'')+'</p></div>';
+  body.innerHTML=h;
+  return;
+ }
+ if(amiSecao==='meus'){
+  h+=amiMeusHtml();
+ }else if(amiSecao==='como'){
+  h+='<p>'+amiEsc(jogo.resumo||'')+'</p>';
+  h+=(jogo.comoFunciona||[]).map(function(s){
+   return '<div class="rec-card"><h3>'+amiEsc(s.titulo)+'</h3><div>'+amiEsc(s.texto)+'</div></div>';
+  }).join('');
+ }else if(amiSecao==='caracteristicas'){
+  if(jogo.personalidadesNota)h+='<p class="hint">'+amiEsc(jogo.personalidadesNota)+'</p>';
+  const pers=amiFiltrar(jogo.personalidades||[]);
+  h+='<p class="hint"><strong>'+pers.length+' personalidade(s)/tendência(s)</strong>'+(amiBusca.trim()?' para “'+amiEsc(amiBusca.trim())+'”':'')+'</p>';
+  h+=pers.map(function(x){return amiCardHtml(x);}).join('')||'<p class="hint">Nenhuma personalidade com esse nome.</p>';
+  if(jogo.preferencias&&jogo.preferencias.length){
+   h+='<h3>Preferência de ataque</h3>'+amiFiltrar(jogo.preferencias).map(function(x){return amiCardHtml(x);}).join('');
+  }
+  if(jogo.tiposArma&&jogo.tiposArma.length){
+   h+='<h3>Tipo de arma</h3>'+jogo.tiposArma.map(function(x){return amiCardHtml(x);}).join('');
+  }
+  if(jogo.campos&&jogo.campos.length){
+   h+='<div class="detalhe-extra"><h3>Campos da ficha do gato no jogo</h3>'
+     +jogo.campos.map(function(c){return '<div class="rec-card"><h3>'+amiEsc(c.nome||c.campo)+'</h3><div>'+amiEsc(c.descricao)+'</div></div>';}).join('')+'</div>';
+  }
+ }else if(amiSecao==='treinamentos'){
+  const lista=amiFiltrar(jogo.treinamentos||[]);
+  if(jogo.treinamentosNota)h+='<div class="rec-card"><h3>🏋 Treino neste jogo</h3><div>'+amiEsc(jogo.treinamentosNota)+'</div></div>';
+  if(lista.length)h+='<p class="hint"><strong>'+lista.length+' treinamento(s)</strong> — o efeito de cada um aparece nos dois modos, Simples e Detalhado.</p>';
+  h+=lista.map(function(x){return amiCardHtml(x);}).join('');
+  if(!lista.length&&!jogo.treinamentosNota)h+='<p class="hint">Nenhum treinamento com esse nome.</p>';
+ }else if(amiSecao==='habilidades'){
+  const lista=amiFiltrar(jogo.habilidades||[]);
+  h+='<p class="hint"><strong>'+lista.length+' habilidade(s)</strong> — o que cada uma faz na caçada, nos dois modos.</p>';
+  h+=lista.map(function(x){return amiCardHtml(x);}).join('')||'<p class="hint">Nenhuma habilidade com esse nome.</p>';
+ }
+ if(jogo.avisos&&jogo.avisos.length){
+  h+='<div class="detalhe-extra"><h3>⚠ O que as fontes não confirmam</h3>'
+   +jogo.avisos.map(function(a){return '<p class="hint">• '+amiEsc(a)+'</p>';}).join('')+'</div>';
+ }
+ if(amiData.credit)h+='<p class="hint">'+amiEsc(amiData.credit)+'</p>';
+ body.innerHTML=h;
+ const formJogo=document.getElementById('amiFormJogo');
+ if(formJogo)formJogo.addEventListener('change',function(){
+  amiJogo=formJogo.value;
+  const sel=document.getElementById('amiJogo');if(sel)sel.value=amiJogo;
+  amiRender();
+ });
+}
+function amiOpen(){
+ const panel=document.getElementById('amigatosPanel');
+ ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','receitasPanel','ecologiaPanel'].forEach(function(id){
+  const el=document.getElementById(id);if(el)el.classList.add('hidden');
+ });
+ if(panel)panel.classList.remove('hidden');
+ amiInit();
+ if(!amiData&&!amiCarregando&&!amiErro)amiLoad();
+ else amiRender();
+ if(panel&&panel.scrollIntoView)panel.scrollIntoView({behavior:'smooth',block:'start'});
+}
+
 
 /* ===== Menu lateral (drawer) v5.1 ===== */
 let navAtual='inicio';
@@ -2590,9 +2898,11 @@ function navIr(view){
  const calc=document.getElementById('calculatorPanel');
  const rec=document.getElementById('receitasPanel');
  const eco=document.getElementById('ecologiaPanel');
+ const ami=document.getElementById('amigatosPanel');
  const btn=document.getElementById('equipBtn');
  if(view!=='receitas'&&rec)rec.classList.add('hidden');
  if(view!=='ecologia'&&eco)eco.classList.add('hidden');
+ if(view!=='amigatos'&&ami)ami.classList.add('hidden');
  if(view==='inicio'){
   if(sp)sp.classList.add('hidden');
   if(eq)eq.classList.add('hidden');
@@ -2642,6 +2952,14 @@ function navIr(view){
   if(btn)btn.classList.remove('primary');
   if(typeof ecoOpen==='function')ecoOpen();
   else if(eco){eco.classList.remove('hidden');eco.scrollIntoView({behavior:'smooth',block:'start'});}
+ }else if(view==='amigatos'){
+  if(sp)sp.classList.add('hidden');
+  if(eq)eq.classList.add('hidden');
+  if(cac)cac.classList.add('hidden');
+  if(calc)calc.classList.add('hidden');
+  if(btn)btn.classList.remove('primary');
+  if(typeof amiOpen==='function')amiOpen();
+  else if(ami){ami.classList.remove('hidden');ami.scrollIntoView({behavior:'smooth',block:'start'});}
  }else if(view==='calculadora'){
   if(sp)sp.classList.add('hidden');
   if(eq)eq.classList.add('hidden');
