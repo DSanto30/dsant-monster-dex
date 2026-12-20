@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v7.8 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v7.9 • Sua jornada em Monster Hunter</title>
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
@@ -177,6 +177,17 @@ dialog{border:1px solid #56756d;border-radius:17px;background:#10232b;color:var(
 .eq-card h3{margin:2px 0 8px}.eq-card h4{margin:14px 0 6px}
 .eq-wrow{padding:3px 0;font-size:13px;line-height:1.5}
 .eq-peca-mats{color:#ffd98a;font-size:13px;line-height:1.55;margin:8px 0 2px}
+.eq-mat-row{border-top:1px solid #27424c;padding:8px 0}
+.eq-mat-row:first-of-type{border-top:none}
+.eq-mat-top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center}
+.eq-mat-nome{font-weight:750}
+.eq-mat-falta{color:#ffb3a7;font-weight:850;white-space:nowrap}
+.eq-mat-ok{color:var(--mint);font-weight:850;white-space:nowrap}
+.eq-mat-ctrl{display:flex;gap:6px;align-items:center;margin-top:6px;flex-wrap:wrap}
+.eq-mat-ctrl button{min-width:38px;min-height:38px;border-radius:10px;border:2px solid #27424c;background:#102a36;color:#e8f4f8;font-size:17px;font-weight:850;cursor:pointer}
+.eq-mat-ctrl input{width:64px;min-height:38px;border-radius:10px;border:2px solid #27424c;background:#0d212b;color:#e8f4f8;font-size:16px;text-align:center}
+.eq-mat-resumo{font-size:15px;font-weight:850;margin:6px 0}
+.eq-mat-metodo{color:#9fc6d4;font-size:12px;line-height:1.5}
 .rec-controls{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:12px 0}
 .rec-controls label{font-size:13px;font-weight:700}
 .rec-controls select,.rec-controls input[type="search"]{display:block;margin-top:4px;padding:10px;border-radius:10px;border:2px solid #27424c;background:#0d212b;color:#e8f4f8;font-size:15px}
@@ -491,7 +502,7 @@ button.cac-item:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.8</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.9</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -632,7 +643,7 @@ function navIr(view){
 </section>
 <section id="ecologiaPanel" class="calc-panel hidden" aria-label="Ecologia e biologia dos monstros">
 <div class="tiny">ECOLOGIA · BIOLOGIA DOS MONSTROS</div><h2>🌿 Ecologia</h2>
-<p class="calc-intro">Os monstros como animais de verdade: <strong>habitat, dieta, comportamento, reprodução e curiosidades</strong>, no espírito da série Biologia dos Monstros do canal DSanto. Já são <strong>100 monstros com ficha</strong>: todos os grandes do MHF1, do MHFU e do Portable 3rd, e o começo do MH3U, MH4U e MHGU; os demais entram nas atualizações diárias.</p>
+<p class="calc-intro">Os monstros como animais de verdade: <strong>habitat, dieta, comportamento, reprodução e curiosidades</strong>, no espírito da série Biologia dos Monstros do canal DSanto. A ecologia é <strong>uma só por monstro, sem divisão por jogo</strong> — e as variantes com diferença ecológica real têm ficha própria, ligada à espécie base. Já são <strong>115 monstros com ficha</strong>; os demais entram nas atualizações diárias.</p>
 <div class="rec-controls">
 <label>Buscar monstro <input type="search" id="ecoBusca" placeholder="Ex.: Rathalos, Tigrex, Khezu…" autocomplete="off"></label>
 </div>
@@ -640,7 +651,7 @@ function navIr(view){
 </section>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v7.8 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v7.9 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -701,7 +712,7 @@ function portrait(n,g){
   const p=g==='mhp3'&&DATA.portraitIcons.mhp3[n]? 'mhp3' : DATA.portraitIcons.mhfu[n]?'mhfu':g==='mhp3'&&DATA.portraitIcons.mhp3[n]?'mhp3':null;
   return p?{url:DATA.portraitIcons[p][n],game:p,label:p==='mhfu'&&g!=='mhfu'?'Ícone ilustrativo de MHFU':'Ícone do jogo',source:DATA.portraitSources[p]}:null;
 }
-const ECO_LOTE=new Set(["Rathalos", "Rathian", "Tigrex", "Monoblos", "Diablos", "Yian Kut-Ku", "Congalala", "Daimyo Hermitaur", "Khezu", "Nargacuga", "Kushala Daora", "Fatalis", "Akantor", "Ukanlos", "Agnaktor", "Alatreon", "Amatsu", "Arzuros", "Ashen Lao-Shan Lung", "Astalos", "Azure Rathalos", "Baleful Gigginox", "Barioth", "Barroth", "Basarios", "Black Diablos", "Black Gravios", "Blangonga", "Blue Yian Kut-Ku", "Brachydios", "Brute Tigrex", "Bulldrome", "Ceadeus", "Cephadrome", "Chameleos", "Copper Blangonga", "Crimson Fatalis", "Crimson Qurupeco", "Deviljho", "Duramboros", "Emerald Congalala", "Furious Rajang", "Gammoth", "Gendrome", "Giadrome", "Gigginox", "Glacial Agnaktor", "Glavenus", "Gobul", "Gold Rathian", "Gore Magala", "Gravios", "Great Baggi", "Great Jaggi", "Great Wroggi", "Green Nargacuga", "Green Plesioth", "Gypceros", "Hypnocatrice", "Iodrome", "Jade Barroth", "Jhen Mohran", "King Shakalaka", "Kirin", "Lagiacrus", "Lagombi", "Lao-Shan Lung", "Lavasioth", "Lunastra", "Mizutsune", "Nibelsnarf", "Old Fatalis", "Pink Rathian", "Plesioth", "Plum Daimyo Hermitaur", "Purple Gypceros", "Purple Ludroth", "Qurupeco", "Rajang", "Red Khezu", "Royal Ludroth", "Rusted Kushala Daora", "Sand Barioth", "Seregios", "Shagaru Magala", "Shen Gaoren", "Shogun Ceanataur", "Silver Rathalos", "Steel Uragaan", "Teostra", "Terra Shogun Ceanataur", "Tetsucabra", "Uragaan", "Velocidrome", "Vespoid Queen", "Volvidon", "White Monoblos", "Yama Tsukami", "Yian Garuga", "Zinogre"]);
+const ECO_LOTE=new Set(["Abyssal Lagiacrus", "Agnaktor", "Akantor", "Alatreon", "Amatsu", "Arzuros", "Ashen Lao-Shan Lung", "Astalos", "Azure Rathalos", "Baleful Gigginox", "Barioth", "Barroth", "Basarios", "Black Diablos", "Black Gravios", "Blangonga", "Blue Yian Kut-Ku", "Brachydios", "Brute Tigrex", "Bulldrome", "Ceadeus", "Cephadrome", "Chameleos", "Congalala", "Copper Blangonga", "Crimson Fatalis", "Crimson Qurupeco", "Daimyo Hermitaur", "Dalamadur", "Deviljho", "Diablos", "Dire Miralis", "Duramboros", "Emerald Congalala", "Fatalis", "Furious Rajang", "Gammoth", "Gendrome", "Giadrome", "Gigginox", "Glacial Agnaktor", "Glavenus", "Gobul", "Gold Rathian", "Goldbeard Ceadeus", "Gore Magala", "Gravios", "Great Baggi", "Great Jaggi", "Great Wroggi", "Green Nargacuga", "Green Plesioth", "Gypceros", "Hallowed Jhen Mohran", "Hypnocatrice", "Iodrome", "Ivory Lagiacrus", "Jade Barroth", "Jhen Mohran", "Kecha Wacha", "Khezu", "King Shakalaka", "Kirin", "Kushala Daora", "Lagiacrus", "Lagombi", "Lao-Shan Lung", "Lavasioth", "Lucent Nargacuga", "Lunastra", "Mizutsune", "Monoblos", "Najarala", "Nargacuga", "Nerscylla", "Nibelsnarf", "Old Fatalis", "Pink Rathian", "Plesioth", "Plum Daimyo Hermitaur", "Purple Gypceros", "Purple Ludroth", "Qurupeco", "Rajang", "Rathalos", "Rathian", "Red Khezu", "Royal Ludroth", "Rust Duramboros", "Rusted Kushala Daora", "Sand Barioth", "Savage Deviljho", "Seltas Queen", "Seregios", "Shagaru Magala", "Shen Gaoren", "Shogun Ceanataur", "Silver Rathalos", "Steel Uragaan", "Stygian Zinogre", "Teostra", "Terra Shogun Ceanataur", "Tetsucabra", "Tigrex", "Ukanlos", "Uragaan", "Velocidrome", "Vespoid Queen", "Volvidon", "White Monoblos", "Yama Tsukami", "Yian Garuga", "Yian Kut-Ku", "Zamtrios", "Zinogre"]);
 function avatarHtml(n,g,small){const photo=portrait(n,g);return `<div class="avatar">${photo?`<img loading="lazy" src="${e(photo.url)}" alt="Ícone de ${e(n)}" title="${e(photo.label)}" onerror="this.style.display='none';this.nextElementSibling.hidden=false"/><span class="fallback" hidden>${small?'◈':'♜'}</span>`:`<span class="fallback">${small?'◈':'♜'}</span>`}</div>`}
 function weaknessHtml(g,n){const d=hitData(g,n);return d?`<div class="weakbar"><span class="sourcechip">Fraqueza conferida:</span>${d.weak.map((x,i)=>`<span class="weakchip${i===0?' principal':''}">${e(x)}</span>`).join('')}</div>`:`<div class="weakbar"><span class="weakchip unknown">Fraqueza não conferida neste jogo</span></div>`}
 function hzNorm(t){return String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
@@ -1176,7 +1187,7 @@ function verifiedDetails(n,g){const d=hitData(g,n),v=(DATA.verifiedDrops[g]||{})
  else html+='<p class="hint">Fraquezas e zonas de dano ainda não conferidas para este monstro neste jogo. Nenhum valor é apresentado por aproximação.</p>';
  if(photo)html+=`<div class="sourcechip">Retrato: ${e(photo.label)} · ${photo.source?`<a href="${e(photo.source)}" target="_blank" rel="noopener">origem do ícone</a> (Capcom via Monster Hunter Wiki)`:"Imagem incorporada ao arquivo pelo usuário"}.</div>`;
  html+='<h4 style="margin-top:16px">📚 Materiais com origem e chance verificadas</h4>';
- if(v){html+=`<div class="hitzone-scroll"><table class="hitzone-table"><thead><tr><th>Rank</th><th>Método</th><th>Material</th><th>Chance</th></tr></thead><tbody>${v.rows.map(row=>`<tr><td>${e(row[0])}</td><td>${e(row[1])}</td><td>${e(row[2])}</td><td>${e(row[3])}%</td></tr>`).join('')}</tbody></table></div><div class="sourcechip">Tabela de recompensas conferida na fonte · <a href="${e(v.url)}" target="_blank" rel="noopener">↗ Tabela e contexto</a></div>`}
+ if(v){html+=`<div class="hitzone-scroll"><table class="hitzone-table"><thead><tr><th>Rank</th><th>Método</th><th>Material</th><th>Chance</th></tr></thead><tbody>${v.rows.map(row=>`<tr><td>${e(row[0])}</td><td>${e(row[1])}</td><td>${e(row[2])}</td><td>${e(row[3])}%</td></tr>`).join('')}</tbody></table></div><div class="sourcechip">Tabela de recompensas conferida na fonte · <a href="${e(v.url)}" target="_blank" rel="noopener">↗ Tabela e contexto</a></div>${v.notaQuebra?`<p class="hint">⚠ ${e(v.notaQuebra)}</p>`:''}`}
  else html+='<p class="hint">Ainda não há tabela de drops auditada para este monstro neste jogo. Consulte a fonte antes de confiar em percentuais.</p>';
  return html+'<div class="proofbox">A seção seguinte é a <strong>lista editável herdada da v1</strong>: contém amostras não auditadas e materiais que você adicionou. Não confunda esta lista com as recompensas verificadas acima.</div>';
 }
@@ -1370,7 +1381,7 @@ refreshIconLibrary();
 // a tela de login não baixa nenhum deles). Cada bloco carrega só quando a
 // tela pede, fica em Cache Storage para reabrir offline e, ao chegar,
 // re-renderiza sem perder o lugar. A fonte continua única: DATA.*.
-const DEX_DADOS_V='37';
+const DEX_DADOS_V='38';
 const DEX_BLOCOS={
  pontos:{arquivo:'data/dex-pontos.json',chave:'verifiedHitzones',rotulo:'pontos de dano'},
  drops:{arquivo:'data/dex-drops.json',chave:'verifiedDrops',rotulo:'drops verificados'},
@@ -1610,10 +1621,10 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v7.8';
+const EQ_VERSION='v7.9';
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
-eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};
+eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};eqState.matsOwned=eqState.matsOwned||{};
 function eqSave(){try{localStorage.setItem(EQ_STORE,JSON.stringify(eqState))}catch(e){}}
 function eqEsc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function eqSet(){if(!eqState.sets[eqGame])eqState.sets[eqGame]={pieces:{},decos:[],charm:{s1:'',p1:0,s2:'',p2:0}};return eqState.sets[eqGame]}
@@ -1662,6 +1673,65 @@ function eqGoMonster(name){
 function eqMatsHtml(mats){
  if(!mats||!mats.length)return '<span class="hint">sem materiais listados na fonte</span>';
  return mats.map(m=>eqEsc(m[0])+' ×'+m[1]+eqSources(m[0])).join('<br>');
+}
+// Monitor de materiais (v7.9): quanto o caçador já tem de cada item do set.
+// Fica em eqState.matsOwned[jogo][item] — mesmo localStorage dos sets,
+// então entra no salvamento em nuvem existente (dex_progress).
+function eqMatTenho(item){
+ const porJogo=eqState.matsOwned[eqGame]||{};
+ return Math.max(0,Number(porJogo[item])||0);
+}
+function eqMatDefinir(item,qtd){
+ if(!eqState.matsOwned[eqGame])eqState.matsOwned[eqGame]={};
+ qtd=Math.max(0,Math.min(9999,Math.floor(Number(qtd)||0)));
+ if(qtd>0)eqState.matsOwned[eqGame][item]=qtd;else delete eqState.matsOwned[eqGame][item];
+ eqSave();eqRender();
+}
+// Melhor método/chance conhecidos do item neste jogo (drops verificados,
+// incluindo recompensa de quebra de parte quando cadastrada).
+function eqMatMetodo(item){
+ try{
+  const drops=(typeof DATA!=='undefined'&&DATA.verifiedDrops&&DATA.verifiedDrops[eqGame])||null;
+  if(!drops)return '';
+  let melhor=null;
+  for(const monstro of Object.keys(drops)){
+   for(const row of (drops[monstro].rows||[])){
+    if(row[2]!==item)continue;
+    const chance=Number(row[3])||0;
+    if(!melhor||chance>melhor.chance)melhor={monstro,rank:row[0],metodo:row[1],chance};
+   }
+  }
+  if(!melhor)return '';
+  return '<div class="eq-mat-metodo">Melhor chance conhecida: <button type="button" class="eq-wname" data-eq-monster="'+eqEsc(melhor.monstro)+'">'+eqEsc(melhor.monstro)+'</button> · '+eqEsc(melhor.metodo)+(melhor.rank&&melhor.rank!=='—'?' · '+eqEsc(melhor.rank):'')+' · '+melhor.chance+'%</div>';
+ }catch(e){return ''}
+}
+function eqMonitorHtml(farm,cost){
+ const itens=Object.entries(farm).sort((a,b)=>a[0].localeCompare(b[0]));
+ if(!itens.length)return '<div class="eq-farm"><h4>🧱 Materiais que faltam</h4><p class="hint">Escolha peças (ou decorações) para monitorar os itens que faltam para montar.</p></div>';
+ let faltaTotal=0,faltaTipos=0;
+ const linhas=itens.map(([item,preciso])=>{
+  const tenho=eqMatTenho(item),falta=Math.max(0,preciso-tenho);
+  faltaTotal+=falta;if(falta>0)faltaTipos++;
+  const fontes=eqSources(item);
+  return '<div class="eq-mat-row"><div class="eq-mat-top"><span class="eq-mat-nome">'+eqEsc(item)+'</span>'
+   +(falta>0?'<span class="eq-mat-falta">faltam '+falta+'</span>':'<span class="eq-mat-ok">✓ completo</span>')+'</div>'
+   +'<div class="hint">Preciso de '+preciso+' · tenho '+tenho+'</div>'
+   +'<div class="eq-mat-ctrl"><span class="hint">Já tenho:</span>'
+   +'<button type="button" data-eq-mat-menos="'+eqEsc(item)+'" aria-label="Diminuir quantidade de '+eqEsc(item)+'">−</button>'
+   +'<input type="number" min="0" max="9999" inputmode="numeric" value="'+tenho+'" data-eq-mat-qtd="'+eqEsc(item)+'" aria-label="Quantidade que já tenho de '+eqEsc(item)+'">'
+   +'<button type="button" data-eq-mat-mais="'+eqEsc(item)+'" aria-label="Aumentar quantidade de '+eqEsc(item)+'">+</button>'
+   +(falta>0?'<button type="button" data-eq-mat-completar="'+eqEsc(item)+'" data-eq-mat-preciso="'+preciso+'" style="font-size:13px;padding:0 10px">Tenho todos</button>':'')
+   +'</div>'
+   +(fontes?'<div class="eq-mat-metodo">Onde pegar:'+fontes+'</div>':'')
+   +eqMatMetodo(item)
+   +'</div>';
+ }).join('');
+ const resumo=faltaTotal>0
+  ?'<p class="eq-mat-resumo">Faltam '+faltaTotal+' item(ns) de '+faltaTipos+' tipo(s) para montar.</p>'
+  :'<p class="eq-mat-resumo">✓ Você já tem todos os materiais deste set!</p>';
+ return '<div class="eq-farm"><h4>🧱 Materiais que faltam</h4>'+resumo
+  +'<p class="hint">Marque quanto você já tem de cada item; fica salvo neste aparelho e no progresso da nuvem. Vale para o set montado — com uma peça só escolhida, monitora aquela peça.</p>'
+  +linhas+(cost?'<p class="hint">Custo total para forjar: '+Number(cost).toLocaleString('pt-BR')+'z</p>':'')+'</div>';
 }
 function eqRender(){
  if(!eqData)return;
@@ -1769,7 +1839,7 @@ function eqSetSummaryHtml(){
   +'<br>Slots: '+slotUsed+'/'+slotCap+(slotUsed>slotCap?' <span class="eq-off">⚠ decorações não cabem</span>':'')
   +(torsoMult>1?'<br><span class="hint">Torso Inc: pontos do peito ×'+torsoMult+'</span>':'')+'</p>'
   +'<h4>Habilidades</h4>'+(skillRows||'<p class="hint">Escolha peças para ver as habilidades.</p>')
-  +'<div class="eq-farm"><h4>Lista de farm</h4>'+(Object.keys(farm).length?'<p>'+eqMatsHtml(Object.entries(farm).sort())+(cost?'<br><span class="hint">Custo total: '+cost+'z</span>':'')+'</p>':'<p class="hint">Sem materiais listados para as peças escolhidas.</p>')+'</div>'
+  +eqMonitorHtml(farm,cost)
   +'</div>';
 }
 function eqOpenEquip(){
@@ -1782,6 +1852,7 @@ function eqOpenEquip(){
  panel.classList.remove('hidden');
  const btn=$('equipBtn');if(btn)btn.classList.add('primary');
  if(!eqData){eqGame='mhfu';eqLoad('mhfu')}
+ if(typeof dexCarregarBloco==='function')dexCarregarBloco('drops').then(()=>{if(eqData)eqRender()}).catch(()=>{});
  panel.scrollIntoView({behavior:'smooth',block:'start'});
 }
 function eqInit(){
@@ -1790,14 +1861,19 @@ function eqInit(){
  sel.addEventListener('change',()=>eqLoad(sel.value));
  document.addEventListener('change',ev=>{
   const sel=ev.target&&ev.target.closest?ev.target.closest('[data-eq-part]'):null;
-  if(sel){eqSet().pieces[sel.getAttribute('data-eq-part')]=sel.value||null;eqSave();eqRender();}
+  if(sel){eqSet().pieces[sel.getAttribute('data-eq-part')]=sel.value||null;eqSave();eqRender();return;}
+  const qtd=ev.target&&ev.target.closest?ev.target.closest('[data-eq-mat-qtd]'):null;
+  if(qtd)eqMatDefinir(qtd.getAttribute('data-eq-mat-qtd'),qtd.value);
  });
  document.addEventListener('click',ev=>{
-  const t=ev.target&&ev.target.closest?ev.target.closest('[data-eq-monster],[data-eq-retry],[data-eq-deco-add],[data-eq-deco-del]'):null;
+  const t=ev.target&&ev.target.closest?ev.target.closest('[data-eq-monster],[data-eq-retry],[data-eq-deco-add],[data-eq-deco-del],[data-eq-mat-mais],[data-eq-mat-menos],[data-eq-mat-completar]'):null;
   if(!t)return;
   if(t.hasAttribute('data-eq-retry')){delete EQ_CACHE[eqGame];eqLoad(eqGame);}
   else if(t.hasAttribute('data-eq-deco-add')){const pick=document.getElementById('eqDecoPick');if(pick&&pick.value){eqSet().decos.push(pick.value);eqSave();eqRender();}}
   else if(t.hasAttribute('data-eq-deco-del')){eqSet().decos.splice(Number(t.getAttribute('data-eq-deco-del')),1);eqSave();eqRender();}
+  else if(t.hasAttribute('data-eq-mat-mais')){const item=t.getAttribute('data-eq-mat-mais');eqMatDefinir(item,eqMatTenho(item)+1);}
+  else if(t.hasAttribute('data-eq-mat-menos')){const item=t.getAttribute('data-eq-mat-menos');eqMatDefinir(item,eqMatTenho(item)-1);}
+  else if(t.hasAttribute('data-eq-mat-completar')){eqMatDefinir(t.getAttribute('data-eq-mat-completar'),Number(t.getAttribute('data-eq-mat-preciso'))||0);}
   else eqGoMonster(t.getAttribute('data-eq-monster'));
  });
  const btn=$('equipBtn'),panel=$('equipPanel');
@@ -2322,11 +2398,13 @@ function recOpen(){
  if(panel&&panel.scrollIntoView)panel.scrollIntoView({behavior:'smooth',block:'start'});
 }
 
-/* ===== Ecologia / biologia dos monstros (v7.8) =====
+/* ===== Ecologia / biologia dos monstros (v7.9) =====
    Textos próprios em pt-BR, dados sob demanda em data/ecologia.json.
-   100 fichas: todos os grandes de MHF1/MHFU/MHP3rd + começo de
-   MH3U/MH4U/MHGU; os demais entram nas atualizações diárias.
-   Monstro sem ficha mostra aviso honesto. */
+   A ecologia é uma só por monstro, sem divisão por jogo (pedido do
+   Yuri): espécie e variante com diferença ecológica real têm ficha
+   própria, ligadas entre si; os selos de jogo na ficha são só
+   informação de onde o monstro aparece. Monstro sem ficha mostra
+   aviso honesto. */
 let ecoData=null,ecoBusca='',ecoAberto=null,ecoErro=null,ecoCarregando=false,ecoInitFeito=false;
 const ECO_SECOES=[['habitat','🏠 Habitat'],['dieta','🍖 Dieta e alimentação'],['comportamento','🧭 Comportamento'],['reproducao','🥚 Reprodução e filhotes'],['relacoes','🤝 Relações com outros monstros'],['curiosidades','💡 Curiosidades']];
 const ECO_JOGO_NOME={mhf:'Monster Hunter Freedom (MHF1)',mhfu:'Monster Hunter Freedom Unite (MHFU)',mhp3:'Monster Hunter Portable 3rd',mh3u:'Monster Hunter 3 Ultimate (MH3U)',mh4u:'Monster Hunter 4 Ultimate (MH4U)',mhgu:'Monster Hunter Generations Ultimate (MHGU)'};
@@ -2351,7 +2429,7 @@ async function ecoLoad(){
  ecoErro=null;ecoCarregando=true;
  ecoRender();
  try{
-  const r=await fetch('data/ecologia.json?v=2');
+  const r=await fetch('data/ecologia.json?v=3');
   if(!r.ok)throw new Error('HTTP '+r.status);
   ecoData=await r.json();
   ecoCarregando=false;
@@ -2399,7 +2477,9 @@ function ecoFichaHtml(m){
   +'<button type="button" class="sns-acao" data-eco-voltar="1">← Todos os monstros da Ecologia</button>'
   +'<h3 style="margin-top:12px">'+ecoEsc(m.nome)+'</h3>'
   +'<div><span class="eco-apelido">'+ecoEsc(m.apelido||'')+'</span> · '+ecoEsc(m.classe||'')+'</div>'
-  +'<div class="eco-jogos">'+(m.jogos||[]).map(function(g){return '<span class="eco-jogo">'+ecoEsc(ECO_JOGO_NOME[g]||g)+'</span>';}).join('')+'</div>'
+  +((m.jogos&&m.jogos.length)?'<div class="hint">Aparece em:</div><div class="eco-jogos">'+m.jogos.map(function(g){return '<span class="eco-jogo">'+ecoEsc(ECO_JOGO_NOME[g]||g)+'</span>';}).join('')+'</div>':'')
+  +(m.base?'<p class="hint">Variante/subespécie de <button type="button" class="eq-wname" data-eco-abrir="'+ecoEsc(m.base)+'">'+ecoEsc(m.base)+'</button> — esta ficha foca no que muda na ecologia dela.</p>':'')
+  +((m.variantes&&m.variantes.length)?'<p class="hint">Variantes com ficha própria: '+m.variantes.map(function(v){return '<button type="button" class="eq-wname" data-eco-abrir="'+ecoEsc(v)+'">'+ecoEsc(v)+'</button>';}).join(' · ')+'</p>':'')
   +'<img class="eco-sombra" loading="lazy" src="data/sombras/'+ecoSlug(m.nome)+'.png" alt="Sombra do corpo inteiro de '+ecoEsc(m.nome)+'" onerror="this.style.display=\'none\'">'
   +'<p><strong>'+ecoEsc(m.resumo||'')+'</strong></p>';
  ECO_SECOES.forEach(function(sec){
@@ -2438,7 +2518,7 @@ function ecoRender(){
   +ecoEsc(ecoData.note||'')+'</p>';
  if(!lista.length){
   h+='<div class="arv-erro"><strong>🌿 Ainda sem ficha de ecologia para “'+ecoEsc(ecoBusca.trim())+'”.</strong><br>'
-   +'Este lote cobre '+ecoData.monstros.length+' monstros grandes do MHFU; os demais entram nas atualizações diárias, um lote por vez, com texto conferido — nada de ficha genérica repetida.</div>';
+   +'Hoje são '+ecoData.monstros.length+' monstros com ficha (espécies e variantes, sem divisão por jogo); os demais entram nas atualizações diárias, um lote por vez, com texto conferido — nada de ficha genérica repetida.</div>';
  }else{
   h+='<div class="eco-grid">'+lista.map(function(m){
    return '<button type="button" class="eco-mini" data-eco-abrir="'+ecoEsc(m.nome)+'">'
