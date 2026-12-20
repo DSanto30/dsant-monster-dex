@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v7.10 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v7.11 • Sua jornada em Monster Hunter</title>
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
@@ -384,6 +384,11 @@ button.cac-hunter:hover{border-color:#4f957d}
 .cac-emblema{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;
   border-radius:999px;background:#123528;border:1px solid #365852;font-size:14px;
   margin-right:6px;vertical-align:-6px}
+.cac-blocos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:14px 0}
+.cac-bloco{border:1px solid var(--cac-border);background:var(--cac-panel);border-radius:16px;padding:16px}
+.cac-bloco h3{margin:0 0 10px;font-size:16px}
+.cac-bloco .cac-field{margin-bottom:10px}
+.cac-classe-jogo{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;font-size:13px;font-weight:700}
 .cac-foto-preview{width:96px;height:96px;border-radius:20px;object-fit:cover;
   border:2px solid var(--cac-green);display:block;margin:8px 0}
 .cac-lista{display:flex;flex-direction:column;gap:10px}
@@ -504,7 +509,7 @@ button.cac-item:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.10</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.11</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -664,7 +669,7 @@ function navIr(view){
 </section>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v7.10 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v7.11 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -1634,7 +1639,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v7.10';
+const EQ_VERSION='v7.11';
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};eqState.matsOwned=eqState.matsOwned||{};eqState.amigatos=Array.isArray(eqState.amigatos)?eqState.amigatos:[];
@@ -3277,10 +3282,35 @@ function cacAvatarHtml(p, pequeno) {
   var inicial = cacEsc(((p && p.hunter_name) || '?').slice(0, 1).toUpperCase());
   return '<span class="' + cls + '" aria-hidden="true">' + inicial + '</span>';
 }
-function cacNomeHtml(p) {
+function cacClassesPorJogo(p) {
+  return (p && p.weapon_classes && typeof p.weapon_classes === 'object')
+    ? p.weapon_classes : {};
+}
+function cacClassePrincipal(p) {
+  if (!p) return null;
+  if (p.main_weapon_class) return p.main_weapon_class;
+  var porJogo = cacClassesPorJogo(p);
+  var jogos = (p.games && p.games.length) ? p.games : Object.keys(porJogo);
+  for (var i = 0; i < jogos.length; i++)
+    if (porJogo[jogos[i]]) return porJogo[jogos[i]];
+  return p.favorite_weapon || null;
+}
+function cacClasseDoJogo(p, jogo) {
+  if (!p) return null;
+  var porJogo = cacClassesPorJogo(p);
+  if (jogo && porJogo[jogo]) return porJogo[jogo];
+  return cacClassePrincipal(p);
+}
+function cacNomeHtml(p, jogoContexto) {
   if (!p) return 'Caçador';
-  return cacEmblemaHtml(p.main_weapon_class || p.favorite_weapon)
+  return cacEmblemaHtml(cacClasseDoJogo(p, jogoContexto))
     + cacEsc(p.hunter_name || 'Caçador');
+}
+function cacJogoCurto(id) {
+  var mapa = { mhf: 'MHF1', mhfu: 'MHFU', mhp3: 'MHP3rd', mhf2: 'MHF2',
+    mh3u: 'MH3U', mh4u: 'MH4U', mhgen: 'MHGen', mhgu: 'MHGU', mhw: 'World',
+    mhwi: 'Iceborne', mhr: 'Rise', mhrs: 'Sunbreak', mhwilds: 'Wilds' };
+  return mapa[id] || cacLabel(CAC_GAMES, id);
 }
 const CAC_TIMES = [
   ['manha', 'Manhã'], ['tarde', 'Tarde'], ['noite', 'Noite'],
@@ -3465,7 +3495,7 @@ function cacRenderPerfil() {
   if (!cacState.profile) return cacRenderProfileForm(null, true);
   var p = cacState.profile;
   cacCorpo(
-    cacHunterCard(p, false)
+    cacPerfilBlocosHtml(p, true)
     + '<div class="cac-actions">'
     + '<button type="button" class="cac-btn" onclick="cacEditarPerfil()">✏ Editar meu perfil</button>'
     + '<button type="button" class="cac-btn cac-ghost" onclick="cacSair()">Sair da conta</button>'
@@ -3574,19 +3604,27 @@ function cacExcluirConta() {
 }
 
 /* -------------------------------- perfil --------------------------------- */
-function cacHunterCard(p, clicavel) {
+function cacHunterCard(p, clicavel, jogoContexto) {
   var tags = []
     .concat((p.games || []).map(function (g) { return cacLabel(CAC_GAMES, g); }))
     .concat((p.platforms || []).map(function (x) { return cacLabel(CAC_PLATFORMS, x); }));
-  var classe = p.main_weapon_class || p.favorite_weapon;
-  if (classe) tags.push('⚔ Classe: ' + cacLabel(CAC_WEAPONS, classe));
+  var porJogo = cacClassesPorJogo(p);
+  var jogosComClasse = Object.keys(porJogo).filter(function (g) { return porJogo[g]; });
+  if (jogosComClasse.length) {
+    jogosComClasse.forEach(function (g) {
+      tags.push('⚔ ' + cacJogoCurto(g) + ': ' + cacLabel(CAC_WEAPONS, porJogo[g]));
+    });
+  } else {
+    var classe = cacClassePrincipal(p);
+    if (classe) tags.push('⚔ Classe: ' + cacLabel(CAC_WEAPONS, classe));
+  }
   if (p.play_time || p.timezone) tags.push('🕐 '
     + [p.play_time ? cacLabel(CAC_TIMES, p.play_time) : '',
        p.timezone ? cacFusoLabel(p.timezone) : ''].filter(Boolean).join(' · '));
   if (p.hr != null) tags.push('HR ' + p.hr);
   if (p.mr != null) tags.push('MR ' + p.mr);
   var inner = cacAvatarHtml(p, false) + '<span>'
-    + '<span class="cac-hunter-name">' + cacNomeHtml(p) + '</span>'
+    + '<span class="cac-hunter-name">' + cacNomeHtml(p, jogoContexto) + '</span>'
     + (p.role === 'admin' ? '<span class="cac-role">🛡 ADMIN</span>'
        : p.role === 'mod' ? '<span class="cac-role">🛡 MOD</span>' : '')
     + (p.avatar_monster ? '<div class="cac-bio">Monstro favorito: ' + cacEsc(p.avatar_monster) + '</div>' : '')
@@ -3600,6 +3638,45 @@ function cacHunterCard(p, clicavel) {
   return clicavel
     ? '<button type="button" class="cac-hunter" onclick="cacVerCacador(' + CAC_Q + '' + cacEsc(p.id) + '' + CAC_Q + ')">' + inner + '</button>'
     : '<div class="cac-hunter">' + inner + '</div>';
+}
+function cacPerfilBlocosHtml(p, proprio) {
+  var porJogo = cacClassesPorJogo(p);
+  var jogos = p.games || [];
+  var blocoFoto = '<div class="cac-bloco"><h3>📷 Foto e nome</h3>'
+    + '<div style="display:flex;gap:12px;align-items:center">' + cacAvatarHtml(p, false)
+    + '<span><span class="cac-hunter-name">' + cacNomeHtml(p) + '</span>'
+    + (p.role === 'admin' ? '<span class="cac-role">🛡 ADMIN</span>'
+       : p.role === 'mod' ? '<span class="cac-role">🛡 MOD</span>' : '')
+    + (p.avatar_monster ? '<div class="cac-bio">Monstro favorito: ' + cacEsc(p.avatar_monster) + '</div>' : '')
+    + '</span></div>'
+    + (p.bio ? '<p class="cac-bio">' + cacEsc(p.bio) + '</p>' : '')
+    + (proprio && p.discord
+       ? '<p class="cac-bio">💬 Discord: <strong>' + cacEsc(p.discord) + '</strong> '
+         + '<button type="button" class="cac-btn cac-ghost cac-small" onclick="cacCopiarDiscord()">Copiar</button></p>' : '')
+    + '</div>';
+  var linhasJogos = jogos.length ? jogos.map(function (g) {
+      var classe = porJogo[g];
+      return '<div class="cac-bio"><strong>' + cacEsc(cacLabel(CAC_GAMES, g)) + '</strong>'
+        + (classe ? ' — ' + cacEmblemaHtml(classe) + cacEsc(cacLabel(CAC_WEAPONS, classe))
+                  : ' — <em>ainda não decidiu a classe</em>') + '</div>';
+    }).join('')
+    : '<p class="cac-bio">Nenhum jogo marcado ainda.</p>';
+  var blocoJogos = '<div class="cac-bloco"><h3>🎮 Jogos e classes</h3>' + linhasJogos
+    + (p.favorite_weapon ? '<p class="cac-bio">Arma favorita: ' + cacEsc(cacLabel(CAC_WEAPONS, p.favorite_weapon)) + '</p>' : '')
+    + ((p.hr != null || p.mr != null)
+       ? '<p class="cac-bio">' + [p.hr != null ? 'HR ' + p.hr : '', p.mr != null ? 'MR ' + p.mr : ''].filter(Boolean).join(' · ') + '</p>' : '')
+    + '</div>';
+  var blocoHorario = '<div class="cac-bloco"><h3>🕐 Horário disponível</h3>'
+    + '<p class="cac-bio">' + (p.play_time ? 'Costuma jogar: <strong>' + cacEsc(cacLabel(CAC_TIMES, p.play_time)) + '</strong>' : 'Horário não informado.') + '</p>'
+    + (p.timezone ? '<p class="cac-bio">Fuso: ' + cacEsc(cacFusoLabel(p.timezone)) + '</p>' : '')
+    + '</div>';
+  var blocoPlataforma = '<div class="cac-bloco"><h3>📱 Plataformas</h3>'
+    + ((p.platforms && p.platforms.length)
+       ? '<span class="cac-tags">' + p.platforms.map(function (x) {
+           return '<span class="cac-tag">' + cacEsc(cacLabel(CAC_PLATFORMS, x)) + '</span>'; }).join('') + '</span>'
+       : '<p class="cac-bio">Nenhuma plataforma marcada ainda.</p>')
+    + '</div>';
+  return '<div class="cac-blocos">' + blocoFoto + blocoJogos + blocoHorario + blocoPlataforma + '</div>';
 }
 function cacEditarPerfil() { cacRenderProfileForm(cacState.profile, false); }
 function cacChecksHtml(nome, lista, selecionados) {
@@ -3649,44 +3726,82 @@ function cacCopiarDiscord() {
     document.body.removeChild(ta);
   }
 }
+function cacClassesFormHtml(jogosSelecionados, classes) {
+  classes = classes || {};
+  if (!jogosSelecionados || !jogosSelecionados.length)
+    return '<p class="cac-sub">Marque os jogos que você joga acima e escolha a classe de cada um aqui. Pode deixar em branco onde ainda não decidiu.</p>';
+  return jogosSelecionados.map(function (g) {
+    return '<label class="cac-classe-jogo"><span>Classe no ' + cacEsc(cacLabel(CAC_GAMES, g)) + '</span>'
+      + cacSelectHtml('cac-f-classe-' + g, CAC_WEAPONS, classes[g] || '', 'Ainda não decidi')
+      + '</label>';
+  }).join('');
+}
+function cacAtualizarClassesForm() {
+  var box = cacEl('cac-f-classes-jogo');
+  if (!box) return;
+  var atuais = {};
+  CAC_GAMES.forEach(function (g) {
+    var v = cacVal('cac-f-classe-' + g[0]);
+    if (v) atuais[g[0]] = v;
+  });
+  var salvas = cacClassesPorJogo(cacState.profile || {});
+  Object.keys(salvas).forEach(function (g) { if (!atuais[g]) atuais[g] = salvas[g]; });
+  box.innerHTML = cacClassesFormHtml(cacChecked('cac-f-games'), atuais);
+}
 function cacRenderProfileForm(p, primeiro) {
   p = p || {};
+  var classes = cacClassesPorJogo(p);
   cacCorpo(
     '<div class="cac-card"><h3 style="margin-top:0">'
     + (primeiro ? 'Crie seu perfil de caçador' : 'Editar meu perfil') + '</h3>'
     + (primeiro ? '<p class="cac-sub">Falta só isso para liberar o chat e aparecer na busca.</p>' : '')
-    + '<div class="cac-grid">'
-    + '<label class="cac-field"><span>Nome de caçador *</span>'
-    + '<input id="cac-f-nome" class="cac-input" maxlength="24" autocomplete="nickname" value="' + cacEsc(p.hunter_name || '') + '" placeholder="Ex.: DSanto">'
-    + '<small>De 3 a 24 caracteres, único na guilda; nome reservado (ex.: DSanto) é só da equipe. Nome ocupado é avisado ao salvar. Não use seu nome real se não quiser.</small></label>'
-    + '<label class="cac-field"><span>Discord (opcional)</span>'
-    + '<input id="cac-f-discord" class="cac-input" maxlength="64" value="' + cacEsc(p.discord || '') + '" placeholder="seu.usuario">'
-    + '<small>Só caçadores logados veem seu Discord — visitante deslogado não vê. É o contato fora do site; dentro do Dex, amigos conversam no chat privado.</small></label>'
-    + '<label class="cac-field"><span>HR (opcional)</span><input id="cac-f-hr" class="cac-input" type="number" inputmode="numeric" min="0" max="9999" value="' + (p.hr == null ? '' : p.hr) + '" placeholder="Ex.: 120"></label>'
-    + '<label class="cac-field"><span>MR (opcional)</span><input id="cac-f-mr" class="cac-input" type="number" inputmode="numeric" min="0" max="9999" value="' + (p.mr == null ? '' : p.mr) + '" placeholder="Ex.: 45"></label>'
-    + '<label class="cac-field"><span>Horário que costuma jogar</span>' + cacSelectHtml('cac-f-horario', CAC_TIMES, p.play_time, 'Escolher…') + '</label>'
-    + '<label class="cac-field"><span>Fuso horário</span>' + cacFusoHtml(p.timezone)
-    + '<small>Serve para os outros saberem que horas são aí quando você joga.</small></label>'
-    + '</div>'
-    + '<label class="cac-field"><span>Bio</span>'
-    + '<textarea id="cac-f-bio" class="cac-textarea" maxlength="280" oninput="cacBioContador()" placeholder="Quem é você na caçada? Jogos favoritos, estilo, o que procura…">' + cacEsc(p.bio || '') + '</textarea>'
-    + '<small><span id="cac-f-bio-cont">' + String(p.bio || '').length + ' / 280</span> caracteres</small></label>'
-    + '<div class="cac-field"><span>Jogos que você joga</span>' + cacChecksHtml('cac-f-games', CAC_GAMES, p.games) + '</div>'
-    + '<div class="cac-field"><span>Plataformas</span>' + cacChecksHtml('cac-f-platforms', CAC_PLATFORMS, p.platforms) + '</div>'
-    + '<div class="cac-grid">'
-    + '<label class="cac-field"><span>Monstro favorito (avatar)</span>'
-    + '<input id="cac-f-monstro" class="cac-input" maxlength="60" value="' + cacEsc(p.avatar_monster || '') + '" placeholder="Ex.: Rathalos"></label>'
-    + '<label class="cac-field"><span>Arma favorita</span>' + cacSelectHtml('cac-f-arma', CAC_WEAPONS, p.favorite_weapon, 'Escolher…') + '</label>'
-    + '<label class="cac-field"><span>Classe principal (emblema ao lado do nome)</span>'
-    + cacSelectHtml('cac-f-classe', CAC_WEAPONS, p.main_weapon_class || p.favorite_weapon, 'Escolher…')
-    + '<small>O emblema da classe aparece ao lado do seu nome no perfil, na busca e nos chats.</small></label>'
-    + '</div>'
+    + '<div class="cac-blocos">'
+    /* Bloco 1 — foto e nome */
+    + '<div class="cac-bloco"><h3>📷 Foto e nome</h3>'
     + '<div class="cac-field"><span>Foto de perfil (opcional)</span>'
     + (p.avatar_url ? '<img id="cac-f-foto-preview" class="cac-foto-preview" src="' + cacEsc(p.avatar_url) + '" alt="Sua foto de perfil">'
        : '<img id="cac-f-foto-preview" class="cac-foto-preview" alt="Prévia da foto" style="display:none">')
     + '<input id="cac-f-foto" class="cac-input" type="file" accept="image/jpeg,image/png,image/webp" onchange="cacFotoPreview(this)">'
     + '<small>A foto é reduzida no seu aparelho antes de enviar. Sem foto, aparece seu monstro favorito/inicial.</small>'
     + (p.avatar_url ? '<div class="cac-actions"><button type="button" class="cac-btn cac-ghost cac-small" onclick="cacFotoRemover()">Remover foto</button></div>' : '')
+    + '</div>'
+    + '<label class="cac-field"><span>Nome de caçador *</span>'
+    + '<input id="cac-f-nome" class="cac-input" maxlength="24" autocomplete="nickname" value="' + cacEsc(p.hunter_name || '') + '" placeholder="Ex.: DSanto">'
+    + '<small>De 3 a 24 caracteres, único na guilda; nome reservado (ex.: DSanto) é só da equipe.</small></label>'
+    + '<label class="cac-field"><span>Discord (opcional)</span>'
+    + '<input id="cac-f-discord" class="cac-input" maxlength="64" value="' + cacEsc(p.discord || '') + '" placeholder="seu.usuario">'
+    + '<small>Só caçadores logados veem seu Discord.</small></label>'
+    + '<label class="cac-field"><span>Monstro favorito</span>'
+    + '<input id="cac-f-monstro" class="cac-input" maxlength="60" value="' + cacEsc(p.avatar_monster || '') + '" placeholder="Ex.: Rathalos"></label>'
+    + '<label class="cac-field"><span>Bio</span>'
+    + '<textarea id="cac-f-bio" class="cac-textarea" maxlength="280" oninput="cacBioContador()" placeholder="Quem é você na caçada? Jogos favoritos, estilo, o que procura…">' + cacEsc(p.bio || '') + '</textarea>'
+    + '<small><span id="cac-f-bio-cont">' + String(p.bio || '').length + ' / 280</span> caracteres</small></label>'
+    + '</div>'
+    /* Bloco 2 — jogos e classes */
+    + '<div class="cac-bloco"><h3>🎮 Jogos e classes</h3>'
+    + '<div class="cac-field"><span>Jogos que você joga</span>'
+    + '<span onchange="cacAtualizarClassesForm()">' + cacChecksHtml('cac-f-games', CAC_GAMES, p.games) + '</span></div>'
+    + '<div class="cac-field"><span>Classe em cada jogo</span>'
+    + '<div id="cac-f-classes-jogo">' + cacClassesFormHtml(p.games || [], classes) + '</div>'
+    + '<small>O emblema ao lado do seu nome usa a classe do jogo da sala/busca. Onde não há jogo em contexto, vale a classe principal abaixo.</small></div>'
+    + '<label class="cac-field"><span>Classe principal (emblema padrão)</span>'
+    + cacSelectHtml('cac-f-classe', CAC_WEAPONS, p.main_weapon_class || p.favorite_weapon, 'Escolher…')
+    + '</label>'
+    + '<label class="cac-field"><span>Arma favorita</span>' + cacSelectHtml('cac-f-arma', CAC_WEAPONS, p.favorite_weapon, 'Escolher…') + '</label>'
+    + '<div class="cac-grid">'
+    + '<label class="cac-field"><span>HR (opcional)</span><input id="cac-f-hr" class="cac-input" type="number" inputmode="numeric" min="0" max="9999" value="' + (p.hr == null ? '' : p.hr) + '" placeholder="Ex.: 120"></label>'
+    + '<label class="cac-field"><span>MR (opcional)</span><input id="cac-f-mr" class="cac-input" type="number" inputmode="numeric" min="0" max="9999" value="' + (p.mr == null ? '' : p.mr) + '" placeholder="Ex.: 45"></label>'
+    + '</div></div>'
+    /* Bloco 3 — horário */
+    + '<div class="cac-bloco"><h3>🕐 Horário disponível</h3>'
+    + '<label class="cac-field"><span>Horário que costuma jogar</span>' + cacSelectHtml('cac-f-horario', CAC_TIMES, p.play_time, 'Escolher…') + '</label>'
+    + '<label class="cac-field"><span>Fuso horário</span>' + cacFusoHtml(p.timezone)
+    + '<small>Serve para os outros saberem que horas são aí quando você joga.</small></label>'
+    + '</div>'
+    /* Bloco 4 — plataformas */
+    + '<div class="cac-bloco"><h3>📱 Plataformas</h3>'
+    + '<div class="cac-field"><span>Onde você joga</span>' + cacChecksHtml('cac-f-platforms', CAC_PLATFORMS, p.platforms) + '</div>'
+    + '</div>'
     + '</div>'
     + '<div class="cac-actions"><button type="button" class="cac-btn" onclick="cacSalvarPerfil()">💾 Salvar perfil</button>'
     + (primeiro ? '' : '<button type="button" class="cac-btn cac-ghost" onclick="cacRender()">Cancelar</button>')
@@ -3781,6 +3896,15 @@ function cacSalvarPerfil() {
     platforms: cacChecked('cac-f-platforms'),
     favorite_weapon: cacVal('cac-f-arma') || null,
     main_weapon_class: cacVal('cac-f-classe') || cacVal('cac-f-arma') || null,
+    weapon_classes: (function () {
+      var classes = Object.assign({}, cacClassesPorJogo(cacState.profile || {}));
+      CAC_GAMES.forEach(function (g) {
+        var el = cacEl('cac-f-classe-' + g[0]);
+        if (!el) return;
+        if (el.value) classes[g[0]] = el.value; else delete classes[g[0]];
+      });
+      return classes;
+    })(),
     avatar_url: cacState.fotoRemover ? null
       : ((cacState.profile && cacState.profile.avatar_url) || null),
     play_time: cacVal('cac-f-horario') || null,
@@ -3806,11 +3930,12 @@ function cacSalvarPerfil() {
       var semSocial = Object.assign({}, dados);
       delete semSocial.main_weapon_class;
       delete semSocial.avatar_url;
+      delete semSocial.weapon_classes;
       return cacGravarPerfil(semSocial)
         .then(function (r2) {
           if (r2.error) throw r2.error;
           cacState.profile = r2.data; cacState.tab = 'perfil'; cacRender();
-          cacAviso('Perfil salvo. A classe principal e a foto estão sendo ativadas no servidor e entram em seguida.', 'info');
+          cacAviso('Perfil salvo. As classes por jogo entram assim que a ativação no servidor for rodada — o resto já salvou.', 'info');
         })
         .catch(function (e2) { cacErro(e2, 'Salvar perfil'); });
     }
@@ -3841,7 +3966,7 @@ function cacBuscar() {
   function mostrar(lista) {
     if (!box) return;
     box.innerHTML = lista.length
-      ? lista.map(function (p) { return cacHunterCard(p, true); }).join('')
+      ? lista.map(function (p) { return cacHunterCard(p, true, filtros.game || null); }).join('')
       : '<div class="cac-empty">Nenhum caçador encontrado com esses filtros. Tente afrouxar a busca.</div>';
   }
   var q = cacState.sb.from('profiles_public').select('*')
@@ -3862,11 +3987,9 @@ function cacVerCacador(id) {
     cacState.viewing = p;
     var souEu = cacState.profile && cacState.profile.id === p.id;
     var bloqueado = !!cacState.blocked[p.id];
-    var html = cacHunterCard(p, false)
+    var html = cacPerfilBlocosHtml(p, souEu)
       + '<div class="cac-card"><h3 style="margin-top:0">' + cacEsc(p.hunter_name) + '</h3>'
       + '<p class="cac-sub">'
-      + (p.play_time ? 'Joga: ' + cacEsc(cacLabel(CAC_TIMES, p.play_time)) + '. ' : '')
-      + (p.timezone ? 'Fuso: ' + cacEsc(cacFusoLabel(p.timezone)) + '. ' : '')
       + 'Amigos conversam no chat privado do Dex; também dá para combinar pelas salas ou pelo Discord (se a pessoa liberar).</p>'
       + '<div id="cac-discord-box"></div><div class="cac-actions">';
     if (!souEu && cacState.user) {
@@ -4061,7 +4184,9 @@ function cacNomeAutor(id) {
 function cacNomeAutorHtml(id) {
   var p = (cacState.profile && cacState.profile.id === id)
     ? cacState.profile : cacState.perfisCache[id];
-  return p ? cacNomeHtml(p) : cacEsc(cacNomeAutor(id));
+  var contexto = (cacState.room && CAC_GAMES.some(function (g) {
+    return g[0] === cacState.room.id; })) ? cacState.room.id : null;
+  return p ? cacNomeHtml(p, contexto) : cacEsc(cacNomeAutor(id));
 }
 function cacRenderMensagens() {
   var box = cacEl('cac-msgs');
