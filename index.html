@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v7.7 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v7.8 • Sua jornada em Monster Hunter</title>
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
@@ -491,7 +491,7 @@ button.cac-item:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.7</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.8</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -632,7 +632,7 @@ function navIr(view){
 </section>
 <section id="ecologiaPanel" class="calc-panel hidden" aria-label="Ecologia e biologia dos monstros">
 <div class="tiny">ECOLOGIA · BIOLOGIA DOS MONSTROS</div><h2>🌿 Ecologia</h2>
-<p class="calc-intro">Os monstros como animais de verdade: <strong>habitat, dieta, comportamento, reprodução e curiosidades</strong>, no espírito da série Biologia dos Monstros do canal DSanto. Primeiro lote com <strong>14 monstros grandes do MHFU</strong>; os demais entram nas atualizações diárias.</p>
+<p class="calc-intro">Os monstros como animais de verdade: <strong>habitat, dieta, comportamento, reprodução e curiosidades</strong>, no espírito da série Biologia dos Monstros do canal DSanto. Já são <strong>100 monstros com ficha</strong>: todos os grandes do MHF1, do MHFU e do Portable 3rd, e o começo do MH3U, MH4U e MHGU; os demais entram nas atualizações diárias.</p>
 <div class="rec-controls">
 <label>Buscar monstro <input type="search" id="ecoBusca" placeholder="Ex.: Rathalos, Tigrex, Khezu…" autocomplete="off"></label>
 </div>
@@ -640,7 +640,7 @@ function navIr(view){
 </section>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v7.7 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v7.8 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -701,7 +701,7 @@ function portrait(n,g){
   const p=g==='mhp3'&&DATA.portraitIcons.mhp3[n]? 'mhp3' : DATA.portraitIcons.mhfu[n]?'mhfu':g==='mhp3'&&DATA.portraitIcons.mhp3[n]?'mhp3':null;
   return p?{url:DATA.portraitIcons[p][n],game:p,label:p==='mhfu'&&g!=='mhfu'?'Ícone ilustrativo de MHFU':'Ícone do jogo',source:DATA.portraitSources[p]}:null;
 }
-const ECO_LOTE=new Set(['Rathalos','Rathian','Tigrex','Monoblos','Diablos','Yian Kut-Ku','Congalala','Daimyo Hermitaur','Khezu','Nargacuga','Kushala Daora','Fatalis','Akantor','Ukanlos']);
+const ECO_LOTE=new Set(["Rathalos", "Rathian", "Tigrex", "Monoblos", "Diablos", "Yian Kut-Ku", "Congalala", "Daimyo Hermitaur", "Khezu", "Nargacuga", "Kushala Daora", "Fatalis", "Akantor", "Ukanlos", "Agnaktor", "Alatreon", "Amatsu", "Arzuros", "Ashen Lao-Shan Lung", "Astalos", "Azure Rathalos", "Baleful Gigginox", "Barioth", "Barroth", "Basarios", "Black Diablos", "Black Gravios", "Blangonga", "Blue Yian Kut-Ku", "Brachydios", "Brute Tigrex", "Bulldrome", "Ceadeus", "Cephadrome", "Chameleos", "Copper Blangonga", "Crimson Fatalis", "Crimson Qurupeco", "Deviljho", "Duramboros", "Emerald Congalala", "Furious Rajang", "Gammoth", "Gendrome", "Giadrome", "Gigginox", "Glacial Agnaktor", "Glavenus", "Gobul", "Gold Rathian", "Gore Magala", "Gravios", "Great Baggi", "Great Jaggi", "Great Wroggi", "Green Nargacuga", "Green Plesioth", "Gypceros", "Hypnocatrice", "Iodrome", "Jade Barroth", "Jhen Mohran", "King Shakalaka", "Kirin", "Lagiacrus", "Lagombi", "Lao-Shan Lung", "Lavasioth", "Lunastra", "Mizutsune", "Nibelsnarf", "Old Fatalis", "Pink Rathian", "Plesioth", "Plum Daimyo Hermitaur", "Purple Gypceros", "Purple Ludroth", "Qurupeco", "Rajang", "Red Khezu", "Royal Ludroth", "Rusted Kushala Daora", "Sand Barioth", "Seregios", "Shagaru Magala", "Shen Gaoren", "Shogun Ceanataur", "Silver Rathalos", "Steel Uragaan", "Teostra", "Terra Shogun Ceanataur", "Tetsucabra", "Uragaan", "Velocidrome", "Vespoid Queen", "Volvidon", "White Monoblos", "Yama Tsukami", "Yian Garuga", "Zinogre"]);
 function avatarHtml(n,g,small){const photo=portrait(n,g);return `<div class="avatar">${photo?`<img loading="lazy" src="${e(photo.url)}" alt="Ícone de ${e(n)}" title="${e(photo.label)}" onerror="this.style.display='none';this.nextElementSibling.hidden=false"/><span class="fallback" hidden>${small?'◈':'♜'}</span>`:`<span class="fallback">${small?'◈':'♜'}</span>`}</div>`}
 function weaknessHtml(g,n){const d=hitData(g,n);return d?`<div class="weakbar"><span class="sourcechip">Fraqueza conferida:</span>${d.weak.map((x,i)=>`<span class="weakchip${i===0?' principal':''}">${e(x)}</span>`).join('')}</div>`:`<div class="weakbar"><span class="weakchip unknown">Fraqueza não conferida neste jogo</span></div>`}
 function hzNorm(t){return String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
@@ -1610,7 +1610,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v7.7';
+const EQ_VERSION='v7.8';
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};
@@ -2322,13 +2322,14 @@ function recOpen(){
  if(panel&&panel.scrollIntoView)panel.scrollIntoView({behavior:'smooth',block:'start'});
 }
 
-/* ===== Ecologia / biologia dos monstros (v7.7) =====
+/* ===== Ecologia / biologia dos monstros (v7.8) =====
    Textos próprios em pt-BR, dados sob demanda em data/ecologia.json.
-   Primeiro lote: 14 monstros grandes do MHFU; os demais entram nas
-   atualizações diárias. Monstro sem ficha mostra aviso honesto. */
+   100 fichas: todos os grandes de MHF1/MHFU/MHP3rd + começo de
+   MH3U/MH4U/MHGU; os demais entram nas atualizações diárias.
+   Monstro sem ficha mostra aviso honesto. */
 let ecoData=null,ecoBusca='',ecoAberto=null,ecoErro=null,ecoCarregando=false,ecoInitFeito=false;
 const ECO_SECOES=[['habitat','🏠 Habitat'],['dieta','🍖 Dieta e alimentação'],['comportamento','🧭 Comportamento'],['reproducao','🥚 Reprodução e filhotes'],['relacoes','🤝 Relações com outros monstros'],['curiosidades','💡 Curiosidades']];
-const ECO_JOGO_NOME={mhf:'Monster Hunter Freedom (MHF1)',mhfu:'Monster Hunter Freedom Unite (MHFU)',mhp3:'Monster Hunter Portable 3rd'};
+const ECO_JOGO_NOME={mhf:'Monster Hunter Freedom (MHF1)',mhfu:'Monster Hunter Freedom Unite (MHFU)',mhp3:'Monster Hunter Portable 3rd',mh3u:'Monster Hunter 3 Ultimate (MH3U)',mh4u:'Monster Hunter 4 Ultimate (MH4U)',mhgu:'Monster Hunter Generations Ultimate (MHGU)'};
 function ecoEsc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function ecoSlug(n){return String(n||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
 function ecoInit(){
@@ -2350,7 +2351,7 @@ async function ecoLoad(){
  ecoErro=null;ecoCarregando=true;
  ecoRender();
  try{
-  const r=await fetch('data/ecologia.json?v=1');
+  const r=await fetch('data/ecologia.json?v=2');
   if(!r.ok)throw new Error('HTTP '+r.status);
   ecoData=await r.json();
   ecoCarregando=false;
