@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v7.5 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v7.6 • Sua jornada em Monster Hunter</title>
 <style id="home-critical">
 html{background:#000}
 body.home-ativa{overflow:hidden}
@@ -14,8 +14,9 @@ body.home-ativa{overflow:hidden}
 #splash h1{margin:0;font-size:clamp(42px,11vw,82px);line-height:1;letter-spacing:.02em;font-weight:900;text-transform:uppercase;text-shadow:0 0 28px rgba(220,0,0,.45)}
 #splash .splash-hint{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8f8f8f}
 
-body[data-view="armas"] .hero,body[data-view="armas"] .stats,body[data-view="armas"] .toolbar,body[data-view="armas"] .subbar,body[data-view="armas"] #monsterGrid,body[data-view="armaduras"] .hero,body[data-view="armaduras"] .stats,body[data-view="armaduras"] .toolbar,body[data-view="armaduras"] .subbar,body[data-view="armaduras"] #monsterGrid,body[data-view="cacadores"] .hero,body[data-view="cacadores"] .stats,body[data-view="cacadores"] .toolbar,body[data-view="cacadores"] .subbar,body[data-view="cacadores"] #monsterGrid,body[data-view="calculadora"] .hero,body[data-view="calculadora"] .stats,body[data-view="calculadora"] .toolbar,body[data-view="calculadora"] .subbar,body[data-view="calculadora"] #monsterGrid{display:none!important}
+body[data-view="armas"] .hero,body[data-view="armas"] .stats,body[data-view="armas"] .toolbar,body[data-view="armas"] .subbar,body[data-view="armas"] #monsterGrid,body[data-view="armaduras"] .hero,body[data-view="armaduras"] .stats,body[data-view="armaduras"] .toolbar,body[data-view="armaduras"] .subbar,body[data-view="armaduras"] #monsterGrid,body[data-view="cacadores"] .hero,body[data-view="cacadores"] .stats,body[data-view="cacadores"] .toolbar,body[data-view="cacadores"] .subbar,body[data-view="cacadores"] #monsterGrid,body[data-view="calculadora"] .hero,body[data-view="calculadora"] .stats,body[data-view="calculadora"] .toolbar,body[data-view="calculadora"] .subbar,body[data-view="calculadora"] #monsterGrid,body[data-view="receitas"] .hero,body[data-view="receitas"] .stats,body[data-view="receitas"] .toolbar,body[data-view="receitas"] .subbar,body[data-view="receitas"] #monsterGrid{display:none!important}
 body:not([data-view="calculadora"]) #calculatorPanel{display:none!important}
+body:not([data-view="receitas"]) #receitasPanel{display:none!important}
 
 /* v6.0: franquias escondidas atrás do botão Trocar de jogo */
 .app{grid-template-columns:minmax(0,1fr)!important}
@@ -54,8 +55,8 @@ html[data-modo="simples"] .detalhe-extra{display:none!important}
 html[data-modo="simples"] .simples-resumo{display:block}
 html[data-modo="simples"] .monster .meta,html[data-modo="simples"] .monster [data-seticon]{display:none!important}
 html[data-modo="simples"] .weakbar .sourcechip,html[data-modo="simples"] .weakbar .weakchip:not(.principal){display:none!important}
-html[data-modo="simples"] #snsPanel .sns-mats2,html[data-modo="simples"] #snsPanel .sns-fonte{display:none!important}
-html[data-modo="simples"] #equipPanel .eq-peca-detalhe,html[data-modo="simples"] #equipPanel .eq-card-deco,html[data-modo="simples"] #equipPanel .eq-card-talisman,html[data-modo="simples"] #equipPanel .eq-set-numeros,html[data-modo="simples"] #equipPanel .eq-farm,html[data-modo="simples"] #equipPanel .eq-skill-inativa{display:none!important}
+/* v7.6: materiais de armas/armaduras aparecem também no Simples (pedido do Yuri) */
+html[data-modo="simples"] #equipPanel .eq-card-deco,html[data-modo="simples"] #equipPanel .eq-card-talisman,html[data-modo="simples"] #equipPanel .eq-skill-inativa{display:none!important}
 
 /* v6.2: tela Monster Dex limpa; ferramentas recolhidas no menu */
 .ferramentas-box{margin-top:16px;border-top:1px solid var(--border);padding-top:14px}
@@ -170,6 +171,20 @@ dialog{border:1px solid #56756d;border-radius:17px;background:#10232b;color:var(
 .eq-card{border:1px solid #36575d;background:#142a31;border-radius:12px;padding:13px 15px;margin:0 0 12px;line-height:1.55;font-size:13px}
 .eq-card h3{margin:2px 0 8px}.eq-card h4{margin:14px 0 6px}
 .eq-wrow{padding:3px 0;font-size:13px;line-height:1.5}
+.eq-peca-mats{color:#ffd98a;font-size:13px;line-height:1.55;margin:8px 0 2px}
+.rec-controls{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:12px 0}
+.rec-controls label{font-size:13px;font-weight:700}
+.rec-controls select,.rec-controls input[type="search"]{display:block;margin-top:4px;padding:10px;border-radius:10px;border:2px solid #27424c;background:#0d212b;color:#e8f4f8;font-size:15px}
+.rec-controls input[type="search"]{min-width:min(320px,80vw)}
+.rec-chips{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.rec-chip{padding:8px 12px;border-radius:999px;border:2px solid #27424c;background:#102a36;color:#e8f4f8;font-weight:700;cursor:pointer;font-size:13px}
+.rec-chip.ativa{background:#14532d;border-color:#7ee2a8}
+.rec-card{border:1px solid #36575d;background:#142a31;border-radius:12px;padding:12px 14px;margin:0 0 10px;line-height:1.55}
+.rec-card h3{margin:0 0 4px;font-size:17px}
+.rec-num{color:#9fc6d4;font-size:12px;font-weight:800}
+.rec-pct{float:right;background:#14532d;border:1px solid #2f7a55;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:800}
+.rec-ing{color:#ffd98a}
+.rec-fonte{color:#9fc6d4;font-size:13px}
 .eq-wname{background:none;border:none;color:var(--mint);font-weight:700;padding:0;text-align:left}
 .eq-wname:hover{text-decoration:underline}
 .eq-mark{color:var(--amber);font-weight:800;font-size:11px}.eq-mark.tgt{color:var(--blue)}
@@ -457,12 +472,13 @@ button.cac-item:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.5</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.6</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
   <button type="button" class="drawer-option" data-nav="armas" onclick="navIr('armas')">🌳 Árvore de armas<small>Todos os jogos e tipos, com acompanhamento de progresso</small></button>
   <button type="button" class="drawer-option" data-nav="armaduras" onclick="navIr('armaduras')">🛡 Armaduras<small>Peças, habilidades e montador de sets</small></button>
+  <button type="button" class="drawer-option" data-nav="receitas" onclick="navIr('receitas')">🧪 Receitas<small>Combinações de itens — começando pelo MHFU</small></button>
   <button type="button" class="drawer-option" data-nav="calculadora" onclick="navIr('calculadora')">🧮 Calculadora de dano<small>Pontos de dano de todos os jogos, com sua arma e seu set</small></button>
   <button type="button" class="drawer-option" data-nav="cacadores" onclick="navIr('cacadores')">👥 Caçadores<small>Perfil, busca de parceiros e salas de chat</small></button>
  </div>
@@ -584,9 +600,19 @@ function navIr(view){
 <div class="eq-row"><label>Jogo <select id="equipGame"></select></label></div>
 <div id="equipBody"></div>
 </section>
+<section id="receitasPanel" class="calc-panel hidden" aria-label="Receitas de combinação de itens">
+<div class="tiny">RECEITAS · COMBINAÇÕES DE ITENS</div><h2>🧪 Receitas</h2>
+<p class="calc-intro">O que combinar com o quê: item resultante, os dois ingredientes, a <strong>chance base de sucesso</strong> e, quando o Dex sabe, <strong>de qual monstro cai</strong> cada ingrediente. Começando pelo <strong>Monster Hunter Freedom Unite</strong> (lista completa, 172 receitas); os outros jogos entram nas próximas atualizações.</p>
+<div class="rec-controls">
+<label>Jogo <select id="recGame" aria-label="Jogo das receitas"></select></label>
+<label>Buscar item ou ingrediente <input type="search" id="recBusca" placeholder="Ex.: Mega Potion, Honey, Flashbug…" autocomplete="off"></label>
+</div>
+<div class="rec-chips" id="recCats" role="group" aria-label="Categoria da receita"></div>
+<div id="recBody" role="status"><p class="hint">Abra a aba para carregar as receitas…</p></div>
+</section>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v7.5 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v7.6 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -1372,7 +1398,7 @@ function dexDadosDaTela(view){
 }
 window.__dsantDadosDaTela=dexDadosDaTela;
 // --- Rotas por hash: #/mhfu/monoblos, #/mhfu, #/calculadora ... ---
-const ROTA_TELAS=['inicio','dex','armas','armaduras','calculadora','cacadores'];
+const ROTA_TELAS=['inicio','dex','armas','armaduras','receitas','calculadora','cacadores'];
 let rotaPendente=null,rotaIgnorarHash=false;
 function rotaSlug(n){return String(n||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
 function rotaParse(hash){
@@ -1554,7 +1580,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v7.5';
+const EQ_VERSION='v7.6';
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};
@@ -1631,7 +1657,8 @@ function eqArmorHtml(){
    +'</select></label>';
   const sel=set.pieces[part]?eqArmorById(set.pieces[part]):null;
   if(sel)h+='<p class="hint eq-peca-detalhe">Def '+sel.defense+(sel.defenseMax?'–'+sel.defenseMax:'')+' · Res F/Á/T/G/D: '+(sel.res||[]).join('/')+' · Slots: '+((sel.slots||[]).join('+')||'0')
-   +'<br>'+(sel.skills||[]).map(s=>eqEsc(s[0])+' '+(eqData.skillSystem==='points'?(s[1]>0?'+':'')+s[1]:'Lv'+s[1])).join(' · ')+'</p>';
+   +'<br>'+(sel.skills||[]).map(s=>eqEsc(s[0])+' '+(eqData.skillSystem==='points'?(s[1]>0?'+':'')+s[1]:'Lv'+s[1])).join(' · ')+'</p>'
+   +'<p class="eq-peca-mats"><strong>🧱 Materiais para forjar:</strong><br>'+eqMatsHtml(sel.mats)+(sel.cost?'<br><span class="hint">Custo: '+Number(sel.cost).toLocaleString('pt-BR')+'z</span>':'')+'</p>';
   h+='</div>';
  }
  // Decorações
@@ -1639,7 +1666,7 @@ function eqArmorHtml(){
  h+='<div class="eq-card eq-card-deco"><strong>Decorações</strong><div class="eq-row"><select id="eqDecoPick">'
   +decos.map(d=>'<option value="'+d.id+'">'+eqEsc(d.name)+' ('+d.slots+' slot'+(d.slots>1?'s':'')+(d.kind?', '+d.kind:'')+') — '+(d.skills||[]).map(s=>eqEsc(s[0])+' '+(eqData.skillSystem==='points'?(s[1]>0?'+':'')+s[1]:'Lv'+s[1])).join(', ')+'</option>').join('')
   +'</select><button class="btn small" data-eq-deco-add="1">Adicionar</button></div>'
-  +set.decos.map((id,i)=>{const d=eqDecoById(id);return d?'<div class="eq-wrow">'+eqEsc(d.name)+' <button class="btn small ghost" data-eq-deco-del="'+i+'">remover</button></div>':''}).join('')
+  +set.decos.map((id,i)=>{const d=eqDecoById(id);return d?'<div class="eq-wrow">'+eqEsc(d.name)+' <button class="btn small ghost" data-eq-deco-del="'+i+'">remover</button><br><span class="hint">🧱 '+eqMatsHtml(d.mats)+'</span></div>':''}).join('')
   +'</div>';
  // Talismã manual
  const ch=set.charm;
@@ -1716,6 +1743,7 @@ function eqSetSummaryHtml(){
   +'</div>';
 }
 function eqOpenEquip(){
+ const rec=$('receitasPanel');if(rec)rec.classList.add('hidden');
  const sp=$('snsPanel');if(sp)sp.classList.add('hidden');
  const cac=$('cacadoresPanel');if(cac)cac.classList.add('hidden');
  const calc=$('calculatorPanel');if(calc)calc.classList.add('hidden');
@@ -1831,7 +1859,8 @@ function arvResumo(w){
   +(((w.slots||[]).length)?(' · Slots '+(w.slots.join('+'))):'')+'</span>';
 }
 function arvMatsHtml(rec,rotulo){
- if(!rec||!rec.mats||!rec.mats.length)return '';
+ if(!rec)return '';
+ if(!rec.mats||!rec.mats.length)return '<div class="sns-mats2"><strong>'+rotulo+':</strong> <span class="hint">sem materiais listados na fonte</span>'+(rec.cost?(' · '+Number(rec.cost).toLocaleString('pt-BR')+'z'):'')+'</div>';
  let h='<div class="sns-mats2"><strong>'+rotulo+':</strong> '
   +rec.mats.map(function(m){return arvEsc(m[0])+' ×'+arvEsc(m[1]);}).join(', ')
   +(rec.cost?(' · '+Number(rec.cost).toLocaleString('pt-BR')+'z'):'')+'</div>';
@@ -2128,6 +2157,7 @@ function arvInit(){
 }
 function snsOpen(){
  const panel=document.getElementById('snsPanel');
+ const rec=document.getElementById('receitasPanel');if(rec)rec.classList.add('hidden');
  const eq=document.getElementById('equipPanel');if(eq)eq.classList.add('hidden');
  const cac=document.getElementById('cacadoresPanel');if(cac)cac.classList.add('hidden');
  const calc=document.getElementById('calculatorPanel');if(calc)calc.classList.add('hidden');
@@ -2135,6 +2165,128 @@ function snsOpen(){
  arvInit();
  if(!arvData&&!arvCarregando&&!arvErro)arvLoad(arvGame);
  else arvRenderConteudo();
+ if(panel&&panel.scrollIntoView)panel.scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+
+/* ===== Receitas de combinação (v7.6) — começando pelo MHFU =====
+   Dados sob demanda em data/receitas-<jogo>.json (172 combos do MHFU,
+   com % base e monstros-fonte dos ingredientes vindos do próprio Dex).
+   Outros jogos aparecem no seletor como "em breve", sem conteúdo inventado. */
+let recGame='mhfu',recData=null,recBusca='',recCat='todas',recErro=null,recCarregando=false,recInitFeito=false;
+const REC_JOGOS_PRONTOS={mhfu:true};
+function recEsc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function recInit(){
+ if(recInitFeito)return;
+ recInitFeito=true;
+ const sel=document.getElementById('recGame');
+ if(sel){
+  sel.innerHTML=EQ_GAMES.map(function(g){
+   const pronto=!!REC_JOGOS_PRONTOS[g.id];
+   return '<option value="'+recEsc(g.id)+'"'+(pronto?'':' disabled')+'>'+recEsc(g.label)+(pronto?'':' — em breve')+'</option>';
+  }).join('');
+  sel.value=recGame;
+  sel.addEventListener('change',function(){recLoad(sel.value);});
+ }
+ const busca=document.getElementById('recBusca');
+ if(busca)busca.addEventListener('input',function(){recBusca=busca.value;recRender();});
+ const cats=document.getElementById('recCats');
+ if(cats)cats.addEventListener('click',function(ev){
+  const b=ev.target&&ev.target.closest?ev.target.closest('[data-rec-cat]'):null;
+  if(!b)return;
+  recCat=b.getAttribute('data-rec-cat');
+  recRender();
+ });
+ const body=document.getElementById('recBody');
+ if(body)body.addEventListener('click',function(ev){
+  const t=ev.target&&ev.target.closest?ev.target.closest('[data-rec-retry],[data-rec-monster]'):null;
+  if(!t)return;
+  if(t.hasAttribute('data-rec-retry'))recLoad(recGame);
+  else recGoMonster(t.getAttribute('data-rec-monster'));
+ });
+}
+async function recLoad(game){
+ recGame=game;recErro=null;recCarregando=true;recData=null;
+ recRender();
+ try{
+  const r=await fetch('data/receitas-'+game+'.json?v=1');
+  if(!r.ok)throw new Error('HTTP '+r.status);
+  recData=await r.json();
+  recCarregando=false;
+  recRender();
+ }catch(e){
+  recCarregando=false;recErro=e;
+  recRender();
+ }
+}
+function recGoMonster(name){
+ try{
+  const dex=window.__dsantDex;
+  if(dex&&dex.gameMap[recGame]){
+   dex.core.selected=recGame;dex.core.global=false;
+   const s=document.getElementById('search');if(s)s.value=name;
+   if(typeof navIr==='function')navIr('dex');
+   dex.render();
+   const g=document.getElementById('monsterGrid');if(g)g.scrollIntoView({behavior:'smooth'});
+  }
+ }catch(e){}
+ return false;
+}
+function recFonteHtml(item){
+ const fontes=(recData&&recData.fontes)||{};
+ const src=fontes[item];
+ if(!src||!src.length)return '';
+ return ' <span class="rec-fonte">← '+src.map(function(m){
+  return '<button type="button" class="eq-wname" data-rec-monster="'+recEsc(m)+'">'+recEsc(m)+'</button>';
+ }).join(', ')+'</span>';
+}
+function recRender(){
+ const catsBox=document.getElementById('recCats');
+ const body=document.getElementById('recBody');
+ if(!body)return;
+ const cats=[['todas','Todas']].concat((recData&&recData.categorias)||[]);
+ if(catsBox)catsBox.innerHTML=cats.map(function(c){
+  return '<button type="button" class="rec-chip'+(recCat===c[0]?' ativa':'')+'" data-rec-cat="'+recEsc(c[0])+'">'+recEsc(c[1])+'</button>';
+ }).join('');
+ if(recCarregando){body.innerHTML='<p class="hint">Carregando receitas…</p>';return;}
+ if(recErro){
+  body.innerHTML='<div class="arv-erro"><strong>⚠ Não consegui carregar as receitas.</strong><br>'
+   +'Falha ao buscar <code>data/receitas-'+recEsc(recGame)+'.json</code> ('+recEsc(recErro.message||recErro)+'). '
+   +'Se você abriu o app como arquivo local (offline), esta tela precisa do site publicado ou da pasta <code>data/</code> ao lado do HTML. '
+   +'O restante do Dex continua funcionando.<br>'
+   +'<button type="button" class="sns-acao" data-rec-retry="1">↻ Tentar de novo</button></div>';
+  return;
+ }
+ if(!recData){body.innerHTML='<p class="hint">Abra a aba para carregar as receitas…</p>';return;}
+ const q=recBusca.trim().toLowerCase();
+ const lista=recData.receitas.filter(function(r){
+  if(recCat!=='todas'&&r.categoria!==recCat)return false;
+  if(!q)return true;
+  return (r.produto+' '+r.ing1+' '+r.ing2).toLowerCase().indexOf(q)>=0;
+ });
+ let h='<p class="hint"><strong>'+recEsc(recData.title||recGame)+'</strong> · '+lista.length+' receita(s)'
+  +(q?' para “'+recEsc(recBusca.trim())+'”':'')+' de '+recData.receitas.length+'. '
+  +'A % é a chance base: Book of Combos e a habilidade Combine Success aumentam.</p>';
+ if(recData.note)h+='<p class="hint">⚠ '+recEsc(recData.note)+'</p>';
+ if(!lista.length)h+='<p class="hint">Nenhuma receita com esse nome ou ingrediente. Tente o nome em inglês, como aparece no jogo (ex.: Honey, Flashbug).</p>';
+ h+=lista.map(function(r){
+  return '<div class="rec-card"><span class="rec-pct">'+r.pct+'%</span>'
+   +'<h3><span class="rec-num">#'+r.n+'</span> '+recEsc(r.produto)+(r.qty&&r.qty!=='1'?' <span class="hint">rende ×'+recEsc(r.qty)+'</span>':'')+'</h3>'
+   +'<div class="rec-ing">'+recEsc(r.ing1)+' ×1'+recFonteHtml(r.ing1)+'<br>+ '+recEsc(r.ing2)+' ×1'+recFonteHtml(r.ing2)+'</div>'
+   +'</div>';
+ }).join('');
+ if(recData.credit)h+='<p class="hint">'+recEsc(recData.credit)+'</p>';
+ body.innerHTML=h;
+}
+function recOpen(){
+ const panel=document.getElementById('receitasPanel');
+ ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel'].forEach(function(id){
+  const el=document.getElementById(id);if(el)el.classList.add('hidden');
+ });
+ if(panel)panel.classList.remove('hidden');
+ recInit();
+ if(!recData&&!recCarregando&&!recErro)recLoad(recGame);
+ else recRender();
  if(panel&&panel.scrollIntoView)panel.scrollIntoView({behavior:'smooth',block:'start'});
 }
 
@@ -2175,7 +2327,9 @@ function navIr(view){
  const eq=document.getElementById('equipPanel');
  const cac=document.getElementById('cacadoresPanel');
  const calc=document.getElementById('calculatorPanel');
+ const rec=document.getElementById('receitasPanel');
  const btn=document.getElementById('equipBtn');
+ if(view!=='receitas'&&rec)rec.classList.add('hidden');
  if(view==='inicio'){
   if(sp)sp.classList.add('hidden');
   if(eq)eq.classList.add('hidden');
@@ -2209,6 +2363,14 @@ function navIr(view){
   if(!eqData){eqLoad(eqGame||'mhfu');}
   else{eqRender();}
   panel.scrollIntoView({behavior:'smooth',block:'start'});
+ }else if(view==='receitas'){
+  if(sp)sp.classList.add('hidden');
+  if(eq)eq.classList.add('hidden');
+  if(cac)cac.classList.add('hidden');
+  if(calc)calc.classList.add('hidden');
+  if(btn)btn.classList.remove('primary');
+  if(typeof recOpen==='function')recOpen();
+  else if(rec){rec.classList.remove('hidden');rec.scrollIntoView({behavior:'smooth',block:'start'});}
  }else if(view==='calculadora'){
   if(sp)sp.classList.add('hidden');
   if(eq)eq.classList.add('hidden');
