@@ -1,1 +1,1614 @@
-{"versao":"v7.10","jogos":[{"id":"mhfu","label":"Monster Hunter Freedom Unite (MHFU)","sistema":"Felyne Comrade","resumo":"Gatos parceiros que acompanham o caçador em missões solo: lutam com arma ou bombas, coletam itens, usam habilidades de suporte e evoluem com nível, treino e afeição. Nomes em inglês como no jogo; explicações próprias em pt-BR.","comoFunciona":[{"titulo":"Contratar seu amigato","texto":"Com a velhinha Felyne (Cat Granny) na beira da vila de Pokke, a mesma que arranja os Felyne Chefs da cozinha. A lista de candidatos muda com o tempo/missões, então vale olhar de novo depois de caçar. Contratar custa zenny ('desde que possa pagar', diz o guia oficial), mas nenhuma fonte consultada informa o valor exato nem se ele varia por nível do gato. Não inventar número: marcar como a confirmar no jogo."},{"titulo":"Quantos gatos você pode ter","texto":"Dá para ter até 13 comrades: 3 ativos (regulares), que treinam e podem ser escolhidos para a missão, e 10 de reserva, guardados. Só 1 gato vai com o caçador por missão; os outros ativos ficam treinando na cozinha enquanto isso."},{"titulo":"Levar na missão","texto":"O gato escolhido no Comrade Board (quadro azul na Felyne Kitchen, dentro da casa) acompanha o caçador automaticamente nas missões solo: missões da vila (Elder/Felyne Elder) e do Gathering Hall em modo offline. Ele não entra em multiplayer, Training School, Treasure Hunters Quests nem em missões especiais/de monstros gigantes (ex.: Lao-Shan Lung, Shen Gaoren, Yama Tsukami). A lista de exceções vem do texto interno do jogo (Hunter Trivia) e de respostas de jogadores; há divergência sobre Fatalis, por isso ele não foi incluído como exceção confirmada."},{"titulo":"Na caçada","texto":"O gato age sozinho: ataca conforme a personalidade, coleta itens em pontos de coleta, pode ficar parado ou dormir de vez em quando, ajuda o caçador atordoado (empurrando para acordar) e, com afeição alta, ajuda mais e atrapalha menos. Os itens que ele coleta/rouba vão para o caçador no fim da missão."},{"titulo":"Níveis (1 a 20)","texto":"Entre 1 e 3, conforme o progresso do caçador no jogo (chef convertido para comrade começa no nível 1). Ganhando experiência ao ir em missões com o caçador e ao treinar na cozinha; cada nível aumenta vida, ataque, defesa e chance de guarda, e certos níveis liberam habilidades novas. Valores base (sem treino, sem bônus de afeição e sem habilidades) de um guia de fã; os tetos de nível 20 (ataque 100, defesa 160) batem com o guia oficial. A vida máxima não é exibida diretamente na ficha do jogo."},{"titulo":"Pontos e habilidades","texto":"Ao concluir missões com o gato (guias calculam cerca de 1% dos Guild Points da missão, com mínimo de 2 pontos) e com o treino Meditation (+2 por missão). Pagando o custo em pontos de cada habilidade no Comrade Board. Depois de escolhida, a habilidade ainda leva algumas missões para ser aprendida de fato (guias estimam: custo até 49 = 1 missão; 50-99 = 2 missões; 100+ = 3 missões; missões só de coleta não contam). No máximo 3 habilidades por gato ao mesmo tempo. Desaprender uma habilidade já aprendida devolve metade dos pontos gastos. Só dá para ter uma habilidade de elemento/status na arma por vez (Element Atk ou Status Atk); trocar exige desaprender a anterior. Fórmulas e tempos de aprendizado vêm de guia de fã; o limite de 3 e a devolução parcial ao desaprender são confirmados pelo texto interno do jogo."},{"titulo":"Arma e roupa do gato","texto":"No MHFU não se forja nem se equipa arma/armadura para o gato (isso só veio em jogos seguintes). Cada gato já nasce com um tipo de arma, Slash (corte, pode cortar cauda) ou Strike/Impact (impacto, ajuda a atordoar), que não muda. O visual da arma muda sozinho conforme o ataque do gato cresce. A roupa/armadura que ele veste é só aparência e não altera ataque nem defesa; algumas roupas especiais vieram de conteúdo para download. A faixa de ataque em que o visual da arma muda é citada por um guia de fã (mudanças por volta de 150 e 300 de ataque); os nomes de arma desse guia não são nomes oficiais do jogo e foram omitidos."},{"titulo":"Afeição (corações)","texto":"Fondness (afeição/lealdade, mostrada em corações) 0 a 5 corações na tela; por baixo é um número de 0 a 7000. Gato contratado com a velhinha já começa com 2 corações; gato recebido de outro caçador (Comrade Broadcast) começa do zero. Levando o gato em missões (guias calculam cerca de 10% dos Guild Points da missão virando pontos de afeição) e com o treino Rest (+5 por missão). Quanto mais corações, mais o gato ajuda (flautas, armadilha, socorro ao caçador) e menos fica parado/dormindo ou atrapalha. Com 5 corações, ganha +20 de ataque e +20 de defesa; gatos ativos com 5 corações também multiplicam o efeito do treino dos outros (1 gato = x2; 2 = x2,5; 3 = x3, segundo o guia oficial). Divergência no valor inicial: o guia oficial diz 3500 pontos; o guia do GameFAQs diz 2500. Ambos correspondem a 2 corações pelos limiares citados. Limiares e fórmulas são de fonte única de fã; escala 0-7000, bônus de 5 corações e multiplicador de treino são do guia oficial."},{"titulo":"Quando o gato cai","texto":"O gato não morre de verdade. Ao perder vida, ele se enterra no chão para se recuperar e volta depois de um tempo; o momento de recuar e a velocidade de recuperação dependem da personalidade. Se a vida zerar, ele desmaia enterrado e retorna mais tarde na mesma missão (a recuperação de desmaio é mais lenta que a de recuo). Exceção: com Risk Breaker Technique, se desmaiar ele não volta naquela missão. Números finos de regeneração (ex.: HP por segundo) aparecem só em resposta de fórum e não foram incluídos como fato."},{"titulo":"Tetos de atributo","texto":"No nível 20, a base é ataque 100 e defesa 160; com 5 corações, +20 em cada (120/180); o treino pode somar até +200 distribuídos entre ataque e defesa, ou seja, ataque+defesa têm teto conjunto de 500. Treinar um lado no teto passa a tirar do outro."},{"titulo":"Troca e conversão","texto":"Dá para enviar/receber comrades de outros caçadores (Comrade Broadcast, parecido com trocar Guild Cards) e converter um gato entre Felyne Chef e Felyne Comrade no quadro da cozinha."}],"personalidades":[{"nome":"Average","pt":"Equilibrado","detalhe":"Preferência: Balanced (Equilibrado) · Alvo: Sem preferência (grandes e pequenos) · Recuperação: Normal","efeito":"O gato equilibrado: alterna arma e bomba em proporção parecida e ataca o monstro que estiver por perto, sem foco fixo.","confianca":"alta"},{"nome":"Bomb Lover","pt":"Louco por bombas","detalhe":"Preferência: Bombs Only (Só bombas) · Alvo: Sem preferência (grandes e pequenos) · Recuperação: Normal","efeito":"Só usa bombas, nunca a arma. Bom para dano de bomba constante, mas a explosão também pode acertar o caçador.","confianca":"alta"},{"nome":"Prefer Bombs","pt":"Prefere bombas","detalhe":"Preferência: Mainly Bombs (Principalmente bombas) · Alvo: Sem preferência (grandes e pequenos) · Recuperação: Normal","efeito":"Usa bombas na maior parte do tempo e a arma só de vez em quando.","confianca":"media"},{"nome":"Prefer Weapon","pt":"Prefere arma","detalhe":"Preferência: Mainly Weapon (Principalmente arma) · Alvo: Sem preferência (grandes e pequenos) · Recuperação: Normal","efeito":"Usa a arma na maior parte do tempo e bomba só de vez em quando.","confianca":"media"},{"nome":"Weapon Lover","pt":"Louco por arma","detalhe":"Preferência: Weapon Only (Só arma) · Alvo: Sem preferência (grandes e pequenos) · Recuperação: Normal","efeito":"Só usa a arma, nunca bomba. Comportamento previsível e sem risco de explodir o caçador.","confianca":"alta"},{"nome":"Foolhardy","pt":"Temerário","detalhe":"Preferência: Mainly Weapon (Principalmente arma) · Alvo: Principalmente monstros grandes · Recuperação: Muito lenta","efeito":"Valente demais: prefere a arma, vai atrás do monstro grande e demora muito para se enterrar e se curar, ficando mais tempo em perigo.","confianca":"media"},{"nome":"Brave","pt":"Corajoso","detalhe":"Preferência: Mainly Weapon (Principalmente arma) · Alvo: Principalmente monstros grandes · Recuperação: Lenta","efeito":"Prefere a arma e o monstro grande, e se cura com calma: fica em combate mais tempo que a média antes de recuar.","confianca":"alta"},{"nome":"Cautious","pt":"Cauteloso","detalhe":"Preferência: Mainly Bombs (Principalmente bombas) · Alvo: Principalmente monstros pequenos · Recuperação: Rápida","efeito":"Cauteloso: prefere bombas, mira mais nos monstros pequenos e se enterra para se curar cedo (o guia oficial exemplifica recuo com cerca de 70% da vida).","confianca":"media"},{"nome":"Cowardly","pt":"Medroso","detalhe":"Preferência: Mainly Bombs (Principalmente bombas) · Alvo: Principalmente monstros pequenos · Recuperação: Muito rápida","efeito":"Medroso: prefere bombas, foca nos monstros pequenos e recua para se curar mais cedo/rápido que todos. Útil como suporte que quase sempre está de pé.","confianca":"alta"},{"nome":"Aims Large","pt":"Mira nos grandes","detalhe":"Preferência: Mainly Bombs (Principalmente bombas) · Alvo: Somente monstros grandes · Recuperação: Normal","efeito":"Ignora os monstros pequenos e só ataca o grande, usando principalmente bombas. É uma das duas versões do Aims Large.","confianca":"media"},{"nome":"Aims Large","pt":"Mira nos grandes","detalhe":"Preferência: Mainly Weapon (Principalmente arma) · Alvo: Somente monstros grandes · Recuperação: Normal","efeito":"Ignora os monstros pequenos e só ataca o grande, usando principalmente a arma. É uma das duas versões do Aims Large.","confianca":"media"},{"nome":"Aims Small","pt":"Mira nos pequenos","detalhe":"Preferência: Mainly Bombs (Principalmente bombas) · Alvo: Somente monstros pequenos · Recuperação: Normal","efeito":"Só ataca monstros pequenos, usando principalmente bombas: limpa a área para o caçador focar no grande. É uma das duas versões do Aims Small.","confianca":"media"},{"nome":"Aims Small","pt":"Mira nos pequenos","detalhe":"Preferência: Mainly Weapon (Principalmente arma) · Alvo: Somente monstros pequenos · Recuperação: Normal","efeito":"Só ataca monstros pequenos, usando principalmente a arma. É uma das duas versões do Aims Small.","confianca":"media"},{"nome":"Double KO","pt":"KO duplo","detalhe":"Preferência: Bombs Only (Só bombas) · Alvo: Somente monstros grandes · Recuperação: Muito lenta","efeito":"Só bomba e só no monstro grande, sem pressa nenhuma de se curar: o perfil de maior dano de bomba e também o que mais fica exposto.","confianca":"alta"},{"nome":"Scrapper","pt":"Briguento","detalhe":"Preferência: Weapon Only (Só arma) · Alvo: Prioriza monstros pequenos (ataca o grande se não houver pequeno por perto) · Recuperação: Normal","efeito":"Brigão de arma: nunca usa bomba e, havendo monstro pequeno e grande na área, vai primeiro no pequeno.","confianca":"media"},{"nome":"Peace-loving","pt":"Pacífico","detalhe":"Preferência: Doesn't Attack (Não ataca) · Alvo: Não ataca · Recuperação: Normal","efeito":"Não ataca monstro nenhum: acompanha, coleta e usa habilidades de suporte (flautas, armadilha), sem atrapalhar a mira do caçador.","confianca":"media"}],"personalidadesNota":"São 14 nomes de temperamento exibidos, mas 16 combinações reais: Aims Large e Aims Small existem em versão Mainly Bombs e Mainly Weapon. Cada personalidade combina preferência de ataque, tamanho de monstro alvo e comportamento de recuperação (quando/como rápido se enterra para se curar). Personalidade e preferência nunca mudam depois de contratar.","preferencias":[{"nome":"Balanced","pt":"Equilibrado","efeito":"Alterna arma e bomba em proporção parecida."},{"nome":"Bombs Only","pt":"Só bombas","efeito":"Só usa bombas."},{"nome":"Mainly Bombs","pt":"Principalmente bombas","efeito":"Principalmente bombas, arma de vez em quando."},{"nome":"Mainly Weapon","pt":"Principalmente arma","efeito":"Principalmente arma, bomba de vez em quando."},{"nome":"Weapon Only","pt":"Só arma","efeito":"Só usa a arma."},{"nome":"Doesn't Attack","pt":"Não ataca","efeito":"Não ataca; só suporte e coleta."}],"tiposArma":[{"nome":"Slash","pt":"Corte","efeito":"Dano de corte; pode ajudar a cortar cauda de monstro."},{"nome":"Strike","pt":"Impacto","efeito":"Dano de impacto; ajuda a atordoar (KO) monstros."}],"campos":[{"campo":"nome","nome":"Name","descricao":"Nome sorteado de uma lista do jogo (o guia oficial fala em 192 nomes); não dá para renomear no jogo."},{"campo":"nivel","nome":"Level (Lv)","descricao":"Nível do gato, de 1 a 20."},{"campo":"ataque","nome":"Attack","descricao":"Ataque exibido na ficha; sobe com nível, treino Dumbbells/Forms, afeição máxima e habilidades."},{"campo":"defesa","nome":"Defense","descricao":"Defesa exibida na ficha; sobe com nível, treino Sit-Ups/Forms, afeição máxima e habilidades."},{"campo":"vida","nome":"Health (não exibida diretamente)","descricao":"Vida máxima cresce com o nível (cerca de 100 no nível 1 a 130 no nível 20, antes de bônus); o jogo não mostra o número na ficha, então no cadastro é campo opcional/estimado."},{"campo":"afeicaoCoracoes","nome":"Fondness","descricao":"Afeição/lealdade em corações, de 0 a 5."},{"campo":"personalidade","nome":"Temperament","descricao":"Temperamento do gato (14 nomes exibidos; 16 combinações contando as duas versões de Aims Large e Aims Small). Define alvo, preferência de ataque e recuperação. Nunca muda."},{"campo":"preferenciaDeAtaque","nome":"Attack Preference","descricao":"Como o gato ataca: Balanced, Bombs Only, Mainly Bombs, Mainly Weapon, Weapon Only ou Doesn't Attack. Vem amarrada à personalidade e nunca muda."},{"campo":"tipoDeArma","nome":"Weapon Type","descricao":"Slash (corte) ou Strike/Impact (impacto, ajuda no atordoamento). Nunca muda e não é equipável."},{"campo":"corPelagem","nome":"Color (visual, sem nome na ficha)","descricao":"Cor/padrão da pelagem, visível no gato e na ficha, mas sem nome exibido no jogo. Lista de padrões observados em fonte de códigos incluída abaixo só como referência."},{"campo":"status","nome":"Active / Reserve","descricao":"Ativo (regular, até 3: treina e pode ir em missão) ou reserva (guardado, até 10)."},{"campo":"treinamentoAtual","nome":"Training","descricao":"Regime de treino selecionado no Comrade Board (um dos 6 treinamentos)."},{"campo":"pontosDeHabilidade","nome":"Comrade Points","descricao":"Saldo de pontos para aprender habilidades."},{"campo":"habilidades","nome":"Comrade Skills","descricao":"Até 3 habilidades aprendidas/aprendendo ao mesmo tempo."},{"campo":"voz","nome":"—","descricao":"Nenhuma fonte consultada indica campo de voz selecionável ou exibido para comrades no MHFU; não incluir como campo do jogo sem confirmar na tela do usuário."}],"treinamentos":[{"nome":"Hand-to-Hand","pt":"Combate corpo a corpo","efeito":"Foco em experiência: o gato ganha experiência extra a cada missão concluída (valor citado: +10 de EXP), subindo de nível mais rápido.","custo":"Sem custo em zenny conhecido; ocupa o regime de treino do gato e o efeito é aplicado ao voltar de uma missão.","requisito":"Nenhum requisito de nível conhecido; definido no Comrade Board da Felyne Kitchen.","duracao":"Contínuo enquanto estiver selecionado; rende a cada missão concluída.","nota":"O valor numérico (+10) vem de um único guia de fã; o efeito geral é confirmado por três fontes.","confianca":"media"},{"nome":"Dumbbells","pt":"Halteres","efeito":"Foco em ataque: aumenta o ataque do gato a cada missão concluída (valor citado: +2 de ataque).","custo":"Sem custo em zenny conhecido; ocupa o regime de treino do gato.","requisito":"Nenhum requisito de nível conhecido.","duracao":"Contínuo enquanto estiver selecionado; rende a cada missão concluída, respeitando o teto conjunto de ataque+defesa.","nota":"Grafia 'Dumbells' aparece em algumas fontes. Valor numérico de fonte única; guias relatam ganho menor (+1) em alguns casos, sem explicação confirmada.","confianca":"media"},{"nome":"Sit-Ups","pt":"Abdominais","efeito":"Foco em defesa: aumenta a defesa do gato a cada missão concluída (valor citado: +2 de defesa).","custo":"Sem custo em zenny conhecido; ocupa o regime de treino do gato.","requisito":"Nenhum requisito de nível conhecido.","duracao":"Contínuo enquanto estiver selecionado; rende a cada missão concluída, respeitando o teto conjunto de ataque+defesa.","nota":"Valor numérico de fonte única; guias relatam ganho menor (+1) em alguns casos, sem explicação confirmada.","confianca":"media"},{"nome":"Forms","pt":"Formas (kata)","efeito":"Equilibrado: aumenta ataque e defesa ao mesmo tempo, mais devagar que os treinos focados (valores citados: +1 de ataque e +1 de defesa por missão).","custo":"Sem custo em zenny conhecido; ocupa o regime de treino do gato.","requisito":"Nenhum requisito de nível conhecido.","duracao":"Contínuo enquanto estiver selecionado; rende a cada missão concluída.","nota":"Valores numéricos de fonte única.","confianca":"media"},{"nome":"Meditation","pt":"Meditação","efeito":"Foco em pontos: o gato ganha Comrade Points extras ao concluir missões (valor citado: +2 pontos por missão), acelerando o aprendizado de habilidades.","custo":"Sem custo em zenny conhecido; ocupa o regime de treino do gato.","requisito":"Nenhum requisito de nível conhecido.","duracao":"Contínuo enquanto estiver selecionado; rende a cada missão concluída.","nota":"Valor numérico de fonte única.","confianca":"media"},{"nome":"Rest","pt":"Descanso","efeito":"Descanso: aumenta devagar a afeição (Fondness) do gato pelo caçador (valor citado: +5 pontos de afeição por missão). Indicado para gato recém-recebido de outro caçador, que começa com afeição baixa.","custo":"Sem custo em zenny conhecido; ocupa o regime de treino do gato.","requisito":"Nenhum requisito de nível conhecido.","duracao":"Contínuo enquanto estiver selecionado; rende a cada missão concluída.","nota":"Também citado como 'Break' em guia de fã. Valor numérico de fonte única.","confianca":"media"}],"habilidades":[{"nome":"Flute","pt":"Flauta (isca)","efeito":"Toca uma flauta que chama a atenção dos monstros da área para o gato, funcionando como isca para tirar o foco do caçador.","custo":"20 pontos","tipo":"ativa","requisito":"Disponível desde o início.","nota":"A afeição influencia esta habilidade.","confianca":"alta"},{"nome":"Demon Flute","pt":"Flauta demoníaca","efeito":"Toca uma melodia que aumenta o ataque do caçador e do gato (+10 de ataque base, por cerca de 3 minutos).","custo":"60 pontos","tipo":"ativa","requisito":"Disponível desde o início.","nota":"A afeição influencia esta habilidade.","confianca":"alta"},{"nome":"Armor Flute","pt":"Flauta de armadura","efeito":"Toca uma melodia que aumenta a defesa do caçador e do gato (+40 de defesa, por cerca de 3 minutos).","custo":"60 pontos","tipo":"ativa","requisito":"Disponível desde o início.","nota":"A afeição influencia esta habilidade.","confianca":"alta"},{"nome":"Antidote Flute","pt":"Flauta antídoto","efeito":"Quando o caçador está envenenado, toca a flauta e cura o veneno do caçador e do próprio gato.","custo":"30 pontos","tipo":"ativa","requisito":"Disponível desde o início.","nota":"A afeição influencia esta habilidade.","confianca":"alta"},{"nome":"Health Flute","pt":"Flauta de cura","efeito":"Quando a vida do caçador cai para cerca de 80% ou menos, pode recuperar um pouco de vida do caçador e do gato (cerca de 20 de HP).","custo":"70 pontos","tipo":"ativa","requisito":"Disponível desde o início.","nota":"A afeição influencia esta habilidade.","confianca":"alta"},{"nome":"True Health Flute","pt":"Flauta de cura verdadeira","efeito":"Versão forte da flauta de cura: com a vida do caçador em cerca de 60% ou menos, pode recuperar cerca de 40 de HP do caçador e do gato.","custo":"120 pontos","tipo":"ativa","requisito":"Fondness (afeição) de 4 corações ou mais.","nota":"A afeição influencia esta habilidade.","confianca":"alta"},{"nome":"Element Atk Fire","pt":"Ataque elemental: fogo","efeito":"Os golpes de arma do gato passam a causar dano do elemento Fogo (valor elemental citado no guia oficial: 280).","custo":"15 pontos","tipo":"passiva","requisito":"Disponível desde o início.","nota":"","confianca":"alta"},{"nome":"Element Atk Water","pt":"Ataque elemental: água","efeito":"Os golpes de arma do gato passam a causar dano do elemento Água (valor elemental citado: 280).","custo":"15 pontos","tipo":"passiva","requisito":"Disponível desde o início.","nota":"","confianca":"alta"},{"nome":"Element Atk Ice","pt":"Ataque elemental: gelo","efeito":"Os golpes de arma do gato passam a causar dano do elemento Gelo (valor elemental citado: 280).","custo":"15 pontos","tipo":"passiva","requisito":"Disponível desde o início.","nota":"","confianca":"alta"},{"nome":"Element Atk Thunder","pt":"Ataque elemental: trovão","efeito":"Os golpes de arma do gato passam a causar dano do elemento Raio (valor elemental citado: 280).","custo":"15 pontos","tipo":"passiva","requisito":"Disponível desde o início.","nota":"","confianca":"alta"},{"nome":"Element Atk Dragon","pt":"Ataque elemental: dragão","efeito":"Os golpes de arma do gato passam a causar dano do elemento Dragão (valor elemental citado: 330, maior que os outros elementos).","custo":"30 pontos","tipo":"passiva","requisito":"Nível 7 do gato (o guia oficial também cita dados de download/bônus como alternativa).","nota":"","confianca":"media"},{"nome":"Elemental Attack Up","pt":"Ataque elemental aumentado","efeito":"Reforça o dano elemental dos golpes do gato (multiplicador citado: x1,125). Só vale junto de um Element Atk.","custo":"50 pontos","tipo":"passiva","requisito":"Caçar Rathian ou Rathalos com o gato presente.","nota":"","confianca":"alta"},{"nome":"Status Atk Poison","pt":"Ataque de status: veneno","efeito":"Os golpes de arma têm chance (citada como 1 em 3) de aplicar acúmulo de Veneno no monstro (valor citado: 380).","custo":"60 pontos","tipo":"passiva","requisito":"Caçar um monstro venenoso com o gato presente: Ioprey, Iodrome, Gypceros ou Chameleos.","nota":"","confianca":"media"},{"nome":"Status Atk Paralysis","pt":"Ataque de status: paralisia","efeito":"Os golpes de arma têm chance (citada como 1 em 3) de aplicar acúmulo de Paralisia (valor citado: 350).","custo":"60 pontos","tipo":"passiva","requisito":"Caçar Genprey, Gendrome, Cephadrome ou Khezu com o gato presente.","nota":"","confianca":"media"},{"nome":"Status Atk Sleep","pt":"Ataque de status: sono","efeito":"Os golpes de arma têm chance (citada como 1 em 3) de aplicar acúmulo de Sono (valor citado: 350).","custo":"60 pontos","tipo":"passiva","requisito":"Caçar Hypnocatrice, Plesioth, Basarios ou Gravios com o gato presente.","nota":"","confianca":"media"},{"nome":"Abn Status Attack Up","pt":"Ataque de status aumentado","efeito":"Reforça o acúmulo de status (veneno, paralisia e sono) dos golpes do gato (multiplicador citado: x1,125).","custo":"120 pontos","tipo":"passiva","requisito":"Caçar Plesioth, Lunastra ou Teostra com o gato presente.","nota":"","confianca":"alta"},{"nome":"Wind Negate","pt":"Anula vento","efeito":"O gato não é empurrado pelo vento das asas dos monstros (pressões de vento baixa e alta; não cobre o vento mais forte, tipo o de dragão ancião).","custo":"100 pontos","tipo":"passiva","requisito":"Nível 9 do gato.","nota":"","confianca":"media"},{"nome":"Earplugs","pt":"Tampões de ouvido","efeito":"O gato ignora os rugidos dos monstros, inclusive os rugidos fortes, sem ficar atordoado.","custo":"140 pontos","tipo":"passiva","requisito":"Caçar Yian Garuga ou Tigrex com o gato presente.","nota":"","confianca":"media"},{"nome":"Attack Up","pt":"Ataque aumentado","efeito":"Aumenta o ataque do gato em +20.","custo":"60 pontos","tipo":"passiva","requisito":"Caçar Yian Kut-Ku, Monoblos, Diablos, Rathalos ou Lavasioth com o gato presente.","nota":"","confianca":"media"},{"nome":"Defense Up","pt":"Defesa aumentada","efeito":"Aumenta a defesa do gato em +30.","custo":"90 pontos","tipo":"passiva","requisito":"Caçar Basarios ou Gravios com o gato presente.","nota":"","confianca":"alta"},{"nome":"Health Up","pt":"Vida aumentada","efeito":"Aumenta a vida máxima do gato (multiplicador citado: x1,2).","custo":"120 pontos","tipo":"passiva","requisito":"Caçar Congalala, Blangonga ou Rajang (inclusive o dourado) com o gato presente.","nota":"","confianca":"media"},{"nome":"Guard Percentage Up","pt":"Guarda mais frequente","efeito":"Aumenta a chance de o gato bloquear/defender um golpe em vez de tomar o dano cheio (bônus citado: +20% de chance de guarda).","custo":"70 pontos","tipo":"passiva","requisito":"Caçar Daimyo Hermitaur, Shogun Ceanataur ou Kushala Daora (inclusive variantes) com o gato presente.","nota":"","confianca":"media"},{"nome":"Hyperdrive","pt":"Hipervelocidade","efeito":"O gato se move e age mais rápido (velocidade de ação citada: x1,25), incluindo andar, desviar e coletar itens.","custo":"100 pontos","tipo":"passiva","requisito":"Caçar Kirin, Tigrex ou Nargacuga com o gato presente.","nota":"","confianca":"media"},{"nome":"Recovery Speed Inc","pt":"Recuperação mais rápida","efeito":"O gato se recupera mais rápido enquanto está enterrado se curando (velocidade de recuperação citada: x1,5).","custo":"130 pontos","tipo":"passiva","requisito":"Nível 18 do gato.","nota":"","confianca":"media"},{"nome":"Affinity Attack","pt":"Ataque com afinidade","efeito":"Os golpes de arma do gato ganham chance de acerto crítico; a chance cresce com a afeição (guias estimam algo em torno de 25-30%).","custo":"80 pontos","tipo":"passiva","requisito":"Nível 5 do gato.","nota":"A afeição influencia esta habilidade.","confianca":"media"},{"nome":"Rob 'em Blind","pt":"Rouba o monstro","efeito":"Ao acertar o monstro com a arma, o gato pode roubar um material dele para o caçador (no máximo 1 por espécie de monstro na missão; o rank da missão influencia a raridade).","custo":"100 pontos","tipo":"ativa","requisito":"Nível 10 do gato.","nota":"A afeição influencia esta habilidade.","confianca":"alta"},{"nome":"Trap Master","pt":"Mestre das armadilhas","efeito":"Diante de monstro médio/grande que pode cair em armadilha, o gato pode armar uma Shock Trap sozinho (até 5 por missão, com chance caindo a cada armadilha).","custo":"160 pontos","tipo":"ativa","requisito":"Nível 17 ou 18 do gato (fontes divergem).","nota":"A afeição influencia esta habilidade.","confianca":"media"},{"nome":"Bomb Strength Up","pt":"Bomba mais forte","efeito":"As bombas do gato ficam mais fortes (poder citado: x1,5).","custo":"150 pontos","tipo":"passiva","requisito":"Fondness (afeição) de 3 corações ou mais.","nota":"","confianca":"alta"},{"nome":"Bomb Dmg Reduction","pt":"Menos dano de bomba","efeito":"Reduz pela metade o dano de bomba que o gato recebe (inclusive das próprias bombas).","custo":"90 pontos","tipo":"passiva","requisito":"Nível 6 do gato.","nota":"","confianca":"media"},{"nome":"Lg Barrel-Bomb","pt":"Bomba de barril grande","efeito":"Às vezes, em vez da bombinha comum, o gato saca uma Large Barrel Bomb bem mais forte; a chance cresce com a afeição (teto citado: cerca de 15%).","custo":"140 pontos","tipo":"ativa","requisito":"Nível 13 do gato.","nota":"A afeição influencia esta habilidade.","confianca":"media"},{"nome":"Poison Negate","pt":"Anula veneno","efeito":"O gato fica imune a veneno.","custo":"30 pontos","tipo":"passiva","requisito":"Caçar monstro venenoso com o gato presente (fontes citam Ioprey/Iodrome; outras citam Gypceros ou Volganos).","nota":"","confianca":"media"},{"nome":"Clairvoyance","pt":"Clarividência","efeito":"Revela a posição dos monstros grandes no mapa, como um Psychoserum: no começo da missão e depois a cada cerca de 5 minutos, com chance ligada à afeição (não dispara com monstro em combate na mesma área).","custo":"70 pontos","tipo":"ativa","requisito":"Nível 8 do gato.","nota":"A afeição influencia esta habilidade.","confianca":"alta"},{"nome":"Say No to Gathering","pt":"Sem coleta","efeito":"O gato para de coletar itens e foca em lutar, ganhando +30 de ataque (com Attack Up junto, o bônus total citado é +50).","custo":"90 pontos","tipo":"passiva","requisito":"Nível 12 do gato.","nota":"","confianca":"alta"},{"nome":"Tireless","pt":"Incansável","efeito":"O gato não fica parado nem dorme em missão, agindo sem folga; em troca, a vida máxima cai para 75%.","custo":"80 pontos","tipo":"passiva","requisito":"Nível 15 do gato.","nota":"","confianca":"media"},{"nome":"Fall 7x, Get Up 8x","pt":"Cai 7, levanta 8","efeito":"Cada vez que o gato desmaia e volta para a luta, ele retorna com +10 de ataque, acumulando até 8 vezes na missão.","custo":"120 pontos","tipo":"passiva","requisito":"Nível 14 do gato.","nota":"","confianca":"alta"},{"nome":"Risk Breaker Technique","pt":"Técnica do risco","efeito":"O gato começa a missão com +50 de ataque e +50 de defesa, mas se desmaiar não volta mais naquela missão; ao cair, restaura 50 de HP do caçador uma última vez.","custo":"150 pontos","tipo":"passiva","requisito":"Nível 20 do gato.","nota":"","confianca":"media"}],"avisos":["Custo em zenny para contratar: nenhuma fonte consultada traz o valor; ficou null de propósito.","Afeição inicial do gato contratado: guia oficial 3500 pontos x guia do GameFAQs 2500 (ambos = 2 corações).","Trap Master: desbloqueio no nível 17 (guia oficial) x 18 (Neoseeker/GameFAQs); nome também aparece como Shock Trap.","Nomes de algumas habilidades divergem entre a tradução do guia oficial japonês e as listas em inglês do jogo (ex.: Tireless x Workaholic; Risk Breaker Technique x In a Corner; Recovery Speed Inc x Speedy Recovery). O campo nome usa a forma das listas em inglês e nomeAlternativoEmFontes guarda a outra.","Listas de monstros que destravam habilidades variam entre fontes; onde variam, a habilidade está com confianca media e a nota explica.","Scrapper: resumos divergem sobre o alvo; adotada a leitura reconciliada (prioriza pequenos, ataca grande se não houver pequeno).","Valores numéricos de treino, fórmulas de pontos/afeição e tabela de nível são de guias de fãs (confianca media), conferidos só nos tetos/endpoints contra o guia oficial.","Voz do gato: sem fonte; não afirmar que existe campo de voz no MHFU."],"fontes":[{"id":"guia-oficial-traduzido","titulo":"Felyne Comrades — tradução do guia oficial japonês de Monster Hunter Portable 2nd G (Enterbrain, 2008), págs. 122-132","url":"https://mh.mtwildwood.net/mhfu/comrades/","tipo":"tradução de guia oficial"},{"id":"neoseeker-skills","titulo":"Comrade Skills — Monster Hunter Wiki (Neoseeker)","url":"https://monsterhunter.neoseeker.com/wiki/Comrade_Skills","tipo":"wiki de fãs"},{"id":"neoseeker-comrade","titulo":"Felyne Comrade — Monster Hunter Wiki (Neoseeker)","url":"https://monsterhunter.neoseeker.com/wiki/Felyne_Comrade","tipo":"wiki de fãs"},{"id":"gamefaqs-violetkira","titulo":"Felyne Comrade Guide (GameFAQs), por VioletKIRA & Hikki, v1.2 (2008) — escrito a partir da versão japonesa","url":"https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/54799","tipo":"guia de fã"},{"id":"almars","titulo":"Comrade Board in Felyne Kitchen — Almar's Guides (MHFU)","url":"https://almarsguides.com/retro/walkthroughs/psp/games/monsterhunterfreedomunite/misc/felynekitchen/comradeboard/","tipo":"guia de fã"},{"id":"giantbomb","titulo":"Monster Hunter Freedom Unite — Giant Bomb Wiki (seção Felyne Comrades)","url":"https://giantbomb.com/wiki/Games/Monster_Hunter_Freedom_Unite","tipo":"wiki de fãs"},{"id":"hunter-trivia","titulo":"MHFU/Hunter Trivia — Monster Hunter Wiki (monsterhunterwiki.org); texto da revista interna do jogo sobre Felyne Comrades","url":"https://monsterhunterwiki.org/wiki/MHFU/Hunter_Trivia","tipo":"wiki / texto do jogo"},{"id":"gamefaqs-temperamentos","titulo":"Felyne/cat Characteristics list? — GameFAQs Q&A (resposta aceita com os 14 nomes)","url":"https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/answers/119743-felyne-cat-characterstics-list","tipo":"Q&A de fãs"},{"id":"gamefaqs-scrapper","titulo":"Temperament: Scrapper??? Felyne Fighter!! — GameFAQs Q&A","url":"https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/answers/91409-temperament-scrapper-felyne-fighter","tipo":"Q&A de fãs"},{"id":"gamefaqs-missoes","titulo":"Can you take your Felyne on every offline Gathering Hall quest and every Elder quest? — GameFAQs Q&A","url":"https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/answers/92210-can-you-take-you-felye-on-evry-offline-gathering-hall-quest-and-every-elder","tipo":"Q&A de fãs"},{"id":"pastebin-codigos","titulo":"Lista de códigos de Felyne Comrade/Chef (nome, coloração e temperamento) — usada só para conferir a contagem de combinações e cores","url":"https://pastebin.com/raw/5HvnyWt7","tipo":"lista de códigos de fã (fonte fraca)"}]},{"id":"mhp3","label":"Monster Hunter Portable 3rd","sistema":"Felyne Comrade (Airou)","resumo":"Você contrata gatinhos caçadores com a velhinha dos gatos (ネコバァ, Neko Baa) em Yukumo, paga em zenny e já pode levar o gato na quest. Dá para ter até 25 contratados, mas só 2 vão com você jogando sozinho (em dupla, 1 para cada caçador). Os 2 primeiros a velhinha dá de presente, já com equipamento no quadro. O gerenciamento é no quadro de amigatos (オトモボード), que fica na sua casa e também na fazenda: lá você escolhe quem sai, troca equipamento, ensina habilidade e muda o treino.","comoFunciona":[{"titulo":"Contratar","texto":"Ela traz uma lista de 10 candidatos; você escolhe 1 e paga zenny. Sem scout, personalidade/pelagem/etc. vêm aleatórias. No 'scout' (オトモスカウト) você pede 1 critério — estilo de ataque, preferência de alvo, personalidade ou pelagem — e depois de voltar de uma quest a lista de 10 vem só com gatos daquele critério. Dá para conferir/mudar o pedido a qualquer hora. Limite: 25. Pelo menu da Neko Baa; com o limite de 25 cheio, é preciso dispensar um para contratar outro."},{"titulo":"Na caçada","texto":"2 no solo; 1 por caçador jogando em dupla; podem ir até em quest de Jhen Mohran e em quest multiplayer. O gato luta por conta própria conforme personalidade/estilo/alvo, coleta itens, pode tocar flauta, pôr armadilha e roubar material conforme as habilidades. Se apanhar demais, ele se enterra para se recuperar e volta depois; também existe um estado de fúria/pânico em que ataca sem parar. Dá para chamar o gato pelo sinal no menu."},{"titulo":"Níveis e lealdade","texto":"Levando o gato em quests (e com o treino na fazenda para os titulares). Subir de nível aumenta vida/ataque/defesa e libera habilidades novas para aprender. A afinidade/lealdade (なつき度) sobe caçando junto; jogadores recomendam só levar gato com lealdade alta (5 corações) para ele não ficar vagando/coletando longe. Habilidade específica (Verdadeira Flauta de Cura) exige lealdade 4."},{"titulo":"Equipamento do gato","texto":"Novidade do 3rd: o gato usa arma e armadura próprias (cabeça + corpo, combináveis), forjadas na armaria de amigato do Momijii (オトモ武具屋) com zenny + 'sucata' (端材, hazai). Sucata sobra quando você forja/melhora seu próprio equipamento, ou você entrega material direto na armaria para virar sucata. A arma define o tipo de dano (corte ou impacto — inclusive o boomerang herda isso, então arma de impacto = boomerang que atordoa) e o elemento/status dela."},{"titulo":"Habilidades","texto":"Cada habilidade custa pontos de amigato (pts, ganhos caçando/treinando) e ocupa 'memória' (スキル記憶力): a soma dos níveis de memória das habilidades aprendidas não pode passar de 6. Ou seja, não é '3 habilidades' como no Freedom Unite — dá para montar combinações de várias habilidades baratas ou poucas caras. Algumas já vêm liberadas, outras abrem por nível, lealdade ou caçando certo monstro com o gato."},{"titulo":"Treino na fazenda","texto":"Existe treino na fazenda de Yukumo: até 5 gatos 'titulares' (レギュラー) treinam enquanto você caça; os demais ficam de reserva (控え) e você troca titular/reserva no quadro. O menu de treino de cada gato se muda no quadro (na casa ou na fazenda). Fontes em inglês citam treinos novos como 'maratona' (o gato correndo pela fazenda) e que o treino sobe atributos conforme o menu escolhido, com teto compartilhado entre ataque/defesa (subir muito um acaba limitando o outro)."}],"personalidades":[{"nome":"Melee Only","pt":"Só corpo a corpo","detalhe":"Estilo de ataque","efeito":"Só ataca de perto com a arma equipada.","confianca":"media"},{"nome":"Bombs Only","pt":"Só bombas","detalhe":"Estilo de ataque","efeito":"Só usa bomba (pequena de barril; com habilidade, grande e de matatabi).","confianca":"media"},{"nome":"Boomerang Only","pt":"Só boomerang","detalhe":"Estilo de ataque","efeito":"Só ataca de longe com boomerang — novidade do 3rd, atrapalha menos quem está colado no monstro.","confianca":"media"},{"nome":"Melee + Bombs / Melee + Boomerang / Bombs + Boomerang (combinações relatadas)","pt":"Combinações de dois estilos","detalhe":"Estilo de ataque","efeito":"Relatos citam gatos mistos, ex.: o gato bônus 'Rathalos' (レウス) de save do 2nd G é bomba + boomerang. Lista completa das combinações não confirmada.","confianca":"media"},{"nome":"Pacifist / Peace-loving (não ataca)","pt":"Pacifista","detalhe":"Estilo de ataque","efeito":"Não ataca; serve para flauta/suporte (e relatos dizem que ainda pode pôr armadilha).","confianca":"media"},{"nome":"Large Monster Only","pt":"Só monstro grande","detalhe":"Preferência de alvo","efeito":"Ignora monstro pequeno e foca só no grande.","confianca":"media"},{"nome":"Large Monster First","pt":"Grande primeiro","detalhe":"Preferência de alvo","efeito":"Prioriza o grande, mas pode bater no pequeno.","confianca":"media"},{"nome":"Balanced","pt":"Equilibrado","detalhe":"Preferência de alvo","efeito":"Sem preferência entre grande e pequeno.","confianca":"media"},{"nome":"Small Monster First","pt":"Pequeno primeiro","detalhe":"Preferência de alvo","efeito":"Limpa os pequenos antes de ir no grande.","confianca":"media"},{"nome":"Small Monster Only (relatado como 'só pequenos')","pt":"Só monstro pequeno","detalhe":"Preferência de alvo","efeito":"Foca nos pequenos; existência como opção separada com confiança menor.","confianca":"media"},{"nome":"Loyal","pt":"Leal","detalhe":"Personalidade (exemplos)","efeito":"Enfrenta o monstro de frente (bom para acertar a cabeça/atordoar) e não se esconde quando o monstro enfurece.","confianca":"media"},{"nome":"Courageous / Brave (勇敢, yūkan)","pt":"Corajoso","detalhe":"Personalidade (exemplos)","efeito":"Personalidade do gato bônus レウス; relatos associam a recuperação enterrado mais lenta (fica mais tempo lutando).","confianca":"media"},{"nome":"Cautious","pt":"Cauteloso","detalhe":"Personalidade (exemplos)","efeito":"Prefere atacar por trás; quando o monstro cai/atordoa, parte para cima com tudo. Relatos associam a recuperação mais rápida.","confianca":"media"},{"nome":"Cowardly (臆病, okubyō)","pt":"Medroso","detalhe":"Personalidade (exemplos)","efeito":"Se esconde/evita o monstro enfurecido.","confianca":"media"},{"nome":"Foolhardy","pt":"Temerário","detalhe":"Personalidade (exemplos)","efeito":"Provoca/chama atenção do monstro; combinado com 'pequeno primeiro', limpa os pequenos atraindo eles.","confianca":"media"},{"nome":"Peace-loving / Peace Lover","pt":"Pacífico","detalhe":"Personalidade (exemplos)","efeito":"Perfil de suporte, ideal para flautas.","confianca":"media"},{"nome":"Fast Recovery (tradução contestada; seria algo como 'esquentado')","pt":"Esquentado (nome incerto)","detalhe":"Personalidade (exemplos)","efeito":"Ataca pelo flanco e entra em fúria com facilidade — bom para gato de bomba. O nome em inglês é considerado tradução ruim pelos próprios jogadores.","confianca":"media"},{"nome":"Persistent (relatado)","pt":"Persistente","detalhe":"Personalidade (exemplos)","efeito":"Relato único diz que volta mais rápido depois de cair. Confiança baixa.","confianca":"media"}],"personalidadesNota":"No MHP3rd não é uma lista única como no Freedom Unite: são 3 eixos separados que combinam — (1) estilo de ataque, (2) preferência de alvo, (3) personalidade. Os nomes em inglês são de tradução de fã e variam entre guias; a lista fechada de personalidades NÃO foi confirmada em fonte completa. Publicar os eixos e os exemplos abaixo com aviso, sem afirmar que a lista de personalidades está completa.","preferencias":[],"tiposArma":[],"campos":[],"treinamentos":[],"treinamentosNota":"LACUNA: não encontrei fonte acessível com a lista completa dos menus de treino do MHP3rd (nome, efeito, custo/requisito). Não transplantar a lista do Freedom Unite (ネコ筋トレ/ネコ腹筋 etc.) como se fosse do 3rd sem confirmar — o sistema mudou (treino na fazenda, até 5 titulares). Publicar só o resumo acima com aviso 'menus em conferência'.","habilidades":[{"nome":"Demon Flute","pt":"Flauta Demoníaca","efeito":"Toca flauta que sobe o ataque do caçador e do gato por um tempo.","custo":"60 pts · memória 2","tipo":"","requisito":"desde o início","nota":"Japonês: 鬼人笛の術","confianca":"alta"},{"nome":"Armor Flute","pt":"Flauta de Armadura","efeito":"Toca flauta que sobe a defesa do caçador e do gato por um tempo.","custo":"60 pts · memória 2","tipo":"","requisito":"desde o início","nota":"Japonês: 硬化笛の術","confianca":"alta"},{"nome":"Antidote/Deodorant Flute","pt":"Flauta Antídoto/Desodorante","efeito":"Toca flauta que cura veneno e tira o fedor (estado de cheiro) do caçador e do gato.","custo":"30 pts · memória 1","tipo":"","requisito":"desde o início","nota":"Japonês: 解毒・消臭笛の術","confianca":"alta"},{"nome":"Health Flute","pt":"Flauta de Cura","efeito":"Toca flauta que recupera vida do caçador e do gato.","custo":"70 pts · memória 2","tipo":"","requisito":"nível 5 do gato","nota":"Japonês: 回復笛の術","confianca":"media"},{"nome":"True/Mega Health Flute","pt":"Verdadeira Flauta de Cura","efeito":"Versão forte da flauta de cura: recupera bastante vida dos dois.","custo":"120 pts · memória 3","tipo":"","requisito":"lealdade 4","nota":"Japonês: 真・回復笛の術","confianca":"media"},{"nome":"Elemental Attack Up","pt":"Ataque Elemental Reforçado","efeito":"Aumenta o dano elemental (fogo/água/raio/gelo/dragão) dos ataques do gato.","custo":"50 pts · memória 2","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 属性攻撃強化の術","confianca":"media"},{"nome":"Status Attack: Poison","pt":"Ataque de Status: Veneno","efeito":"Ataques corpo a corpo e de boomerang passam a acumular veneno.","custo":"80 pts · memória 3","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 状態異常攻撃[毒]","confianca":"media"},{"nome":"Status Attack: Paralysis","pt":"Ataque de Status: Paralisia","efeito":"Ataques corpo a corpo e de boomerang passam a acumular paralisia.","custo":"80 pts · memória 4","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 状態異常攻撃[麻痺]","confianca":"media"},{"nome":"Status Attack: Sleep","pt":"Ataque de Status: Sono","efeito":"Ataques corpo a corpo e de boomerang passam a acumular sono.","custo":"80 pts · memória 3","tipo":"","requisito":"caçar Great Baggi (exemplo confirmado; pode haver outros monstros)","nota":"Japonês: 状態異常攻撃[睡眠]","confianca":"media-alta"},{"nome":"Status Attack Up","pt":"Status Reforçado","efeito":"Aumenta o acúmulo de veneno/paralisia/sono dos ataques do gato.","custo":"120 pts · memória 2","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 状態異常攻撃強化の術","confianca":"media"},{"nome":"Mud/Snowman Quick Break (nome incerto)","pt":"Sair Rápido da Lama/Neve","efeito":"O gato se livra mais rápido dos estados de boneco de lama e de neve.","custo":"30 pts · memória 1","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 泥・雪だるま早割りの術","confianca":"media"},{"nome":"Poison Negate","pt":"Imune a Veneno","efeito":"O gato não fica envenenado.","custo":"30 pts · memória 1","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 毒無効の術","confianca":"media"},{"nome":"Wind Negate","pt":"Imune a Vento","efeito":"O gato não recua com a pressão de vento da maioria dos monstros.","custo":"100 pts · memória 2","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 風圧無効の術","confianca":"media"},{"nome":"Earplugs","pt":"Protetor de Ouvido","efeito":"O gato não recua com rugido de monstro.","custo":"120 pts · memória 2","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 防音の術","confianca":"media"},{"nome":"Earplugs + Wind Negate","pt":"Ouvido + Vento","efeito":"Junta os dois: sem recuar com rugido nem com vento (salvo exceções).","custo":"140 pts · memória 3","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 防音・風圧無効の術","confianca":"media"},{"nome":"Attack Up (S)","pt":"Ataque Reforçado (P)","efeito":"Sobe o ataque do gato.","custo":"30 pts · memória 1","tipo":"","requisito":"desde o início","nota":"Japonês: 攻撃力強化術[小]","confianca":"media"},{"nome":"Attack Up (L)","pt":"Ataque Reforçado (G)","efeito":"Sobe bastante o ataque do gato.","custo":"90 pts · memória 2","tipo":"","requisito":"caçar Tigrex ou Zinogre (exemplos confirmados)","nota":"Japonês: 攻撃力強化術[大]","confianca":"media-alta"},{"nome":"Defense Up (S)","pt":"Defesa Reforçada (P)","efeito":"Sobe a defesa do gato.","custo":"30 pts · memória 1","tipo":"","requisito":"desde o início","nota":"Japonês: 防御力強化術[小]","confianca":"media"},{"nome":"Defense Up (L)","pt":"Defesa Reforçada (G)","efeito":"Sobe bastante a defesa do gato.","custo":"90 pts · memória 2","tipo":"","requisito":"caçar Tigrex ou Zinogre (exemplos confirmados)","nota":"Japonês: 防御力強化術[大]","confianca":"media-alta"},{"nome":"Health Up (S)","pt":"Vida Reforçada (P)","efeito":"Sobe a vida máxima do gato.","custo":"30 pts · memória 1","tipo":"","requisito":"desde o início","nota":"Japonês: 体力強化術[小]","confianca":"media"},{"nome":"Health Up (L)","pt":"Vida Reforçada (G)","efeito":"Sobe bastante a vida máxima do gato.","custo":"90 pts · memória 2","tipo":"","requisito":"caçar Tigrex ou Zinogre (exemplos confirmados)","nota":"Japonês: 体力強化術[大]","confianca":"media-alta"},{"nome":"Guard Rate Up (S)","pt":"Chance de Defender (P)","efeito":"Aumenta a chance de o gato defender um golpe.","custo":"30 pts · memória 1","tipo":"","requisito":"desde o início","nota":"Japonês: ガード確率強化術[小]","confianca":"media"},{"nome":"Guard Rate Up (L)","pt":"Chance de Defender (G)","efeito":"Aumenta bastante a chance de o gato defender um golpe.","custo":"90 pts · memória 2","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: ガード確率強化術[大]","confianca":"media"},{"nome":"Affinity/Critical Up","pt":"Crítico Reforçado","efeito":"Aumenta a chance de ataque crítico do gato.","custo":"50 pts · memória 1","tipo":"","requisito":"desde o início","nota":"Japonês: 会心攻撃強化の術","confianca":"media"},{"nome":"Rob 'em Blind","pt":"Roubo Reforçado","efeito":"Aumenta a chance de o gato roubar item/material do monstro ao acertar.","custo":"100 pts · memória 2","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: ぶんどり強化の術","confianca":"media"},{"nome":"Shock Trap / Shock Trapper","pt":"Armadilha de Choque","efeito":"De vez em quando o gato arma uma armadilha de choque na quest.","custo":"160 pts · memória 3","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: シビレ罠の術","confianca":"media"},{"nome":"Felvine Bomb","pt":"Bomba de Matatabi","efeito":"Gato de bomba às vezes joga bomba de matatabi (atrai/embebeda felynes).","custo":"30 pts · memória 1","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: マタタビ爆弾の術","confianca":"media"},{"nome":"Large Barrel Bomb","pt":"Bomba de Barril Grande","efeito":"Gato de bomba às vezes corre abraçado numa bomba de barril grande para cima do monstro.","custo":"140 pts · memória 2","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 大タル爆弾の術","confianca":"media"},{"nome":"Bomb Strength Up","pt":"Bomba Reforçada","efeito":"Aumenta o dano das bombas do gato.","custo":"150 pts · memória 3","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 爆弾強化の術","confianca":"media"},{"nome":"Bomb Damage Reduction","pt":"Menos Dano de Bomba","efeito":"Reduz o dano que o gato toma de qualquer explosão.","custo":"90 pts · memória 1","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 爆弾ダメージ軽減の術","confianca":"media"},{"nome":"Big Boomerang","pt":"Boomerang Gigante","efeito":"O boomerang do gato fica gigante e bate mais forte.","custo":"100 pts · memória 2","tipo":"","requisito":"caçar Duramboros (exemplo confirmado)","nota":"Japonês: ビッグブーメランの術","confianca":"media-alta"},{"nome":"Piercing Boomerang","pt":"Boomerang Perfurante","efeito":"O boomerang atravessa o monstro e acerta várias vezes.","custo":"80 pts · memória 1","tipo":"","requisito":"caçar Duramboros (exemplo confirmado)","nota":"Japonês: 貫通ブーメランの術","confianca":"media-alta"},{"nome":"Cannon/Ballista Up","pt":"Canhão/Balista Reforçados","efeito":"Aumenta o dano quando o gato usa canhão ou balista da quest.","custo":"60 pts · memória 1","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 大砲・バリスタ強化の術","confianca":"media"},{"nome":"Tumbler / Quick Riser","pt":"Levanta Rápido","efeito":"Ao tomar dano e cair, o gato levanta na hora.","custo":"100 pts · memória 2","tipo":"","requisito":"caçar Duramboros (exemplo confirmado)","nota":"Japonês: 起き上がりこぼしの術","confianca":"media-alta"},{"nome":"Fall 7x, Get Up 8x","pt":"Cai 7, Levanta 8","efeito":"Cada vez que o gato cai na quest, ele volta mais forte, até 8 vezes.","custo":"120 pts · memória 3","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 七転び八起きの術","confianca":"media"},{"nome":"Last Stand","pt":"Última Resistência","efeito":"Ataque e defesa sobem muito, mas se o gato cair uma vez, não volta mais naquela quest.","custo":"150 pts · memória 2","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 背水の陣の術","confianca":"media"},{"nome":"Fire Resistance Up","pt":"Resistência a Fogo","efeito":"Sobe a resistência a fogo do gato.","custo":"15 pts · memória 1","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 耐性強化[火]","confianca":"media"},{"nome":"Water Resistance Up","pt":"Resistência a Água","efeito":"Sobe a resistência a água do gato.","custo":"15 pts · memória 1","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 耐性強化[水]","confianca":"media"},{"nome":"Thunder Resistance Up","pt":"Resistência a Raio","efeito":"Sobe a resistência a raio do gato.","custo":"15 pts · memória 1","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 耐性強化[雷]","confianca":"media"},{"nome":"Ice Resistance Up","pt":"Resistência a Gelo","efeito":"Sobe a resistência a gelo do gato.","custo":"15 pts · memória 1","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 耐性強化[氷]","confianca":"media"},{"nome":"Dragon Resistance Up","pt":"Resistência a Dragão","efeito":"Sobe a resistência a dragão do gato.","custo":"30 pts · memória 1","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 耐性強化[龍]","confianca":"media"},{"nome":"All Resistances Up","pt":"Todas as Resistências","efeito":"Sobe um pouco todas as resistências elementais do gato.","custo":"30 pts · memória 1","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 全耐性強化の術","confianca":"media"},{"nome":"Clairvoyance","pt":"Clarividência","efeito":"O gato avisa onde está o monstro grande no começo da quest e de tempos em tempos.","custo":"70 pts · memória 2","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 千里眼の術","confianca":"media"},{"nome":"Speed Gathering","pt":"Coleta Rápida","efeito":"O gato coleta itens mais rápido.","custo":"50 pts · memória 1","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 高速採取の術","confianca":"media"},{"nome":"Speedy Recovery","pt":"Recuperação Rápida","efeito":"O gato se recupera mais rápido enterrado depois de cair.","custo":"130 pts · memória 2","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 高速回復の術","confianca":"media"},{"nome":"Say No to Gathering","pt":"Sem Coleta","efeito":"O gato para de coletar e fica só na luta/suporte.","custo":"30 pts · memória 1","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: 採取封印の術","confianca":"media"},{"nome":"No Loafing / Workaholic (traduções de fã variam)","pt":"Sem Preguiça","efeito":"O gato não fica parado 'fazendo nada' durante a quest.","custo":"60 pts · memória 1","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: サボりなしの術","confianca":"media"},{"nome":"Loafing Recovery (nome incerto)","pt":"Descanso que Cura","efeito":"Enquanto está parado descansando, o gato recupera a própria vida.","custo":"60 pts · memória 1","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: サボり中・回復の術","confianca":"media"},{"nome":"Echo Flute / Flute Harmony","pt":"Flauta Eco (dupla)","efeito":"Quando o outro gato toca uma flauta, este responde tocando uma flauta também.","custo":"100 pts · memória 1","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: オトモ同士の山彦笛の術","confianca":"media"},{"nome":"Trap Combo / Trap Bomber (traduções variam)","pt":"Combo de Armadilha (dupla)","efeito":"Quando o outro gato arma uma armadilha de choque, este põe uma bomba de barril grande em cima dela.","custo":"60 pts · memória 1","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: オトモ同士の罠連携術","confianca":"media"},{"nome":"Scold (nome incerto)","pt":"Bronca no Parceiro (dupla)","efeito":"Se o outro gato ficar parado fazendo nada, este bate nele para chamar atenção.","custo":"20 pts · memória 1","tipo":"","requisito":"desde o início","nota":"Japonês: オトモ同士の注意術","confianca":"media"},{"nome":"Buddy's Concern / Bond (traduções variam)","pt":"Laço dos Parceiros (dupla)","efeito":"Se o outro gato cair, o ataque e a defesa deste sobem.","custo":"80 pts · memória 2","tipo":"","requisito":"Desbloqueio não confirmado nas fontes consultadas.","nota":"Japonês: オトモ同士のきずな術","confianca":"media"}],"avisos":["Valor exato em zenny para contratar (fontes só dizem que paga).","Lista fechada de personalidades com nomes japoneses e efeito de cada uma.","Lista completa dos menus de treino da fazenda (nome/efeito/custo).","Condição de desbloqueio da maioria das 52 habilidades (só algumas confirmadas).","Números finos (quanto sobe cada buff, tetos de atributo) — não publicar sem fonte.","Lista da wiki japonesa gkwiki5 (nome, pts, memória, efeito). Desbloqueio: só preenchi onde há fonte (início/nível/lealdade/monstro); o resto fica null = 'não confirmado', não inventar. Nomes EN são tradução de fã consagrada quando existe."],"fontes":[{"id":"mtwildwood-mhp3-mapas","url":"https://mh.mtwildwood.net/mhp3/maps/","uso":"tradução de guias oficiais japoneses: contratação, scout, quadro, fazenda/treino, armaria de amigato, 2 gatos, limite 25"},{"id":"gkwiki5-otomo-skill","url":"http://gkwiki5.com/mhp3/300.html","uso":"lista japonesa das 52 habilidades com pts, nível de memória e efeito; desbloqueio só parcial"},{"id":"gkwiki5-otomo-sobre","url":"http://gkwiki5.com/mhp3/297.html","uso":"2 gatos solo, 1 por caçador em dupla, equipamento forjável"},{"id":"fandom-impressoes-mhp3","url":"https://monsterhunter.fandom.com/wiki/User_blog:Artemis_Paradox/Monster_Hunter_Portable_3rd,_Impressions","uso":"nível inicial 1-3 até 20, contratar com a velhinha, equipamento de sucata, modo de fúria/pânico"},{"id":"jawiki-airu","url":"https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%83%AB%E3%83%BC","uso":"sistema estreou no Portable 2nd G; no 3rd são 2 gatos, equipamento customizável e nome livre (exceto distribuídos)"},{"id":"gamefaqs-mhp3-gatos","url":"https://gamefaqs.gamespot.com/boards/991479-monster-hunter-portable-3rd/65185259?page=1","uso":"personalidades/estilos/alvos em tradução de fã e comportamento observado (confiança baixa-média)"},{"id":"gamefaqs-mhp3-melhores","url":"https://gamefaqs.gamespot.com/boards/991479-monster-hunter-portable-3rd/63467100","uso":"uso prático: boomerang só, flautas, lealdade 5, chamar pelo sinal"},{"id":"mtwildwood-monstros-mhp3","url":"https://mh.mtwildwood.net/mhp3/monsters/","uso":"páginas de monstro indicam habilidade liberada ao caçar (exemplos citados por habilidade)"},{"id":"neoseeker-felyne-comrade","url":"https://monsterhunter.neoseeker.com/wiki/Felyne_Comrade","uso":"Felyne Comrade estreou no Freedom Unite (logo, não existe no MHF1)"},{"id":"mhwiki-mhf1","url":"https://www.monsterhunterwiki.org/index.php?title=Monster_Hunter_Freedom&oldid=165160","uso":"MHF1: fazenda de Kokoto e cozinha Felyne com até 5 chefs contratados com a velhinha"},{"id":"fandom-mhf1-cozinha","url":"https://monsterhunter.fandom.com/wiki/MHF1:_Felyne_Kitchen_Guide","uso":"MHF1: chefs da cozinha, desbloqueios por quest, nível até 9 — nada de companheiro de quest"}]},{"id":"mhf","label":"Monster Hunter Freedom (MHF1)","semAmigato":true,"resumo":"No Monster Hunter Freedom (MHF1) ainda não existia amigato de quest: os gatinhos contratáveis eram só os chefs da cozinha de Kokoto, que cozinhavam para você antes da caçada. O gato companheiro que luta ao seu lado só apareceu depois, no Freedom Unite.","detalhe":"No Freedom 1 NÃO existe gato companheiro de quest. O sistema de Felyne Comrade só estreou depois, no Portable 2nd G / Freedom Unite. No MHF1 os felynes que você contrata são só os chefs da cozinha: até 5 gatos cozinhando na sua casa em Kokoto, contratados com a velhinha perto da fazenda, que preparam refeição antes da quest com bônus (e às vezes efeito ruim) conforme os ingredientes. Eles não entram na quest, não têm arma, personalidade de combate nem habilidade de luta. Fora isso, felyne aparece como NPC da vila/fazenda e como criatura pacífica no campo (que revida se você bater).","fontes":[{"id":"mtwildwood-mhp3-mapas","url":"https://mh.mtwildwood.net/mhp3/maps/","uso":"tradução de guias oficiais japoneses: contratação, scout, quadro, fazenda/treino, armaria de amigato, 2 gatos, limite 25"},{"id":"gkwiki5-otomo-skill","url":"http://gkwiki5.com/mhp3/300.html","uso":"lista japonesa das 52 habilidades com pts, nível de memória e efeito; desbloqueio só parcial"},{"id":"gkwiki5-otomo-sobre","url":"http://gkwiki5.com/mhp3/297.html","uso":"2 gatos solo, 1 por caçador em dupla, equipamento forjável"},{"id":"fandom-impressoes-mhp3","url":"https://monsterhunter.fandom.com/wiki/User_blog:Artemis_Paradox/Monster_Hunter_Portable_3rd,_Impressions","uso":"nível inicial 1-3 até 20, contratar com a velhinha, equipamento de sucata, modo de fúria/pânico"},{"id":"jawiki-airu","url":"https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%83%AB%E3%83%BC","uso":"sistema estreou no Portable 2nd G; no 3rd são 2 gatos, equipamento customizável e nome livre (exceto distribuídos)"},{"id":"gamefaqs-mhp3-gatos","url":"https://gamefaqs.gamespot.com/boards/991479-monster-hunter-portable-3rd/65185259?page=1","uso":"personalidades/estilos/alvos em tradução de fã e comportamento observado (confiança baixa-média)"},{"id":"gamefaqs-mhp3-melhores","url":"https://gamefaqs.gamespot.com/boards/991479-monster-hunter-portable-3rd/63467100","uso":"uso prático: boomerang só, flautas, lealdade 5, chamar pelo sinal"},{"id":"mtwildwood-monstros-mhp3","url":"https://mh.mtwildwood.net/mhp3/monsters/","uso":"páginas de monstro indicam habilidade liberada ao caçar (exemplos citados por habilidade)"},{"id":"neoseeker-felyne-comrade","url":"https://monsterhunter.neoseeker.com/wiki/Felyne_Comrade","uso":"Felyne Comrade estreou no Freedom Unite (logo, não existe no MHF1)"},{"id":"mhwiki-mhf1","url":"https://www.monsterhunterwiki.org/index.php?title=Monster_Hunter_Freedom&oldid=165160","uso":"MHF1: fazenda de Kokoto e cozinha Felyne com até 5 chefs contratados com a velhinha"},{"id":"fandom-mhf1-cozinha","url":"https://monsterhunter.fandom.com/wiki/MHF1:_Felyne_Kitchen_Guide","uso":"MHF1: chefs da cozinha, desbloqueios por quest, nível até 9 — nada de companheiro de quest"}]}],"credit":"Textos próprios em português a partir de guias de fãs e do guia oficial traduzido (fontes em cada jogo). Nomes em inglês são os do jogo (MHFU) ou tradução de fã consagrada (Portable 3rd, que só saiu em japonês). Onde a fonte diverge ou falta, o app avisa em vez de inventar."}
+{
+ "versao": "v7.16",
+ "jogos": [
+  {
+   "id": "mhfu",
+   "label": "Monster Hunter Freedom Unite (MHFU)",
+   "sistema": "Felyne Comrade",
+   "resumo": "Gatos parceiros que acompanham o caçador em missões solo: lutam com arma ou bombas, coletam itens, usam habilidades de suporte e evoluem com nível, treino e afeição. Nomes em inglês como no jogo; explicações próprias em pt-BR.",
+   "comoFunciona": [
+    {
+     "titulo": "Contratar seu amigato",
+     "texto": "Com a velhinha Felyne (Cat Granny) na beira da vila de Pokke, a mesma que arranja os Felyne Chefs da cozinha. A lista de candidatos muda com o tempo/missões, então vale olhar de novo depois de caçar. Contratar custa zenny ('desde que possa pagar', diz o guia oficial), mas nenhuma fonte consultada informa o valor exato nem se ele varia por nível do gato. Não inventar número: marcar como a confirmar no jogo."
+    },
+    {
+     "titulo": "Quantos gatos você pode ter",
+     "texto": "Dá para ter até 13 comrades: 3 ativos (regulares), que treinam e podem ser escolhidos para a missão, e 10 de reserva, guardados. Só 1 gato vai com o caçador por missão; os outros ativos ficam treinando na cozinha enquanto isso."
+    },
+    {
+     "titulo": "Levar na missão",
+     "texto": "O gato escolhido no Comrade Board (quadro azul na Felyne Kitchen, dentro da casa) acompanha o caçador automaticamente nas missões solo: missões da vila (Elder/Felyne Elder) e do Gathering Hall em modo offline. Ele não entra em multiplayer, Training School, Treasure Hunters Quests nem em missões especiais/de monstros gigantes (ex.: Lao-Shan Lung, Shen Gaoren, Yama Tsukami). A lista de exceções vem do texto interno do jogo (Hunter Trivia) e de respostas de jogadores; há divergência sobre Fatalis, por isso ele não foi incluído como exceção confirmada."
+    },
+    {
+     "titulo": "Na caçada",
+     "texto": "O gato age sozinho: ataca conforme a personalidade, coleta itens em pontos de coleta, pode ficar parado ou dormir de vez em quando, ajuda o caçador atordoado (empurrando para acordar) e, com afeição alta, ajuda mais e atrapalha menos. Os itens que ele coleta/rouba vão para o caçador no fim da missão."
+    },
+    {
+     "titulo": "Níveis (1 a 20)",
+     "texto": "Entre 1 e 3, conforme o progresso do caçador no jogo (chef convertido para comrade começa no nível 1). Ganhando experiência ao ir em missões com o caçador e ao treinar na cozinha; cada nível aumenta vida, ataque, defesa e chance de guarda, e certos níveis liberam habilidades novas. Valores base (sem treino, sem bônus de afeição e sem habilidades) de um guia de fã; os tetos de nível 20 (ataque 100, defesa 160) batem com o guia oficial. A vida máxima não é exibida diretamente na ficha do jogo."
+    },
+    {
+     "titulo": "Pontos e habilidades",
+     "texto": "Ao concluir missões com o gato (guias calculam cerca de 1% dos Guild Points da missão, com mínimo de 2 pontos) e com o treino Meditation (+2 por missão). Pagando o custo em pontos de cada habilidade no Comrade Board. Depois de escolhida, a habilidade ainda leva algumas missões para ser aprendida de fato (guias estimam: custo até 49 = 1 missão; 50-99 = 2 missões; 100+ = 3 missões; missões só de coleta não contam). No máximo 3 habilidades por gato ao mesmo tempo. Desaprender uma habilidade já aprendida devolve metade dos pontos gastos. Só dá para ter uma habilidade de elemento/status na arma por vez (Element Atk ou Status Atk); trocar exige desaprender a anterior. Fórmulas e tempos de aprendizado vêm de guia de fã; o limite de 3 e a devolução parcial ao desaprender são confirmados pelo texto interno do jogo."
+    },
+    {
+     "titulo": "Arma e roupa do gato",
+     "texto": "No MHFU não se forja nem se equipa arma/armadura para o gato (isso só veio em jogos seguintes). Cada gato já nasce com um tipo de arma, Slash (corte, pode cortar cauda) ou Strike/Impact (impacto, ajuda a atordoar), que não muda. O visual da arma muda sozinho conforme o ataque do gato cresce. A roupa/armadura que ele veste é só aparência e não altera ataque nem defesa; algumas roupas especiais vieram de conteúdo para download. A faixa de ataque em que o visual da arma muda é citada por um guia de fã (mudanças por volta de 150 e 300 de ataque); os nomes de arma desse guia não são nomes oficiais do jogo e foram omitidos."
+    },
+    {
+     "titulo": "Afeição (corações)",
+     "texto": "Fondness (afeição/lealdade, mostrada em corações) 0 a 5 corações na tela; por baixo é um número de 0 a 7000. Gato contratado com a velhinha já começa com 2 corações; gato recebido de outro caçador (Comrade Broadcast) começa do zero. Levando o gato em missões (guias calculam cerca de 10% dos Guild Points da missão virando pontos de afeição) e com o treino Rest (+5 por missão). Quanto mais corações, mais o gato ajuda (flautas, armadilha, socorro ao caçador) e menos fica parado/dormindo ou atrapalha. Com 5 corações, ganha +20 de ataque e +20 de defesa; gatos ativos com 5 corações também multiplicam o efeito do treino dos outros (1 gato = x2; 2 = x2,5; 3 = x3, segundo o guia oficial). Divergência no valor inicial: o guia oficial diz 3500 pontos; o guia do GameFAQs diz 2500. Ambos correspondem a 2 corações pelos limiares citados. Limiares e fórmulas são de fonte única de fã; escala 0-7000, bônus de 5 corações e multiplicador de treino são do guia oficial."
+    },
+    {
+     "titulo": "Quando o gato cai",
+     "texto": "O gato não morre de verdade. Ao perder vida, ele se enterra no chão para se recuperar e volta depois de um tempo; o momento de recuar e a velocidade de recuperação dependem da personalidade. Se a vida zerar, ele desmaia enterrado e retorna mais tarde na mesma missão (a recuperação de desmaio é mais lenta que a de recuo). Exceção: com Risk Breaker Technique, se desmaiar ele não volta naquela missão. Números finos de regeneração (ex.: HP por segundo) aparecem só em resposta de fórum e não foram incluídos como fato."
+    },
+    {
+     "titulo": "Tetos de atributo",
+     "texto": "No nível 20, a base é ataque 100 e defesa 160; com 5 corações, +20 em cada (120/180); o treino pode somar até +200 distribuídos entre ataque e defesa, ou seja, ataque+defesa têm teto conjunto de 500. Treinar um lado no teto passa a tirar do outro."
+    },
+    {
+     "titulo": "Troca e conversão",
+     "texto": "Dá para enviar/receber comrades de outros caçadores (Comrade Broadcast, parecido com trocar Guild Cards) e converter um gato entre Felyne Chef e Felyne Comrade no quadro da cozinha."
+    }
+   ],
+   "personalidades": [
+    {
+     "nome": "Average",
+     "pt": "Equilibrado",
+     "detalhe": "Preferência: Balanced (Equilibrado) · Alvo: Sem preferência (grandes e pequenos) · Recuperação: Normal",
+     "efeito": "O gato equilibrado: alterna arma e bomba em proporção parecida e ataca o monstro que estiver por perto, sem foco fixo.",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Bomb Lover",
+     "pt": "Louco por bombas",
+     "detalhe": "Preferência: Bombs Only (Só bombas) · Alvo: Sem preferência (grandes e pequenos) · Recuperação: Normal",
+     "efeito": "Só usa bombas, nunca a arma. Bom para dano de bomba constante, mas a explosão também pode acertar o caçador.",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Prefer Bombs",
+     "pt": "Prefere bombas",
+     "detalhe": "Preferência: Mainly Bombs (Principalmente bombas) · Alvo: Sem preferência (grandes e pequenos) · Recuperação: Normal",
+     "efeito": "Usa bombas na maior parte do tempo e a arma só de vez em quando.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Prefer Weapon",
+     "pt": "Prefere arma",
+     "detalhe": "Preferência: Mainly Weapon (Principalmente arma) · Alvo: Sem preferência (grandes e pequenos) · Recuperação: Normal",
+     "efeito": "Usa a arma na maior parte do tempo e bomba só de vez em quando.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Weapon Lover",
+     "pt": "Louco por arma",
+     "detalhe": "Preferência: Weapon Only (Só arma) · Alvo: Sem preferência (grandes e pequenos) · Recuperação: Normal",
+     "efeito": "Só usa a arma, nunca bomba. Comportamento previsível e sem risco de explodir o caçador.",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Foolhardy",
+     "pt": "Temerário",
+     "detalhe": "Preferência: Mainly Weapon (Principalmente arma) · Alvo: Principalmente monstros grandes · Recuperação: Muito lenta",
+     "efeito": "Valente demais: prefere a arma, vai atrás do monstro grande e demora muito para se enterrar e se curar, ficando mais tempo em perigo.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Brave",
+     "pt": "Corajoso",
+     "detalhe": "Preferência: Mainly Weapon (Principalmente arma) · Alvo: Principalmente monstros grandes · Recuperação: Lenta",
+     "efeito": "Prefere a arma e o monstro grande, e se cura com calma: fica em combate mais tempo que a média antes de recuar.",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Cautious",
+     "pt": "Cauteloso",
+     "detalhe": "Preferência: Mainly Bombs (Principalmente bombas) · Alvo: Principalmente monstros pequenos · Recuperação: Rápida",
+     "efeito": "Cauteloso: prefere bombas, mira mais nos monstros pequenos e se enterra para se curar cedo (o guia oficial exemplifica recuo com cerca de 70% da vida).",
+     "confianca": "media"
+    },
+    {
+     "nome": "Cowardly",
+     "pt": "Medroso",
+     "detalhe": "Preferência: Mainly Bombs (Principalmente bombas) · Alvo: Principalmente monstros pequenos · Recuperação: Muito rápida",
+     "efeito": "Medroso: prefere bombas, foca nos monstros pequenos e recua para se curar mais cedo/rápido que todos. Útil como suporte que quase sempre está de pé.",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Aims Large",
+     "pt": "Mira nos grandes",
+     "detalhe": "Preferência: Mainly Bombs (Principalmente bombas) · Alvo: Somente monstros grandes · Recuperação: Normal",
+     "efeito": "Ignora os monstros pequenos e só ataca o grande, usando principalmente bombas. É uma das duas versões do Aims Large.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Aims Large",
+     "pt": "Mira nos grandes",
+     "detalhe": "Preferência: Mainly Weapon (Principalmente arma) · Alvo: Somente monstros grandes · Recuperação: Normal",
+     "efeito": "Ignora os monstros pequenos e só ataca o grande, usando principalmente a arma. É uma das duas versões do Aims Large.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Aims Small",
+     "pt": "Mira nos pequenos",
+     "detalhe": "Preferência: Mainly Bombs (Principalmente bombas) · Alvo: Somente monstros pequenos · Recuperação: Normal",
+     "efeito": "Só ataca monstros pequenos, usando principalmente bombas: limpa a área para o caçador focar no grande. É uma das duas versões do Aims Small.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Aims Small",
+     "pt": "Mira nos pequenos",
+     "detalhe": "Preferência: Mainly Weapon (Principalmente arma) · Alvo: Somente monstros pequenos · Recuperação: Normal",
+     "efeito": "Só ataca monstros pequenos, usando principalmente a arma. É uma das duas versões do Aims Small.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Double KO",
+     "pt": "KO duplo",
+     "detalhe": "Preferência: Bombs Only (Só bombas) · Alvo: Somente monstros grandes · Recuperação: Muito lenta",
+     "efeito": "Só bomba e só no monstro grande, sem pressa nenhuma de se curar: o perfil de maior dano de bomba e também o que mais fica exposto.",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Scrapper",
+     "pt": "Briguento",
+     "detalhe": "Preferência: Weapon Only (Só arma) · Alvo: Prioriza monstros pequenos (ataca o grande se não houver pequeno por perto) · Recuperação: Normal",
+     "efeito": "Brigão de arma: nunca usa bomba e, havendo monstro pequeno e grande na área, vai primeiro no pequeno.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Peace-loving",
+     "pt": "Pacífico",
+     "detalhe": "Preferência: Doesn't Attack (Não ataca) · Alvo: Não ataca · Recuperação: Normal",
+     "efeito": "Não ataca monstro nenhum: acompanha, coleta e usa habilidades de suporte (flautas, armadilha), sem atrapalhar a mira do caçador.",
+     "confianca": "media"
+    }
+   ],
+   "personalidadesNota": "São 14 nomes de temperamento exibidos, mas 16 combinações reais: Aims Large e Aims Small existem em versão Mainly Bombs e Mainly Weapon. Cada personalidade combina preferência de ataque, tamanho de monstro alvo e comportamento de recuperação (quando/como rápido se enterra para se curar). Personalidade e preferência nunca mudam depois de contratar.",
+   "preferencias": [
+    {
+     "nome": "Balanced",
+     "pt": "Equilibrado",
+     "efeito": "Alterna arma e bomba em proporção parecida."
+    },
+    {
+     "nome": "Bombs Only",
+     "pt": "Só bombas",
+     "efeito": "Só usa bombas."
+    },
+    {
+     "nome": "Mainly Bombs",
+     "pt": "Principalmente bombas",
+     "efeito": "Principalmente bombas, arma de vez em quando."
+    },
+    {
+     "nome": "Mainly Weapon",
+     "pt": "Principalmente arma",
+     "efeito": "Principalmente arma, bomba de vez em quando."
+    },
+    {
+     "nome": "Weapon Only",
+     "pt": "Só arma",
+     "efeito": "Só usa a arma."
+    },
+    {
+     "nome": "Doesn't Attack",
+     "pt": "Não ataca",
+     "efeito": "Não ataca; só suporte e coleta."
+    }
+   ],
+   "tiposArma": [
+    {
+     "nome": "Slash",
+     "pt": "Corte",
+     "efeito": "Dano de corte; pode ajudar a cortar cauda de monstro."
+    },
+    {
+     "nome": "Strike",
+     "pt": "Impacto",
+     "efeito": "Dano de impacto; ajuda a atordoar (KO) monstros."
+    }
+   ],
+   "campos": [
+    {
+     "campo": "nome",
+     "nome": "Name",
+     "descricao": "Nome sorteado de uma lista do jogo (o guia oficial fala em 192 nomes); não dá para renomear no jogo."
+    },
+    {
+     "campo": "nivel",
+     "nome": "Level (Lv)",
+     "descricao": "Nível do gato, de 1 a 20."
+    },
+    {
+     "campo": "ataque",
+     "nome": "Attack",
+     "descricao": "Ataque exibido na ficha; sobe com nível, treino Dumbbells/Forms, afeição máxima e habilidades."
+    },
+    {
+     "campo": "defesa",
+     "nome": "Defense",
+     "descricao": "Defesa exibida na ficha; sobe com nível, treino Sit-Ups/Forms, afeição máxima e habilidades."
+    },
+    {
+     "campo": "vida",
+     "nome": "Health (não exibida diretamente)",
+     "descricao": "Vida máxima cresce com o nível (cerca de 100 no nível 1 a 130 no nível 20, antes de bônus); o jogo não mostra o número na ficha, então no cadastro é campo opcional/estimado."
+    },
+    {
+     "campo": "afeicaoCoracoes",
+     "nome": "Fondness",
+     "descricao": "Afeição/lealdade em corações, de 0 a 5."
+    },
+    {
+     "campo": "personalidade",
+     "nome": "Temperament",
+     "descricao": "Temperamento do gato (14 nomes exibidos; 16 combinações contando as duas versões de Aims Large e Aims Small). Define alvo, preferência de ataque e recuperação. Nunca muda."
+    },
+    {
+     "campo": "preferenciaDeAtaque",
+     "nome": "Attack Preference",
+     "descricao": "Como o gato ataca: Balanced, Bombs Only, Mainly Bombs, Mainly Weapon, Weapon Only ou Doesn't Attack. Vem amarrada à personalidade e nunca muda."
+    },
+    {
+     "campo": "tipoDeArma",
+     "nome": "Weapon Type",
+     "descricao": "Slash (corte) ou Strike/Impact (impacto, ajuda no atordoamento). Nunca muda e não é equipável."
+    },
+    {
+     "campo": "corPelagem",
+     "nome": "Color (visual, sem nome na ficha)",
+     "descricao": "Cor/padrão da pelagem, visível no gato e na ficha, mas sem nome exibido no jogo. Lista de padrões observados em fonte de códigos incluída abaixo só como referência."
+    },
+    {
+     "campo": "status",
+     "nome": "Active / Reserve",
+     "descricao": "Ativo (regular, até 3: treina e pode ir em missão) ou reserva (guardado, até 10)."
+    },
+    {
+     "campo": "treinamentoAtual",
+     "nome": "Training",
+     "descricao": "Regime de treino selecionado no Comrade Board (um dos 6 treinamentos)."
+    },
+    {
+     "campo": "pontosDeHabilidade",
+     "nome": "Comrade Points",
+     "descricao": "Saldo de pontos para aprender habilidades."
+    },
+    {
+     "campo": "habilidades",
+     "nome": "Comrade Skills",
+     "descricao": "Até 3 habilidades aprendidas/aprendendo ao mesmo tempo."
+    },
+    {
+     "campo": "voz",
+     "nome": "—",
+     "descricao": "Nenhuma fonte consultada indica campo de voz selecionável ou exibido para comrades no MHFU; não incluir como campo do jogo sem confirmar na tela do usuário."
+    }
+   ],
+   "treinamentos": [
+    {
+     "nome": "Hand-to-Hand",
+     "pt": "Combate corpo a corpo",
+     "efeito": "Foco em experiência: o gato ganha experiência extra a cada missão concluída (valor citado: +10 de EXP), subindo de nível mais rápido.",
+     "custo": "Sem custo em zenny conhecido; ocupa o regime de treino do gato e o efeito é aplicado ao voltar de uma missão.",
+     "requisito": "Nenhum requisito de nível conhecido; definido no Comrade Board da Felyne Kitchen.",
+     "duracao": "Contínuo enquanto estiver selecionado; rende a cada missão concluída.",
+     "nota": "O valor numérico (+10) vem de um único guia de fã; o efeito geral é confirmado por três fontes.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Dumbbells",
+     "pt": "Halteres",
+     "efeito": "Foco em ataque: aumenta o ataque do gato a cada missão concluída (valor citado: +2 de ataque).",
+     "custo": "Sem custo em zenny conhecido; ocupa o regime de treino do gato.",
+     "requisito": "Nenhum requisito de nível conhecido.",
+     "duracao": "Contínuo enquanto estiver selecionado; rende a cada missão concluída, respeitando o teto conjunto de ataque+defesa.",
+     "nota": "Grafia 'Dumbells' aparece em algumas fontes. Valor numérico de fonte única; guias relatam ganho menor (+1) em alguns casos, sem explicação confirmada.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Sit-Ups",
+     "pt": "Abdominais",
+     "efeito": "Foco em defesa: aumenta a defesa do gato a cada missão concluída (valor citado: +2 de defesa).",
+     "custo": "Sem custo em zenny conhecido; ocupa o regime de treino do gato.",
+     "requisito": "Nenhum requisito de nível conhecido.",
+     "duracao": "Contínuo enquanto estiver selecionado; rende a cada missão concluída, respeitando o teto conjunto de ataque+defesa.",
+     "nota": "Valor numérico de fonte única; guias relatam ganho menor (+1) em alguns casos, sem explicação confirmada.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Forms",
+     "pt": "Formas (kata)",
+     "efeito": "Equilibrado: aumenta ataque e defesa ao mesmo tempo, mais devagar que os treinos focados (valores citados: +1 de ataque e +1 de defesa por missão).",
+     "custo": "Sem custo em zenny conhecido; ocupa o regime de treino do gato.",
+     "requisito": "Nenhum requisito de nível conhecido.",
+     "duracao": "Contínuo enquanto estiver selecionado; rende a cada missão concluída.",
+     "nota": "Valores numéricos de fonte única.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Meditation",
+     "pt": "Meditação",
+     "efeito": "Foco em pontos: o gato ganha Comrade Points extras ao concluir missões (valor citado: +2 pontos por missão), acelerando o aprendizado de habilidades.",
+     "custo": "Sem custo em zenny conhecido; ocupa o regime de treino do gato.",
+     "requisito": "Nenhum requisito de nível conhecido.",
+     "duracao": "Contínuo enquanto estiver selecionado; rende a cada missão concluída.",
+     "nota": "Valor numérico de fonte única.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Rest",
+     "pt": "Descanso",
+     "efeito": "Descanso: aumenta devagar a afeição (Fondness) do gato pelo caçador (valor citado: +5 pontos de afeição por missão). Indicado para gato recém-recebido de outro caçador, que começa com afeição baixa.",
+     "custo": "Sem custo em zenny conhecido; ocupa o regime de treino do gato.",
+     "requisito": "Nenhum requisito de nível conhecido.",
+     "duracao": "Contínuo enquanto estiver selecionado; rende a cada missão concluída.",
+     "nota": "Também citado como 'Break' em guia de fã. Valor numérico de fonte única.",
+     "confianca": "media"
+    }
+   ],
+   "habilidades": [
+    {
+     "nome": "Flute",
+     "pt": "Flauta (isca)",
+     "efeito": "Toca uma flauta que chama a atenção dos monstros da área para o gato, funcionando como isca para tirar o foco do caçador.",
+     "custo": "20 pontos",
+     "tipo": "ativa",
+     "requisito": "Disponível desde o início.",
+     "nota": "A afeição influencia esta habilidade.",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Demon Flute",
+     "pt": "Flauta demoníaca",
+     "efeito": "Toca uma melodia que aumenta o ataque do caçador e do gato (+10 de ataque base, por cerca de 3 minutos).",
+     "custo": "60 pontos",
+     "tipo": "ativa",
+     "requisito": "Disponível desde o início.",
+     "nota": "A afeição influencia esta habilidade.",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Armor Flute",
+     "pt": "Flauta de armadura",
+     "efeito": "Toca uma melodia que aumenta a defesa do caçador e do gato (+40 de defesa, por cerca de 3 minutos).",
+     "custo": "60 pontos",
+     "tipo": "ativa",
+     "requisito": "Disponível desde o início.",
+     "nota": "A afeição influencia esta habilidade.",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Antidote Flute",
+     "pt": "Flauta antídoto",
+     "efeito": "Quando o caçador está envenenado, toca a flauta e cura o veneno do caçador e do próprio gato.",
+     "custo": "30 pontos",
+     "tipo": "ativa",
+     "requisito": "Disponível desde o início.",
+     "nota": "A afeição influencia esta habilidade.",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Health Flute",
+     "pt": "Flauta de cura",
+     "efeito": "Quando a vida do caçador cai para cerca de 80% ou menos, pode recuperar um pouco de vida do caçador e do gato (cerca de 20 de HP).",
+     "custo": "70 pontos",
+     "tipo": "ativa",
+     "requisito": "Disponível desde o início.",
+     "nota": "A afeição influencia esta habilidade.",
+     "confianca": "alta"
+    },
+    {
+     "nome": "True Health Flute",
+     "pt": "Flauta de cura verdadeira",
+     "efeito": "Versão forte da flauta de cura: com a vida do caçador em cerca de 60% ou menos, pode recuperar cerca de 40 de HP do caçador e do gato.",
+     "custo": "120 pontos",
+     "tipo": "ativa",
+     "requisito": "Fondness (afeição) de 4 corações ou mais.",
+     "nota": "A afeição influencia esta habilidade.",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Element Atk Fire",
+     "pt": "Ataque elemental: fogo",
+     "efeito": "Os golpes de arma do gato passam a causar dano do elemento Fogo (valor elemental citado no guia oficial: 280).",
+     "custo": "15 pontos",
+     "tipo": "passiva",
+     "requisito": "Disponível desde o início.",
+     "nota": "",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Element Atk Water",
+     "pt": "Ataque elemental: água",
+     "efeito": "Os golpes de arma do gato passam a causar dano do elemento Água (valor elemental citado: 280).",
+     "custo": "15 pontos",
+     "tipo": "passiva",
+     "requisito": "Disponível desde o início.",
+     "nota": "",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Element Atk Ice",
+     "pt": "Ataque elemental: gelo",
+     "efeito": "Os golpes de arma do gato passam a causar dano do elemento Gelo (valor elemental citado: 280).",
+     "custo": "15 pontos",
+     "tipo": "passiva",
+     "requisito": "Disponível desde o início.",
+     "nota": "",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Element Atk Thunder",
+     "pt": "Ataque elemental: trovão",
+     "efeito": "Os golpes de arma do gato passam a causar dano do elemento Raio (valor elemental citado: 280).",
+     "custo": "15 pontos",
+     "tipo": "passiva",
+     "requisito": "Disponível desde o início.",
+     "nota": "",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Element Atk Dragon",
+     "pt": "Ataque elemental: dragão",
+     "efeito": "Os golpes de arma do gato passam a causar dano do elemento Dragão (valor elemental citado: 330, maior que os outros elementos).",
+     "custo": "30 pontos",
+     "tipo": "passiva",
+     "requisito": "Nível 7 do gato (o guia oficial também cita dados de download/bônus como alternativa).",
+     "nota": "",
+     "confianca": "media"
+    },
+    {
+     "nome": "Elemental Attack Up",
+     "pt": "Ataque elemental aumentado",
+     "efeito": "Reforça o dano elemental dos golpes do gato (multiplicador citado: x1,125). Só vale junto de um Element Atk.",
+     "custo": "50 pontos",
+     "tipo": "passiva",
+     "requisito": "Caçar Rathian ou Rathalos com o gato presente.",
+     "nota": "",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Status Atk Poison",
+     "pt": "Ataque de status: veneno",
+     "efeito": "Os golpes de arma têm chance (citada como 1 em 3) de aplicar acúmulo de Veneno no monstro (valor citado: 380).",
+     "custo": "60 pontos",
+     "tipo": "passiva",
+     "requisito": "Caçar um monstro venenoso com o gato presente: Ioprey, Iodrome, Gypceros ou Chameleos.",
+     "nota": "",
+     "confianca": "media"
+    },
+    {
+     "nome": "Status Atk Paralysis",
+     "pt": "Ataque de status: paralisia",
+     "efeito": "Os golpes de arma têm chance (citada como 1 em 3) de aplicar acúmulo de Paralisia (valor citado: 350).",
+     "custo": "60 pontos",
+     "tipo": "passiva",
+     "requisito": "Caçar Genprey, Gendrome, Cephadrome ou Khezu com o gato presente.",
+     "nota": "",
+     "confianca": "media"
+    },
+    {
+     "nome": "Status Atk Sleep",
+     "pt": "Ataque de status: sono",
+     "efeito": "Os golpes de arma têm chance (citada como 1 em 3) de aplicar acúmulo de Sono (valor citado: 350).",
+     "custo": "60 pontos",
+     "tipo": "passiva",
+     "requisito": "Caçar Hypnocatrice, Plesioth, Basarios ou Gravios com o gato presente.",
+     "nota": "",
+     "confianca": "media"
+    },
+    {
+     "nome": "Abn Status Attack Up",
+     "pt": "Ataque de status aumentado",
+     "efeito": "Reforça o acúmulo de status (veneno, paralisia e sono) dos golpes do gato (multiplicador citado: x1,125).",
+     "custo": "120 pontos",
+     "tipo": "passiva",
+     "requisito": "Caçar Plesioth, Lunastra ou Teostra com o gato presente.",
+     "nota": "",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Wind Negate",
+     "pt": "Anula vento",
+     "efeito": "O gato não é empurrado pelo vento das asas dos monstros (pressões de vento baixa e alta; não cobre o vento mais forte, tipo o de dragão ancião).",
+     "custo": "100 pontos",
+     "tipo": "passiva",
+     "requisito": "Nível 9 do gato.",
+     "nota": "",
+     "confianca": "media"
+    },
+    {
+     "nome": "Earplugs",
+     "pt": "Tampões de ouvido",
+     "efeito": "O gato ignora os rugidos dos monstros, inclusive os rugidos fortes, sem ficar atordoado.",
+     "custo": "140 pontos",
+     "tipo": "passiva",
+     "requisito": "Caçar Yian Garuga ou Tigrex com o gato presente.",
+     "nota": "",
+     "confianca": "media"
+    },
+    {
+     "nome": "Attack Up",
+     "pt": "Ataque aumentado",
+     "efeito": "Aumenta o ataque do gato em +20 de forma permanente na missão: cada golpe de arma dele tira mais, ajudando a quebrar parte e a encurtar a luta.",
+     "custo": "60 pontos",
+     "tipo": "passiva",
+     "requisito": "Caçar Yian Kut-Ku, Monoblos, Diablos, Rathalos ou Lavasioth com o gato presente.",
+     "nota": "",
+     "confianca": "media"
+    },
+    {
+     "nome": "Defense Up",
+     "pt": "Defesa aumentada",
+     "efeito": "Aumenta a defesa do gato em +30 de forma permanente na missão: ele aguenta mais porrada antes de desmaiar e recuar para se curar.",
+     "custo": "90 pontos",
+     "tipo": "passiva",
+     "requisito": "Caçar Basarios ou Gravios com o gato presente.",
+     "nota": "",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Health Up",
+     "pt": "Vida aumentada",
+     "efeito": "Aumenta a vida máxima do gato (multiplicador citado: x1,2).",
+     "custo": "120 pontos",
+     "tipo": "passiva",
+     "requisito": "Caçar Congalala, Blangonga ou Rajang (inclusive o dourado) com o gato presente.",
+     "nota": "",
+     "confianca": "media"
+    },
+    {
+     "nome": "Guard Percentage Up",
+     "pt": "Guarda mais frequente",
+     "efeito": "Aumenta a chance de o gato bloquear/defender um golpe em vez de tomar o dano cheio (bônus citado: +20% de chance de guarda).",
+     "custo": "70 pontos",
+     "tipo": "passiva",
+     "requisito": "Caçar Daimyo Hermitaur, Shogun Ceanataur ou Kushala Daora (inclusive variantes) com o gato presente.",
+     "nota": "",
+     "confianca": "media"
+    },
+    {
+     "nome": "Hyperdrive",
+     "pt": "Hipervelocidade",
+     "efeito": "O gato se move e age mais rápido (velocidade de ação citada: x1,25), incluindo andar, desviar e coletar itens.",
+     "custo": "100 pontos",
+     "tipo": "passiva",
+     "requisito": "Caçar Kirin, Tigrex ou Nargacuga com o gato presente.",
+     "nota": "",
+     "confianca": "media"
+    },
+    {
+     "nome": "Recovery Speed Inc",
+     "pt": "Recuperação mais rápida",
+     "efeito": "O gato se recupera mais rápido enquanto está enterrado se curando (velocidade de recuperação citada: x1,5).",
+     "custo": "130 pontos",
+     "tipo": "passiva",
+     "requisito": "Nível 18 do gato.",
+     "nota": "",
+     "confianca": "media"
+    },
+    {
+     "nome": "Affinity Attack",
+     "pt": "Ataque com afinidade",
+     "efeito": "Os golpes de arma do gato ganham chance de acerto crítico; a chance cresce com a afeição (guias estimam algo em torno de 25-30%).",
+     "custo": "80 pontos",
+     "tipo": "passiva",
+     "requisito": "Nível 5 do gato.",
+     "nota": "A afeição influencia esta habilidade.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Rob 'em Blind",
+     "pt": "Rouba o monstro",
+     "efeito": "Ao acertar o monstro com a arma, o gato pode roubar um material dele para o caçador (no máximo 1 por espécie de monstro na missão; o rank da missão influencia a raridade).",
+     "custo": "100 pontos",
+     "tipo": "ativa",
+     "requisito": "Nível 10 do gato.",
+     "nota": "A afeição influencia esta habilidade.",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Trap Master",
+     "pt": "Mestre das armadilhas",
+     "efeito": "Diante de monstro médio/grande que pode cair em armadilha, o gato pode armar uma Shock Trap sozinho (até 5 por missão, com chance caindo a cada armadilha).",
+     "custo": "160 pontos",
+     "tipo": "ativa",
+     "requisito": "Nível 17 ou 18 do gato (fontes divergem).",
+     "nota": "A afeição influencia esta habilidade.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Bomb Strength Up",
+     "pt": "Bomba mais forte",
+     "efeito": "As bombas do gato ficam mais fortes (poder citado: x1,5).",
+     "custo": "150 pontos",
+     "tipo": "passiva",
+     "requisito": "Fondness (afeição) de 3 corações ou mais.",
+     "nota": "",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Bomb Dmg Reduction",
+     "pt": "Menos dano de bomba",
+     "efeito": "Reduz pela metade o dano de bomba que o gato recebe (inclusive das próprias bombas).",
+     "custo": "90 pontos",
+     "tipo": "passiva",
+     "requisito": "Nível 6 do gato.",
+     "nota": "",
+     "confianca": "media"
+    },
+    {
+     "nome": "Lg Barrel-Bomb",
+     "pt": "Bomba de barril grande",
+     "efeito": "Às vezes, em vez da bombinha comum, o gato saca uma Large Barrel Bomb bem mais forte; a chance cresce com a afeição (teto citado: cerca de 15%).",
+     "custo": "140 pontos",
+     "tipo": "ativa",
+     "requisito": "Nível 13 do gato.",
+     "nota": "A afeição influencia esta habilidade.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Poison Negate",
+     "pt": "Anula veneno",
+     "efeito": "O gato fica imune a veneno: não perde vida envenenado nem precisa recuar para se curar disso. Útil contra monstros venenosos, como Gypceros, Iodrome e Chameleos.",
+     "custo": "30 pontos",
+     "tipo": "passiva",
+     "requisito": "Caçar monstro venenoso com o gato presente (fontes citam Ioprey/Iodrome; outras citam Gypceros ou Volganos).",
+     "nota": "",
+     "confianca": "media"
+    },
+    {
+     "nome": "Clairvoyance",
+     "pt": "Clarividência",
+     "efeito": "Revela a posição dos monstros grandes no mapa, como um Psychoserum: no começo da missão e depois a cada cerca de 5 minutos, com chance ligada à afeição (não dispara com monstro em combate na mesma área).",
+     "custo": "70 pontos",
+     "tipo": "ativa",
+     "requisito": "Nível 8 do gato.",
+     "nota": "A afeição influencia esta habilidade.",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Say No to Gathering",
+     "pt": "Sem coleta",
+     "efeito": "O gato para de coletar itens e foca em lutar, ganhando +30 de ataque (com Attack Up junto, o bônus total citado é +50).",
+     "custo": "90 pontos",
+     "tipo": "passiva",
+     "requisito": "Nível 12 do gato.",
+     "nota": "",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Tireless",
+     "pt": "Incansável",
+     "efeito": "O gato não fica parado nem dorme em missão, agindo sem folga; em troca, a vida máxima cai para 75%.",
+     "custo": "80 pontos",
+     "tipo": "passiva",
+     "requisito": "Nível 15 do gato.",
+     "nota": "",
+     "confianca": "media"
+    },
+    {
+     "nome": "Fall 7x, Get Up 8x",
+     "pt": "Cai 7, levanta 8",
+     "efeito": "Cada vez que o gato desmaia e volta para a luta, ele retorna com +10 de ataque, acumulando até 8 vezes na missão.",
+     "custo": "120 pontos",
+     "tipo": "passiva",
+     "requisito": "Nível 14 do gato.",
+     "nota": "",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Risk Breaker Technique",
+     "pt": "Técnica do risco",
+     "efeito": "O gato começa a missão com +50 de ataque e +50 de defesa, mas se desmaiar não volta mais naquela missão; ao cair, restaura 50 de HP do caçador uma última vez.",
+     "custo": "150 pontos",
+     "tipo": "passiva",
+     "requisito": "Nível 20 do gato.",
+     "nota": "",
+     "confianca": "media"
+    }
+   ],
+   "avisos": [
+    "Custo em zenny para contratar: nenhuma fonte consultada traz o valor; ficou null de propósito.",
+    "Afeição inicial do gato contratado: guia oficial 3500 pontos x guia do GameFAQs 2500 (ambos = 2 corações).",
+    "Trap Master: desbloqueio no nível 17 (guia oficial) x 18 (Neoseeker/GameFAQs); nome também aparece como Shock Trap.",
+    "Nomes de algumas habilidades divergem entre a tradução do guia oficial japonês e as listas em inglês do jogo (ex.: Tireless x Workaholic; Risk Breaker Technique x In a Corner; Recovery Speed Inc x Speedy Recovery). O campo nome usa a forma das listas em inglês e nomeAlternativoEmFontes guarda a outra.",
+    "Listas de monstros que destravam habilidades variam entre fontes; onde variam, a habilidade está com confianca media e a nota explica.",
+    "Scrapper: resumos divergem sobre o alvo; adotada a leitura reconciliada (prioriza pequenos, ataca grande se não houver pequeno).",
+    "Valores numéricos de treino, fórmulas de pontos/afeição e tabela de nível são de guias de fãs (confianca media), conferidos só nos tetos/endpoints contra o guia oficial.",
+    "Voz do gato: sem fonte; não afirmar que existe campo de voz no MHFU."
+   ],
+   "fontes": [
+    {
+     "id": "guia-oficial-traduzido",
+     "titulo": "Felyne Comrades — tradução do guia oficial japonês de Monster Hunter Portable 2nd G (Enterbrain, 2008), págs. 122-132",
+     "url": "https://mh.mtwildwood.net/mhfu/comrades/",
+     "tipo": "tradução de guia oficial"
+    },
+    {
+     "id": "neoseeker-skills",
+     "titulo": "Comrade Skills — Monster Hunter Wiki (Neoseeker)",
+     "url": "https://monsterhunter.neoseeker.com/wiki/Comrade_Skills",
+     "tipo": "wiki de fãs"
+    },
+    {
+     "id": "neoseeker-comrade",
+     "titulo": "Felyne Comrade — Monster Hunter Wiki (Neoseeker)",
+     "url": "https://monsterhunter.neoseeker.com/wiki/Felyne_Comrade",
+     "tipo": "wiki de fãs"
+    },
+    {
+     "id": "gamefaqs-violetkira",
+     "titulo": "Felyne Comrade Guide (GameFAQs), por VioletKIRA & Hikki, v1.2 (2008) — escrito a partir da versão japonesa",
+     "url": "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/54799",
+     "tipo": "guia de fã"
+    },
+    {
+     "id": "almars",
+     "titulo": "Comrade Board in Felyne Kitchen — Almar's Guides (MHFU)",
+     "url": "https://almarsguides.com/retro/walkthroughs/psp/games/monsterhunterfreedomunite/misc/felynekitchen/comradeboard/",
+     "tipo": "guia de fã"
+    },
+    {
+     "id": "giantbomb",
+     "titulo": "Monster Hunter Freedom Unite — Giant Bomb Wiki (seção Felyne Comrades)",
+     "url": "https://giantbomb.com/wiki/Games/Monster_Hunter_Freedom_Unite",
+     "tipo": "wiki de fãs"
+    },
+    {
+     "id": "hunter-trivia",
+     "titulo": "MHFU/Hunter Trivia — Monster Hunter Wiki (monsterhunterwiki.org); texto da revista interna do jogo sobre Felyne Comrades",
+     "url": "https://monsterhunterwiki.org/wiki/MHFU/Hunter_Trivia",
+     "tipo": "wiki / texto do jogo"
+    },
+    {
+     "id": "gamefaqs-temperamentos",
+     "titulo": "Felyne/cat Characteristics list? — GameFAQs Q&A (resposta aceita com os 14 nomes)",
+     "url": "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/answers/119743-felyne-cat-characterstics-list",
+     "tipo": "Q&A de fãs"
+    },
+    {
+     "id": "gamefaqs-scrapper",
+     "titulo": "Temperament: Scrapper??? Felyne Fighter!! — GameFAQs Q&A",
+     "url": "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/answers/91409-temperament-scrapper-felyne-fighter",
+     "tipo": "Q&A de fãs"
+    },
+    {
+     "id": "gamefaqs-missoes",
+     "titulo": "Can you take your Felyne on every offline Gathering Hall quest and every Elder quest? — GameFAQs Q&A",
+     "url": "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/answers/92210-can-you-take-you-felye-on-evry-offline-gathering-hall-quest-and-every-elder",
+     "tipo": "Q&A de fãs"
+    },
+    {
+     "id": "pastebin-codigos",
+     "titulo": "Lista de códigos de Felyne Comrade/Chef (nome, coloração e temperamento) — usada só para conferir a contagem de combinações e cores",
+     "url": "https://pastebin.com/raw/5HvnyWt7",
+     "tipo": "lista de códigos de fã (fonte fraca)"
+    }
+   ]
+  },
+  {
+   "id": "mhp3",
+   "label": "Monster Hunter Portable 3rd",
+   "sistema": "Felyne Comrade (Airou)",
+   "resumo": "Você contrata gatinhos caçadores com a velhinha dos gatos (ネコバァ, Neko Baa) em Yukumo, paga em zenny e já pode levar o gato na quest. Dá para ter até 25 contratados, mas só 2 vão com você jogando sozinho (em dupla, 1 para cada caçador). Os 2 primeiros a velhinha dá de presente, já com equipamento no quadro. O gerenciamento é no quadro de amigatos (オトモボード), que fica na sua casa e também na fazenda: lá você escolhe quem sai, troca equipamento, ensina habilidade e muda o treino.",
+   "comoFunciona": [
+    {
+     "titulo": "Contratar",
+     "texto": "Ela traz uma lista de 10 candidatos; você escolhe 1 e paga zenny. Sem scout, personalidade/pelagem/etc. vêm aleatórias. No 'scout' (オトモスカウト) você pede 1 critério — estilo de ataque, preferência de alvo, personalidade ou pelagem — e depois de voltar de uma quest a lista de 10 vem só com gatos daquele critério. Dá para conferir/mudar o pedido a qualquer hora. Limite: 25. Pelo menu da Neko Baa; com o limite de 25 cheio, é preciso dispensar um para contratar outro."
+    },
+    {
+     "titulo": "Na caçada",
+     "texto": "2 no solo; 1 por caçador jogando em dupla; podem ir até em quest de Jhen Mohran e em quest multiplayer. O gato luta por conta própria conforme personalidade/estilo/alvo, coleta itens, pode tocar flauta, pôr armadilha e roubar material conforme as habilidades. Se apanhar demais, ele se enterra para se recuperar e volta depois; também existe um estado de fúria/pânico em que ataca sem parar. Dá para chamar o gato pelo sinal no menu."
+    },
+    {
+     "titulo": "Níveis e lealdade",
+     "texto": "Levando o gato em quests (e com o treino na fazenda para os titulares). Subir de nível aumenta vida/ataque/defesa e libera habilidades novas para aprender. A afinidade/lealdade (なつき度) sobe caçando junto; jogadores recomendam só levar gato com lealdade alta (5 corações) para ele não ficar vagando/coletando longe. Habilidade específica (Verdadeira Flauta de Cura) exige lealdade 4."
+    },
+    {
+     "titulo": "Equipamento do gato",
+     "texto": "Novidade do 3rd: o gato usa arma e armadura próprias (cabeça + corpo, combináveis), forjadas na armaria de amigato do Momijii (オトモ武具屋) com zenny + 'sucata' (端材, hazai). Sucata sobra quando você forja/melhora seu próprio equipamento, ou você entrega material direto na armaria para virar sucata. A arma define o tipo de dano (corte ou impacto — inclusive o boomerang herda isso, então arma de impacto = boomerang que atordoa) e o elemento/status dela."
+    },
+    {
+     "titulo": "Habilidades",
+     "texto": "Cada habilidade custa pontos de amigato (pts, ganhos caçando/treinando) e ocupa 'memória' (スキル記憶力): a soma dos níveis de memória das habilidades aprendidas não pode passar de 6. Ou seja, não é '3 habilidades' como no Freedom Unite — dá para montar combinações de várias habilidades baratas ou poucas caras. Algumas já vêm liberadas, outras abrem por nível, lealdade ou caçando certo monstro com o gato."
+    },
+    {
+     "titulo": "Treino na fazenda",
+     "texto": "Existe treino na fazenda de Yukumo: até 5 gatos 'titulares' (レギュラー) treinam enquanto você caça; os demais ficam de reserva (控え) e você troca titular/reserva no quadro. O menu de treino de cada gato se muda no quadro (na casa ou na fazenda). Fontes em inglês citam treinos novos como 'maratona' (o gato correndo pela fazenda) e que o treino sobe atributos conforme o menu escolhido, com teto compartilhado entre ataque/defesa (subir muito um acaba limitando o outro)."
+    }
+   ],
+   "personalidades": [
+    {
+     "nome": "Melee Only",
+     "pt": "Só corpo a corpo",
+     "detalhe": "Estilo de ataque",
+     "efeito": "Só ataca de perto com a arma equipada.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Bombs Only",
+     "pt": "Só bombas",
+     "detalhe": "Estilo de ataque",
+     "efeito": "Só usa bomba (pequena de barril; com habilidade, grande e de matatabi).",
+     "confianca": "media"
+    },
+    {
+     "nome": "Boomerang Only",
+     "pt": "Só boomerang",
+     "detalhe": "Estilo de ataque",
+     "efeito": "Só ataca de longe com boomerang — novidade do 3rd, atrapalha menos quem está colado no monstro.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Melee + Bombs / Melee + Boomerang / Bombs + Boomerang (combinações relatadas)",
+     "pt": "Combinações de dois estilos",
+     "detalhe": "Estilo de ataque",
+     "efeito": "Relatos citam gatos mistos, ex.: o gato bônus 'Rathalos' (レウス) de save do 2nd G é bomba + boomerang. Lista completa das combinações não confirmada.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Pacifist / Peace-loving (não ataca)",
+     "pt": "Pacifista",
+     "detalhe": "Estilo de ataque",
+     "efeito": "Não ataca; serve para flauta/suporte (e relatos dizem que ainda pode pôr armadilha).",
+     "confianca": "media"
+    },
+    {
+     "nome": "Large Monster Only",
+     "pt": "Só monstro grande",
+     "detalhe": "Preferência de alvo",
+     "efeito": "Ignora monstro pequeno e foca só no grande.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Large Monster First",
+     "pt": "Grande primeiro",
+     "detalhe": "Preferência de alvo",
+     "efeito": "Prioriza o grande, mas pode bater no pequeno.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Balanced",
+     "pt": "Equilibrado",
+     "detalhe": "Preferência de alvo",
+     "efeito": "Sem preferência entre grande e pequeno.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Small Monster First",
+     "pt": "Pequeno primeiro",
+     "detalhe": "Preferência de alvo",
+     "efeito": "Limpa os pequenos antes de ir no grande.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Small Monster Only (relatado como 'só pequenos')",
+     "pt": "Só monstro pequeno",
+     "detalhe": "Preferência de alvo",
+     "efeito": "Foca nos pequenos; existência como opção separada com confiança menor.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Loyal",
+     "pt": "Leal",
+     "detalhe": "Personalidade (exemplos)",
+     "efeito": "Enfrenta o monstro de frente (bom para acertar a cabeça/atordoar) e não se esconde quando o monstro enfurece.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Courageous / Brave (勇敢, yūkan)",
+     "pt": "Corajoso",
+     "detalhe": "Personalidade (exemplos)",
+     "efeito": "Personalidade do gato bônus レウス; relatos associam a recuperação enterrado mais lenta (fica mais tempo lutando).",
+     "confianca": "media"
+    },
+    {
+     "nome": "Cautious",
+     "pt": "Cauteloso",
+     "detalhe": "Personalidade (exemplos)",
+     "efeito": "Prefere atacar por trás; quando o monstro cai/atordoa, parte para cima com tudo. Relatos associam a recuperação mais rápida.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Cowardly (臆病, okubyō)",
+     "pt": "Medroso",
+     "detalhe": "Personalidade (exemplos)",
+     "efeito": "Se esconde/evita o monstro enfurecido.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Foolhardy",
+     "pt": "Temerário",
+     "detalhe": "Personalidade (exemplos)",
+     "efeito": "Provoca/chama atenção do monstro; combinado com 'pequeno primeiro', limpa os pequenos atraindo eles.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Peace-loving / Peace Lover",
+     "pt": "Pacífico",
+     "detalhe": "Personalidade (exemplos)",
+     "efeito": "Perfil de suporte, ideal para flautas.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Fast Recovery (tradução contestada; seria algo como 'esquentado')",
+     "pt": "Esquentado (nome incerto)",
+     "detalhe": "Personalidade (exemplos)",
+     "efeito": "Ataca pelo flanco e entra em fúria com facilidade — bom para gato de bomba. O nome em inglês é considerado tradução ruim pelos próprios jogadores.",
+     "confianca": "media"
+    },
+    {
+     "nome": "Persistent (relatado)",
+     "pt": "Persistente",
+     "detalhe": "Personalidade (exemplos)",
+     "efeito": "Relato único diz que volta mais rápido depois de cair. Confiança baixa.",
+     "confianca": "media"
+    }
+   ],
+   "personalidadesNota": "No MHP3rd não é uma lista única como no Freedom Unite: são 3 eixos separados que combinam — (1) estilo de ataque, (2) preferência de alvo, (3) personalidade. Os nomes em inglês são de tradução de fã e variam entre guias; a lista fechada de personalidades NÃO foi confirmada em fonte completa. Publicar os eixos e os exemplos abaixo com aviso, sem afirmar que a lista de personalidades está completa.",
+   "preferencias": [],
+   "tiposArma": [],
+   "campos": [],
+   "treinamentos": [],
+   "treinamentosNota": "LACUNA: não encontrei fonte acessível com a lista completa dos menus de treino do MHP3rd (nome, efeito, custo/requisito). Não transplantar a lista do Freedom Unite (ネコ筋トレ/ネコ腹筋 etc.) como se fosse do 3rd sem confirmar — o sistema mudou (treino na fazenda, até 5 titulares). Publicar só o resumo acima com aviso 'menus em conferência'.",
+   "habilidades": [
+    {
+     "nome": "Demon Flute",
+     "pt": "Flauta Demoníaca",
+     "efeito": "Na caçada, o gato toca a flauta sozinho de tempos em tempos e o ataque do caçador e do próprio gato sobe por um tempo. É buff de dano para os dois: ajuda a quebrar parte e a encurtar a luta. A fonte não traz o valor nem a duração exatos.",
+     "custo": "60 pts · memória 2",
+     "tipo": "",
+     "requisito": "desde o início",
+     "nota": "Japonês: 鬼人笛の術",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Armor Flute",
+     "pt": "Flauta de Armadura",
+     "efeito": "Na caçada, o gato toca a flauta sozinho de tempos em tempos e a defesa do caçador e do próprio gato sobe por um tempo: os dois tomam menos dano enquanto o efeito dura. A fonte não traz o valor nem a duração exatos.",
+     "custo": "60 pts · memória 2",
+     "tipo": "",
+     "requisito": "desde o início",
+     "nota": "Japonês: 硬化笛の術",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Antidote/Deodorant Flute",
+     "pt": "Flauta Antídoto/Desodorante",
+     "efeito": "Quando o caçador ou o gato fica envenenado ou com fedor (o estado que impede usar itens), o gato toca a flauta e limpa os dois estados dos dois. Economiza antídoto e desodorante e evita ficar sem poder se curar.",
+     "custo": "30 pts · memória 1",
+     "tipo": "",
+     "requisito": "desde o início",
+     "nota": "Japonês: 解毒・消臭笛の術",
+     "confianca": "alta"
+    },
+    {
+     "nome": "Health Flute",
+     "pt": "Flauta de Cura",
+     "efeito": "Quando a vida do caçador cai, o gato pode tocar a flauta e recuperar vida do caçador e dele mesmo. É uma cura de emergência que não gasta item seu. A fonte não traz quanto cura nem com que frequência toca.",
+     "custo": "70 pts · memória 2",
+     "tipo": "",
+     "requisito": "nível 5 do gato",
+     "nota": "Japonês: 回復笛の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "True/Mega Health Flute",
+     "pt": "Verdadeira Flauta de Cura",
+     "efeito": "Versão forte da flauta de cura: quando a vida do caçador cai bastante, o gato pode tocar e recuperar uma quantidade grande de vida dos dois. Combina com gato de suporte/pacífico. A fonte não traz o valor exato da cura.",
+     "custo": "120 pts · memória 3",
+     "tipo": "",
+     "requisito": "lealdade 4",
+     "nota": "Japonês: 真・回復笛の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Elemental Attack Up",
+     "pt": "Ataque Elemental Reforçado",
+     "efeito": "Reforça o dano elemental que já vem da arma do gato (fogo, água, raio, gelo ou dragão): cada golpe dele tira mais do elemento. Só vale se a arma do gato tiver elemento; sem elemento, não faz nada. A fonte não traz o multiplicador.",
+     "custo": "50 pts · memória 2",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 属性攻撃強化の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Status Attack: Poison",
+     "pt": "Ataque de Status: Veneno",
+     "efeito": "Os golpes de perto e de boomerang do gato passam a acumular veneno no monstro: juntando acertos, o monstro fica envenenado e perde vida aos poucos. Bom contra monstro fraco a veneno; bomba não acumula.",
+     "custo": "80 pts · memória 3",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 状態異常攻撃[毒]",
+     "confianca": "media"
+    },
+    {
+     "nome": "Status Attack: Paralysis",
+     "pt": "Ataque de Status: Paralisia",
+     "efeito": "Os golpes de perto e de boomerang do gato passam a acumular paralisia: juntando acertos, o monstro trava paralisado por alguns segundos, abrindo janela para bater de graça. Bomba não acumula.",
+     "custo": "80 pts · memória 4",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 状態異常攻撃[麻痺]",
+     "confianca": "media"
+    },
+    {
+     "nome": "Status Attack: Sleep",
+     "pt": "Ataque de Status: Sono",
+     "efeito": "Os golpes de perto e de boomerang do gato passam a acumular sono: juntando acertos, o monstro dorme e o primeiro golpe que acorda ele causa dano multiplicado — bom para bomba ou golpe carregado. Bomba não acumula.",
+     "custo": "80 pts · memória 3",
+     "tipo": "",
+     "requisito": "caçar Great Baggi (exemplo confirmado; pode haver outros monstros)",
+     "nota": "Japonês: 状態異常攻撃[睡眠]",
+     "confianca": "media-alta"
+    },
+    {
+     "nome": "Status Attack Up",
+     "pt": "Status Reforçado",
+     "efeito": "Reforça o acúmulo de veneno, paralisia e sono dos golpes do gato, então o estado pega mais rápido. Só vale junto de um ataque de status (veneno, paralisia ou sono) ou de arma com status.",
+     "custo": "120 pts · memória 2",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 状態異常攻撃強化の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Mud/Snowman Quick Break (nome incerto)",
+     "pt": "Sair Rápido da Lama/Neve",
+     "efeito": "Se o gato virar boneco de lama ou de neve (estados que travam ele), ele se livra bem mais rápido e volta para a luta. Útil contra monstros que jogam lama/neve, como Barroth e Lagombi.",
+     "custo": "30 pts · memória 1",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 泥・雪だるま早割りの術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Poison Negate",
+     "pt": "Imune a Veneno",
+     "efeito": "O gato fica imune a veneno: não perde vida envenenado nem precisa recuar para se curar disso. Útil contra monstros venenosos, como Gigginox e Rathian.",
+     "custo": "30 pts · memória 1",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 毒無効の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Wind Negate",
+     "pt": "Imune a Vento",
+     "efeito": "O gato não é empurrado nem travado pela pressão de vento das asas da maioria dos monstros, então continua batendo quando o monstro decola ou pousa. A fonte avisa que alguns ventos mais fortes ainda pegam.",
+     "custo": "100 pts · memória 2",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 風圧無効の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Earplugs",
+     "pt": "Protetor de Ouvido",
+     "efeito": "O gato ignora o rugido dos monstros: não fica tapando os ouvidos nem perde tempo quando o monstro ruge, inclusive quando ele enfurece.",
+     "custo": "120 pts · memória 2",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 防音の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Earplugs + Wind Negate",
+     "pt": "Ouvido + Vento",
+     "efeito": "Junta os dois: o gato ignora rugido e pressão de vento da maioria dos monstros, ficando em combate o tempo todo. Ocupa menos memória que aprender os dois separados.",
+     "custo": "140 pts · memória 3",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 防音・風圧無効の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Attack Up (S)",
+     "pt": "Ataque Reforçado (P)",
+     "efeito": "Sobe o ataque do gato de forma permanente na missão: cada golpe dele tira um pouco mais. A fonte não traz o valor; é a versão pequena, barata de aprender.",
+     "custo": "30 pts · memória 1",
+     "tipo": "",
+     "requisito": "desde o início",
+     "nota": "Japonês: 攻撃力強化術[小]",
+     "confianca": "media"
+    },
+    {
+     "nome": "Attack Up (L)",
+     "pt": "Ataque Reforçado (G)",
+     "efeito": "Sobe bastante o ataque do gato de forma permanente na missão: é a versão grande do aumento de ataque, para gato focado em dano. A fonte não traz o valor exato.",
+     "custo": "90 pts · memória 2",
+     "tipo": "",
+     "requisito": "caçar Tigrex ou Zinogre (exemplos confirmados)",
+     "nota": "Japonês: 攻撃力強化術[大]",
+     "confianca": "media-alta"
+    },
+    {
+     "nome": "Defense Up (S)",
+     "pt": "Defesa Reforçada (P)",
+     "efeito": "Sobe a defesa do gato de forma permanente na missão: ele aguenta mais porrada antes de cair. A fonte não traz o valor; é a versão pequena.",
+     "custo": "30 pts · memória 1",
+     "tipo": "",
+     "requisito": "desde o início",
+     "nota": "Japonês: 防御力強化術[小]",
+     "confianca": "media"
+    },
+    {
+     "nome": "Defense Up (L)",
+     "pt": "Defesa Reforçada (G)",
+     "efeito": "Sobe bastante a defesa do gato de forma permanente na missão: ele fica bem mais resistente e cai menos. A fonte não traz o valor exato.",
+     "custo": "90 pts · memória 2",
+     "tipo": "",
+     "requisito": "caçar Tigrex ou Zinogre (exemplos confirmados)",
+     "nota": "Japonês: 防御力強化術[大]",
+     "confianca": "media-alta"
+    },
+    {
+     "nome": "Health Up (S)",
+     "pt": "Vida Reforçada (P)",
+     "efeito": "Sobe a vida máxima do gato: ele aguenta mais dano antes de desmaiar e recuar para se curar. A fonte não traz o valor; é a versão pequena.",
+     "custo": "30 pts · memória 1",
+     "tipo": "",
+     "requisito": "desde o início",
+     "nota": "Japonês: 体力強化術[小]",
+     "confianca": "media"
+    },
+    {
+     "nome": "Health Up (L)",
+     "pt": "Vida Reforçada (G)",
+     "efeito": "Sobe bastante a vida máxima do gato: ele fica em pé por muito mais tempo na luta. A fonte não traz o valor exato.",
+     "custo": "90 pts · memória 2",
+     "tipo": "",
+     "requisito": "caçar Tigrex ou Zinogre (exemplos confirmados)",
+     "nota": "Japonês: 体力強化術[大]",
+     "confianca": "media-alta"
+    },
+    {
+     "nome": "Guard Rate Up (S)",
+     "pt": "Chance de Defender (P)",
+     "efeito": "Aumenta a chance de o gato bloquear um golpe com a arma em vez de tomar o dano cheio, então ele cai menos. A fonte não traz a porcentagem; é a versão pequena.",
+     "custo": "30 pts · memória 1",
+     "tipo": "",
+     "requisito": "desde o início",
+     "nota": "Japonês: ガード確率強化術[小]",
+     "confianca": "media"
+    },
+    {
+     "nome": "Guard Rate Up (L)",
+     "pt": "Chance de Defender (G)",
+     "efeito": "Aumenta bastante a chance de o gato bloquear um golpe em vez de tomar o dano cheio. A fonte não traz a porcentagem; é a versão grande.",
+     "custo": "90 pts · memória 2",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: ガード確率強化術[大]",
+     "confianca": "media"
+    },
+    {
+     "nome": "Affinity/Critical Up",
+     "pt": "Crítico Reforçado",
+     "efeito": "Aumenta a chance de os golpes do gato saírem críticos, causando dano maior naquele acerto. A fonte não traz a porcentagem.",
+     "custo": "50 pts · memória 1",
+     "tipo": "",
+     "requisito": "desde o início",
+     "nota": "Japonês: 会心攻撃強化の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Rob 'em Blind",
+     "pt": "Roubo Reforçado",
+     "efeito": "Ao acertar o monstro, o gato tem mais chance de roubar um item/material dele e entregar para você no fim da missão: é material extra sem precisar carvar. A fonte não traz a chance exata.",
+     "custo": "100 pts · memória 2",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: ぶんどり強化の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Shock Trap / Shock Trapper",
+     "pt": "Armadilha de Choque",
+     "efeito": "De vez em quando, na missão, o gato arma sozinho uma armadilha de choque (Shock Trap): se o monstro pisar, fica preso e eletrocutado por alguns segundos para você bater ou capturar. Não gasta armadilha do seu inventário.",
+     "custo": "160 pts · memória 3",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: シビレ罠の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Felvine Bomb",
+     "pt": "Bomba de Matatabi",
+     "efeito": "Gato que usa bomba às vezes joga uma bomba de matatabi (felvine): ela atrai felynes e melynx da área e pode deixar eles brigando entre si em vez de atrapalhar você.",
+     "custo": "30 pts · memória 1",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: マタタビ爆弾の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Large Barrel Bomb",
+     "pt": "Bomba de Barril Grande",
+     "efeito": "Gato que usa bomba às vezes saca uma bomba de barril grande e corre abraçado com ela para cima do monstro: a explosão é bem mais forte que a bombinha comum, mas também pode acertar você se estiver colado.",
+     "custo": "140 pts · memória 2",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 大タル爆弾の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Bomb Strength Up",
+     "pt": "Bomba Reforçada",
+     "efeito": "As bombas do gato causam mais dano: bombinha, barril grande e combo de armadilha ficam mais fortes. Só vale para gato que usa bomba. A fonte não traz o multiplicador.",
+     "custo": "150 pts · memória 3",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 爆弾強化の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Bomb Damage Reduction",
+     "pt": "Menos Dano de Bomba",
+     "efeito": "Reduz o dano de explosão que o gato recebe, inclusive das próprias bombas e das suas: ele sobrevive melhor ao estilo bomba e cai menos. A fonte não traz a redução exata.",
+     "custo": "90 pts · memória 1",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 爆弾ダメージ軽減の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Big Boomerang",
+     "pt": "Boomerang Gigante",
+     "efeito": "O boomerang do gato fica gigante e cada acerto tira mais dano. Só vale para gato que ataca de boomerang.",
+     "custo": "100 pts · memória 2",
+     "tipo": "",
+     "requisito": "caçar Duramboros (exemplo confirmado)",
+     "nota": "Japonês: ビッグブーメランの術",
+     "confianca": "media-alta"
+    },
+    {
+     "nome": "Piercing Boomerang",
+     "pt": "Boomerang Perfurante",
+     "efeito": "O boomerang do gato atravessa o monstro em vez de parar nele, acertando várias vezes na ida e na volta: soma mais dano e mais acúmulo de status. Só vale para gato de boomerang.",
+     "custo": "80 pts · memória 1",
+     "tipo": "",
+     "requisito": "caçar Duramboros (exemplo confirmado)",
+     "nota": "Japonês: 貫通ブーメランの術",
+     "confianca": "media-alta"
+    },
+    {
+     "nome": "Cannon/Ballista Up",
+     "pt": "Canhão/Balista Reforçados",
+     "efeito": "Quando o gato usa canhão ou balista da missão (nas lutas de fortaleza), o tiro dele causa mais dano. Fora dessas missões, não faz nada.",
+     "custo": "60 pts · memória 1",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 大砲・バリスタ強化の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Tumbler / Quick Riser",
+     "pt": "Levanta Rápido",
+     "efeito": "Quando o gato toma um golpe e cai no chão, ele levanta na hora em vez de ficar rolando: volta para a luta mais rápido e corre menos risco de tomar outro golpe caído.",
+     "custo": "100 pts · memória 2",
+     "tipo": "",
+     "requisito": "caçar Duramboros (exemplo confirmado)",
+     "nota": "Japonês: 起き上がりこぼしの術",
+     "confianca": "media-alta"
+    },
+    {
+     "nome": "Fall 7x, Get Up 8x",
+     "pt": "Cai 7, Levanta 8",
+     "efeito": "Cada vez que o gato desmaia e volta para a luta, ele retorna mais forte, acumulando até 8 vezes na missão. Quanto mais apanha, mais bate — bom para gato que cai muito. A fonte não traz o ganho por queda.",
+     "custo": "120 pts · memória 3",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 七転び八起きの術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Last Stand",
+     "pt": "Última Resistência",
+     "efeito": "O ataque e a defesa do gato sobem muito desde o começo da missão, mas se ele desmaiar uma vez, não volta mais naquela missão. É tudo ou nada: gato forte que não pode cair.",
+     "custo": "150 pts · memória 2",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 背水の陣の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Fire Resistance Up",
+     "pt": "Resistência a Fogo",
+     "efeito": "Sobe a resistência do gato ao elemento fogo: ele toma menos dano de ataques de fogo. A fonte não traz o valor.",
+     "custo": "15 pts · memória 1",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 耐性強化[火]",
+     "confianca": "media"
+    },
+    {
+     "nome": "Water Resistance Up",
+     "pt": "Resistência a Água",
+     "efeito": "Sobe a resistência do gato ao elemento água: ele toma menos dano de ataques de água. A fonte não traz o valor.",
+     "custo": "15 pts · memória 1",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 耐性強化[水]",
+     "confianca": "media"
+    },
+    {
+     "nome": "Thunder Resistance Up",
+     "pt": "Resistência a Raio",
+     "efeito": "Sobe a resistência do gato ao elemento raio: ele toma menos dano de ataques de raio. A fonte não traz o valor.",
+     "custo": "15 pts · memória 1",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 耐性強化[雷]",
+     "confianca": "media"
+    },
+    {
+     "nome": "Ice Resistance Up",
+     "pt": "Resistência a Gelo",
+     "efeito": "Sobe a resistência do gato ao elemento gelo: ele toma menos dano de ataques de gelo. A fonte não traz o valor.",
+     "custo": "15 pts · memória 1",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 耐性強化[氷]",
+     "confianca": "media"
+    },
+    {
+     "nome": "Dragon Resistance Up",
+     "pt": "Resistência a Dragão",
+     "efeito": "Sobe a resistência do gato ao elemento dragão: ele toma menos dano de ataques de dragão. A fonte não traz o valor.",
+     "custo": "30 pts · memória 1",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 耐性強化[龍]",
+     "confianca": "media"
+    },
+    {
+     "nome": "All Resistances Up",
+     "pt": "Todas as Resistências",
+     "efeito": "Sobe um pouco todas as resistências elementais do gato (fogo, água, raio, gelo e dragão): proteção geral, menor em cada elemento que a habilidade específica. A fonte não traz os valores.",
+     "custo": "30 pts · memória 1",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 全耐性強化の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Clairvoyance",
+     "pt": "Clarividência",
+     "efeito": "O gato mostra onde o monstro grande está no mapa, como um Psychoserum: logo no começo da missão e depois de tempos em tempos. Ajuda a não perder tempo procurando o monstro.",
+     "custo": "70 pts · memória 2",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 千里眼の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Speed Gathering",
+     "pt": "Coleta Rápida",
+     "efeito": "O gato coleta itens dos pontos de coleta bem mais rápido, juntando mais material para você e voltando logo para a luta.",
+     "custo": "50 pts · memória 1",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 高速採取の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Speedy Recovery",
+     "pt": "Recuperação Rápida",
+     "efeito": "Depois de cair, o gato se recupera enterrado bem mais rápido e volta para a luta em menos tempo, ficando menos tempo fora de combate.",
+     "custo": "130 pts · memória 2",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 高速回復の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Say No to Gathering",
+     "pt": "Sem Coleta",
+     "efeito": "O gato para de coletar itens e foca só em lutar e dar suporte: nada de ele sair correndo atrás de cogumelo no meio da luta. Em troca, você perde os itens que ele coletaria.",
+     "custo": "30 pts · memória 1",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: 採取封印の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "No Loafing / Workaholic (traduções de fã variam)",
+     "pt": "Sem Preguiça",
+     "efeito": "O gato não fica parado 'fazendo nada' durante a missão: está sempre atacando, coletando ou usando habilidade, sem aquelas pausas de preguiça.",
+     "custo": "60 pts · memória 1",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: サボりなしの術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Loafing Recovery (nome incerto)",
+     "pt": "Descanso que Cura",
+     "efeito": "Enquanto o gato está parado descansando, ele recupera a própria vida aos poucos, em vez de só esperar. A fonte não traz quanto recupera.",
+     "custo": "60 pts · memória 1",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: サボり中・回復の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Echo Flute / Flute Harmony",
+     "pt": "Flauta Eco (dupla)",
+     "efeito": "Habilidade de dupla: quando o outro gato toca uma flauta, este responde tocando uma flauta dele também, dobrando o suporte. Só funciona levando dois gatos e se o parceiro tiver flauta.",
+     "custo": "100 pts · memória 1",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: オトモ同士の山彦笛の術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Trap Combo / Trap Bomber (traduções variam)",
+     "pt": "Combo de Armadilha (dupla)",
+     "efeito": "Habilidade de dupla: quando o outro gato arma uma armadilha de choque, este coloca uma bomba de barril grande em cima dela, para explodir no monstro preso. Só funciona levando dois gatos.",
+     "custo": "60 pts · memória 1",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: オトモ同士の罠連携術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Scold (nome incerto)",
+     "pt": "Bronca no Parceiro (dupla)",
+     "efeito": "Habilidade de dupla: se o outro gato ficar parado fazendo nada, este bate nele para chamar atenção e ele voltar ao trabalho. Só funciona levando dois gatos.",
+     "custo": "20 pts · memória 1",
+     "tipo": "",
+     "requisito": "desde o início",
+     "nota": "Japonês: オトモ同士の注意術",
+     "confianca": "media"
+    },
+    {
+     "nome": "Buddy's Concern / Bond (traduções variam)",
+     "pt": "Laço dos Parceiros (dupla)",
+     "efeito": "Habilidade de dupla: se o outro gato desmaiar, o ataque e a defesa deste sobem, como se ele ficasse furioso pelo parceiro. Só funciona levando dois gatos. A fonte não traz os valores.",
+     "custo": "80 pts · memória 2",
+     "tipo": "",
+     "requisito": "Desbloqueio não confirmado nas fontes consultadas.",
+     "nota": "Japonês: オトモ同士のきずな術",
+     "confianca": "media"
+    }
+   ],
+   "avisos": [
+    "Valor exato em zenny para contratar (fontes só dizem que paga).",
+    "Lista fechada de personalidades com nomes japoneses e efeito de cada uma.",
+    "Lista completa dos menus de treino da fazenda (nome/efeito/custo).",
+    "Condição de desbloqueio da maioria das 52 habilidades (só algumas confirmadas).",
+    "Lista da wiki japonesa gkwiki5 (nome, pts, memória, efeito). Desbloqueio: só preenchi onde há fonte (início/nível/lealdade/monstro); o resto fica null = 'não confirmado', não inventar. Nomes EN são tradução de fã consagrada quando existe.",
+    "Os números finos das habilidades (quanto sobe cada buff, quanto cura cada flauta) não estão na fonte japonesa consultada: as explicações dizem o que cada uma faz na caçada, sem inventar valor.",
+    "Os números finos das habilidades (quanto sobe cada buff, quanto cura cada flauta) não estão na fonte japonesa consultada: as explicações dizem o que cada uma faz na caçada, sem inventar valor."
+   ],
+   "fontes": [
+    {
+     "id": "mtwildwood-mhp3-mapas",
+     "url": "https://mh.mtwildwood.net/mhp3/maps/",
+     "uso": "tradução de guias oficiais japoneses: contratação, scout, quadro, fazenda/treino, armaria de amigato, 2 gatos, limite 25"
+    },
+    {
+     "id": "gkwiki5-otomo-skill",
+     "url": "http://gkwiki5.com/mhp3/300.html",
+     "uso": "lista japonesa das 52 habilidades com pts, nível de memória e efeito; desbloqueio só parcial"
+    },
+    {
+     "id": "gkwiki5-otomo-sobre",
+     "url": "http://gkwiki5.com/mhp3/297.html",
+     "uso": "2 gatos solo, 1 por caçador em dupla, equipamento forjável"
+    },
+    {
+     "id": "fandom-impressoes-mhp3",
+     "url": "https://monsterhunter.fandom.com/wiki/User_blog:Artemis_Paradox/Monster_Hunter_Portable_3rd,_Impressions",
+     "uso": "nível inicial 1-3 até 20, contratar com a velhinha, equipamento de sucata, modo de fúria/pânico"
+    },
+    {
+     "id": "jawiki-airu",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%83%AB%E3%83%BC",
+     "uso": "sistema estreou no Portable 2nd G; no 3rd são 2 gatos, equipamento customizável e nome livre (exceto distribuídos)"
+    },
+    {
+     "id": "gamefaqs-mhp3-gatos",
+     "url": "https://gamefaqs.gamespot.com/boards/991479-monster-hunter-portable-3rd/65185259?page=1",
+     "uso": "personalidades/estilos/alvos em tradução de fã e comportamento observado (confiança baixa-média)"
+    },
+    {
+     "id": "gamefaqs-mhp3-melhores",
+     "url": "https://gamefaqs.gamespot.com/boards/991479-monster-hunter-portable-3rd/63467100",
+     "uso": "uso prático: boomerang só, flautas, lealdade 5, chamar pelo sinal"
+    },
+    {
+     "id": "mtwildwood-monstros-mhp3",
+     "url": "https://mh.mtwildwood.net/mhp3/monsters/",
+     "uso": "páginas de monstro indicam habilidade liberada ao caçar (exemplos citados por habilidade)"
+    },
+    {
+     "id": "neoseeker-felyne-comrade",
+     "url": "https://monsterhunter.neoseeker.com/wiki/Felyne_Comrade",
+     "uso": "Felyne Comrade estreou no Freedom Unite (logo, não existe no MHF1)"
+    },
+    {
+     "id": "mhwiki-mhf1",
+     "url": "https://www.monsterhunterwiki.org/index.php?title=Monster_Hunter_Freedom&oldid=165160",
+     "uso": "MHF1: fazenda de Kokoto e cozinha Felyne com até 5 chefs contratados com a velhinha"
+    },
+    {
+     "id": "fandom-mhf1-cozinha",
+     "url": "https://monsterhunter.fandom.com/wiki/MHF1:_Felyne_Kitchen_Guide",
+     "uso": "MHF1: chefs da cozinha, desbloqueios por quest, nível até 9 — nada de companheiro de quest"
+    }
+   ]
+  },
+  {
+   "id": "mhf",
+   "label": "Monster Hunter Freedom (MHF1)",
+   "semAmigato": true,
+   "resumo": "No Monster Hunter Freedom (MHF1) ainda não existia amigato de quest: os gatinhos contratáveis eram só os chefs da cozinha de Kokoto, que cozinhavam para você antes da caçada. O gato companheiro que luta ao seu lado só apareceu depois, no Freedom Unite.",
+   "detalhe": "No Freedom 1 NÃO existe gato companheiro de quest. O sistema de Felyne Comrade só estreou depois, no Portable 2nd G / Freedom Unite. No MHF1 os felynes que você contrata são só os chefs da cozinha: até 5 gatos cozinhando na sua casa em Kokoto, contratados com a velhinha perto da fazenda, que preparam refeição antes da quest com bônus (e às vezes efeito ruim) conforme os ingredientes. Eles não entram na quest, não têm arma, personalidade de combate nem habilidade de luta. Fora isso, felyne aparece como NPC da vila/fazenda e como criatura pacífica no campo (que revida se você bater).",
+   "fontes": [
+    {
+     "id": "mtwildwood-mhp3-mapas",
+     "url": "https://mh.mtwildwood.net/mhp3/maps/",
+     "uso": "tradução de guias oficiais japoneses: contratação, scout, quadro, fazenda/treino, armaria de amigato, 2 gatos, limite 25"
+    },
+    {
+     "id": "gkwiki5-otomo-skill",
+     "url": "http://gkwiki5.com/mhp3/300.html",
+     "uso": "lista japonesa das 52 habilidades com pts, nível de memória e efeito; desbloqueio só parcial"
+    },
+    {
+     "id": "gkwiki5-otomo-sobre",
+     "url": "http://gkwiki5.com/mhp3/297.html",
+     "uso": "2 gatos solo, 1 por caçador em dupla, equipamento forjável"
+    },
+    {
+     "id": "fandom-impressoes-mhp3",
+     "url": "https://monsterhunter.fandom.com/wiki/User_blog:Artemis_Paradox/Monster_Hunter_Portable_3rd,_Impressions",
+     "uso": "nível inicial 1-3 até 20, contratar com a velhinha, equipamento de sucata, modo de fúria/pânico"
+    },
+    {
+     "id": "jawiki-airu",
+     "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%A4%E3%83%AB%E3%83%BC",
+     "uso": "sistema estreou no Portable 2nd G; no 3rd são 2 gatos, equipamento customizável e nome livre (exceto distribuídos)"
+    },
+    {
+     "id": "gamefaqs-mhp3-gatos",
+     "url": "https://gamefaqs.gamespot.com/boards/991479-monster-hunter-portable-3rd/65185259?page=1",
+     "uso": "personalidades/estilos/alvos em tradução de fã e comportamento observado (confiança baixa-média)"
+    },
+    {
+     "id": "gamefaqs-mhp3-melhores",
+     "url": "https://gamefaqs.gamespot.com/boards/991479-monster-hunter-portable-3rd/63467100",
+     "uso": "uso prático: boomerang só, flautas, lealdade 5, chamar pelo sinal"
+    },
+    {
+     "id": "mtwildwood-monstros-mhp3",
+     "url": "https://mh.mtwildwood.net/mhp3/monsters/",
+     "uso": "páginas de monstro indicam habilidade liberada ao caçar (exemplos citados por habilidade)"
+    },
+    {
+     "id": "neoseeker-felyne-comrade",
+     "url": "https://monsterhunter.neoseeker.com/wiki/Felyne_Comrade",
+     "uso": "Felyne Comrade estreou no Freedom Unite (logo, não existe no MHF1)"
+    },
+    {
+     "id": "mhwiki-mhf1",
+     "url": "https://www.monsterhunterwiki.org/index.php?title=Monster_Hunter_Freedom&oldid=165160",
+     "uso": "MHF1: fazenda de Kokoto e cozinha Felyne com até 5 chefs contratados com a velhinha"
+    },
+    {
+     "id": "fandom-mhf1-cozinha",
+     "url": "https://monsterhunter.fandom.com/wiki/MHF1:_Felyne_Kitchen_Guide",
+     "uso": "MHF1: chefs da cozinha, desbloqueios por quest, nível até 9 — nada de companheiro de quest"
+    }
+   ]
+  }
+ ],
+ "credit": "Textos próprios em português a partir de guias de fãs e do guia oficial traduzido (fontes em cada jogo). Nomes em inglês são os do jogo (MHFU) ou tradução de fã consagrada (Portable 3rd, que só saiu em japonês). Onde a fonte diverge ou falta, o app avisa em vez de inventar."
+}
