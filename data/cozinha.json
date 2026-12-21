@@ -1,0 +1,1822 @@
+{
+ "versao": "v7.18",
+ "nota": "Cozinha é a refeição dos gatos antes da caçada (buff de vida, stamina, ataque, defesa e habilidades de comida). Não confundir com a aba Receitas, que é combinação de itens da mochila.",
+ "jogos": [
+  {
+   "id": "mhfu",
+   "label": "Monster Hunter Freedom Unite (MHFU)",
+   "sistema": "Felyne Kitchen de Pokke — até 5 chefs",
+   "resumo": "Antes da missão, seus chefs preparam uma refeição com 2 ingredientes. A mistura das categorias decide o buff (vida, stamina, ataque, defesa, resistência elemental) e cada chef pode ativar uma Felyne Whim Skill. O efeito muda conforme o número de chefs trabalhando — a mesma mistura pode ser ótima com 5 chefs e péssima com 1.",
+   "comoFunciona": [
+    {
+     "titulo": "Contratar os chefs",
+     "texto": "Com a velhinha Felyne (Cat Granny) na beira de Pokke, a mesma dos amigatos. Começa com 1 chef; os demais liberam conforme você avança nas missões urgentes da vila (2º, 3º, 4º e 5º chef — guias citam as urgentes de 2★, 3★, 5★ e 6★ da vila). Máximo de 5 chefs na cozinha."
+    },
+    {
+     "titulo": "Nível do chef e cardápio",
+     "texto": "O cardápio muda com o número de chefs (tabelas do simulador). O nível do primeiro chef da lista (o líder) aumenta quantos ingredientes aparecem de uma vez; no nível 9 ele libera todos os ingredientes daquele cardápio. Chef ganha experiência cozinhando, recebendo itens e assando no espeto."
+    },
+    {
+     "titulo": "Preço da refeição",
+     "texto": "Com 1 chef é grátis; o preço sobe com mais chefs (guias do Freedom 2 citam 0z / 50z / 100z / 200z / 400z para 1 a 5 chefs — confira no seu jogo, pois a tabela é do jogo irmão)."
+    },
+    {
+     "titulo": "Especialidade e Whim Skills",
+     "texto": "Cada chef tem um ingrediente favorito (a especialidade dele) e 3 habilidades possíveis. Cozinhar com o ingrediente da especialidade aumenta a chance de ativar uma Felyne Whim Skill; nível e especialização maiores, chance maior. A ativação é aleatória — não dá para garantir."
+    },
+    {
+     "titulo": "Buff não acumula igual a item",
+     "texto": "Ataque/defesa da comida não somam com Demondrug/Armorskin do mesmo tipo: vale o maior. Vida e stamina da refeição sobem o teto (máximo 150) e caem ao desmaiar, salvo com Felyne Bonus Skills."
+    }
+   ],
+   "categorias": [
+    {
+     "id": "meat",
+     "nome": "Meat",
+     "pt": "Carne",
+     "icone": "🍖"
+    },
+    {
+     "id": "bran",
+     "nome": "Bran",
+     "pt": "Grão / farelo",
+     "icone": "🌾"
+    },
+    {
+     "id": "fish",
+     "nome": "Fish",
+     "pt": "Peixe",
+     "icone": "🐟"
+    },
+    {
+     "id": "fruit",
+     "nome": "Fruit",
+     "pt": "Fruta",
+     "icone": "🍎"
+    },
+    {
+     "id": "veggie",
+     "nome": "Veggie",
+     "pt": "Vegetal",
+     "icone": "🥦"
+    },
+    {
+     "id": "milk",
+     "nome": "Milk",
+     "pt": "Leite / laticínio",
+     "icone": "🥛"
+    },
+    {
+     "id": "drink",
+     "nome": "Drink",
+     "pt": "Bebida",
+     "icone": "🍺"
+    }
+   ],
+   "ingredientesPorChefs": {
+    "1": [
+     {
+      "nome": "Meat Scraps",
+      "cat": "meat"
+     },
+     {
+      "nome": "Rubbery Jerky",
+      "cat": "meat"
+     },
+     {
+      "nome": "Tough Meat",
+      "cat": "meat"
+     },
+     {
+      "nome": "Chunky Rice",
+      "cat": "bran"
+     },
+     {
+      "nome": "Furahiya Wheat",
+      "cat": "bran"
+     },
+     {
+      "nome": "Mixed Beans",
+      "cat": "bran"
+     },
+     {
+      "nome": "Bone Taco",
+      "cat": "fish"
+     },
+     {
+      "nome": "Clamchip",
+      "cat": "fish"
+     },
+     {
+      "nome": "Scalefish",
+      "cat": "fish"
+     },
+     {
+      "nome": "Oily Raisins",
+      "cat": "fruit"
+     },
+     {
+      "nome": "Jungle Onion",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Pumpkin",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Twinshroom",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Powdered Cheese",
+      "cat": "milk"
+     },
+     {
+      "nome": "Sticky Cream",
+      "cat": "milk"
+     },
+     {
+      "nome": "Hopi",
+      "cat": "drink"
+     }
+    ],
+    "2": [
+     {
+      "nome": "Cubesteak",
+      "cat": "meat"
+     },
+     {
+      "nome": "Spicy Sausage",
+      "cat": "meat"
+     },
+     {
+      "nome": "Wild Bacon",
+      "cat": "meat"
+     },
+     {
+      "nome": "Hardtack",
+      "cat": "bran"
+     },
+     {
+      "nome": "Snowy Rice",
+      "cat": "bran"
+     },
+     {
+      "nome": "Snake Salmon",
+      "cat": "fish"
+     },
+     {
+      "nome": "Tuna Head",
+      "cat": "fish"
+     },
+     {
+      "nome": "Fruity Jam",
+      "cat": "fruit"
+     },
+     {
+      "nome": "Northern Orange",
+      "cat": "fruit"
+     },
+     {
+      "nome": "Mild Herb",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Sliced Cactus",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Spotted Onion",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Young Potato",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Aged Cheese",
+      "cat": "milk"
+     },
+     {
+      "nome": "Carefree Yogurt",
+      "cat": "milk"
+     },
+     {
+      "nome": "Furahiya Cola",
+      "cat": "drink"
+     }
+    ],
+    "3": [
+     {
+      "nome": "Great Mutton",
+      "cat": "meat"
+     },
+     {
+      "nome": "Juicy Rib Roast",
+      "cat": "meat"
+     },
+     {
+      "nome": "Meatwagon",
+      "cat": "meat"
+     },
+     {
+      "nome": "Kut Beans",
+      "cat": "bran"
+     },
+     {
+      "nome": "Tasty Rice",
+      "cat": "bran"
+     },
+     {
+      "nome": "Warwheat",
+      "cat": "bran"
+     },
+     {
+      "nome": "Curved Shrimp",
+      "cat": "fish"
+     },
+     {
+      "nome": "Horseshoe Crab",
+      "cat": "fish"
+     },
+     {
+      "nome": "Spiky Blowfish",
+      "cat": "fish"
+     },
+     {
+      "nome": "Frozen Apples",
+      "cat": "fruit"
+     },
+     {
+      "nome": "Cudgel Onion",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Spicy Carrots",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Western Parsley",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Buffalo Butter",
+      "cat": "milk"
+     },
+     {
+      "nome": "Chili Cheese",
+      "cat": "milk"
+     },
+     {
+      "nome": "Panish",
+      "cat": "drink"
+     }
+    ],
+    "4": [
+     {
+      "nome": "Dragon Foot",
+      "cat": "meat"
+     },
+     {
+      "nome": "Gator Ribmeat",
+      "cat": "meat"
+     },
+     {
+      "nome": "Princess Pork",
+      "cat": "meat"
+     },
+     {
+      "nome": "Ancient Beans",
+      "cat": "bran"
+     },
+     {
+      "nome": "Kokoto Rice",
+      "cat": "bran"
+     },
+     {
+      "nome": "Megabagel",
+      "cat": "bran"
+     },
+     {
+      "nome": "King Squid",
+      "cat": "fish"
+     },
+     {
+      "nome": "Queen Shrimp",
+      "cat": "fish"
+     },
+     {
+      "nome": "Pink Caviar",
+      "cat": "fish"
+     },
+     {
+      "nome": "Burning Mango",
+      "cat": "fruit"
+     },
+     {
+      "nome": "Lifejam",
+      "cat": "fruit"
+     },
+     {
+      "nome": "Cannon Lettuce",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Rare Onion",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Scented Celery",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Royale Cheese",
+      "cat": "milk"
+     },
+     {
+      "nome": "Blessed Wine",
+      "cat": "drink"
+     }
+    ],
+    "5": [
+     {
+      "nome": "Bigmeat",
+      "cat": "meat"
+     },
+     {
+      "nome": "Dragon Head",
+      "cat": "meat"
+     },
+     {
+      "nome": "Dragon Tail",
+      "cat": "meat"
+     },
+     {
+      "nome": "King Turkey",
+      "cat": "meat"
+     },
+     {
+      "nome": "Gold Rice",
+      "cat": "bran"
+     },
+     {
+      "nome": "Heaven Bread",
+      "cat": "bran"
+     },
+     {
+      "nome": "Soul Beans",
+      "cat": "bran"
+     },
+     {
+      "nome": "1000-Year Crab",
+      "cat": "fish"
+     },
+     {
+      "nome": "Crimson Seabream",
+      "cat": "fish"
+     },
+     {
+      "nome": "Hairy Tuna",
+      "cat": "fish"
+     },
+     {
+      "nome": "Emerald Durian",
+      "cat": "fruit"
+     },
+     {
+      "nome": "Demonshroom",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Fatty Tomato",
+      "cat": "veggie"
+     },
+     {
+      "nome": "King Truffle",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Kirin Cheese",
+      "cat": "milk"
+     },
+     {
+      "nome": "Goldenfish Brew",
+      "cat": "drink"
+     }
+    ]
+   },
+   "misturas": {
+    "meat|meat": [
+     "Vida +10",
+     "Vida +20",
+     "Vida +20",
+     "Vida +30",
+     "Vida +30"
+    ],
+    "meat|bran": [
+     "Vida +10",
+     "Defesa +15",
+     "Sem efeito",
+     "Stamina −50",
+     "Sem efeito"
+    ],
+    "meat|fish": [
+     "Stamina −25",
+     "Sem efeito",
+     "Resistência a Trovão +3",
+     "Stamina +25 · Resistência a Água +5",
+     "Vida +20 · Stamina +50"
+    ],
+    "meat|fruit": [
+     "Sem efeito",
+     "Resistência a Fogo +3",
+     "Ataque grande",
+     "Ataque pequeno · Resistência a Fogo +5",
+     "Vida −40 · Stamina −25"
+    ],
+    "meat|veggie": [
+     "Stamina +25",
+     "Stamina −25",
+     "Vida +10 · Ataque pequeno",
+     "Sem efeito",
+     "Vida +40 · Ataque grande"
+    ],
+    "meat|milk": [
+     "Sem efeito",
+     "Vida −20",
+     "Sem efeito",
+     "Vida +40",
+     "Stamina +25 · Defesa +15"
+    ],
+    "meat|drink": [
+     "Ataque pequeno",
+     "Vida +10",
+     "Stamina −25",
+     "Defesa +10 · Resistência a Gelo +5",
+     "Ataque pequeno · Resistência a Fogo +5"
+    ],
+    "bran|bran": [
+     "Stamina +25",
+     "Stamina +25",
+     "Stamina +25",
+     "Stamina +50",
+     "Stamina +50"
+    ],
+    "bran|fish": [
+     "Vida +10",
+     "Vida +20",
+     "Sem efeito",
+     "Vida −30 · Stamina −25",
+     "Vida +40 · Defesa +20"
+    ],
+    "bran|fruit": [
+     "Resistência a Gelo +3",
+     "Sem efeito",
+     "Sem efeito",
+     "Vida −40",
+     "Vida +30 · Stamina +25"
+    ],
+    "bran|veggie": [
+     "Stamina −25",
+     "Ataque pequeno",
+     "Stamina +50",
+     "Stamina +25 · Ataque pequeno",
+     "Stamina +25 · Ataque pequeno"
+    ],
+    "bran|milk": [
+     "Sem efeito",
+     "Sem efeito",
+     "Stamina +25 · Defesa +10",
+     "Vida +30 · Ataque pequeno",
+     "Vida −50"
+    ],
+    "bran|drink": [
+     "Stamina −25",
+     "Vida +10 · Resistência a Trovão +3",
+     "Defesa +15 · Resistência a Água +3",
+     "Sem efeito",
+     "Vida +20 · Resistência a Água +5"
+    ],
+    "fish|fish": [
+     "Ataque pequeno",
+     "Ataque pequeno",
+     "Ataque pequeno",
+     "Ataque grande",
+     "Ataque grande"
+    ],
+    "fish|fruit": [
+     "Vida −10",
+     "Sem efeito",
+     "Stamina +25 · Resistência a Fogo +3",
+     "Defesa +20",
+     "Stamina +50 · Defesa +10"
+    ],
+    "fish|veggie": [
+     "Stamina +25",
+     "Sem efeito",
+     "Vida −30",
+     "Vida +20 · Resistência a Dragão +3",
+     "Defesa +10 · Resistência a Gelo +5"
+    ],
+    "fish|milk": [
+     "Sem efeito",
+     "Stamina −25",
+     "Vida +30",
+     "Defesa +10 · Resistência a Trovão +5",
+     "Sem efeito"
+    ],
+    "fish|drink": [
+     "Defesa +10",
+     "Stamina +25",
+     "Stamina −25",
+     "Sem efeito",
+     "Sem efeito"
+    ],
+    "fruit|fruit": [
+     null,
+     "Vida −20",
+     null,
+     "Vida +10 · Ataque grande",
+     null
+    ],
+    "fruit|veggie": [
+     "Vida +20",
+     "Vida +10 · Defesa +10",
+     "Vida −30",
+     "Stamina +50",
+     "Sem efeito"
+    ],
+    "fruit|milk": [
+     "Stamina +25",
+     "Resistência a Água +3",
+     "Vida −20 · Stamina −25",
+     "Sem efeito",
+     "Vida +50 · Resistência a Dragão +5"
+    ],
+    "fruit|drink": [
+     "Vida −10",
+     "Sem efeito",
+     "Ataque pequeno",
+     "Vida +20 · Defesa +15",
+     "Ataque pequeno · Resistência a Trovão +5"
+    ],
+    "veggie|veggie": [
+     "Defesa +10",
+     "Defesa +10",
+     "Defesa +10",
+     "Defesa +15",
+     "Defesa +15"
+    ],
+    "veggie|milk": [
+     "Sem efeito",
+     "Vida −10 · Stamina −25",
+     "Vida +10 · Defesa +15",
+     "Sem efeito",
+     "Stamina +25 · Defesa +20"
+    ],
+    "veggie|drink": [
+     "Sem efeito",
+     "Stamina +25",
+     "Sem efeito",
+     "Vida +40",
+     "Stamina −50"
+    ],
+    "milk|milk": [
+     "Sem efeito",
+     "Stamina +25 · Ataque pequeno",
+     "Vida +20 · Resistência a Gelo +3",
+     null,
+     null
+    ],
+    "milk|drink": [
+     "Vida −10",
+     "Resistência a Gelo +3",
+     "Sem efeito",
+     "Vida +20 · Stamina +25",
+     "Vida +50 · Stamina +50"
+    ],
+    "drink|drink": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ]
+   },
+   "habilidades": [
+    {
+     "nome": "Felyne Aim",
+     "pt": "Mira Felina",
+     "grupo": "Ofensiva",
+     "efeito": "Dano da munição Normal S da bowgun ×1,1."
+    },
+    {
+     "nome": "Felyne Blunt Force",
+     "pt": "Força Bruta Felina",
+     "grupo": "Ofensiva",
+     "efeito": "Dano da coronhada da bowgun ×5."
+    },
+    {
+     "nome": "Felyne Constructor",
+     "pt": "Construtor Felino",
+     "grupo": "Ofensiva",
+     "efeito": "Pedras grandes que bloqueiam passagens quebram bem mais fácil."
+    },
+    {
+     "nome": "Felyne Fighter",
+     "pt": "Lutador Felino",
+     "grupo": "Ofensiva",
+     "efeito": "Soco do gesto de provocação causa 5 de dano em vez de 1."
+    },
+    {
+     "nome": "Felyne Great Break",
+     "pt": "Grande Quebra Felina",
+     "grupo": "Ofensiva",
+     "efeito": "Ao rebater na casca do monstro, a arma perde afiação normal (sem a perda extra do rebote)."
+    },
+    {
+     "nome": "Felyne Gunpowder",
+     "pt": "Pólvora Felina",
+     "grupo": "Ofensiva",
+     "efeito": "Bombas viram a versão + (Small Bomb+ e Large Barrel Bomb+)."
+    },
+    {
+     "nome": "Felyne Kickboxer",
+     "pt": "Kickboxer Felino",
+     "grupo": "Ofensiva",
+     "efeito": "Chute do gesto causa 10 de dano em vez de 2."
+    },
+    {
+     "nome": "Felyne Special Attack",
+     "pt": "Ataque Especial Felino",
+     "grupo": "Ofensiva",
+     "efeito": "Valor de status da arma (veneno, paralisia, sono) ×1,125 — acumula mais rápido."
+    },
+    {
+     "nome": "Felyne Temper",
+     "pt": "Temperamento Felino",
+     "grupo": "Ofensiva",
+     "efeito": "Dano de arco e bowgun sobe, mas o alcance cai e o desvio dos tiros aumenta."
+    },
+    {
+     "nome": "Felyne Throw",
+     "pt": "Arremesso Felino",
+     "grupo": "Ofensiva",
+     "efeito": "Itens arremessados vão mais longe; faca de arremesso e pedra causam o dobro."
+    },
+    {
+     "nome": "Felyne Heroics",
+     "pt": "Heroísmo Felino",
+     "grupo": "Ofensiva",
+     "efeito": "Com a vida abaixo de 10, ataque ×1,35 e defesa ×1,5."
+    },
+    {
+     "nome": "Felyne KO",
+     "pt": "Nocaute Felino",
+     "grupo": "Ofensiva",
+     "efeito": "Valor de KO (aturdimento) ×1,1 — derruba o monstro mais rápido no martelo."
+    },
+    {
+     "nome": "Felyne Dance",
+     "pt": "Dança Felina",
+     "grupo": "Ofensiva",
+     "efeito": "+25 de ataque real ao usar o gesto de dança."
+    },
+    {
+     "nome": "Felyne Bulldozer",
+     "pt": "Trator Felino",
+     "grupo": "Ofensiva",
+     "efeito": "Depois de um rebote, o próximo golpe sai com afiação aumentada."
+    },
+    {
+     "nome": "Felyne Defense (Lo/Hi)",
+     "pt": "Defesa Felina (menor/maior)",
+     "grupo": "Defensiva",
+     "efeito": "Chance de reduzir o dano recebido em 1/3: 1/8 na menor, 1/4 na maior."
+    },
+    {
+     "nome": "Felyne Escape",
+     "pt": "Fuga Felina",
+     "grupo": "Defensiva",
+     "efeito": "Correndo de um monstro chefe que te viu, a stamina cai mais devagar."
+    },
+    {
+     "nome": "Felyne Fear Factor",
+     "pt": "Fator Medo Felino",
+     "grupo": "Defensiva",
+     "efeito": "Aumenta a chance de o monstro chefe vir mais fraco."
+    },
+    {
+     "nome": "Felyne Medicine",
+     "pt": "Medicina Felina",
+     "grupo": "Defensiva",
+     "efeito": "Itens de cura rendem +10% (erva, poções, Lifepowder); Antidote Herb cura veneno sempre."
+    },
+    {
+     "nome": "Felyne Resilience (Lo/Hi)",
+     "pt": "Resiliência Felina (menor/maior)",
+     "grupo": "Defensiva",
+     "efeito": "Mais tempo invencível ao se levantar do chão depois de cair."
+    },
+    {
+     "nome": "Felyne Bonus Skills",
+     "pt": "Habilidades Bônus Felinas",
+     "grupo": "Defensiva",
+     "efeito": "As habilidades da cozinha continuam valendo mesmo depois de desmaiar na missão."
+    },
+    {
+     "nome": "Felyne Martial Arts",
+     "pt": "Artes Marciais Felinas",
+     "grupo": "Defensiva",
+     "efeito": "Rolamento, pulo para trás e defesa gastam menos stamina."
+    },
+    {
+     "nome": "Felyne Courage",
+     "pt": "Coragem Felina",
+     "grupo": "Defensiva",
+     "efeito": "O caçador não se assusta quando o monstro chefe o avista."
+    },
+    {
+     "nome": "Felyne Dismantle (Lo/Hi)",
+     "pt": "Desmanche Felino (menor/maior)",
+     "grupo": "Recompensas",
+     "efeito": "Chance de um corte extra ao esquartejar: 25% na menor, 50% na maior."
+    },
+    {
+     "nome": "Felyne Ultra Lucky Cat",
+     "pt": "Gato Ultra Sortudo",
+     "grupo": "Recompensas",
+     "efeito": "50% de chance de uma recompensa extra se a tela de recompensas tiver menos de 10 itens."
+    },
+    {
+     "nome": "Felyne Mega Lucky Cat",
+     "pt": "Gato Mega Sortudo",
+     "grupo": "Recompensas",
+     "efeito": "Uma recompensa extra garantida se a tela de recompensas tiver menos de 10 itens."
+    },
+    {
+     "nome": "Crazy Lucky Cat",
+     "pt": "Gato Louco de Sorte",
+     "grupo": "Recompensas",
+     "efeito": "Dobra o dinheiro da recompensa da missão."
+    },
+    {
+     "nome": "Felyne Charisma",
+     "pt": "Carisma Felino",
+     "grupo": "Recompensas",
+     "efeito": "Trocas com o Veggie Elder sempre no máximo: 6 vezes."
+    },
+    {
+     "nome": "Felyne Negotiation",
+     "pt": "Negociação Felina",
+     "grupo": "Recompensas",
+     "efeito": "Mais chance de item raro com o Veggie Elder e de recuperar item roubado no esconderijo dos Melynx."
+    },
+    {
+     "nome": "Felyne Exchanger",
+     "pt": "Cambista Felino",
+     "grupo": "Recompensas",
+     "efeito": "Pokke Points da missão ×1,15."
+    },
+    {
+     "nome": "Felyne Explorer",
+     "pt": "Explorador Felino",
+     "grupo": "Recompensas",
+     "efeito": "Começa na área secreta do mapa, quando ela existe."
+    },
+    {
+     "nome": "Felyne Supercarver",
+     "pt": "Super Esfolador Felino",
+     "grupo": "Recompensas",
+     "efeito": "Ataques fracos não interrompem o esquartejamento."
+    },
+    {
+     "nome": "Felyne Scavenger",
+     "pt": "Catador Felino",
+     "grupo": "Recompensas",
+     "efeito": "Garante o brilho (shiny) do monstro de primeira. (Há outra habilidade de mesmo nome que pode dar stamina ao curar — as fontes divergem no nome.)"
+    },
+    {
+     "nome": "Felyne Ballooner",
+     "pt": "Baloeiro Felino",
+     "grupo": "Outras",
+     "efeito": "O balão de ar quente aparece garantido na missão."
+    },
+    {
+     "nome": "Felyne Combine",
+     "pt": "Combinação Felina",
+     "grupo": "Outras",
+     "efeito": "+10% de sucesso ao combinar itens."
+    },
+    {
+     "nome": "Felyne Gastronomy",
+     "pt": "Gastronomia Felina",
+     "grupo": "Outras",
+     "efeito": "Chance de recuperar 25 de stamina ao comer um peixe."
+    },
+    {
+     "nome": "Felyne Culinary Arts",
+     "pt": "Artes Culinárias Felinas",
+     "grupo": "Outras",
+     "efeito": "O espeto de churrasco se comporta como Gourmet Spit (ponto perfeito mais fácil)."
+    },
+    {
+     "nome": "Felyne Gathering",
+     "pt": "Coleta Felina",
+     "grupo": "Outras",
+     "efeito": "Mais chance de coletar mais vezes no mesmo ponto."
+    },
+    {
+     "nome": "Felyne Frugality",
+     "pt": "Economia Felina",
+     "grupo": "Outras",
+     "efeito": "25% de chance de a ferramenta (picareta, rede) não quebrar quando quebraria."
+    },
+    {
+     "nome": "Felyne Woodwinds",
+     "pt": "Sopros Felinos",
+     "grupo": "Outras",
+     "efeito": "25% de chance de a corneta/flauta não quebrar ao usar."
+    },
+    {
+     "nome": "Felyne Vine Master",
+     "pt": "Mestre das Vinhas Felino",
+     "grupo": "Outras",
+     "efeito": "Ataque fraco não te derruba enquanto escala vinhas."
+    },
+    {
+     "nome": "Felyne Vine Climber",
+     "pt": "Escalador de Vinhas Felino",
+     "grupo": "Outras",
+     "efeito": "Metade do gasto de stamina ao escalar vinhas."
+    },
+    {
+     "nome": "Felyne Strongcat",
+     "pt": "Gato Forte",
+     "grupo": "Outras",
+     "efeito": "Ataque fraco não faz derrubar o objeto transportado (ovo, pedra)."
+    },
+    {
+     "nome": "Felyne Landing",
+     "pt": "Aterrissagem Felina",
+     "grupo": "Outras",
+     "efeito": "Pular de qualquer altura transportando objeto sem quebrá-lo."
+    },
+    {
+     "nome": "Felyne Supercat",
+     "pt": "Super Gato",
+     "grupo": "Outras",
+     "efeito": "Metade do gasto de stamina correndo com objeto transportado."
+    }
+   ],
+   "habilidadesNota": "Felyne Whim Skills: cada chef tem 3 habilidades possíveis (visíveis ao contratar). Ativam ao acaso quando a refeição usa o ingrediente da especialidade dele.",
+   "avisos": [
+    "A tabela de misturas é por categoria de ingrediente, não pelo ingrediente exato — qualquer carne + qualquer vegetal dá o mesmo buff com o mesmo número de chefs.",
+    "Ataque pequeno/grande da comida equivale ao buff de Demondrug/Mega Demondrug; as fontes não trazem o número exato aqui, então o simulador não inventa valor.",
+    "Duas fontes divergem no nome de uma habilidade (Felyne Scavenger aparece com dois efeitos) — registrado no cartão dela."
+   ]
+  },
+  {
+   "id": "mhf",
+   "label": "Monster Hunter Freedom (MHF1)",
+   "sistema": "Felyne Kitchen de Kokoto — até 5 chefs",
+   "resumo": "A cozinha original: no quarto dos fundos da sua casa em Kokoto, até 5 chefs preparam a refeição de 2 ingredientes antes da missão. Aqui as categorias são um pouco diferentes (tem Oil em vez de Fruit) e os buffs vêm em números diretos de ataque/defesa. Cada chef tem um conjunto de 3 habilidades (2 comuns e 1 rara) que pode ativar ao comer o ingrediente favorito dele.",
+   "comoFunciona": [
+    {
+     "titulo": "Abrir a cozinha e contratar",
+     "texto": "A cozinha abre depois da missão de vila 2★ \"Liver of Legend!\". Os chefs são contratados com a velhinha da agência (Felyne Chef Agency) perto da fazenda: 1º chef após a urgente de 2★ (The Great Jungle Kut-Ku), 2º após a de 3★ (The Land Shark), 3º após a de 4★ (Attack of the Rathalos), 4º após a de 5★ (Terror of the Gravios) e o 5º após a urgente Horn of the Monoblos."
+    },
+    {
+     "titulo": "Nível, líder e cardápio",
+     "texto": "Chef sobe de nível cozinhando e recebendo itens (máximo 9). O líder é o primeiro da escala (Shift Chart): o nível dele decide quantos ingredientes aparecem no cardápio. Com 2 chefs ou mais a refeição passa a ser paga."
+    },
+    {
+     "titulo": "Habilidades do chef",
+     "texto": "Cada chef nasce com um conjunto de 3 habilidades (2 comuns e 1 rara, que ativa menos) e um ingrediente favorito. Comer refeição com o ingrediente favorito dele é o que pode ativar uma habilidade — uma por chef de cada vez. Nome, cor e linhagem do gato não influenciam o conjunto: é sorteio, então confira as habilidades antes de contratar."
+    },
+    {
+     "titulo": "Tickets e presentes",
+     "texto": "Comendo com 2 chefs ou mais, de tempos em tempos você ganha Silver/Gold Ticket falando com o chef líder (bandana vermelha). Chefs de folga na escala também rendem itens melhores."
+    }
+   ],
+   "categorias": [
+    {
+     "id": "meat",
+     "nome": "Meat",
+     "pt": "Carne",
+     "icone": "🍖"
+    },
+    {
+     "id": "grain",
+     "nome": "Grain (Bran)",
+     "pt": "Grão / farelo",
+     "icone": "🌾"
+    },
+    {
+     "id": "fish",
+     "nome": "Fish",
+     "pt": "Peixe",
+     "icone": "🐟"
+    },
+    {
+     "id": "oil",
+     "nome": "Oil",
+     "pt": "Óleo / fruta oleosa",
+     "icone": "🫒"
+    },
+    {
+     "id": "veggie",
+     "nome": "Vegetables",
+     "pt": "Vegetal",
+     "icone": "🥦"
+    },
+    {
+     "id": "milk",
+     "nome": "Milk",
+     "pt": "Leite / laticínio",
+     "icone": "🥛"
+    },
+    {
+     "id": "drink",
+     "nome": "Drink",
+     "pt": "Bebida",
+     "icone": "🍺"
+    }
+   ],
+   "ingredientesPorChefs": {
+    "1": [
+     {
+      "nome": "Meat Scraps",
+      "cat": "meat"
+     },
+     {
+      "nome": "Popo Meat",
+      "cat": "meat"
+     },
+     {
+      "nome": "Hardtack",
+      "cat": "grain"
+     },
+     {
+      "nome": "Mixed Beans",
+      "cat": "grain"
+     },
+     {
+      "nome": "Webcake",
+      "cat": "grain"
+     },
+     {
+      "nome": "Clamchip",
+      "cat": "fish"
+     },
+     {
+      "nome": "Guts",
+      "cat": "fish"
+     },
+     {
+      "nome": "Scalefish",
+      "cat": "fish"
+     },
+     {
+      "nome": "Oily Raisins",
+      "cat": "oil"
+     },
+     {
+      "nome": "Ancorn",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Pumpkin",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Twinshroom",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Dry Margarine",
+      "cat": "milk"
+     },
+     {
+      "nome": "Powdered Cheese",
+      "cat": "milk"
+     },
+     {
+      "nome": "Hopi",
+      "cat": "drink"
+     }
+    ],
+    "2": [
+     {
+      "nome": "Cubesteak",
+      "cat": "meat"
+     },
+     {
+      "nome": "Spicy Sausage",
+      "cat": "meat"
+     },
+     {
+      "nome": "Hardtack",
+      "cat": "grain"
+     },
+     {
+      "nome": "Sweetbug",
+      "cat": "grain"
+     },
+     {
+      "nome": "Snake Salmon",
+      "cat": "fish"
+     },
+     {
+      "nome": "Tuna Head",
+      "cat": "fish"
+     },
+     {
+      "nome": "Fruity Jam",
+      "cat": "oil"
+     },
+     {
+      "nome": "Olive Paste",
+      "cat": "oil"
+     },
+     {
+      "nome": "Ancorn",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Mild Herb",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Spotted Onion",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Young Potato",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Aged Cheese",
+      "cat": "milk"
+     },
+     {
+      "nome": "Dry Margarine",
+      "cat": "milk"
+     },
+     {
+      "nome": "Milk Pop",
+      "cat": "drink"
+     }
+    ],
+    "3": [
+     {
+      "nome": "Jungle Ribs",
+      "cat": "meat"
+     },
+     {
+      "nome": "Meatwagon",
+      "cat": "meat"
+     },
+     {
+      "nome": "Wild Wonton",
+      "cat": "meat"
+     },
+     {
+      "nome": "Sweetbug",
+      "cat": "grain"
+     },
+     {
+      "nome": "Warwheat",
+      "cat": "grain"
+     },
+     {
+      "nome": "Horseshoe Crab",
+      "cat": "fish"
+     },
+     {
+      "nome": "Octofest",
+      "cat": "fish"
+     },
+     {
+      "nome": "Snake Salmon",
+      "cat": "fish"
+     },
+     {
+      "nome": "Fruity Jam",
+      "cat": "oil"
+     },
+     {
+      "nome": "Cudgel Onion",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Sweet Mushroom",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Western Parsley",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Buffalo Butter",
+      "cat": "milk"
+     },
+     {
+      "nome": "Chili Cheese",
+      "cat": "milk"
+     },
+     {
+      "nome": "Spicepop",
+      "cat": "drink"
+     }
+    ],
+    "4": [
+     {
+      "nome": "Dragon Foot",
+      "cat": "meat"
+     },
+     {
+      "nome": "Great Mutton",
+      "cat": "meat"
+     },
+     {
+      "nome": "White Liver",
+      "cat": "meat"
+     },
+     {
+      "nome": "Wild Wonton",
+      "cat": "meat"
+     },
+     {
+      "nome": "Megabagel",
+      "cat": "grain"
+     },
+     {
+      "nome": "King Squid",
+      "cat": "fish"
+     },
+     {
+      "nome": "Queen Shrimp",
+      "cat": "fish"
+     },
+     {
+      "nome": "Tortoiseshell",
+      "cat": "fish"
+     },
+     {
+      "nome": "Powerlard",
+      "cat": "oil"
+     },
+     {
+      "nome": "Seafood Jam",
+      "cat": "oil"
+     },
+     {
+      "nome": "Cannon Lettuce",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Pinespice",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Rare Onion",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Sirloin Egg",
+      "cat": "milk"
+     },
+     {
+      "nome": "Panish",
+      "cat": "drink"
+     }
+    ],
+    "5": [
+     {
+      "nome": "Bigmeat",
+      "cat": "meat"
+     },
+     {
+      "nome": "Dragon Head",
+      "cat": "meat"
+     },
+     {
+      "nome": "Dragon Tail",
+      "cat": "meat"
+     },
+     {
+      "nome": "King Turkey",
+      "cat": "meat"
+     },
+     {
+      "nome": "Gold Rice",
+      "cat": "grain"
+     },
+     {
+      "nome": "Pearlnut",
+      "cat": "grain"
+     },
+     {
+      "nome": "Foie Grande",
+      "cat": "fish"
+     },
+     {
+      "nome": "Pink Caviar",
+      "cat": "fish"
+     },
+     {
+      "nome": "Queen Shrimp",
+      "cat": "fish"
+     },
+     {
+      "nome": "Lifejam",
+      "cat": "oil"
+     },
+     {
+      "nome": "Fatty Tomato",
+      "cat": "veggie"
+     },
+     {
+      "nome": "King Truffle",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Rare Onion",
+      "cat": "veggie"
+     },
+     {
+      "nome": "Royale Cheese",
+      "cat": "milk"
+     },
+     {
+      "nome": "Blessed Wine",
+      "cat": "drink"
+     }
+    ]
+   },
+   "misturas": {
+    "drink|drink": [
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "fish|drink": [
+     "Defesa +5",
+     "Stamina −25",
+     "Vida +10 · Ataque +4",
+     "Stamina −25",
+     "Stamina +50 · Defesa +10"
+    ],
+    "grain|drink": [
+     "",
+     "Vida +10",
+     "Vida −20",
+     "",
+     "Vida −50"
+    ],
+    "meat|drink": [
+     "Ataque +4",
+     "Stamina −25",
+     "Ataque +7",
+     "Vida −40",
+     "Vida +50 · Ataque +7"
+    ],
+    "milk|drink": [
+     "",
+     "",
+     "Stamina +25 · Defesa +5",
+     "Vida +20",
+     "Vida +50 · Stamina +50"
+    ],
+    "oil|drink": [
+     "",
+     "",
+     "",
+     "Stamina −50",
+     ""
+    ],
+    "veggie|drink": [
+     "",
+     "",
+     "",
+     "Vida +40",
+     ""
+    ],
+    "fish|fish": [
+     "Vida −10",
+     "Stamina +25",
+     "Stamina +25",
+     "Stamina +50",
+     "Vida +10 · Stamina +25"
+    ],
+    "grain|fish": [
+     "",
+     "Stamina +25",
+     "Stamina +25",
+     "Stamina +25 · Defesa +5",
+     "Stamina +50"
+    ],
+    "meat|fish": [
+     "Vida +10",
+     "Ataque +4",
+     "Stamina +25",
+     "Vida +10 · Defesa +5",
+     "Vida +30 · Stamina +25"
+    ],
+    "fish|milk": [
+     "Stamina −25",
+     "",
+     "Vida +30",
+     "",
+     ""
+    ],
+    "fish|oil": [
+     "Vida −10",
+     "Vida −10",
+     "Stamina −25",
+     "Defesa +5",
+     "Stamina +50 · Defesa +5"
+    ],
+    "fish|veggie": [
+     "Stamina +25",
+     "",
+     "Stamina +25",
+     "Vida +10",
+     "Defesa +10"
+    ],
+    "grain|grain": [
+     "Vida +10",
+     "Vida +10",
+     "",
+     null,
+     "Defesa +5"
+    ],
+    "meat|grain": [
+     "Stamina +25",
+     "Vida +20",
+     "",
+     "",
+     "Ataque +7"
+    ],
+    "grain|milk": [
+     "Vida +10",
+     "Vida +10 · Stamina +25",
+     "",
+     "Ataque +4 · Defesa +5",
+     ""
+    ],
+    "grain|oil": [
+     "",
+     "Defesa +10",
+     "Defesa +10",
+     "Stamina +50",
+     "Vida +50 · Stamina +25"
+    ],
+    "grain|veggie": [
+     "",
+     "",
+     "Vida +10",
+     "Stamina +50",
+     "Stamina +25"
+    ],
+    "meat|meat": [
+     "Vida +10",
+     "Vida +20",
+     "Vida +20",
+     "Vida +30",
+     "Vida +30"
+    ],
+    "meat|milk": [
+     "Vida −10",
+     "",
+     "",
+     "Vida +40",
+     "Stamina +25 · Defesa +5"
+    ],
+    "meat|oil": [
+     "",
+     "Vida −10",
+     "Stamina −25",
+     "Ataque +4",
+     "Stamina +50"
+    ],
+    "meat|veggie": [
+     "Stamina +25",
+     "Vida +10",
+     "Ataque +4",
+     "Ataque +4",
+     "Ataque +4"
+    ],
+    "milk|milk": [
+     "",
+     "",
+     "Stamina −25",
+     null,
+     null
+    ],
+    "oil|milk": [
+     "Stamina −25",
+     "Vida −10",
+     "",
+     "",
+     "Stamina −50"
+    ],
+    "veggie|milk": [
+     "Vida +10",
+     "",
+     "Defesa +5",
+     "",
+     ""
+    ],
+    "oil|oil": [
+     null,
+     "Vida −10",
+     null,
+     "Ataque +4",
+     null
+    ],
+    "oil|veggie": [
+     "Vida +20",
+     "Defesa +5",
+     "Vida −20",
+     "",
+     ""
+    ],
+    "veggie|veggie": [
+     "",
+     "",
+     "Vida +10",
+     "Vida +10 · Stamina +25",
+     "Stamina +25"
+    ]
+   },
+   "habilidades": [
+    {
+     "nome": "Martial Arts [Lo/Hi]",
+     "pt": "Artes Marciais (menor/maior)",
+     "efeito": "Rolamento gasta 1/4 menos stamina (menor) ou metade (maior)."
+    },
+    {
+     "nome": "Defense [Lo/Hi]",
+     "pt": "Defesa (menor/maior)",
+     "efeito": "Chance de tomar 30% menos dano: 1/8 (menor) ou 1/4 (maior)."
+    },
+    {
+     "nome": "Dismantle [Lo/Hi]",
+     "pt": "Desmanche (menor/maior)",
+     "efeito": "Chance de corte extra ao esquartejar — maior na versão Hi."
+    },
+    {
+     "nome": "Combine [Lo/Hi]",
+     "pt": "Combinação (menor/maior)",
+     "efeito": "Sucesso ao combinar itens +5% (menor) ou +10% (maior)."
+    },
+    {
+     "nome": "Great Break",
+     "pt": "Grande Quebra",
+     "efeito": "Ao rebater no monstro, a arma perde menos afiação."
+    },
+    {
+     "nome": "Special Attack",
+     "pt": "Ataque Especial",
+     "efeito": "Status da arma acumula mais rápido (valor ×1,125)."
+    },
+    {
+     "nome": "Heroics",
+     "pt": "Heroísmo",
+     "efeito": "Com a vida abaixo de 10, ataque e defesa sobem 50%."
+    },
+    {
+     "nome": "Aim",
+     "pt": "Mira",
+     "efeito": "Tiro Normal da bowgun com força ×1,1."
+    },
+    {
+     "nome": "Blunt Force",
+     "pt": "Força Bruta",
+     "efeito": "Coronhada da bowgun mais forte."
+    },
+    {
+     "nome": "Negotiations",
+     "pt": "Negociação",
+     "efeito": "Item roubado tem mais chance de aparecer na pilha dos Melynx."
+    },
+    {
+     "nome": "Throw",
+     "pt": "Arremesso",
+     "efeito": "Armas de arremesso causam mais dano."
+    },
+    {
+     "nome": "Culinary Arts",
+     "pt": "Artes Culinárias",
+     "efeito": "Bem mais fácil acertar o ponto do bife no espeto."
+    },
+    {
+     "nome": "Gunpowder",
+     "pt": "Pólvora",
+     "efeito": "Bombas pequenas e grandes viram a versão +."
+    },
+    {
+     "nome": "Woodwinds",
+     "pt": "Sopros",
+     "efeito": "Menos chance de a flauta quebrar ao usar."
+    },
+    {
+     "nome": "Medicine",
+     "pt": "Medicina",
+     "efeito": "Cura de remédio de ervas rende mais; Antidote Herb cura veneno sempre."
+    },
+    {
+     "nome": "Charisma",
+     "pt": "Carisma",
+     "efeito": "Mais trocas com o Veggie Elder antes da bronca (até 6)."
+    },
+    {
+     "nome": "Gathering",
+     "pt": "Coleta",
+     "efeito": "Coleta mais itens nos pontos de coleta."
+    },
+    {
+     "nome": "Frugality",
+     "pt": "Economia",
+     "efeito": "Menos chance de picareta/rede quebrar."
+    },
+    {
+     "nome": "Supercat",
+     "pt": "Super Gato",
+     "efeito": "Menos stamina gasta carregando objeto."
+    },
+    {
+     "nome": "Strongcat",
+     "pt": "Gato Forte",
+     "efeito": "Ataque fraco não te derruba nem faz hesitar."
+    },
+    {
+     "nome": "Escape",
+     "pt": "Fuga",
+     "efeito": "Metade da stamina ao correr de um wyvern que te viu."
+    },
+    {
+     "nome": "Courage",
+     "pt": "Coragem",
+     "efeito": "Não se assusta quando o wyvern te avista."
+    },
+    {
+     "nome": "Ultra Lucky Cat",
+     "pt": "Gato Ultra Sortudo",
+     "efeito": "Mais chance de recompensas extras."
+    },
+    {
+     "nome": "Mega Lucky Cat",
+     "pt": "Gato Mega Sortudo",
+     "efeito": "Sorte ainda maior que a do Ultra para recompensas."
+    }
+   ],
+   "habilidadesNota": "Habilidades dos chefs de Kokoto: cada chef tem 3 (2 comuns + 1 rara). Ativam ao comer o ingrediente favorito dele.",
+   "avisos": [
+    "Na tabela da fonte, célula em branco = nenhum efeito registrado para aquela mistura com aquele número de chefs. O simulador mostra isso como \"sem efeito registrado\", sem inventar buff.",
+    "No jogo, a categoria Grain aparece como \"Bran\" na ficha do chef contratado."
+   ]
+  },
+  {
+   "id": "mhp3",
+   "label": "Monster Hunter Portable 3rd",
+   "sistema": "Sem cozinha: onsen de Yukumo + bebidas do gato",
+   "resumo": "No Portable 3rd a cozinha dos gatos acabou. O buff antes da caçada vem de dois lugares no salão da guilda de Yukumo: o onsen (banho quente), que sobe vida e stamina máximas, e as bebidas do gato do balcão, que podem ativar habilidades tipo as da antiga cozinha. Não há mistura de ingredientes — por isso aqui não tem simulador de mistura, e sim a lista de upgrades do onsen e das bebidas com o que cada uma faz e como desbloquear.",
+   "comoFunciona": [
+    {
+     "titulo": "Onsen (banho quente)",
+     "texto": "Entrar no onsen antes da missão sobe sua vida e stamina máximas na próxima quest. Começa fraco e melhora cumprindo as missões de onsen do gato da entrada: são 7 upgrades, e com todos o banho dá Vida +50 e Stamina +50. Entrar é grátis."
+    },
+    {
+     "titulo": "Bebidas do gato",
+     "texto": "Ao lado do onsen, o gato das bebidas vende 1 bebida por missão. Cada bebida tem habilidades próprias que ativam por sorte: cada estrela da habilidade é 1/3 de chance (3 estrelas = sempre). Com sorte, várias ativam juntas. Novas bebidas liberam cumprindo as missões de bebida (20 no total)."
+    },
+    {
+     "titulo": "Acumula com item",
+     "texto": "Diferente da cozinha antiga, aqui os buffs somam com os de item (Demondrug, Armorskin etc.), respeitando o teto de 150 de vida/stamina — dá para sair de vida, stamina, ataque e defesa cheios ao mesmo tempo."
+    }
+   ],
+   "onsen": [
+    {
+     "n": 1,
+     "quest": "Abater 5 Bullfango",
+     "efeito": "Vida +10",
+     "desbloqueio": "Disponível desde o início"
+    },
+    {
+     "n": 2,
+     "quest": "Caçar o Great Jaggi",
+     "efeito": "Vida +10 (total +20)",
+     "desbloqueio": "Urgente da vila 2★ (Arzuros)"
+    },
+    {
+     "n": 3,
+     "quest": "Caçar o Royal Ludroth",
+     "efeito": "Stamina +25",
+     "desbloqueio": "Urgente da vila 3★ (Qurupeco)"
+    },
+    {
+     "n": 4,
+     "quest": "Caçar 2 Great Baggi",
+     "efeito": "Vida +10 (total +30)",
+     "desbloqueio": "Urgente da vila 4★ (Rathian)"
+    },
+    {
+     "n": 5,
+     "quest": "Caçar Great Wroggi e Volvidon",
+     "efeito": "Vida +10 (total +40)",
+     "desbloqueio": "Urgente da vila 5★ (Zinogre)"
+    },
+    {
+     "n": 6,
+     "quest": "Caçar o Nibelsnarf",
+     "efeito": "Stamina +25 (total +50)",
+     "desbloqueio": "Urgente da vila 6★ (Duramboros)"
+    },
+    {
+     "n": 7,
+     "quest": "Caçar Arzuros, Rathian e Zinogre",
+     "efeito": "Vida +10 (total +50)",
+     "desbloqueio": "Urgente da vila 7★ (Jhen Mohran)"
+    }
+   ],
+   "bebidas": [
+    {
+     "nome": "Bokobo Cola",
+     "pt": "Cola Bokobo",
+     "efeito": "Habilidades de ataque do gato (Felyne Attack) — a bebida de ataque mais cedo do jogo.",
+     "quest": "Abater 15 Wroggi",
+     "desbloqueio": "Caçar um Great Jaggi"
+    },
+    {
+     "nome": "Hot Red Bean Soup",
+     "pt": "Sopa quente de feijão vermelho",
+     "efeito": "Resistência a Fogo sobe.",
+     "quest": "Caçar um Arzuros",
+     "desbloqueio": "Caçar 1 Arzuros"
+    },
+    {
+     "nome": "Natural Mountain Stream Water",
+     "pt": "Água natural da montanha",
+     "efeito": "Resistência a Água sobe.",
+     "quest": "Caçar um Barroth",
+     "desbloqueio": "Caçar 2 Qurupeco"
+    },
+    {
+     "nome": "Thunder Cider",
+     "pt": "Sidra de trovão",
+     "efeito": "Resistência a Trovão sobe.",
+     "quest": "Caçar Lagombi e Bulldrome",
+     "desbloqueio": "Caçar 2 Royal Ludroth"
+    },
+    {
+     "nome": "Frozen Milk",
+     "pt": "Leite congelado",
+     "efeito": "Resistência a Gelo sobe.",
+     "quest": "Caçar 3 Nargacuga",
+     "desbloqueio": "Caçar 2 Rathalos"
+    },
+    {
+     "nome": "Dragon Tea of Destruction",
+     "pt": "Chá de dragão da destruição",
+     "efeito": "Resistência a Dragão sobe.",
+     "quest": "Caçar 3 Agnaktor",
+     "desbloqueio": "Abater o Jhen Mohran"
+    },
+    {
+     "nome": "Hard Brown Rice (Zigzag)",
+     "pt": "Arroz integral duro (Zigzag)",
+     "efeito": "Habilidades de defesa do gato (Felyne Defense).",
+     "quest": "Abater 10 Ludroth",
+     "desbloqueio": "Criar 3 peças de armadura de raridade 1–3"
+    },
+    {
+     "nome": "Hard Brown Rice (Badger)",
+     "pt": "Arroz integral duro (Badger)",
+     "efeito": "Habilidades de defesa do gato, versão melhor.",
+     "quest": "Caçar o Purple Ludroth",
+     "desbloqueio": "Criar 10 peças de armadura de raridade 4–7"
+    },
+    {
+     "nome": "Hard Tea (Tower)",
+     "pt": "Chá duro (Tower)",
+     "efeito": "Habilidades de defesa do gato.",
+     "quest": "Caçar 2 Bulldrome",
+     "desbloqueio": "Capturar pelo menos 15 monstros"
+    },
+    {
+     "nome": "Hard Tea (Millennium)",
+     "pt": "Chá duro (Millennium)",
+     "efeito": "Habilidades de defesa do gato, versão melhor.",
+     "quest": "Caçar Jade Barroth e Glacial Agnaktor",
+     "desbloqueio": "Capturar todas as subespécies"
+    },
+    {
+     "nome": "Boko Scotch",
+     "pt": "Uísque Boko",
+     "efeito": "Habilidades de ataque do gato, versão melhor que a cola.",
+     "quest": "Caçar Gigginox e Barioth",
+     "desbloqueio": "Caçar Royal Ludroth, Gigginox e Barioth 3 vezes cada"
+    },
+    {
+     "nome": "Liferoot Juice",
+     "pt": "Suco de raiz da vida",
+     "efeito": "Habilidades de ataque do gato.",
+     "quest": "Caçar Zinogre e Rathalos",
+     "desbloqueio": "Caçar Barroth, Rathalos e Zinogre 3 vezes cada"
+    },
+    {
+     "nome": "Sni-Punch",
+     "pt": "Ponche Sni",
+     "efeito": "Habilidades de ataque do gato, das mais fortes.",
+     "quest": "Caçar Green Nargacuga e Steel Uragaan",
+     "desbloqueio": "Caçar todas as subespécies"
+    },
+    {
+     "nome": "Celebri-tea",
+     "pt": "Chá celebridade",
+     "efeito": "Crazy Lucky Cat: dobra o dinheiro da recompensa.",
+     "quest": "Entregar 8 Goldenfish",
+     "desbloqueio": "Pescar 15 vezes"
+    },
+    {
+     "nome": "Hako Beer",
+     "pt": "Cerveja Hako",
+     "efeito": "Felyne Supercat, Escape e Lander: stamina e transporte/fuga melhores.",
+     "quest": "Entregar 15 brotos de bambu",
+     "desbloqueio": "Ganhar 1000 pontos de Yukumo numa missão só"
+    },
+    {
+     "nome": "Wine Sample",
+     "pt": "Amostra de vinho",
+     "efeito": "Felyne Frugality, Gathering e Vine Climber: coleta e ferramentas rendem mais.",
+     "quest": "Entregar 3 ovos de herbívoro",
+     "desbloqueio": "Combinar 20 itens diferentes"
+    },
+    {
+     "nome": "Lucky Yogurt",
+     "pt": "Iogurte da sorte",
+     "efeito": "Melhora o Lucky Cat: mais chance de recompensa extra.",
+     "quest": "Caçar Great Jaggi, Great Wroggi e Great Baggi",
+     "desbloqueio": "Completar 30 missões da vila diferentes"
+    },
+    {
+     "nome": "Lucky Lassi",
+     "pt": "Lassi da sorte",
+     "efeito": "Melhora o Lucky Cat, versão melhor.",
+     "quest": "Caçar Tigrex e Sand Barioth",
+     "desbloqueio": "HR6 e completar 3 missões maratona"
+    },
+    {
+     "nome": "Miracle Milk",
+     "pt": "Leite milagroso",
+     "efeito": "Melhora o Felyne Dismantle: mais chance de corte extra.",
+     "quest": "Caçar Duramboros e Zinogre",
+     "desbloqueio": "Todas as urgentes da vila + 60 missões da vila"
+    },
+    {
+     "nome": "Miracle Macchiato",
+     "pt": "Macchiato milagroso",
+     "efeito": "Melhora o Felyne Dismantle, versão melhor.",
+     "quest": "Caçar Brute Tigrex e Deviljho",
+     "desbloqueio": "Completar 3 missões de alerta HR6"
+    }
+   ],
+   "avisos": [
+    "As fontes consultadas listam a habilidade principal de cada bebida, mas não o conjunto completo com as estrelas de cada uma — por isso o efeito aqui é o principal, sem inventar o resto.",
+    "Os nomes das bebidas são traduções da comunidade (o jogo é em japonês); podem variar conforme o patch de tradução."
+   ]
+  }
+ ],
+ "emBreve": [
+  {
+   "id": "mh3u",
+   "label": "Monster Hunter 3 Ultimate (MH3U) — em breve"
+  },
+  {
+   "id": "mh4u",
+   "label": "Monster Hunter 4 Ultimate (MH4U) — em breve"
+  },
+  {
+   "id": "mhgu",
+   "label": "Monster Hunter Generations Ultimate (MHGU) — em breve"
+  },
+  {
+   "id": "mhw",
+   "label": "Monster Hunter World / Iceborne — em breve"
+  },
+  {
+   "id": "mhr",
+   "label": "Monster Hunter Rise / Sunbreak — em breve"
+  },
+  {
+   "id": "mhwilds",
+   "label": "Monster Hunter Wilds — em breve"
+  }
+ ],
+ "credit": "Dados conferidos em guias da comunidade (ryin77/GameFAQs, Monster Hunter Wiki, Almar's Guides, Ronmaru/Neoseeker, rentry) e reescritos em pt-BR próprio. Nomes de ingredientes, bebidas e habilidades em inglês como no jogo (Portable 3rd: tradução da comunidade)."
+}
