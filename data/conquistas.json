@@ -30,336 +30,384 @@
      "nome": "Village Chief's Gloves",
      "pt": "Luvas da Chefe da Vila",
      "condicao": "Concluir todas as quests da Chefe de Pokke de 1★ e 2★.",
-     "categoria": "Página 1 · Vila"
+     "categoria": "Página 1 · Vila",
+     "icone": "https://monsterhunterwiki.org/images/9/90/MHFU-Award_Icon_001.webp"
     },
     {
      "id": "village-chief-s-hat",
      "nome": "Village Chief's Hat",
      "pt": "Chapéu da Chefe da Vila",
      "condicao": "Concluir todas as quests da Chefe de Pokke de 3★ e 4★.",
-     "categoria": "Página 1 · Vila"
+     "categoria": "Página 1 · Vila",
+     "icone": "https://monsterhunterwiki.org/images/3/33/MHFU-Award_Icon_002.webp"
     },
     {
      "id": "village-chief-s-scarf",
      "nome": "Village Chief's Scarf",
      "pt": "Cachecol da Chefe da Vila",
      "condicao": "Concluir todas as quests da Chefe de Pokke de 5★.",
-     "categoria": "Página 1 · Vila"
+     "categoria": "Página 1 · Vila",
+     "icone": "https://monsterhunterwiki.org/images/4/43/MHFU-Award_Icon_003.webp"
     },
     {
      "id": "village-chief-s-coat",
      "nome": "Village Chief's Coat",
      "pt": "Casaco da Chefe da Vila",
      "condicao": "Concluir todas as quests da Chefe de Pokke.",
-     "categoria": "Página 1 · Vila"
+     "categoria": "Página 1 · Vila",
+     "icone": "https://monsterhunterwiki.org/images/a/a4/MHFU-Award_Icon_004.webp"
     },
     {
      "id": "mane-necklace",
      "nome": "Mane Necklace",
      "pt": "Colar de Crina",
      "condicao": "Abater um Kirin pela primeira vez, em qualquer rank.",
-     "categoria": "Página 1 · Monstro"
+     "categoria": "Página 1 · Monstro",
+     "icone": "https://monsterhunterwiki.org/images/8/87/MHFU-Award_Icon_005.webp"
     },
     {
      "id": "blood-onyx",
      "nome": "Blood Onyx",
      "pt": "Ônix de Sangue",
      "condicao": "Abater um Akantor pela primeira vez.",
-     "categoria": "Página 1 · Monstro"
+     "categoria": "Página 1 · Monstro",
+     "icone": "https://monsterhunterwiki.org/images/3/32/MHFU-Award_Icon_006.webp"
     },
     {
      "id": "king-s-crown",
      "nome": "King's Crown",
      "pt": "Coroa do Rei",
      "condicao": "Registrar a coroa de ouro grande (king size) de todos os monstros que têm registro de coroa. Confira na seção Coroas desta aba.",
-     "categoria": "Página 1 · Coroas"
+     "categoria": "Página 1 · Coroas",
+     "icone": "https://monsterhunterwiki.org/images/8/87/MHFU-Award_Icon_007.webp"
     },
     {
      "id": "miniature-crown",
      "nome": "Miniature Crown",
      "pt": "Coroa Miniatura",
      "condicao": "Registrar a coroa de ouro pequena (mini) de todos os monstros que têm registro de coroa. Confira na seção Coroas desta aba.",
-     "categoria": "Página 1 · Coroas"
+     "categoria": "Página 1 · Coroas",
+     "icone": "https://monsterhunterwiki.org/images/a/a0/MHFU-Award_Icon_008.webp"
     },
     {
      "id": "bronze-medal",
      "nome": "Bronze Medal",
      "pt": "Medalha de Bronze",
      "condicao": "Concluir todas as quests do Gathering Hall de 1★ e 2★.",
-     "categoria": "Página 1 · Gathering Hall"
+     "categoria": "Página 1 · Gathering Hall",
+     "icone": "https://monsterhunterwiki.org/images/0/0f/MHFU-Award_Icon_009.webp"
     },
     {
      "id": "silver-medal",
      "nome": "Silver Medal",
      "pt": "Medalha de Prata",
      "condicao": "Concluir todas as quests do Gathering Hall de 3★ a 5★.",
-     "categoria": "Página 1 · Gathering Hall"
+     "categoria": "Página 1 · Gathering Hall",
+     "icone": "https://monsterhunterwiki.org/images/a/ae/MHFU-Award_Icon_010.webp"
     },
     {
      "id": "gold-medal",
      "nome": "Gold Medal",
      "pt": "Medalha de Ouro",
      "condicao": "Concluir todas as quests do Gathering Hall de 6★ a 8★.",
-     "categoria": "Página 1 · Gathering Hall"
+     "categoria": "Página 1 · Gathering Hall",
+     "icone": "https://monsterhunterwiki.org/images/b/bd/MHFU-Award_Icon_011.webp"
     },
     {
      "id": "black-belt-badge",
      "nome": "Black Belt Badge",
      "pt": "Insígnia Faixa Preta",
      "condicao": "Vencer todo o Battle Training da Training School (10 monstros), com cada arma oferecida em cada um.",
-     "categoria": "Página 1 · Treinamento"
+     "categoria": "Página 1 · Treinamento",
+     "icone": "https://monsterhunterwiki.org/images/b/be/MHFU-Award_Icon_012.webp"
     },
     {
      "id": "expert-badge",
      "nome": "Expert Badge",
      "pt": "Insígnia de Especialista",
      "condicao": "Vencer todo o Special Training (5 monstros), com cada arma oferecida em cada um.",
-     "categoria": "Página 1 · Treinamento"
+     "categoria": "Página 1 · Treinamento",
+     "icone": "https://monsterhunterwiki.org/images/3/31/MHFU-Award_Icon_013.webp"
     },
     {
      "id": "legend-badge",
      "nome": "Legend Badge",
      "pt": "Insígnia de Lenda",
      "condicao": "Vencer todas as quests do Group Training. ⚠ Fontes divergem: uma diz ao menos uma vez cada; outra exige cada arma oferecida.",
-     "categoria": "Página 1 · Treinamento"
+     "categoria": "Página 1 · Treinamento",
+     "icone": "https://monsterhunterwiki.org/images/5/50/MHFU-Award_Icon_014.webp"
     },
     {
      "id": "rare-species-report",
      "nome": "Rare Species Report",
      "pt": "Relatório de Espécies Raras",
      "condicao": "Caçar ao menos uma vez cada subespécie/variante de cor (os três Fatalis não contam como variantes aqui).",
-     "categoria": "Página 1 · Coleção"
+     "categoria": "Página 1 · Coleção",
+     "icone": "https://monsterhunterwiki.org/images/1/16/MHFU-Award_Icon_015.webp"
     },
     {
      "id": "ecology-research-report",
      "nome": "Ecology Research Report",
      "pt": "Relatório de Pesquisa Ecológica",
      "condicao": "Capturar ao menos uma vez cada monstro capturável, incluindo variantes.",
-     "categoria": "Página 1 · Coleção"
+     "categoria": "Página 1 · Coleção",
+     "icone": "https://monsterhunterwiki.org/images/8/85/MHFU-Award_Icon_016.webp"
     },
     {
      "id": "azure-stone",
      "nome": "Azure Stone",
      "pt": "Pedra Azur",
      "condicao": "Comprar todas as melhorias da mineração da Pokke Farm até Mining Point +4 (Bomb Mining não conta).",
-     "categoria": "Página 1 · Pokke Farm"
+     "categoria": "Página 1 · Pokke Farm",
+     "icone": "https://monsterhunterwiki.org/images/6/64/MHFU-Award_Icon_017.webp"
     },
     {
      "id": "great-hornfly",
      "nome": "Great Hornfly",
      "pt": "Grande Mosca-de-Chifre",
      "condicao": "Comprar todas as melhorias da área de insetos até Insect Thicket +4.",
-     "categoria": "Página 1 · Pokke Farm"
+     "categoria": "Página 1 · Pokke Farm",
+     "icone": "https://monsterhunterwiki.org/images/5/55/MHFU-Award_Icon_018.webp"
     },
     {
      "id": "springnight-carp",
      "nome": "Springnight Carp",
      "pt": "Carpa da Noite de Primavera",
      "condicao": "Comprar todas as melhorias do píer de pesca até Fishing Pier +2 (Casting Machine não conta).",
-     "categoria": "Página 1 · Pokke Farm"
+     "categoria": "Página 1 · Pokke Farm",
+     "icone": "https://monsterhunterwiki.org/images/e/e5/MHFU-Award_Icon_019.webp"
     },
     {
      "id": "dosbiscus",
      "nome": "Dosbiscus",
      "pt": "Dosbiscus",
      "condicao": "Comprar todas as melhorias dos campos até Field Row +2.",
-     "categoria": "Página 1 · Pokke Farm"
+     "categoria": "Página 1 · Pokke Farm",
+     "icone": "https://monsterhunterwiki.org/images/c/ce/MHFU-Award_Icon_020.webp"
     },
     {
      "id": "grateful-letter",
      "nome": "Grateful Letter",
      "pt": "Carta de Gratidão",
      "condicao": "Ter 5 Felyne Chefs no nível 9.",
-     "categoria": "Página 1 · Felynes"
+     "categoria": "Página 1 · Felynes",
+     "icone": "https://monsterhunterwiki.org/images/9/92/MHFU-Award_Icon_021.webp"
     },
     {
      "id": "sage-s-bracelet",
      "nome": "Sage's Bracelet",
      "pt": "Bracelete do Sábio",
      "condicao": "Realizar todas as combinações da lista de combinações ao menos uma vez.",
-     "categoria": "Página 1 · Coleção"
+     "categoria": "Página 1 · Coleção",
+     "icone": "https://monsterhunterwiki.org/images/6/64/MHFU-Award_Icon_022.webp"
     },
     {
      "id": "wyverian-artisan-s-hammer",
      "nome": "Wyverian Artisan's Hammer",
      "pt": "Martelo do Artesão Wyveriano",
      "condicao": "Ter 4 armas totalmente melhoradas de cada um dos 11 tipos de arma.",
-     "categoria": "Página 1 · Equipamentos"
+     "categoria": "Página 1 · Equipamentos",
+     "icone": "https://monsterhunterwiki.org/images/c/cb/MHFU-Award_Icon_023.webp"
     },
     {
      "id": "hunter-s-progress",
      "nome": "Hunter's Progress",
      "pt": "Progresso do Caçador",
      "condicao": "Concluir 20 quests em cada mapa: Jungle, Snowy Mountains, Desert, Swamp, Volcano, Forest and Hills e Tower. ⚠ Listas resumidas omitem o Swamp; o guia detalhado indica 20 em cada mapa.",
-     "categoria": "Página 1 · Mapas"
+     "categoria": "Página 1 · Mapas",
+     "icone": "https://monsterhunterwiki.org/images/f/f8/MHFU-Award_Icon_024.webp"
     },
     {
      "id": "nekoht-s-whiskers",
      "nome": "Nekoht's Whiskers",
      "pt": "Bigodes do Nekoht",
      "condicao": "Concluir todas as quests do Nekoht de 7★.",
-     "categoria": "Página 2 · Vila (Nekoht)"
+     "categoria": "Página 2 · Vila (Nekoht)",
+     "icone": "https://monsterhunterwiki.org/images/d/dd/MHFU-Award_Icon_025.webp"
     },
     {
      "id": "nekoht-s-bell",
      "nome": "Nekoht's Bell",
      "pt": "Sino do Nekoht",
      "condicao": "Concluir todas as quests do Nekoht de 8★.",
-     "categoria": "Página 2 · Vila (Nekoht)"
+     "categoria": "Página 2 · Vila (Nekoht)",
+     "icone": "https://monsterhunterwiki.org/images/2/2a/MHFU-Award_Icon_026.webp"
     },
     {
      "id": "nekoht-s-coat",
      "nome": "Nekoht's Coat",
      "pt": "Casaco do Nekoht",
      "condicao": "Concluir todas as quests do Nekoht de 9★.",
-     "categoria": "Página 2 · Vila (Nekoht)"
+     "categoria": "Página 2 · Vila (Nekoht)",
+     "icone": "https://monsterhunterwiki.org/images/c/c2/MHFU-Award_Icon_027.webp"
     },
     {
      "id": "pokke-village-gourd",
      "nome": "Pokke Village Gourd",
      "pt": "Cabaça da Vila de Pokke",
      "condicao": "Concluir todas as quests urgentes de Pokke e do Nekoht.",
-     "categoria": "Página 2 · Vila"
+     "categoria": "Página 2 · Vila",
+     "icone": "https://monsterhunterwiki.org/images/1/14/MHFU-Award_Icon_028.webp"
     },
     {
      "id": "orichalcum-shield",
      "nome": "Orichalcum Shield",
      "pt": "Escudo de Oricalco",
      "condicao": "Concluir todas as quests G1★ do Gathering Hall.",
-     "categoria": "Página 2 · Gathering Hall G"
+     "categoria": "Página 2 · Gathering Hall G",
+     "icone": "https://monsterhunterwiki.org/images/c/c7/MHFU-Award_Icon_029.webp"
     },
     {
      "id": "platinum-shield",
      "nome": "Platinum Shield",
      "pt": "Escudo de Platina",
      "condicao": "Concluir todas as quests G2★ do Gathering Hall.",
-     "categoria": "Página 2 · Gathering Hall G"
+     "categoria": "Página 2 · Gathering Hall G",
+     "icone": "https://monsterhunterwiki.org/images/d/dd/MHFU-Award_Icon_030.webp"
     },
     {
      "id": "gold-shield",
      "nome": "Gold Shield",
      "pt": "Escudo de Ouro",
      "condicao": "Concluir todas as quests G3★ do Gathering Hall.",
-     "categoria": "Página 2 · Gathering Hall G"
+     "categoria": "Página 2 · Gathering Hall G",
+     "icone": "https://monsterhunterwiki.org/images/6/60/MHFU-Award_Icon_031.webp"
     },
     {
      "id": "supreme-hunter-s-crest",
      "nome": "Supreme Hunter's Crest",
      "pt": "Brasão do Caçador Supremo",
      "condicao": "Concluir todas as quests de Pokke (Chefe + Nekoht) e do Gathering Hall, incluindo as urgentes finais.",
-     "categoria": "Página 2 · Conclusão total"
+     "categoria": "Página 2 · Conclusão total",
+     "icone": "https://monsterhunterwiki.org/images/5/54/MHFU-Award_Icon_032.webp"
     },
     {
      "id": "igneous-ring",
      "nome": "Igneous Ring",
      "pt": "Anel Ígneo",
      "condicao": "Abater o Fatalis (preto) de rank G pela primeira vez.",
-     "categoria": "Página 2 · Monstro"
+     "categoria": "Página 2 · Monstro",
+     "icone": "https://monsterhunterwiki.org/images/b/bb/MHFU-Award_Icon_033.webp"
     },
     {
      "id": "ring-of-fire",
      "nome": "Ring of Fire",
      "pt": "Anel de Fogo",
      "condicao": "Abater o Crimson Fatalis de rank G pela primeira vez.",
-     "categoria": "Página 2 · Monstro"
+     "categoria": "Página 2 · Monstro",
+     "icone": "https://monsterhunterwiki.org/images/7/7e/MHFU-Award_Icon_034.webp"
     },
     {
      "id": "powder-white-crown",
      "nome": "Powder-White Crown",
      "pt": "Coroa Branco-Pó",
      "condicao": "Abater o White Fatalis de rank G pela primeira vez.",
-     "categoria": "Página 2 · Monstro"
+     "categoria": "Página 2 · Monstro",
+     "icone": "https://monsterhunterwiki.org/images/d/d6/MHFU-Award_Icon_035.webp"
     },
     {
      "id": "gold-snowshoes",
      "nome": "Gold Snowshoes",
      "pt": "Raquetes de Neve Douradas",
      "condicao": "Abater o Rajang dourado/furioso de rank G.",
-     "categoria": "Página 2 · Monstro"
+     "categoria": "Página 2 · Monstro",
+     "icone": "https://monsterhunterwiki.org/images/8/80/MHFU-Award_Icon_036.webp"
     },
     {
      "id": "ukanlos-bead",
      "nome": "Ukanlos Bead",
      "pt": "Conta do Ukanlos",
      "condicao": "Abater um Ukanlos pela primeira vez.",
-     "categoria": "Página 2 · Monstro"
+     "categoria": "Página 2 · Monstro",
+     "icone": "https://monsterhunterwiki.org/images/6/6a/MHFU-Award_Icon_037.webp"
     },
     {
      "id": "epic-hunts-armband",
      "nome": "Epic Hunts Armband",
      "pt": "Braçadeira das Caçadas Épicas",
      "condicao": "Concluir todas as Epic Hunting Quests, da vila e do Gathering Hall.",
-     "categoria": "Página 2 · Quests especiais"
+     "categoria": "Página 2 · Quests especiais",
+     "icone": "https://monsterhunterwiki.org/images/3/36/MHFU-Award_Icon_038.webp"
     },
     {
      "id": "warrior-s-medal",
      "nome": "Warrior's Medal",
      "pt": "Medalha do Guerreiro",
      "condicao": "Vencer todo o G-Lvl Training (8 monstros), com cada arma oferecida.",
-     "categoria": "Página 2 · Treinamento"
+     "categoria": "Página 2 · Treinamento",
+     "icone": "https://monsterhunterwiki.org/images/b/b0/MHFU-Award_Icon_039.webp"
     },
     {
      "id": "guardian-s-award",
      "nome": "Guardian's Award",
      "pt": "Prêmio do Guardião",
      "condicao": "Concluir quests em Town e na Fortress (20 em cada, segundo o guia detalhado). ⚠ Fontes divergem se são 20 em cada ou no total.",
-     "categoria": "Página 2 · Mapas"
+     "categoria": "Página 2 · Mapas",
+     "icone": "https://monsterhunterwiki.org/images/1/1f/MHFU-Award_Icon_040.webp"
     },
     {
      "id": "flower-bouquet-from-the-guild",
      "nome": "Flower Bouquet from the Guild",
      "pt": "Buquê de Flores da Guilda",
      "condicao": "Acumular 1.000.000 de Guild Points.",
-     "categoria": "Página 2 · Progresso"
+     "categoria": "Página 2 · Progresso",
+     "icone": "https://monsterhunterwiki.org/images/1/14/MHFU-Award_Icon_041.webp"
     },
     {
      "id": "adventurer-s-helm",
      "nome": "Adventurer's Helm",
      "pt": "Elmo do Aventureiro",
      "condicao": "Obter coroa de ouro em todas as Treasure Hunting Quests e encontrar todos os tesouros raros de cada mapa.",
-     "categoria": "Página 2 · Tesouros"
+     "categoria": "Página 2 · Tesouros",
+     "icone": "https://monsterhunterwiki.org/images/4/4b/MHFU-Award_Icon_042.webp"
     },
     {
      "id": "trenya-s-flag",
      "nome": "Trenya's Flag",
      "pt": "Bandeira do Trenya",
      "condicao": "Enviar o Trenya 100 vezes na expedição mais cara, a de 1.500 Pokke Points.",
-     "categoria": "Página 2 · Pokke Farm"
+     "categoria": "Página 2 · Pokke Farm",
+     "icone": "https://monsterhunterwiki.org/images/6/66/MHFU-Award_Icon_043.webp"
     },
     {
      "id": "the-ultimate-catnip",
      "nome": "The Ultimate Catnip",
      "pt": "A Erva-de-Gato Definitiva",
      "condicao": "Desbloquear todas as habilidades de um mesmo Felyne Comrade.",
-     "categoria": "Página 2 · Felynes"
+     "categoria": "Página 2 · Felynes",
+     "icone": "https://monsterhunterwiki.org/images/4/48/MHFU-Award_Icon_044.webp"
     },
     {
      "id": "letter-for-my-fearless-leader",
      "nome": "Letter for my Fearless Leader",
      "pt": "Carta para Meu Líder Destemido",
      "condicao": "Ter pelo menos 5 Felyne Comrades com afeição máxima (5 corações).",
-     "categoria": "Página 2 · Felynes"
+     "categoria": "Página 2 · Felynes",
+     "icone": "https://monsterhunterwiki.org/images/a/a6/MHFU-Award_Icon_045.webp"
     },
     {
      "id": "member-s-card",
      "nome": "Member's Card",
      "pt": "Cartão de Membro",
      "condicao": "Possuir 50 armas de nível G diferentes (só liberam depois de abater o Ukanlos).",
-     "categoria": "Página 2 · Equipamentos"
+     "categoria": "Página 2 · Equipamentos",
+     "icone": "https://monsterhunterwiki.org/images/b/be/MHFU-Award_Icon_046.webp"
     },
     {
      "id": "wyverian-artisan-s-mitten",
      "nome": "Wyverian Artisan's Mitten",
      "pt": "Luva do Artesão Wyveriano",
      "condicao": "Possuir 5 conjuntos de armadura de raridade 9 ou 10. ⚠ Guia detalhado fala em 5 peças de cada parte nessa raridade; 5 conjuntos completos satisfazem as duas leituras.",
-     "categoria": "Página 2 · Equipamentos"
+     "categoria": "Página 2 · Equipamentos",
+     "icone": "https://monsterhunterwiki.org/images/a/af/MHFU-Award_Icon_047.webp"
     },
     {
      "id": "hunter-s-miracle",
      "nome": "Hunter's Miracle",
      "pt": "Milagre do Caçador",
      "condicao": "Concluir 20 quests em cada mapa antigo: Old Desert, Old Jungle, Old Swamp e Old Volcano. ⚠ Fontes divergem sobre a lista de mapas.",
-     "categoria": "Página 2 · Mapas"
+     "categoria": "Página 2 · Mapas",
+     "icone": "https://monsterhunterwiki.org/images/6/61/MHFU-Award_Icon_048.webp"
     }
    ],
    "monstros": [
@@ -918,5 +966,5 @@
    "label": "Monster Hunter Wilds — em breve"
   }
  ],
- "credit": "Listas conferidas nas fontes citadas em cada jogo; condições reescritas em pt-BR pelo Dex. Onde as fontes divergem ou não detalham o número exato, a própria condição avisa — nada foi inventado para fechar a lista."
+ "credit": "Listas conferidas nas fontes citadas em cada jogo; condições reescritas em pt-BR pelo Dex. Onde as fontes divergem ou não detalham o número exato, a própria condição avisa — nada foi inventado para fechar a lista. Ícones dos prêmios do MHFU: Monster Hunter Wiki (originais Capcom, exibidos por link externo, na ordem do Guild Card). MHF1 e Portable 3rd ainda sem ícone confirmado por prêmio — mostram símbolo neutro da categoria, não a imagem do troféu."
 }
