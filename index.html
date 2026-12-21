@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v7.21 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v7.22 • Sua jornada em Monster Hunter</title>
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
@@ -747,7 +747,7 @@ function navIr(view){
 <div id="conqLightbox" role="dialog" aria-label="Prova ampliada"><img alt="Foto de prova ampliada"></div>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v7.21 • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. Quais dados são salvos e como são tratados: menu ☰ → ℹ️ Sobre, disclaimer e privacidade. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v7.22 • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. Quais dados são salvos e como são tratados: menu ☰ → ℹ️ Sobre, disclaimer e privacidade. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -1715,7 +1715,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v7.21';
+const EQ_VERSION='v7.22';
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};eqState.matsOwned=eqState.matsOwned||{};eqState.amigatos=Array.isArray(eqState.amigatos)?eqState.amigatos:[];eqState.conquistas=(eqState.conquistas&&typeof eqState.conquistas==='object')?eqState.conquistas:{};eqState.chefs=Array.isArray(eqState.chefs)?eqState.chefs:[];
@@ -3365,8 +3365,8 @@ function mapNomeHtml(x){
  return mapEsc(x.nome)+(x.jp?' <span class="hint">'+mapEsc(x.jp)+(x.romaji?' · '+mapEsc(x.romaji):'')+'</span>':'')
   +(x.pt&&x.pt!==x.nome?'<div class="hint">🇧🇷 '+mapEsc(x.pt)+'</div>':'');
 }
-function mapMonstroHtml(nome){
- const temEco=(typeof ECO_LOTE!=='undefined'&&ECO_LOTE.has(nome));
+function mapMonstroHtml(nome,sempreEco){
+ const temEco=sempreEco||(typeof ECO_LOTE!=='undefined'&&ECO_LOTE.has(nome));
  return '<span class="mapa-monstro"><button type="button" class="eq-wname" data-map-dex="'+mapEsc(nome)+'" title="Ver a ficha no Monster Dex">'+mapEsc(nome)+'</button>'
   +(temEco?'<button type="button" class="mapa-eco-btn" data-map-eco="'+mapEsc(nome)+'" title="Ver a ecologia de '+mapEsc(nome)+'" aria-label="Ver a ecologia de '+mapEsc(nome)+'">🌿 Ecologia</button>':'')
   +'</span>';
@@ -3394,7 +3394,7 @@ function mapFichaHtml(j,x,ehVila){
   }
   h+='<h4>🦖 Monstros grandes que vivem aqui ('+(x.monstrosGrandes||[]).length+')</h4>';
   if(x.monstrosGrandes&&x.monstrosGrandes.length){
-   h+='<div class="mapa-monstros">'+x.monstrosGrandes.map(mapMonstroHtml).join('')+'</div>'
+   h+='<div class="mapa-monstros">'+x.monstrosGrandes.map(function(m){return mapMonstroHtml(m,true);}).join('')+'</div>'
     +'<p class="hint">Toque no nome para a ficha do Dex (fraquezas, pontos e drops); o botão 🌿 Ecologia ao lado abre a ecologia do monstro.</p>';
   }else{
    h+='<p class="hint">Sem lista fechada de monstros grandes aqui — neste local o alvo depende da missão (arena/cerco), então não inventamos uma fauna fixa.</p>';
@@ -3616,7 +3616,7 @@ function conqSimbolo(categoria){
  return '🏅';
 }
 function conqIconeHtml(c,mini){
- if(c&&c.icone)return '<img class="'+(mini?'conq-icone-mini':'conq-icone')+'" loading="lazy" src="'+conqEsc(c.icone)+'" alt="Ícone do prêmio '+conqEsc(c.nome)+' no jogo" title="Ícone do prêmio no jogo (Monster Hunter Wiki)" onerror="this.style.display=\'none\'">';
+ if(c&&c.icone)return '<img class="'+(mini?'conq-icone-mini':'conq-icone')+'" loading="lazy" src="'+conqEsc(c.icone)+'" alt="Ícone do prêmio '+conqEsc(c.nome)+' no jogo" title="Ícone do prêmio no jogo (original Capcom, via Monster Hunter Wiki/Fandom)" onerror="this.style.display=\'none\';this.nextElementSibling.hidden=false"><span class="conq-simbolo" hidden title="Símbolo da categoria — o ícone do prêmio não carregou">'+conqSimbolo(c.categoria)+'</span>';
  return '<span class="conq-simbolo" title="Símbolo da categoria — ícone deste prêmio ainda sem fonte confirmada">'+conqSimbolo(c&&c.categoria)+'</span>';
 }
 function conqIconePorNome(jogoId,nome){
@@ -3727,7 +3727,7 @@ function conqInit(){
 async function conqLoad(){
  conqErro=null;conqCarregando=true;conqRender();
  try{
-  const r=await fetch('data/conquistas.json?v=2');
+  const r=await fetch('data/conquistas.json?v=3');
   if(!r.ok)throw new Error('HTTP '+r.status);
   conqData=await r.json();conqCarregando=false;
  }catch(e){conqCarregando=false;conqErro=e;}
