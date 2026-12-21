@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v7.16 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v7.17 • Sua jornada em Monster Hunter</title>
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
@@ -23,6 +23,18 @@ body:not([data-view="calculadora"]) #calculatorPanel{display:none!important}
 body:not([data-view="receitas"]) #receitasPanel{display:none!important}
 body:not([data-view="ecologia"]) #ecologiaPanel{display:none!important}
 body:not([data-view="amigatos"]) #amigatosPanel{display:none!important}
+body[data-view="conquistas"] .hero,body[data-view="conquistas"] .stats,body[data-view="conquistas"] .toolbar,body[data-view="conquistas"] .subbar,body[data-view="conquistas"] #monsterGrid{display:none!important}
+body:not([data-view="conquistas"]) #conquistasPanel{display:none!important}
+.conq-card{border:1px solid #36575d;background:#142a31;border-radius:12px;padding:12px 14px;margin:0 0 10px;line-height:1.55}
+.conq-card h3{margin:0 0 4px;font-size:17px}.conq-card.obtida{border-color:#7ee2a8;background:#123528}
+.conq-prova-img{width:96px;height:72px;object-fit:cover;border-radius:10px;border:2px solid #7ee2a8;cursor:zoom-in;display:block;margin:8px 0}
+.conq-mini{width:64px;height:48px;object-fit:cover;border-radius:8px;border:1px solid #7ee2a8;cursor:zoom-in;margin:4px}
+.conq-bar{height:12px;background:#0d212b;border-radius:99px;overflow:hidden;margin:6px 0}.conq-bar span{display:block;height:100%;background:#7ee2a8}
+.conq-coroa{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:6px}
+.conq-coroa .slot{border:1px solid #36575d;border-radius:10px;padding:8px 10px;background:#0d212b}
+.conq-coroa .slot.obtida{border-color:#7ee2a8}
+#conqLightbox{position:fixed;inset:0;background:#000d;z-index:900;display:none;align-items:center;justify-content:center;padding:16px}
+#conqLightbox img{max-width:100%;max-height:92vh;border-radius:12px}
 .ami-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:10px}.ami-grid label{display:flex;flex-direction:column;gap:5px;font-size:13px}.ami-checks{border:1px solid #36575d;border-radius:10px;margin-top:12px;padding:10px;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:6px}.ami-checks legend{font-weight:700;padding:0 6px}.ami-checks label{font-size:13px;display:flex;gap:7px;align-items:center}.ami-checks input{min-height:0;accent-color:#70e6bd}
 
 /* v6.0: franquias escondidas atrás do botão Trocar de jogo */
@@ -517,7 +529,7 @@ button.cac-item:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.16</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.17</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -526,6 +538,7 @@ button.cac-item:hover{border-color:#4f957d}
   <button type="button" class="drawer-option" data-nav="receitas" onclick="navIr('receitas')">🧪 Receitas<small>Combinações de itens — começando pelo MHFU</small></button>
   <button type="button" class="drawer-option" data-nav="ecologia" onclick="navIr('ecologia')">🌿 Ecologia<small>Biologia dos monstros — habitat, dieta e comportamento</small></button>
   <button type="button" class="drawer-option" data-nav="amigatos" onclick="navIr('amigatos')">🐱 Amigatos<small>Felynes: treinamentos, habilidades e seus gatos salvos</small></button>
+  <button type="button" class="drawer-option" data-nav="conquistas" onclick="navIr('conquistas')">🏆 Conquistas<small>Prêmios e coroas — só contam com foto de prova</small></button>
   <button type="button" class="drawer-option" data-nav="calculadora" onclick="navIr('calculadora')">🧮 Calculadora de dano<small>Pontos de dano de todos os jogos, com sua arma e seu set</small></button>
   <button type="button" class="drawer-option" data-nav="cacadores" onclick="navIr('cacadores')">👥 Caçadores<small>Perfil, busca de parceiros e salas de chat</small></button>
  </div>
@@ -561,10 +574,10 @@ button.cac-item:hover{border-color:#4f957d}
    <p>Os dados (fraquezas, drops, receitas, ecologia e afins) foram compilados de fontes da comunidade, creditadas nas telas do Dex, e podem conter erros ou ficar desatualizados. Confira no jogo antes de decisões importantes da sua caçada.</p>
    <p>Se você detém direitos sobre algum conteúdo exibido aqui e quer falar a respeito, procure o responsável pelo projeto pelo canal DSanto.</p>
    <p><strong>Quais dados são salvos e como são tratados</strong></p>
-   <p><strong>Sem conta:</strong> o Dex inteiro funciona sem cadastro, e o que você marca fica salvo só neste aparelho, no armazenamento do navegador: abates, capturas, notas e drops personalizados; progresso das armas; sets de armadura, materiais que você tem e seus amigatos salvos; o modo de visualização (Simples/Detalhado); ícones que você importar; e uma cópia dos dados do Dex para abrir mais rápido e funcionar offline depois de aberto. Sem conta, nada disso é enviado para servidor nenhum.</p>
+   <p><strong>Sem conta:</strong> o Dex inteiro funciona sem cadastro, e o que você marca fica salvo só neste aparelho, no armazenamento do navegador: abates, capturas, notas e drops personalizados; progresso das armas; sets de armadura, materiais que você tem, seus amigatos salvos e as conquistas/coroas com as fotos de prova que você anexar; o modo de visualização (Simples/Detalhado); ícones que você importar; e uma cópia dos dados do Dex para abrir mais rápido e funcionar offline depois de aberto. Sem conta, nada disso é enviado para servidor nenhum.</p>
    <p>Para apagar o que está no aparelho: menu ☰ → ⚙ Ferramentas do diário → ↺ Zerar apaga abates, capturas, notas e drops personalizados; o restante some ao limpar os dados do site no navegador. Antes de apagar, dá para baixar um Backup JSON nas mesmas ferramentas.</p>
-   <p><strong>Com conta (opcional):</strong> a conta só serve para a parte social dos Caçadores e para guardar uma cópia do progresso na nuvem. Nesse caso, ficam guardados no servidor do Supabase, que é o serviço usado para login e banco de dados do Dex: seu e-mail de cadastro; seu perfil de caçador (nome, foto se você enviar, Discord se você preencher, HR/MR, horário e fuso, bio, jogos, classes por jogo, plataformas, monstro e arma favoritos); a cópia do progresso que você salvar na nuvem; seus amigos e bloqueios; e as mensagens que você enviar nas salas, nos grupos privados e nas conversas privadas. Denúncias e ações de moderação também ficam registradas, para a moderação conseguir agir.</p>
-   <p><strong>Quem vê o quê:</strong> quem não está logado não vê busca, lista nem perfis de caçadores — sem conta, a aba Caçadores mostra só a tela de entrar. Outros caçadores logados veem seu perfil na busca e ao abrir seu cartão — incluindo o Discord, se você preencher, para poderem te chamar. Mensagens de sala são vistas por quem está na sala; as de grupo, só pelos membros do grupo; as privadas, só por você e pela pessoa da conversa. A cópia do progresso na nuvem é só sua: nenhum outro caçador vê. Sua senha não fica visível para o responsável pelo Dex: quem cuida do login é o Supabase, e o Dex nunca pede sua senha fora da tela de entrar.</p>
+   <p><strong>Com conta (opcional):</strong> a conta só serve para a parte social dos Caçadores e para guardar uma cópia do progresso na nuvem. Nesse caso, ficam guardados no servidor do Supabase, que é o serviço usado para login e banco de dados do Dex: seu e-mail de cadastro; seu perfil de caçador (nome, foto se você enviar, Discord se você preencher, HR/MR, horário e fuso, bio, jogos, classes por jogo, plataformas, monstro e arma favoritos); a cópia do progresso que você salvar na nuvem; as conquistas e coroas com prova que você anexar logado (o resumo e as fotos de prova, para aparecerem no seu perfil); seus amigos e bloqueios; e as mensagens que você enviar nas salas, nos grupos privados e nas conversas privadas. Denúncias e ações de moderação também ficam registradas, para a moderação conseguir agir.</p>
+   <p><strong>Quem vê o quê:</strong> quem não está logado não vê busca, lista nem perfis de caçadores — sem conta, a aba Caçadores mostra só a tela de entrar. Outros caçadores logados veem seu perfil na busca e ao abrir seu cartão — incluindo o Discord, se você preencher, para poderem te chamar. Mensagens de sala são vistas por quem está na sala; as de grupo, só pelos membros do grupo; as privadas, só por você e pela pessoa da conversa. A cópia do progresso na nuvem é só sua: nenhum outro caçador vê. Já as conquistas e coroas com prova anexadas logado aparecem no quadrado 🏆 Conquistas do seu perfil, visível só para outros caçadores logados — quem não está logado não vê perfil nem prova de ninguém. Prova anexada sem conta fica só neste aparelho. Sua senha não fica visível para o responsável pelo Dex: quem cuida do login é o Supabase, e o Dex nunca pede sua senha fora da tela de entrar.</p>
    <p><strong>Como os dados são usados:</strong> só para o Dex e o social funcionarem. Não vendemos dados, não mostramos anúncios e o Dex não usa rastreadores de visita. Para funcionar, o site é hospedado no GitHub Pages, alguns ícones de monstros carregam da Monster Hunter Wiki (wiki de fãs) e a biblioteca de login carrega de um CDN público — como em qualquer site, esses serviços recebem o pedido do seu navegador para entregar os arquivos. Links para guias externos só abrem se você tocar neles.</p>
    <p><strong>Seu controle:</strong> dá para editar o perfil quando quiser, remover a foto, sair da conta e excluir a conta de vez na aba Caçadores (Excluir minha conta apaga perfil, mensagens e dados dos Caçadores, sem volta). O progresso salvo só no aparelho continua no aparelho mesmo se você excluir a conta; para apagar ele também, use o ↺ Zerar e a limpeza de dados do navegador, como explicado acima.</p>
    <p>Para criar conta é preciso ter 13 anos ou mais e aceitar as regras da comunidade, como pede a caixinha do cadastro. Dúvida sobre seus dados, ou pedido para apagar alguma coisa que você não consegue apagar sozinho: procure o responsável pelo projeto pelo canal DSanto.</p>
@@ -694,9 +707,20 @@ function navIr(view){
 <div class="rec-chips" id="amiSecoes" role="group" aria-label="Seção dos amigatos"></div>
 <div id="amiBody" role="status"><p class="hint">Abra a aba para carregar os amigatos…</p></div>
 </section>
+<section id="conquistasPanel" class="calc-panel hidden" aria-label="Conquistas e coroas com prova">
+<div class="tiny">CONQUISTAS · PRÊMIOS E COROAS DO GUILD CARD</div><h2>🏆 Conquistas</h2>
+<p class="calc-intro">Prêmios do Guild Card e coroas de tamanho dos seus jogos — <strong>só contam com foto de prova</strong>: anexe um print ou foto da tela do jogo (ex.: seu Guild Card mostrando o prêmio ou a coroa). <strong>Sem foto, não marca como obtida</strong> — não adianta só falar que tem. A foto é reduzida no seu aparelho antes de salvar; sem conta fica só aqui, logado vai para a nuvem e aparece no quadrado 🏆 do seu perfil, só para caçadores logados.</p>
+<div class="rec-controls">
+<label>Jogo <select id="conqJogo" aria-label="Jogo das conquistas"></select></label>
+<label>Buscar conquista ou monstro <input type="search" id="conqBusca" placeholder="Ex.: King's Crown, Rathalos, medalha…" autocomplete="off"></label>
+</div>
+<div class="rec-chips" id="conqSecoes" role="group" aria-label="Seção das conquistas"></div>
+<div id="conqBody" role="status"><p class="hint">Abra a aba para carregar as conquistas…</p></div>
+</section>
+<div id="conqLightbox" role="dialog" aria-label="Prova ampliada"><img alt="Foto de prova ampliada"></div>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v7.16 • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. Quais dados são salvos e como são tratados: menu ☰ → ℹ️ Sobre, disclaimer e privacidade. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v7.17 • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. Quais dados são salvos e como são tratados: menu ☰ → ℹ️ Sobre, disclaimer e privacidade. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -1482,7 +1506,7 @@ function dexDadosDaTela(view){
 }
 window.__dsantDadosDaTela=dexDadosDaTela;
 // --- Rotas por hash: #/mhfu/monoblos, #/mhfu, #/calculadora ... ---
-const ROTA_TELAS=['inicio','dex','armas','armaduras','receitas','ecologia','amigatos','calculadora','cacadores'];
+const ROTA_TELAS=['inicio','dex','armas','armaduras','receitas','ecologia','amigatos','conquistas','calculadora','cacadores'];
 let rotaPendente=null,rotaIgnorarHash=false;
 function rotaSlug(n){return String(n||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
 function rotaParse(hash){
@@ -1663,10 +1687,10 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v7.16';
+const EQ_VERSION='v7.17';
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
-eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};eqState.matsOwned=eqState.matsOwned||{};eqState.amigatos=Array.isArray(eqState.amigatos)?eqState.amigatos:[];
+eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};eqState.matsOwned=eqState.matsOwned||{};eqState.amigatos=Array.isArray(eqState.amigatos)?eqState.amigatos:[];eqState.conquistas=(eqState.conquistas&&typeof eqState.conquistas==='object')?eqState.conquistas:{};
 function eqSave(){try{localStorage.setItem(EQ_STORE,JSON.stringify(eqState))}catch(e){}}
 function eqEsc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function eqSet(){if(!eqState.sets[eqGame])eqState.sets[eqGame]={pieces:{},decos:[],charm:{s1:'',p1:0,s2:'',p2:0}};return eqState.sets[eqGame]}
@@ -2430,7 +2454,7 @@ function recRender(){
 }
 function recOpen(){
  const panel=document.getElementById('receitasPanel');
- ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','ecologiaPanel','amigatosPanel'].forEach(function(id){
+ ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','ecologiaPanel','amigatosPanel','conquistasPanel'].forEach(function(id){
   const el=document.getElementById(id);if(el)el.classList.add('hidden');
  });
  if(panel)panel.classList.remove('hidden');
@@ -2889,7 +2913,7 @@ function amiRender(){
 }
 function amiOpen(){
  const panel=document.getElementById('amigatosPanel');
- ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','receitasPanel','ecologiaPanel'].forEach(function(id){
+ ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','receitasPanel','ecologiaPanel','conquistasPanel'].forEach(function(id){
   const el=document.getElementById(id);if(el)el.classList.add('hidden');
  });
  if(panel)panel.classList.remove('hidden');
@@ -2899,6 +2923,274 @@ function amiOpen(){
  if(panel&&panel.scrollIntoView)panel.scrollIntoView({behavior:'smooth',block:'start'});
 }
 
+
+/* ===== Conquistas e coroas COM PROVA (v7.17) =====
+   Pedido do Yuri: conquista/coroa só conta com foto de prova anexada.
+   Sem foto não marca como obtida. Metadados em eqState.conquistas
+   (mesmo localStorage dos sets/gatos -> entra na cópia da nuvem
+   dex_progress). Fotos reduzidas no aparelho e guardadas no
+   IndexedDB local; logado, tenta enviar ao bucket privado 'provas'
+   do Supabase (migração supabase-migracao-provas-conquistas.sql) e
+   publica o resumo em profiles.conquistas para o quadrado 🏆 do
+   perfil, visível só para caçadores logados. Sem a migração, a
+   prova fica só no aparelho e o app avisa. */
+let conqData=null,conqJogo='mhfu',conqBusca='',conqSecao='conquistas',conqErro=null,conqCarregando=false,conqInitFeito=false,conqCloudAviso='';
+function conqEsc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function conqEstado(){if(!eqState.conquistas||typeof eqState.conquistas!=='object')eqState.conquistas={};return eqState.conquistas;}
+function conqDoJogo(j){const e=conqEstado();if(!e[j])e[j]={conquistas:{},coroas:{}};if(!e[j].conquistas)e[j].conquistas={};if(!e[j].coroas)e[j].coroas={};return e[j];}
+function conqJogoDados(){return conqData?conqData.jogos.find(function(x){return x.id===conqJogo;}):null;}
+/* --- IndexedDB das fotos de prova (local) --- */
+function conqDb(){return new Promise(function(res,rej){const r=indexedDB.open('dsant-provas',1);r.onupgradeneeded=function(){r.result.createObjectStore('fotos');};r.onsuccess=function(){res(r.result);};r.onerror=function(){rej(r.error);};});}
+async function conqFotoSalvar(id,blob){const db=await conqDb();return new Promise(function(res,rej){const tx=db.transaction('fotos','readwrite');tx.objectStore('fotos').put(blob,id);tx.oncomplete=res;tx.onerror=function(){rej(tx.error);};});}
+async function conqFotoLer(id){try{const db=await conqDb();return await new Promise(function(res,rej){const q=db.transaction('fotos').objectStore('fotos').get(id);q.onsuccess=function(){res(q.result||null);};q.onerror=function(){rej(q.error);};});}catch(e){return null;}}
+async function conqFotoApagar(id){try{const db=await conqDb();db.transaction('fotos','readwrite').objectStore('fotos').delete(id);}catch(e){}}
+function conqReduzirFoto(file){return new Promise(function(res,rej){
+ const url=URL.createObjectURL(file);const img=new Image();
+ img.onload=function(){try{const max=1280;let w=img.naturalWidth,h=img.naturalHeight;const s=Math.min(1,max/Math.max(w,h));w=Math.max(1,Math.round(w*s));h=Math.max(1,Math.round(h*s));const c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(img,0,0,w,h);URL.revokeObjectURL(url);c.toBlob(function(b){b?res(b):rej(new Error('Não consegui preparar a foto.'));},'image/jpeg',0.82);}catch(e){rej(e);}};
+ img.onerror=function(){URL.revokeObjectURL(url);rej(new Error('Arquivo não é uma imagem válida.'));};
+ img.src=url;});}
+/* --- nuvem (só logado; bucket privado 'provas') --- */
+function conqLogado(){return (typeof cacState!=='undefined'&&cacState&&cacState.user&&cacState.sb)?cacState:null;}
+async function conqEnviarNuvem(provaId,blob){
+ const cac=conqLogado();if(!cac)return null;
+ const caminho=cac.user.id+'/'+provaId+'.jpg';
+ const r=await cac.sb.storage.from('provas').upload(caminho,blob,{contentType:'image/jpeg',upsert:true});
+ if(r.error)throw r.error;
+ return caminho;
+}
+async function conqUrlNuvem(caminho){
+ const cac=conqLogado();if(!cac||!caminho)return null;
+ const r=await cac.sb.storage.from('provas').createSignedUrl(caminho,3600);
+ return (r.data&&r.data.signedUrl)||null;
+}
+function conqResumoPublico(){
+ /* resumo para profiles.conquistas: só itens COM prova */
+ const out={};
+ if(!conqData)return out;
+ conqData.jogos.forEach(function(j){
+  const e=conqDoJogo(j.id);
+  const cons=j.conquistas.filter(function(c){return e.conquistas[c.id]&&e.conquistas[c.id].prova;}).map(function(c){
+   return {id:c.id,nome:c.nome,pt:c.pt,cloud:e.conquistas[c.id].prova.cloud||null,quando:e.conquistas[c.id].quando||null};});
+  const coroas=[];
+  Object.keys(e.coroas).forEach(function(k){const v=e.coroas[k];if(v&&v.prova){const partes=k.split('|');coroas.push({monstro:partes[0],tipo:partes[1],tamanho:v.tamanho||'',cloud:v.prova.cloud||null,quando:v.quando||null});}});
+  out[j.id]={label:j.label,total:j.conquistas.length,conquistas:cons,coroas:coroas,monstros:j.monstros.length};
+ });
+ return out;
+}
+async function conqPublicarResumo(){
+ const cac=conqLogado();if(!cac||!cac.profile)return;
+ try{
+  const r=await cac.sb.from('profiles').update({conquistas:conqResumoPublico()}).eq('id',cac.profile.id);
+  if(r.error)throw r.error;
+  cac.profile.conquistas=conqResumoPublico();
+ }catch(e){conqCloudAviso='A prova ficou salva neste aparelho. Para ela aparecer no seu perfil para outros caçadores, falta ativar as provas na nuvem no servidor (migração preparada).';}
+}
+async function conqAnexar(tipo,chave,file){
+ if(!file){alert('Sem foto de prova, não marca como obtida. Anexe um print ou foto da tela do jogo mostrando a conquista/coroa.');return;}
+ let blob;
+ try{blob=await conqReduzirFoto(file);}catch(e){alert(e.message||'Não consegui ler a foto.');return;}
+ const provaId='prova-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8);
+ try{await conqFotoSalvar(provaId,blob);}catch(e){alert('Não consegui salvar a foto neste aparelho.');return;}
+ let cloud=null;
+ if(conqLogado()){
+  try{cloud=await conqEnviarNuvem(provaId,blob);}
+  catch(e){conqCloudAviso='A prova ficou salva neste aparelho. Para ela ir para a nuvem e aparecer no seu perfil, falta ativar as provas no servidor (migração preparada).';}
+ }
+ const e=conqDoJogo(conqJogo);
+ const registro={prova:{id:provaId,cloud:cloud},quando:new Date().toISOString()};
+ if(tipo==='conquista'){const antigo=e.conquistas[chave];if(antigo&&antigo.prova)conqFotoApagar(antigo.prova.id);e.conquistas[chave]=registro;}
+ else{const antigo=e.coroas[chave];const tam=(antigo&&antigo.tamanho)||'';if(antigo&&antigo.prova)conqFotoApagar(antigo.prova.id);registro.tamanho=tam;e.coroas[chave]=registro;}
+ eqSave();
+ await conqPublicarResumo();
+ conqRender();
+}
+async function conqRemover(tipo,chave){
+ if(!confirm('Apagar a prova? Sem prova, ela volta a ficar pendente e sai do contador.'))return;
+ const e=conqDoJogo(conqJogo);
+ const atual=tipo==='conquista'?e.conquistas[chave]:e.coroas[chave];
+ if(atual&&atual.prova){
+  conqFotoApagar(atual.prova.id);
+  const cac=conqLogado();
+  if(cac&&atual.prova.cloud){try{await cac.sb.storage.from('provas').remove([atual.prova.cloud]);}catch(err){}}
+ }
+ if(tipo==='conquista')delete e.conquistas[chave];else delete e.coroas[chave];
+ eqSave();await conqPublicarResumo();conqRender();
+}
+function conqContadores(j){
+ const e=conqDoJogo(j.id);
+ const cons=j.conquistas.filter(function(c){return e.conquistas[c.id]&&e.conquistas[c.id].prova;}).length;
+ const coroas={mini:0,prata:0,ouro:0};
+ Object.keys(e.coroas).forEach(function(k){const v=e.coroas[k];if(v&&v.prova){const t=k.split('|')[1];if(coroas[t]!=null)coroas[t]++;}});
+ return {cons:cons,total:j.conquistas.length,coroas:coroas,monstros:j.monstros.length};
+}
+function conqProvaHtml(tipo,chave,registro){
+ if(!registro||!registro.prova)return '';
+ return '<img class="conq-prova-img" data-conq-img="'+conqEsc(registro.prova.id)+'" data-conq-cloud="'+conqEsc(registro.prova.cloud||'')+'" alt="Foto de prova (toque para ampliar)" title="Toque para ampliar">'
+  +'<div class="hint">✅ Com prova'+(registro.quando?' · '+conqEsc(registro.quando.slice(0,10).split('-').reverse().join('/')):'')+(registro.prova.cloud?' · na nuvem':' · neste aparelho')+'</div>'
+  +'<label class="btn small">🔄 Trocar prova<input type="file" accept="image/*" class="hiddenfile" data-conq-file="'+tipo+'" data-conq-chave="'+conqEsc(chave)+'"></label> '
+  +'<button type="button" class="btn small warn" data-conq-remover="'+tipo+'" data-conq-chave="'+conqEsc(chave)+'">🗑 Apagar prova</button>';
+}
+function conqAnexarHtml(tipo,chave){
+ return '<label class="btn small primary">📷 Anexar foto de prova<input type="file" accept="image/*" class="hiddenfile" data-conq-file="'+tipo+'" data-conq-chave="'+conqEsc(chave)+'"></label>'
+  +'<div class="hint">Sem foto de prova, não conta como obtida.</div>';
+}
+function conqRender(){
+ const body=document.getElementById('conqBody');if(!body)return;
+ const sel=document.getElementById('conqJogo');
+ if(conqData&&sel&&!sel.options.length){
+  sel.innerHTML=conqData.jogos.map(function(j){return '<option value="'+j.id+'">'+conqEsc(j.label)+'</option>';}).join('')
+   +conqData.emBreve.map(function(j){return '<option value="'+j.id+'" disabled>'+conqEsc(j.label)+'</option>';}).join('');
+  sel.value=conqJogo;
+ }
+ const chips=document.getElementById('conqSecoes');
+ if(chips)chips.innerHTML=[['conquistas','🏆 Prêmios do Guild Card'],['coroas','👑 Coroas por monstro']].map(function(s){
+  return '<button type="button" class="chip'+(conqSecao===s[0]?' active':'')+'" data-conq-secao="'+s[0]+'">'+s[1]+'</button>';}).join('');
+ if(conqCarregando){body.innerHTML='<p class="hint">Carregando as conquistas…</p>';return;}
+ if(conqErro){body.innerHTML='<div class="arv-erro"><strong>⚠ Não consegui carregar as conquistas.</strong><br>Falha ao buscar <code>data/conquistas.json</code> ('+conqEsc(conqErro.message||conqErro)+').<br><button type="button" class="sns-acao" data-conq-retry="1">↻ Tentar de novo</button></div>';return;}
+ if(!conqData){body.innerHTML='<p class="hint">Abra a aba para carregar as conquistas…</p>';return;}
+ const j=conqJogoDados();if(!j){body.innerHTML='<p class="hint">Jogo ainda sem conquistas no Dex — entra numa próxima atualização.</p>';return;}
+ const e=conqDoJogo(j.id),cont=conqContadores(j),q=conqBusca.trim().toLowerCase();
+ const pct=cont.total?Math.round(100*cont.cons/cont.total):0;
+ let h='<p class="hint"><strong>'+conqEsc(j.label)+'</strong> · '+conqEsc(j.sistema)+'</p>'
+  +'<p>'+conqEsc(j.resumo)+'</p>'
+  +'<div class="conq-card"><h3>Seu progresso com prova</h3>'
+  +'<div>🏆 Conquistas: <strong>'+cont.cons+' de '+cont.total+'</strong> ('+pct+'%)</div><div class="conq-bar"><span style="width:'+pct+'%"></span></div>'
+  +'<div>👑 Coroas com prova: mini <strong>'+cont.coroas.mini+'</strong> · prata grande <strong>'+cont.coroas.prata+'</strong> · ouro grande <strong>'+cont.coroas.ouro+'</strong> <span class="hint">(de '+cont.monstros+' monstros grandes na lista; nem todo monstro tem coroa)</span></div>'
+  +(conqLogado()?'<div class="hint">Logado: a prova vai para a nuvem e aparece no quadrado 🏆 do seu perfil, só para caçadores logados.</div>'
+                 :'<div class="hint">Sem conta, a prova fica só neste aparelho. Logado, ela vai para a nuvem e aparece no seu perfil.</div>')
+  +(conqCloudAviso?'<div class="hint">⚠ '+conqEsc(conqCloudAviso)+'</div>':'')
+  +'</div>';
+ if(conqSecao==='conquistas'){
+  const lista=j.conquistas.filter(function(c){return !q||(c.nome+' '+c.pt+' '+c.categoria+' '+c.condicao).toLowerCase().indexOf(q)>=0;});
+  h+='<p class="hint">'+lista.length+' prêmio(s)'+(q?' para “'+conqEsc(conqBusca.trim())+'”':'')+' de '+j.conquistas.length+'. Para contar, anexe a foto do Guild Card mostrando o prêmio.</p>';
+  if(!lista.length)h+='<p class="hint">Nenhuma conquista com esse nome. Tente o nome em inglês/japonês, como aparece no jogo.</p>';
+  h+=lista.map(function(c){
+   const reg=e.conquistas[c.id],obtida=!!(reg&&reg.prova);
+   return '<div class="conq-card'+(obtida?' obtida':'')+'"><h3>'+(obtida?'🏆 ':'')+conqEsc(c.nome)+' <span class="hint">— '+conqEsc(c.pt)+'</span></h3>'
+    +'<div class="hint">'+conqEsc(c.categoria)+'</div>'
+    +'<div><strong>Como desbloquear:</strong> '+conqEsc(c.condicao)+'</div>'
+    +(obtida?conqProvaHtml('conquista',c.id,reg):conqAnexarHtml('conquista',c.id))
+    +'</div>';
+  }).join('');
+ }else{
+  h+='<p class="hint">'+conqEsc(j.coroas.nota)+'</p>'
+   +'<p class="hint">Para cada coroa contar, anexe a foto da tela de recordes/Guild Card mostrando a coroa daquele monstro e anote o tamanho, se o jogo mostrar.</p>';
+  const lista=j.monstros.filter(function(m){return !q||m.toLowerCase().indexOf(q)>=0;});
+  if(!lista.length)h+='<p class="hint">Nenhum monstro com esse nome neste jogo.</p>';
+  h+=lista.map(function(m){
+   const slots=j.coroas.tipos.map(function(t){
+    const chave=m+'|'+t[0],reg=e.coroas[chave],obtida=!!(reg&&reg.prova);
+    return '<span class="slot'+(obtida?' obtida':'')+'"><strong>'+conqEsc(t[1])+'</strong>'
+     +(obtida?conqProvaHtml('coroa',chave,reg):conqAnexarHtml('coroa',chave))
+     +'<label class="hint">Tamanho <input type="text" inputmode="decimal" placeholder="ex.: 1234.5" value="'+conqEsc((reg&&reg.tamanho)||'')+'" data-conq-tamanho="'+conqEsc(chave)+'" style="width:90px"></label></span>';
+   }).join('');
+   return '<div class="conq-card"><h3>'+conqEsc(m)+'</h3><div class="conq-coroa">'+slots+'</div></div>';
+  }).join('');
+ }
+ h+='<p class="hint">'+conqEsc(j.fontes)+'</p><p class="hint">'+conqEsc(conqData.credit||'')+'</p>';
+ body.innerHTML=h;
+ conqHidratarImagens(body);
+}
+async function conqHidratarImagens(raiz){
+ const imgs=(raiz||document).querySelectorAll('img[data-conq-img],img[data-conq-cloud-img]');
+ for(const img of imgs){
+  if(img.src)continue;
+  const id=img.getAttribute('data-conq-img'),cloud=img.getAttribute('data-conq-cloud')||img.getAttribute('data-conq-cloud-img');
+  let blob=id?await conqFotoLer(id):null;
+  if(blob){img.src=URL.createObjectURL(blob);continue;}
+  if(cloud){const u=await conqUrlNuvem(cloud);if(u)img.src=u;else img.alt='Prova na nuvem (entre na conta para ver)';}
+ }
+}
+function conqInit(){
+ if(conqInitFeito)return;conqInitFeito=true;
+ const sel=document.getElementById('conqJogo');
+ if(sel)sel.addEventListener('change',function(){conqJogo=sel.value;conqRender();});
+ const busca=document.getElementById('conqBusca');
+ if(busca)busca.addEventListener('input',function(){conqBusca=busca.value;conqRender();});
+ const chips=document.getElementById('conqSecoes');
+ if(chips)chips.addEventListener('click',function(ev){const b=ev.target.closest('[data-conq-secao]');if(b){conqSecao=b.getAttribute('data-conq-secao');conqRender();}});
+ const body=document.getElementById('conqBody');
+ if(body){
+  body.addEventListener('change',function(ev){
+   const inp=ev.target;
+   if(inp.matches&&inp.matches('input[data-conq-file]')){
+    const file=inp.files&&inp.files[0];
+    if(!file){alert('Sem foto de prova, não marca como obtida.');return;}
+    conqAnexar(inp.getAttribute('data-conq-file'),inp.getAttribute('data-conq-chave'),file);
+   }else if(inp.matches&&inp.matches('input[data-conq-tamanho]')){
+    const chave=inp.getAttribute('data-conq-tamanho'),e=conqDoJogo(conqJogo);
+    if(!e.coroas[chave])e.coroas[chave]={};
+    e.coroas[chave].tamanho=inp.value.trim();eqSave();conqPublicarResumo();
+   }
+  });
+  body.addEventListener('click',function(ev){
+   const r=ev.target.closest?ev.target.closest('[data-conq-retry],[data-conq-remover]'):null;
+   if(r){if(r.hasAttribute('data-conq-retry'))conqLoad();else conqRemover(r.getAttribute('data-conq-remover'),r.getAttribute('data-conq-chave'));return;}
+   const img=ev.target.closest?ev.target.closest('img.conq-prova-img'):null;
+   if(img&&img.src){const lb=document.getElementById('conqLightbox');lb.querySelector('img').src=img.src;lb.style.display='flex';}
+  });
+ }
+ const lb=document.getElementById('conqLightbox');
+ if(lb)lb.addEventListener('click',function(){lb.style.display='none';});
+}
+async function conqLoad(){
+ conqErro=null;conqCarregando=true;conqRender();
+ try{
+  const r=await fetch('data/conquistas.json?v=1');
+  if(!r.ok)throw new Error('HTTP '+r.status);
+  conqData=await r.json();conqCarregando=false;
+ }catch(e){conqCarregando=false;conqErro=e;}
+ conqRender();
+}
+function conqOpen(){
+ const panel=document.getElementById('conquistasPanel');
+ ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','receitasPanel','ecologiaPanel','amigatosPanel'].forEach(function(id){
+  const el=document.getElementById(id);if(el)el.classList.add('hidden');
+ });
+ if(panel)panel.classList.remove('hidden');
+ conqInit();
+ if(!conqData&&!conqCarregando&&!conqErro)conqLoad();else conqRender();
+ if(panel&&panel.scrollIntoView)panel.scrollIntoView({behavior:'smooth',block:'start'});
+}
+/* Quadrado 🏆 no perfil do caçador (só logado, como todo o social).
+   Próprio perfil: resumo local com prova + caminho para a aba.
+   Outro caçador: resumo publicado em profiles.conquistas. */
+window.__dsantConqBlocoHtml=function(p,proprio){
+ let resumo=null;
+ if(proprio&&!conqData&&!conqCarregando){conqLoad().then(function(){if(typeof cacRender==='function'&&document.body.getAttribute('data-view')==='cacadores')cacRender();});}
+ if(proprio&&conqData)resumo=conqResumoPublico();
+ else if(p&&p.conquistas&&typeof p.conquistas==='object')resumo=p.conquistas;
+ let inner='';
+ const jogos=resumo?Object.keys(resumo):[];
+ const comAlgo=jogos.filter(function(g){const r=resumo[g];return r&&((r.conquistas||[]).length||(r.coroas||[]).length);});
+ if(!comAlgo.length){
+  inner='<p class="cac-bio">Nenhuma conquista com prova ainda. Conquista e coroa só contam com foto de prova anexada.</p>';
+ }else{
+  inner=comAlgo.map(function(g){
+   const r=resumo[g],cons=r.conquistas||[],coroas=r.coroas||[];
+   const mini=coroas.filter(function(c){return c.tipo==='mini';}).length;
+   const prata=coroas.filter(function(c){return c.tipo==='prata';}).length;
+   const ouro=coroas.filter(function(c){return c.tipo==='ouro';}).length;
+   const thumbs=cons.concat(coroas).filter(function(x){return x.cloud;}).slice(0,12).map(function(x){
+    const rotulo=x.nome?x.nome:(x.monstro+' · '+x.tipo);
+    return '<img class="conq-mini" data-conq-cloud-img="'+conqEsc(x.cloud)+'" alt="Prova: '+conqEsc(rotulo)+'" title="'+conqEsc(rotulo)+'">';
+   }).join('');
+   const nomes=cons.map(function(c){return '🏆 '+conqEsc(c.nome);}).join('<br>');
+   const nomesCoroas=coroas.map(function(c){return '👑 '+conqEsc(c.monstro)+' ('+conqEsc(c.tipo)+(c.tamanho?', '+conqEsc(c.tamanho):'')+')';}).join('<br>');
+   return '<div class="cac-bio"><strong>'+conqEsc(r.label||g)+'</strong><br>'
+    +'🏆 '+cons.length+' de '+(r.total||'?')+' conquistas com prova · 👑 coroas: mini '+mini+' · prata '+prata+' · ouro '+ouro
+    +(nomes?'<br>'+nomes:'')+(nomesCoroas?'<br>'+nomesCoroas:'')
+    +(thumbs?'<div>'+thumbs+'</div>':'')+'</div>';
+  }).join('');
+ }
+ const acao=proprio?'<div class="cac-actions"><button type="button" class="cac-btn cac-small" onclick="navIr(\'conquistas\')">📷 Anexar prova na aba Conquistas</button></div>':'';
+ setTimeout(function(){conqHidratarImagens(document);},50);
+ return '<div class="cac-bloco"><h3>🏆 Conquistas</h3>'+inner+acao+'</div>';
+};
+document.addEventListener('click',function(ev){
+ const img=ev.target&&ev.target.closest?ev.target.closest('img.conq-mini'):null;
+ if(img&&img.src){const lb=document.getElementById('conqLightbox');if(lb){lb.querySelector('img').src=img.src;lb.style.display='flex';}}
+});
 
 /* ===== Menu lateral (drawer) v5.1 ===== */
 let navAtual='inicio';
@@ -2938,10 +3230,12 @@ function navIr(view){
  const rec=document.getElementById('receitasPanel');
  const eco=document.getElementById('ecologiaPanel');
  const ami=document.getElementById('amigatosPanel');
+ const conq=document.getElementById('conquistasPanel');
  const btn=document.getElementById('equipBtn');
  if(view!=='receitas'&&rec)rec.classList.add('hidden');
  if(view!=='ecologia'&&eco)eco.classList.add('hidden');
  if(view!=='amigatos'&&ami)ami.classList.add('hidden');
+ if(view!=='conquistas'&&conq)conq.classList.add('hidden');
  if(view==='inicio'){
   if(sp)sp.classList.add('hidden');
   if(eq)eq.classList.add('hidden');
@@ -2999,6 +3293,14 @@ function navIr(view){
   if(btn)btn.classList.remove('primary');
   if(typeof amiOpen==='function')amiOpen();
   else if(ami){ami.classList.remove('hidden');ami.scrollIntoView({behavior:'smooth',block:'start'});}
+ }else if(view==='conquistas'){
+  if(sp)sp.classList.add('hidden');
+  if(eq)eq.classList.add('hidden');
+  if(cac)cac.classList.add('hidden');
+  if(calc)calc.classList.add('hidden');
+  if(btn)btn.classList.remove('primary');
+  if(typeof conqOpen==='function')conqOpen();
+  else if(conq){conq.classList.remove('hidden');conq.scrollIntoView({behavior:'smooth',block:'start'});}
  }else if(view==='calculadora'){
   if(sp)sp.classList.add('hidden');
   if(eq)eq.classList.add('hidden');
@@ -3727,7 +4029,8 @@ function cacPerfilBlocosHtml(p, proprio) {
            return '<span class="cac-tag">' + cacEsc(cacLabel(CAC_PLATFORMS, x)) + '</span>'; }).join('') + '</span>'
        : '<p class="cac-bio">Nenhuma plataforma marcada ainda.</p>')
     + '</div>';
-  return '<div class="cac-blocos">' + blocoFoto + blocoJogos + blocoHorario + blocoPlataforma + '</div>';
+  var blocoConq = (window.__dsantConqBlocoHtml ? window.__dsantConqBlocoHtml(p, proprio) : '');
+  return '<div class="cac-blocos">' + blocoFoto + blocoJogos + blocoHorario + blocoPlataforma + blocoConq + '</div>';
 }
 function cacEditarPerfil() { cacRenderProfileForm(cacState.profile, false); }
 function cacChecksHtml(nome, lista, selecionados) {
@@ -3853,6 +4156,8 @@ function cacRenderProfileForm(p, primeiro) {
     + '<div class="cac-bloco"><h3>📱 Plataformas</h3>'
     + '<div class="cac-field"><span>Onde você joga</span>' + cacChecksHtml('cac-f-platforms', CAC_PLATFORMS, p.platforms) + '</div>'
     + '</div>'
+    /* Bloco 5 — conquistas */
+    + (window.__dsantConqBlocoHtml ? window.__dsantConqBlocoHtml(p, true) : '')
     + '</div>'
     + '<div class="cac-actions"><button type="button" class="cac-btn" onclick="cacSalvarPerfil()">💾 Salvar perfil</button>'
     + (primeiro ? '' : '<button type="button" class="cac-btn cac-ghost" onclick="cacRender()">Cancelar</button>')
