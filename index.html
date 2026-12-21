@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v7.19 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v7.20 • Sua jornada em Monster Hunter</title>
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
@@ -29,7 +29,7 @@ body[data-view="cozinha"] .hero,body[data-view="cozinha"] .stats,body[data-view=
 body:not([data-view="cozinha"]) #cozinhaPanel{display:none!important}
 body[data-view="mapas"] .hero,body[data-view="mapas"] .stats,body[data-view="mapas"] .toolbar,body[data-view="mapas"] .subbar,body[data-view="mapas"] #monsterGrid{display:none!important}
 body:not([data-view="mapas"]) #mapasPanel{display:none!important}
-.mapa-monstros{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.mapa-monstro{display:inline-flex;gap:4px;align-items:center;border:1px solid #36575d;border-radius:99px;padding:3px 6px 3px 12px;background:#0d212b;font-size:13px}
+.mapa-monstros{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.mapa-monstro{display:inline-flex;gap:4px;align-items:center;border:1px solid #36575d;border-radius:99px;padding:3px 6px 3px 12px;background:#0d212b;font-size:13px}.mapa-eco-btn{background:#123524;border:1px solid #2e7d4f;color:#b9f2cd;border-radius:99px;padding:4px 10px;font-size:12px;font-weight:700;cursor:pointer;min-height:28px}.mapa-eco-btn:hover{background:#1a4a33}
 .conq-card{border:1px solid #36575d;background:#142a31;border-radius:12px;padding:12px 14px;margin:0 0 10px;line-height:1.55}
 .conq-card h3{margin:0 0 4px;font-size:17px}.conq-card.obtida{border-color:#7ee2a8;background:#123528}
 .conq-prova-img{width:96px;height:72px;object-fit:cover;border-radius:10px;border:2px solid #7ee2a8;cursor:zoom-in;display:block;margin:8px 0}
@@ -534,7 +534,7 @@ button.cac-item:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.19</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.20</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -747,7 +747,7 @@ function navIr(view){
 <div id="conqLightbox" role="dialog" aria-label="Prova ampliada"><img alt="Foto de prova ampliada"></div>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v7.19 • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. Quais dados são salvos e como são tratados: menu ☰ → ℹ️ Sobre, disclaimer e privacidade. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v7.20 • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. Quais dados são salvos e como são tratados: menu ☰ → ℹ️ Sobre, disclaimer e privacidade. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -1715,7 +1715,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v7.19';
+const EQ_VERSION='v7.20';
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};eqState.matsOwned=eqState.matsOwned||{};eqState.amigatos=Array.isArray(eqState.amigatos)?eqState.amigatos:[];eqState.conquistas=(eqState.conquistas&&typeof eqState.conquistas==='object')?eqState.conquistas:{};eqState.chefs=Array.isArray(eqState.chefs)?eqState.chefs:[];
@@ -3368,7 +3368,7 @@ function mapNomeHtml(x){
 function mapMonstroHtml(nome){
  const temEco=(typeof ECO_LOTE!=='undefined'&&ECO_LOTE.has(nome));
  return '<span class="mapa-monstro"><button type="button" class="eq-wname" data-map-dex="'+mapEsc(nome)+'" title="Ver a ficha no Monster Dex">'+mapEsc(nome)+'</button>'
-  +(temEco?'<button type="button" class="eq-wname" data-map-eco="'+mapEsc(nome)+'" title="Ver a ecologia deste monstro">🌿</button>':'')
+  +(temEco?'<button type="button" class="mapa-eco-btn" data-map-eco="'+mapEsc(nome)+'" title="Ver a ecologia de '+mapEsc(nome)+'" aria-label="Ver a ecologia de '+mapEsc(nome)+'">🌿 Ecologia</button>':'')
   +'</span>';
 }
 function mapFontesHtml(x){
@@ -3395,12 +3395,12 @@ function mapFichaHtml(j,x,ehVila){
   h+='<h4>🦖 Monstros grandes que vivem aqui ('+(x.monstrosGrandes||[]).length+')</h4>';
   if(x.monstrosGrandes&&x.monstrosGrandes.length){
    h+='<div class="mapa-monstros">'+x.monstrosGrandes.map(mapMonstroHtml).join('')+'</div>'
-    +'<p class="hint">Toque no nome para a ficha do Dex (fraquezas, pontos e drops); 🌿 abre a ecologia do monstro.</p>';
+    +'<p class="hint">Toque no nome para a ficha do Dex (fraquezas, pontos e drops); o botão 🌿 Ecologia ao lado abre a ecologia do monstro.</p>';
   }else{
    h+='<p class="hint">Sem lista fechada de monstros grandes aqui — neste local o alvo depende da missão (arena/cerco), então não inventamos uma fauna fixa.</p>';
   }
   if(x.monstrosPequenos&&x.monstrosPequenos.length)
-   h+='<h4>🐾 Monstros pequenos</h4><div>'+x.monstrosPequenos.map(function(m){return mapEsc(m);}).join(' · ')+'</div>';
+   h+='<h4>🐾 Monstros pequenos</h4><div class="mapa-monstros">'+x.monstrosPequenos.map(function(m){return (typeof ECO_LOTE!=='undefined'&&ECO_LOTE.has(m))?mapMonstroHtml(m):'<span class="mapa-monstro">'+mapEsc(m)+'</span>';}).join('')+'</div>';
   if(x.recursos&&x.recursos.length)
    h+='<h4>🧺 Coletas notáveis</h4><ul>'+x.recursos.map(function(r){return '<li>'+mapEsc(r)+'</li>';}).join('')+'</ul>';
   if(x.notas&&x.notas.length)
