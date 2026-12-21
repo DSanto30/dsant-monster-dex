@@ -1,0 +1,922 @@
+{
+ "versao": "v7.17",
+ "nota": "Conquista e coroa só contam com foto de prova anexada (print/foto da tela do jogo, ex.: Guild Card). Sem prova, não marca como obtida.",
+ "jogos": [
+  {
+   "id": "mhfu",
+   "label": "Monster Hunter Freedom Unite (MHFU)",
+   "sistema": "Prêmios do Guild Card — 48, em duas páginas de 24",
+   "resumo": "Os prêmios (awards) ficam no Guild Card, em duas páginas de 24. Anexe a foto do seu Guild Card mostrando o prêmio para ele contar aqui. Títulos do cartão são outro sistema (centenas de palavras combináveis) e não têm lista oficial completa confirmável nas fontes — por isso não entram como itens marcáveis nesta versão.",
+   "coroas": {
+    "tipos": [
+     [
+      "mini",
+      "👑 Coroa mini (ouro pequena)"
+     ],
+     [
+      "prata",
+      "🥈 Coroa de prata grande"
+     ],
+     [
+      "ouro",
+      "👑 Coroa de ouro grande"
+     ]
+    ],
+    "nota": "Cada monstro grande com variação de tamanho registra maior e menor tamanho. Prata = grande abaixo do máximo; ouro grande = king size; mini = ouro pequena. Os prêmios King's Crown e Miniature Crown pedem ouro de todos os monstros com registro de coroa — monstros de tamanho fixo não têm coroa, e as fontes não listam as exclusões, então a lista abaixo traz todos os grandes do Dex: registre os que o seu Guild Card mostrar."
+   },
+   "conquistas": [
+    {
+     "id": "village-chief-s-gloves",
+     "nome": "Village Chief's Gloves",
+     "pt": "Luvas da Chefe da Vila",
+     "condicao": "Concluir todas as quests da Chefe de Pokke de 1★ e 2★.",
+     "categoria": "Página 1 · Vila"
+    },
+    {
+     "id": "village-chief-s-hat",
+     "nome": "Village Chief's Hat",
+     "pt": "Chapéu da Chefe da Vila",
+     "condicao": "Concluir todas as quests da Chefe de Pokke de 3★ e 4★.",
+     "categoria": "Página 1 · Vila"
+    },
+    {
+     "id": "village-chief-s-scarf",
+     "nome": "Village Chief's Scarf",
+     "pt": "Cachecol da Chefe da Vila",
+     "condicao": "Concluir todas as quests da Chefe de Pokke de 5★.",
+     "categoria": "Página 1 · Vila"
+    },
+    {
+     "id": "village-chief-s-coat",
+     "nome": "Village Chief's Coat",
+     "pt": "Casaco da Chefe da Vila",
+     "condicao": "Concluir todas as quests da Chefe de Pokke.",
+     "categoria": "Página 1 · Vila"
+    },
+    {
+     "id": "mane-necklace",
+     "nome": "Mane Necklace",
+     "pt": "Colar de Crina",
+     "condicao": "Abater um Kirin pela primeira vez, em qualquer rank.",
+     "categoria": "Página 1 · Monstro"
+    },
+    {
+     "id": "blood-onyx",
+     "nome": "Blood Onyx",
+     "pt": "Ônix de Sangue",
+     "condicao": "Abater um Akantor pela primeira vez.",
+     "categoria": "Página 1 · Monstro"
+    },
+    {
+     "id": "king-s-crown",
+     "nome": "King's Crown",
+     "pt": "Coroa do Rei",
+     "condicao": "Registrar a coroa de ouro grande (king size) de todos os monstros que têm registro de coroa. Confira na seção Coroas desta aba.",
+     "categoria": "Página 1 · Coroas"
+    },
+    {
+     "id": "miniature-crown",
+     "nome": "Miniature Crown",
+     "pt": "Coroa Miniatura",
+     "condicao": "Registrar a coroa de ouro pequena (mini) de todos os monstros que têm registro de coroa. Confira na seção Coroas desta aba.",
+     "categoria": "Página 1 · Coroas"
+    },
+    {
+     "id": "bronze-medal",
+     "nome": "Bronze Medal",
+     "pt": "Medalha de Bronze",
+     "condicao": "Concluir todas as quests do Gathering Hall de 1★ e 2★.",
+     "categoria": "Página 1 · Gathering Hall"
+    },
+    {
+     "id": "silver-medal",
+     "nome": "Silver Medal",
+     "pt": "Medalha de Prata",
+     "condicao": "Concluir todas as quests do Gathering Hall de 3★ a 5★.",
+     "categoria": "Página 1 · Gathering Hall"
+    },
+    {
+     "id": "gold-medal",
+     "nome": "Gold Medal",
+     "pt": "Medalha de Ouro",
+     "condicao": "Concluir todas as quests do Gathering Hall de 6★ a 8★.",
+     "categoria": "Página 1 · Gathering Hall"
+    },
+    {
+     "id": "black-belt-badge",
+     "nome": "Black Belt Badge",
+     "pt": "Insígnia Faixa Preta",
+     "condicao": "Vencer todo o Battle Training da Training School (10 monstros), com cada arma oferecida em cada um.",
+     "categoria": "Página 1 · Treinamento"
+    },
+    {
+     "id": "expert-badge",
+     "nome": "Expert Badge",
+     "pt": "Insígnia de Especialista",
+     "condicao": "Vencer todo o Special Training (5 monstros), com cada arma oferecida em cada um.",
+     "categoria": "Página 1 · Treinamento"
+    },
+    {
+     "id": "legend-badge",
+     "nome": "Legend Badge",
+     "pt": "Insígnia de Lenda",
+     "condicao": "Vencer todas as quests do Group Training. ⚠ Fontes divergem: uma diz ao menos uma vez cada; outra exige cada arma oferecida.",
+     "categoria": "Página 1 · Treinamento"
+    },
+    {
+     "id": "rare-species-report",
+     "nome": "Rare Species Report",
+     "pt": "Relatório de Espécies Raras",
+     "condicao": "Caçar ao menos uma vez cada subespécie/variante de cor (os três Fatalis não contam como variantes aqui).",
+     "categoria": "Página 1 · Coleção"
+    },
+    {
+     "id": "ecology-research-report",
+     "nome": "Ecology Research Report",
+     "pt": "Relatório de Pesquisa Ecológica",
+     "condicao": "Capturar ao menos uma vez cada monstro capturável, incluindo variantes.",
+     "categoria": "Página 1 · Coleção"
+    },
+    {
+     "id": "azure-stone",
+     "nome": "Azure Stone",
+     "pt": "Pedra Azur",
+     "condicao": "Comprar todas as melhorias da mineração da Pokke Farm até Mining Point +4 (Bomb Mining não conta).",
+     "categoria": "Página 1 · Pokke Farm"
+    },
+    {
+     "id": "great-hornfly",
+     "nome": "Great Hornfly",
+     "pt": "Grande Mosca-de-Chifre",
+     "condicao": "Comprar todas as melhorias da área de insetos até Insect Thicket +4.",
+     "categoria": "Página 1 · Pokke Farm"
+    },
+    {
+     "id": "springnight-carp",
+     "nome": "Springnight Carp",
+     "pt": "Carpa da Noite de Primavera",
+     "condicao": "Comprar todas as melhorias do píer de pesca até Fishing Pier +2 (Casting Machine não conta).",
+     "categoria": "Página 1 · Pokke Farm"
+    },
+    {
+     "id": "dosbiscus",
+     "nome": "Dosbiscus",
+     "pt": "Dosbiscus",
+     "condicao": "Comprar todas as melhorias dos campos até Field Row +2.",
+     "categoria": "Página 1 · Pokke Farm"
+    },
+    {
+     "id": "grateful-letter",
+     "nome": "Grateful Letter",
+     "pt": "Carta de Gratidão",
+     "condicao": "Ter 5 Felyne Chefs no nível 9.",
+     "categoria": "Página 1 · Felynes"
+    },
+    {
+     "id": "sage-s-bracelet",
+     "nome": "Sage's Bracelet",
+     "pt": "Bracelete do Sábio",
+     "condicao": "Realizar todas as combinações da lista de combinações ao menos uma vez.",
+     "categoria": "Página 1 · Coleção"
+    },
+    {
+     "id": "wyverian-artisan-s-hammer",
+     "nome": "Wyverian Artisan's Hammer",
+     "pt": "Martelo do Artesão Wyveriano",
+     "condicao": "Ter 4 armas totalmente melhoradas de cada um dos 11 tipos de arma.",
+     "categoria": "Página 1 · Equipamentos"
+    },
+    {
+     "id": "hunter-s-progress",
+     "nome": "Hunter's Progress",
+     "pt": "Progresso do Caçador",
+     "condicao": "Concluir 20 quests em cada mapa: Jungle, Snowy Mountains, Desert, Swamp, Volcano, Forest and Hills e Tower. ⚠ Listas resumidas omitem o Swamp; o guia detalhado indica 20 em cada mapa.",
+     "categoria": "Página 1 · Mapas"
+    },
+    {
+     "id": "nekoht-s-whiskers",
+     "nome": "Nekoht's Whiskers",
+     "pt": "Bigodes do Nekoht",
+     "condicao": "Concluir todas as quests do Nekoht de 7★.",
+     "categoria": "Página 2 · Vila (Nekoht)"
+    },
+    {
+     "id": "nekoht-s-bell",
+     "nome": "Nekoht's Bell",
+     "pt": "Sino do Nekoht",
+     "condicao": "Concluir todas as quests do Nekoht de 8★.",
+     "categoria": "Página 2 · Vila (Nekoht)"
+    },
+    {
+     "id": "nekoht-s-coat",
+     "nome": "Nekoht's Coat",
+     "pt": "Casaco do Nekoht",
+     "condicao": "Concluir todas as quests do Nekoht de 9★.",
+     "categoria": "Página 2 · Vila (Nekoht)"
+    },
+    {
+     "id": "pokke-village-gourd",
+     "nome": "Pokke Village Gourd",
+     "pt": "Cabaça da Vila de Pokke",
+     "condicao": "Concluir todas as quests urgentes de Pokke e do Nekoht.",
+     "categoria": "Página 2 · Vila"
+    },
+    {
+     "id": "orichalcum-shield",
+     "nome": "Orichalcum Shield",
+     "pt": "Escudo de Oricalco",
+     "condicao": "Concluir todas as quests G1★ do Gathering Hall.",
+     "categoria": "Página 2 · Gathering Hall G"
+    },
+    {
+     "id": "platinum-shield",
+     "nome": "Platinum Shield",
+     "pt": "Escudo de Platina",
+     "condicao": "Concluir todas as quests G2★ do Gathering Hall.",
+     "categoria": "Página 2 · Gathering Hall G"
+    },
+    {
+     "id": "gold-shield",
+     "nome": "Gold Shield",
+     "pt": "Escudo de Ouro",
+     "condicao": "Concluir todas as quests G3★ do Gathering Hall.",
+     "categoria": "Página 2 · Gathering Hall G"
+    },
+    {
+     "id": "supreme-hunter-s-crest",
+     "nome": "Supreme Hunter's Crest",
+     "pt": "Brasão do Caçador Supremo",
+     "condicao": "Concluir todas as quests de Pokke (Chefe + Nekoht) e do Gathering Hall, incluindo as urgentes finais.",
+     "categoria": "Página 2 · Conclusão total"
+    },
+    {
+     "id": "igneous-ring",
+     "nome": "Igneous Ring",
+     "pt": "Anel Ígneo",
+     "condicao": "Abater o Fatalis (preto) de rank G pela primeira vez.",
+     "categoria": "Página 2 · Monstro"
+    },
+    {
+     "id": "ring-of-fire",
+     "nome": "Ring of Fire",
+     "pt": "Anel de Fogo",
+     "condicao": "Abater o Crimson Fatalis de rank G pela primeira vez.",
+     "categoria": "Página 2 · Monstro"
+    },
+    {
+     "id": "powder-white-crown",
+     "nome": "Powder-White Crown",
+     "pt": "Coroa Branco-Pó",
+     "condicao": "Abater o White Fatalis de rank G pela primeira vez.",
+     "categoria": "Página 2 · Monstro"
+    },
+    {
+     "id": "gold-snowshoes",
+     "nome": "Gold Snowshoes",
+     "pt": "Raquetes de Neve Douradas",
+     "condicao": "Abater o Rajang dourado/furioso de rank G.",
+     "categoria": "Página 2 · Monstro"
+    },
+    {
+     "id": "ukanlos-bead",
+     "nome": "Ukanlos Bead",
+     "pt": "Conta do Ukanlos",
+     "condicao": "Abater um Ukanlos pela primeira vez.",
+     "categoria": "Página 2 · Monstro"
+    },
+    {
+     "id": "epic-hunts-armband",
+     "nome": "Epic Hunts Armband",
+     "pt": "Braçadeira das Caçadas Épicas",
+     "condicao": "Concluir todas as Epic Hunting Quests, da vila e do Gathering Hall.",
+     "categoria": "Página 2 · Quests especiais"
+    },
+    {
+     "id": "warrior-s-medal",
+     "nome": "Warrior's Medal",
+     "pt": "Medalha do Guerreiro",
+     "condicao": "Vencer todo o G-Lvl Training (8 monstros), com cada arma oferecida.",
+     "categoria": "Página 2 · Treinamento"
+    },
+    {
+     "id": "guardian-s-award",
+     "nome": "Guardian's Award",
+     "pt": "Prêmio do Guardião",
+     "condicao": "Concluir quests em Town e na Fortress (20 em cada, segundo o guia detalhado). ⚠ Fontes divergem se são 20 em cada ou no total.",
+     "categoria": "Página 2 · Mapas"
+    },
+    {
+     "id": "flower-bouquet-from-the-guild",
+     "nome": "Flower Bouquet from the Guild",
+     "pt": "Buquê de Flores da Guilda",
+     "condicao": "Acumular 1.000.000 de Guild Points.",
+     "categoria": "Página 2 · Progresso"
+    },
+    {
+     "id": "adventurer-s-helm",
+     "nome": "Adventurer's Helm",
+     "pt": "Elmo do Aventureiro",
+     "condicao": "Obter coroa de ouro em todas as Treasure Hunting Quests e encontrar todos os tesouros raros de cada mapa.",
+     "categoria": "Página 2 · Tesouros"
+    },
+    {
+     "id": "trenya-s-flag",
+     "nome": "Trenya's Flag",
+     "pt": "Bandeira do Trenya",
+     "condicao": "Enviar o Trenya 100 vezes na expedição mais cara, a de 1.500 Pokke Points.",
+     "categoria": "Página 2 · Pokke Farm"
+    },
+    {
+     "id": "the-ultimate-catnip",
+     "nome": "The Ultimate Catnip",
+     "pt": "A Erva-de-Gato Definitiva",
+     "condicao": "Desbloquear todas as habilidades de um mesmo Felyne Comrade.",
+     "categoria": "Página 2 · Felynes"
+    },
+    {
+     "id": "letter-for-my-fearless-leader",
+     "nome": "Letter for my Fearless Leader",
+     "pt": "Carta para Meu Líder Destemido",
+     "condicao": "Ter pelo menos 5 Felyne Comrades com afeição máxima (5 corações).",
+     "categoria": "Página 2 · Felynes"
+    },
+    {
+     "id": "member-s-card",
+     "nome": "Member's Card",
+     "pt": "Cartão de Membro",
+     "condicao": "Possuir 50 armas de nível G diferentes (só liberam depois de abater o Ukanlos).",
+     "categoria": "Página 2 · Equipamentos"
+    },
+    {
+     "id": "wyverian-artisan-s-mitten",
+     "nome": "Wyverian Artisan's Mitten",
+     "pt": "Luva do Artesão Wyveriano",
+     "condicao": "Possuir 5 conjuntos de armadura de raridade 9 ou 10. ⚠ Guia detalhado fala em 5 peças de cada parte nessa raridade; 5 conjuntos completos satisfazem as duas leituras.",
+     "categoria": "Página 2 · Equipamentos"
+    },
+    {
+     "id": "hunter-s-miracle",
+     "nome": "Hunter's Miracle",
+     "pt": "Milagre do Caçador",
+     "condicao": "Concluir 20 quests em cada mapa antigo: Old Desert, Old Jungle, Old Swamp e Old Volcano. ⚠ Fontes divergem sobre a lista de mapas.",
+     "categoria": "Página 2 · Mapas"
+    }
+   ],
+   "monstros": [
+    "Akantor",
+    "Ashen Lao-Shan Lung",
+    "Azure Rathalos",
+    "Basarios",
+    "Black Diablos",
+    "Black Gravios",
+    "Blangonga",
+    "Blue Yian Kut-Ku",
+    "Bulldrome",
+    "Cephadrome",
+    "Chameleos",
+    "Congalala",
+    "Copper Blangonga",
+    "Crimson Fatalis",
+    "Daimyo Hermitaur",
+    "Diablos",
+    "Emerald Congalala",
+    "Fatalis",
+    "Furious Rajang",
+    "Gendrome",
+    "Giadrome",
+    "Gold Rathian",
+    "Gravios",
+    "Green Plesioth",
+    "Gypceros",
+    "Hypnocatrice",
+    "Iodrome",
+    "Khezu",
+    "King Shakalaka",
+    "Kirin",
+    "Kushala Daora",
+    "Lao-Shan Lung",
+    "Lavasioth",
+    "Lunastra",
+    "Monoblos",
+    "Nargacuga",
+    "Old Fatalis",
+    "Pink Rathian",
+    "Plesioth",
+    "Plum Daimyo Hermitaur",
+    "Purple Gypceros",
+    "Rajang",
+    "Rathalos",
+    "Rathian",
+    "Red Khezu",
+    "Rusted Kushala Daora",
+    "Shen Gaoren",
+    "Shogun Ceanataur",
+    "Silver Rathalos",
+    "Teostra",
+    "Terra Shogun Ceanataur",
+    "Tigrex",
+    "Ukanlos",
+    "Velocidrome",
+    "Vespoid Queen",
+    "White Monoblos",
+    "Yama Tsukami",
+    "Yian Garuga",
+    "Yian Kut-Ku"
+   ],
+   "fontes": "Monster Hunter Wiki (monsterhunterwiki.org), página MHFU/Awards; GameFAQs, unlockables e guia do Guild Card do MHFU. Condições reescritas em pt-BR; traduções dos nomes são sugestões, não oficiais."
+  },
+  {
+   "id": "mhf",
+   "label": "Monster Hunter Freedom (MHF1)",
+   "sistema": "Prêmios do Guild Card — 24",
+   "resumo": "O MHF1 já tem prêmios no Guild Card: 24 no total. Anexe a foto do seu Guild Card mostrando o prêmio para ele contar aqui. HR vai só até 5 e não há troféu de sistema: é tudo interno, no cartão.",
+   "coroas": {
+    "tipos": [
+     [
+      "prata",
+      "🥈 Coroa de prata"
+     ],
+     [
+      "ouro",
+      "👑 Coroa de ouro (king size)"
+     ]
+    ],
+    "nota": "No MHF1 só existe registro do MAIOR tamanho: coroa de prata para os bem grandes e de ouro para o tamanho máximo (king size). Não há coroa miniatura nem registro de menor tamanho — isso só veio nos jogos seguintes. Monstros de tamanho fixo não têm coroa; registre os que o seu Guild Card mostrar."
+   },
+   "conquistas": [
+    {
+     "id": "village-chief-s-towel",
+     "nome": "Village Chief's Towel",
+     "pt": "Toalha do Chefe da Vila",
+     "condicao": "Concluir as quests do Chief de Kokoto de nível iniciante.",
+     "categoria": "Vila (Kokoto)"
+    },
+    {
+     "id": "village-chief-s-bandana",
+     "nome": "Village Chief's Bandana",
+     "pt": "Bandana do Chefe da Vila",
+     "condicao": "Concluir as quests do Chief de Kokoto de nível intermediário.",
+     "categoria": "Vila (Kokoto)"
+    },
+    {
+     "id": "village-chief-s-scarf",
+     "nome": "Village Chief's Scarf",
+     "pt": "Cachecol do Chefe da Vila",
+     "condicao": "Concluir as quests do Chief de Kokoto de nível difícil.",
+     "categoria": "Vila (Kokoto)"
+    },
+    {
+     "id": "village-chief-s-cape",
+     "nome": "Village Chief's Cape",
+     "pt": "Capa do Chefe da Vila",
+     "condicao": "Concluir todas as quests de Kokoto.",
+     "categoria": "Vila (Kokoto)"
+    },
+    {
+     "id": "bronze-medal",
+     "nome": "Bronze Medal",
+     "pt": "Medalha de Bronze",
+     "condicao": "Concluir todas as quests do Gathering Hall de rank normal.",
+     "categoria": "Gathering Hall"
+    },
+    {
+     "id": "silver-medal",
+     "nome": "Silver Medal",
+     "pt": "Medalha de Prata",
+     "condicao": "Concluir todas as quests do Gathering Hall de rank difícil (Hard).",
+     "categoria": "Gathering Hall"
+    },
+    {
+     "id": "gold-medal",
+     "nome": "Gold Medal",
+     "pt": "Medalha de Ouro",
+     "condicao": "Concluir todas as quests do Gathering Hall de G-Class.",
+     "categoria": "Gathering Hall"
+    },
+    {
+     "id": "king-s-crown",
+     "nome": "King's Crown",
+     "pt": "Coroa do Rei",
+     "condicao": "Caçar muitos monstros gigantes de coroa de ouro. ⚠ A fonte do MHF1 não detalha a quantidade exata — não use o número do MHFU. Confira na seção Coroas.",
+     "categoria": "Coroas"
+    },
+    {
+     "id": "sword-badge",
+     "nome": "Sword Badge",
+     "pt": "Insígnia da Espada",
+     "condicao": "Completar as quests da Training School de Sword and Shield.",
+     "categoria": "Treinamento"
+    },
+    {
+     "id": "great-sword-badge",
+     "nome": "Great Sword Badge",
+     "pt": "Insígnia do Espadão",
+     "condicao": "Completar as quests da Training School de Great Sword.",
+     "categoria": "Treinamento"
+    },
+    {
+     "id": "lance-badge",
+     "nome": "Lance Badge",
+     "pt": "Insígnia da Lança",
+     "condicao": "Completar as quests da Training School de Lance.",
+     "categoria": "Treinamento"
+    },
+    {
+     "id": "hammer-badge",
+     "nome": "Hammer Badge",
+     "pt": "Insígnia do Martelo",
+     "condicao": "Completar as quests da Training School de Hammer.",
+     "categoria": "Treinamento"
+    },
+    {
+     "id": "bowgun-badge",
+     "nome": "Bowgun Badge",
+     "pt": "Insígnia do Bestafuzil",
+     "condicao": "Completar as quests da Training School de Bowgun.",
+     "categoria": "Treinamento"
+    },
+    {
+     "id": "mane-earrings",
+     "nome": "Mane Earrings",
+     "pt": "Brincos de Crina",
+     "condicao": "Abater um Kirin.",
+     "categoria": "Monstro"
+    },
+    {
+     "id": "fatalis-ring",
+     "nome": "Fatalis Ring",
+     "pt": "Anel do Fatalis",
+     "condicao": "Abater o Fatalis.",
+     "categoria": "Monstro"
+    },
+    {
+     "id": "rare-species-report",
+     "nome": "Rare Species Report",
+     "pt": "Relatório de Espécies Raras",
+     "condicao": "Registrar todas as variantes coloridas raras.",
+     "categoria": "Coleção"
+    },
+    {
+     "id": "origin-ore",
+     "nome": "Origin Ore",
+     "pt": "Minério da Origem",
+     "condicao": "Desenvolver a área de mineração da fazenda de Kokoto.",
+     "categoria": "Fazenda de Kokoto"
+    },
+    {
+     "id": "kokoto-butterfly",
+     "nome": "Kokoto Butterfly",
+     "pt": "Borboleta de Kokoto",
+     "condicao": "Desenvolver a área de caça de insetos da fazenda.",
+     "categoria": "Fazenda de Kokoto"
+    },
+    {
+     "id": "springnight-carp",
+     "nome": "Springnight Carp",
+     "pt": "Carpa da Noite de Primavera",
+     "condicao": "Desenvolver a área de pesca da fazenda.",
+     "categoria": "Fazenda de Kokoto"
+    },
+    {
+     "id": "dosbiscus",
+     "nome": "Dosbiscus",
+     "pt": "Dosbiscus",
+     "condicao": "Desenvolver a área de plantio da fazenda.",
+     "categoria": "Fazenda de Kokoto"
+    },
+    {
+     "id": "greatful-letter",
+     "nome": "Greatful Letter",
+     "pt": "Carta de Gratidão",
+     "condicao": "Ligado aos Felynes da cozinha. ⚠ Condição exata não detalhada na fonte consultada (grafia do jogo: Greatful).",
+     "categoria": "Felynes"
+    },
+    {
+     "id": "seal-of-the-sage",
+     "nome": "Seal of the Sage",
+     "pt": "Selo do Sábio",
+     "condicao": "Completar a lista de combinações.",
+     "categoria": "Coleção"
+    },
+    {
+     "id": "gold-smith-hammer",
+     "nome": "Gold Smith Hammer",
+     "pt": "Martelo do Ferreiro de Ouro",
+     "condicao": "Colecionar armas. ⚠ Quantidade exata não detalhada na fonte consultada.",
+     "categoria": "Equipamentos"
+    },
+    {
+     "id": "wanderer-s-map",
+     "nome": "Wanderer's Map",
+     "pt": "Mapa do Andarilho",
+     "condicao": "Viajar por todas as áreas do jogo. ⚠ Contagem exata por área não detalhada na fonte consultada.",
+     "categoria": "Mapas"
+    }
+   ],
+   "monstros": [
+    "Ashen Lao-Shan Lung",
+    "Azure Rathalos",
+    "Basarios",
+    "Black Diablos",
+    "Black Gravios",
+    "Blue Yian Kut-Ku",
+    "Cephadrome",
+    "Crimson Fatalis",
+    "Diablos",
+    "Fatalis",
+    "Gendrome",
+    "Gold Rathian",
+    "Gravios",
+    "Green Plesioth",
+    "Gypceros",
+    "Iodrome",
+    "Khezu",
+    "Kirin",
+    "Lao-Shan Lung",
+    "Monoblos",
+    "Pink Rathian",
+    "Plesioth",
+    "Purple Gypceros",
+    "Rathalos",
+    "Rathian",
+    "Red Khezu",
+    "Silver Rathalos",
+    "Velocidrome",
+    "White Monoblos",
+    "Yian Garuga",
+    "Yian Kut-Ku"
+   ],
+   "fontes": "Monster Hunter Wiki (monsterhunterwiki.org), página MHF1/Awards; texto interno do jogo sobre o Guild Card e página Size da Monster Hunter Wiki (Fandom). A fonte lista nome e descrição, sem coluna de desbloqueio: onde o número exato não é confirmado, a condição avisa."
+  },
+  {
+   "id": "mhp3",
+   "label": "Monster Hunter Portable 3rd",
+   "sistema": "Prêmios do Guild Card (勲章) — 24 espaços, 25 nomes possíveis",
+   "resumo": "São 24 espaços no cartão; o último tem duas variantes que se excluem (com ou sem importação de save do MHP2ndG), então um personagem só consegue 24 dos 25 nomes. Nomes em japonês como no jogo, com tradução em português. Anexe a foto do seu Guild Card mostrando o prêmio para ele contar aqui. Títulos (称号) são centenas e sem nome oficial em inglês — não entram como itens marcáveis nesta versão.",
+   "coroas": {
+    "tipos": [
+     [
+      "mini",
+      "👑 Coroa mini (小冠, ouro pequena)"
+     ],
+     [
+      "prata",
+      "🥈 Coroa de prata grande"
+     ],
+     [
+      "ouro",
+      "👑 Coroa de ouro grande (金冠)"
+     ]
+    ],
+    "nota": "Prata = grande abaixo do máximo; ouro grande (金冠) e mini (小冠) são as dos prêmios. No Portable 3rd, subespécies têm registro de tamanho próprio. Monstros de tamanho fixo não têm coroa e as fontes não listam as exclusões — registre os que o seu Guild Card mostrar."
+   },
+   "conquistas": [
+    {
+     "id": "item",
+     "nome": "村長の飾り紐",
+     "pt": "Cordão Decorativo da Chefe",
+     "condicao": "Limpar todas as quests de aldeia de 1★ e 2★.",
+     "categoria": "Aldeia"
+    },
+    {
+     "id": "item-2",
+     "nome": "村長のかんざし",
+     "pt": "Presilha de Cabelo da Chefe",
+     "condicao": "Limpar todas as quests de aldeia de 3★ e 4★.",
+     "categoria": "Aldeia"
+    },
+    {
+     "id": "item-3",
+     "nome": "村長の帯留め",
+     "pt": "Enfeite de Obi da Chefe",
+     "condicao": "Limpar todas as quests de aldeia de 5★.",
+     "categoria": "Aldeia"
+    },
+    {
+     "id": "item-4",
+     "nome": "村長の打掛",
+     "pt": "Uchikake da Chefe",
+     "condicao": "Limpar todas as quests de aldeia de 6★.",
+     "categoria": "Aldeia"
+    },
+    {
+     "id": "item-5",
+     "nome": "碧玉の印籠",
+     "pt": "Estojo de Selo de Jaspe",
+     "condicao": "Abater o Zinogre (a fonte cita as quests de aldeia 2★ e a urgente 4★; se vale em qualquer quest, não confirmado).",
+     "categoria": "Monstro"
+    },
+    {
+     "id": "item-6",
+     "nome": "風雲の羽衣",
+     "pt": "Manto da Tempestade",
+     "condicao": "Abater o Amatsu.",
+     "categoria": "Monstro"
+    },
+    {
+     "id": "item-7",
+     "nome": "キングクラウン",
+     "pt": "Coroa do Rei (King's Crown)",
+     "condicao": "Coroa de ouro grande em todos os monstros grandes com registro de coroa. Confira na seção Coroas.",
+     "categoria": "Coroas"
+    },
+    {
+     "id": "item-8",
+     "nome": "ミニチュアクラウン",
+     "pt": "Coroa Miniatura (Miniature Crown)",
+     "condicao": "Coroa de ouro pequena em todos os monstros grandes com registro de coroa. Confira na seção Coroas.",
+     "categoria": "Coroas"
+    },
+    {
+     "id": "item-9",
+     "nome": "銅のアイルーダルマ",
+     "pt": "Daruma Felyne de Cobre",
+     "condicao": "Limpar todas as quests do salão de 1★ e 2★.",
+     "categoria": "Salão"
+    },
+    {
+     "id": "item-10",
+     "nome": "銀のアイルーダルマ",
+     "pt": "Daruma Felyne de Prata",
+     "condicao": "Limpar todas as quests do salão de 3★, 4★ e 5★.",
+     "categoria": "Salão"
+    },
+    {
+     "id": "item-11",
+     "nome": "金のアイルーダルマ",
+     "pt": "Daruma Felyne de Ouro",
+     "condicao": "Limpar todas as quests do salão de 6★, 7★ e 8★.",
+     "categoria": "Salão"
+    },
+    {
+     "id": "item-12",
+     "nome": "達人ノ極意書",
+     "pt": "Livro dos Segredos do Mestre",
+     "condicao": "Usar um mesmo tipo de arma mais de 500 vezes (grafia da fonte; se é 500 ou mais, não confirmado).",
+     "categoria": "Arma"
+    },
+    {
+     "id": "item-13",
+     "nome": "生態研究報告書",
+     "pt": "Relatório de Pesquisa Ecológica",
+     "condicao": "Capturar ao menos uma vez cada monstro capturável (exceções citadas: pequenos, Jhen Mohran, Akantor, Ukanlos, Alatreon e Amatsu).",
+     "categoria": "Captura"
+    },
+    {
+     "id": "item-14",
+     "nome": "狩人のあゆみ",
+     "pt": "Trajetória do Caçador",
+     "condicao": "Obter os títulos de todas as áreas de caça (na prática, 20 quests concluídas em cada área; contagem exata dos mapas especiais não fechada nas fontes).",
+     "categoria": "Áreas"
+    },
+    {
+     "id": "item-15",
+     "nome": "ユクモカカシ",
+     "pt": "Espantalho de Yukumo",
+     "condicao": "Expandir a fazenda de Yukumo até o máximo, todas as instalações.",
+     "categoria": "Fazenda"
+    },
+    {
+     "id": "item-16",
+     "nome": "モンニャン隊の旗",
+     "pt": "Bandeira da Expedição Monnyan",
+     "condicao": "Gastar 100.000 pontos Yukumo enviando a carroça Monnyan.",
+     "categoria": "Fazenda"
+    },
+    {
+     "id": "item-17",
+     "nome": "番台さんの扇子",
+     "pt": "Leque da Atendente do Banho",
+     "condicao": "Limpar todas as quests de fontes termais e de bebidas.",
+     "categoria": "Salão"
+    },
+    {
+     "id": "item-18",
+     "nome": "竜職人のトンカチ",
+     "pt": "Martelo do Artesão Wyveriano",
+     "condicao": "Obter os 36 títulos de arma (3 por tipo, 12 tipos).",
+     "categoria": "Coleção"
+    },
+    {
+     "id": "item-19",
+     "nome": "オトモ武具屋の兜",
+     "pt": "Elmo da Loja de Equipamentos Felyne",
+     "condicao": "Obter os títulos de coleção de armas, elmos e armaduras de Felyne de raridade alta.",
+     "categoria": "Coleção"
+    },
+    {
+     "id": "item-20",
+     "nome": "ドスマタタビ",
+     "pt": "Catnip Supremo",
+     "condicao": "Um Felyne contratado por você com todas as habilidades liberadas.",
+     "categoria": "Felyne"
+    },
+    {
+     "id": "item-21",
+     "nome": "旦那さんへの手紙",
+     "pt": "Carta para o Mestre",
+     "condicao": "Ter 5 Felynes com afeição no máximo.",
+     "categoria": "Felyne"
+    },
+    {
+     "id": "item-22",
+     "nome": "三界制覇の数珠",
+     "pt": "Rosário do Conquistador dos Três Mundos",
+     "condicao": "Abater ao menos 1 Akantor, 1 Ukanlos e 1 Alatreon.",
+     "categoria": "Monstro"
+    },
+    {
+     "id": "item-23",
+     "nome": "天地狩猟ノ覇紋",
+     "pt": "Brasão Supremo de Caça",
+     "condicao": "Limpar todas as quests de aldeia, fontes termais/bebidas e salão, e concluir ao menos 1 treino em grupo.",
+     "categoria": "Conclusão total"
+    },
+    {
+     "id": "item-24",
+     "nome": "２ｎｄＧの狩りの証",
+     "pt": "Certificado de Caça do 2ndG",
+     "condicao": "Criar o personagem importando save japonês do MHP2ndG. Ocupa o último espaço e exclui o certificado comum.",
+     "categoria": "Transferência"
+    },
+    {
+     "id": "item-25",
+     "nome": "ハンターになった証",
+     "pt": "Certificado de Caçador",
+     "condicao": "Criar o personagem sem importar save do MHP2ndG. Ocupa o último espaço e exclui o certificado do 2ndG.",
+     "categoria": "Transferência"
+    }
+   ],
+   "monstros": [
+    "Agnaktor",
+    "Akantor",
+    "Alatreon",
+    "Amatsu",
+    "Arzuros",
+    "Baleful Gigginox",
+    "Barioth",
+    "Barroth",
+    "Black Diablos",
+    "Brute Tigrex",
+    "Bulldrome",
+    "Crimson Qurupeco",
+    "Deviljho",
+    "Diablos",
+    "Duramboros",
+    "Gigginox",
+    "Glacial Agnaktor",
+    "Gold Rathian",
+    "Great Baggi",
+    "Great Jaggi",
+    "Great Wroggi",
+    "Green Nargacuga",
+    "Jade Barroth",
+    "Jhen Mohran",
+    "Lagombi",
+    "Nargacuga",
+    "Nibelsnarf",
+    "Purple Ludroth",
+    "Qurupeco",
+    "Rathalos",
+    "Rathian",
+    "Royal Ludroth",
+    "Sand Barioth",
+    "Silver Rathalos",
+    "Steel Uragaan",
+    "Tigrex",
+    "Ukanlos",
+    "Uragaan",
+    "Volvidon",
+    "Zinogre"
+   ],
+   "fontes": "Monster Hunter Wiki (Fandom), página MHP3: Awards List (nomes em japonês e condições); títulos conferidos na lista japonesa de monsterhunter.jp. Condições reescritas em pt-BR."
+  }
+ ],
+ "emBreve": [
+  {
+   "id": "mh3u",
+   "label": "Monster Hunter 3 Ultimate — em breve"
+  },
+  {
+   "id": "mh4u",
+   "label": "Monster Hunter 4 Ultimate — em breve"
+  },
+  {
+   "id": "mhgu",
+   "label": "Monster Hunter Generations Ultimate — em breve"
+  },
+  {
+   "id": "mhw",
+   "label": "Monster Hunter: World / Iceborne — em breve"
+  },
+  {
+   "id": "mhr",
+   "label": "Monster Hunter Rise / Sunbreak — em breve"
+  },
+  {
+   "id": "mhwilds",
+   "label": "Monster Hunter Wilds — em breve"
+  }
+ ],
+ "credit": "Listas conferidas nas fontes citadas em cada jogo; condições reescritas em pt-BR pelo Dex. Onde as fontes divergem ou não detalham o número exato, a própria condição avisa — nada foi inventado para fechar a lista."
+}
