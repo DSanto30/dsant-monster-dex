@@ -1,5 +1,5 @@
 {
- "credit": "Textos próprios do DSant Monster Dex, escritos a partir das wikis de fãs Monster Hunter Wiki (monsterhunterwiki.org) e Monster Hunter Wiki do Fandom, consultadas em 20/12/2026. As páginas de ecologia do Fandom avisam que parte do conteúdo é explicação plausível, não necessariamente cânone — por isso as interpretações vão marcadas como hipótese e a seção sem fonte confiável fica de fora. Nada foi copiado das wikis.",
+ "credit": "Textos próprios do DSant Monster Dex, escritos a partir das wikis de fãs Monster Hunter Wiki (monsterhunterwiki.org) e Monster Hunter Wiki do Fandom, consultadas em 20 e 21/12/2026. As páginas de ecologia do Fandom avisam que parte do conteúdo é explicação plausível, não necessariamente cânone — por isso as interpretações vão marcadas como hipótese e a seção sem fonte confiável fica de fora. Nada foi copiado das wikis.",
  "monstros": [
   {
    "apelido": "Rei dos Céus",
@@ -73,7 +73,8 @@
     "relacoes": "É um dos poucos predadores que encaram uma Rathian no ninho e um perigo real para monstros como o Khezu fora das cavernas. Já foram observados Tigrex coexistindo em paz e até cooperando numa emboscada — inteligência não falta."
    },
    "variantes": [
-    "Brute Tigrex"
+    "Brute Tigrex",
+    "Molten Tigrex"
    ]
   },
   {
@@ -520,7 +521,10 @@
     "dieta": "Come muito minério, que vai parar na carapaça, mas o jovem ainda não digere pedra o bastante para viver só disso. Por isso completa o cardápio com insetos e monstros pequenos que chegam perto demais do 'monte de pedras'.",
     "habitat": "Regiões vulcânicas e terrenos áridos e pedregosos, onde a camuflagem funciona melhor; no MHFU, o Vulcão é o endereço clássico. Pântanos também têm registros, sempre perto de pedra e terra solta para se enterrar.",
     "relacoes": "Ao crescer, vira o Gravios adulto — a ficha dele é a continuação desta. Poucos predadores encaram a carapaça, mas caçadores procuram justamente o minério raro que pode ser extraído dela."
-   }
+   },
+   "variantes": [
+    "Ruby Basarios"
+   ]
   },
   {
    "apelido": "Wyvern Negro de Dois Chifres",
@@ -617,7 +621,10 @@
     "habitat": "Descoberto em regiões vulcânicas, mas longe de ser exclusivo delas: tundra, ilhas, florestas e montanhas nevadas também têm registro. A pele funciona como garrafa térmica contra calor e frio — é o que permite essa distribuição.",
     "relacoes": "A relação central da vida dele não é com outro monstro, é com o bolor: o fungo só sobrevive sem explodir sobre o corpo do Brachydios, e a saliva dele estimula o bolor a se regenerar quase na hora. Cada explosão espalha esporos — é assim que a colônia se propaga.",
     "reproducao": "Os jovens vivem no mesmo território dos pais, mas sem contato: eles recolhem o bolor deixado para trás para montar a própria colônia, correndo o risco de se machucar nas explosões enquanto a pele ainda é fina. É esse ciclo de explosão e derretimento, misturado a minério vulcânico, que forma a carapaça de obsidiana do adulto."
-   }
+   },
+   "variantes": [
+    "Raging Brachydios"
+   ]
   },
   {
    "apelido": "Wyvern do Rugido Negro",
@@ -1008,7 +1015,8 @@
     "relacoes": "É a forma juvenil do Shagaru Magala — a classificação de quase-ancião existe porque ele ainda não é um dragão ancião completo. O Vírus da Fúria que ele espalha deixa outros monstros roxos, agressivos e com a vida encurtada; e nem ele é imune aos efeitos do próprio vírus."
    },
    "variantes": [
-    "Shagaru Magala"
+    "Shagaru Magala",
+    "Chaotic Gore Magala"
    ]
   },
   {
@@ -1251,7 +1259,10 @@
     "dieta": "Por muito tempo foi um mistério completo. No Novo Mundo, observou-se que ele se alimenta de plantas; se o cardápio do Velho Mundo é o mesmo, ainda é hipótese.",
     "habitat": "Praticamente qualquer ambiente: montanhas nevadas, selvas, pântanos, a Torre e ruínas entram nos avistamentos. A área de vida é enorme e os indivíduos são pouquíssimos, por isso cada registro é raro.",
     "relacoes": "Tem um predador natural conhecido, algo raríssimo para um dragão ancião: o Rajang caça Kirin. Fora isso, a posição dele na cadeia alimentar segue desconhecida."
-   }
+   },
+   "variantes": [
+    "Oroshi Kirin"
+   ]
   },
   {
    "apelido": "Wyvern do Mar",
@@ -1771,7 +1782,10 @@
     "dieta": "Carnívoro que, como os sapos de verdade, ataca praticamente tudo que se mexe. Cansado, ele para para comer um Aptonoth ou um Popo e recuperar o fôlego. O muco verde que cospe drena a resistência de quem acerta, deixando a presa lenta bem na hora errada.",
     "habitat": "Cavernas e áreas úmidas como a Caverna Submersa, onde embosca presas a partir de poças de água; também aparece em florestas e até na Passagem Congelada. As escamas laranja-avermelhadas ajudam a sumir no ambiente cavernoso — e são tão duras que já foram confundidas com mineral.",
     "reproducao": "Acredita-se que, como os sapos reais, ele comece a vida como girino — mas isso é inferência a partir da classe, não observação confirmada. Fica marcado como hipótese."
-   }
+   },
+   "variantes": [
+    "Berserk Tetsucabra"
+   ]
   },
   {
    "apelido": "Wyvern Martelo Explosivo",
@@ -1898,7 +1912,10 @@
     "dieta": "Predador de verdade, diferente do primo insetívoro: caça outros monstros, incluindo predadores menores como o Velocidrome. O bico em pá, herdado da família, nele virou arma com serrilha e mandíbula mais afiada.",
     "habitat": "Florestas, selvas e pântanos — no MHF1 e no MHFU, Selva, Floresta e Colinas e Pântano entram no roteiro. A carapaça escura ajuda nas caçadas noturnas, e a visão dele à noite é excelente.",
     "relacoes": "É parente próximo do Yian Kut-Ku, e a semelhança é uma armadilha para caçador iniciante que espera um frango assustado. Ele é hostil até com o próprio primo, que persegue quando encontra. Predadores de topo pensam duas vezes antes de encará-lo."
-   }
+   },
+   "variantes": [
+    "Scarred Yian Garuga"
+   ]
   },
   {
    "apelido": "Wyvern Lobo do Trovão",
@@ -2092,7 +2109,10 @@
     "comportamento": "Curioso e relativamente pacífico: investiga o que é novo e prefere fugir a lutar. Encurralado, porém, é agressivo de verdade, com garras, tromba e a máscara de orelhas. Planeia entre as árvores com a membrana dos braços, como um esquilo-voador gigante.",
     "relacoes": "As orelhas enormes, com desenhos que imitam olhos ameaçadores, são o ponto fraco e a defesa ao mesmo tempo: sensíveis a barulho e luz forte, elas se fecham sobre o rosto quando ele enfurece, neutralizando os dois. Na época de reprodução, o macho abre e fecha as orelhas rapidinho diante da fêmea para impressionar.",
     "curiosidades": "A tromba é o nariz preênsil ligado a sacos de água internos: guarda líquido e dispara muco viscoso a distância. O pelo macio e dourado, surpreendentemente resistente, vira tecido popular entre viajantes."
-   }
+   },
+   "variantes": [
+    "Ash Kecha Wacha"
+   ]
   },
   {
    "nome": "Najarala",
@@ -2109,7 +2129,10 @@
     "comportamento": "Emboscador paciente: atordoa com as explosões sonoras, paralisa com a neurotoxina das presas e então enrola o corpo imenso ao redor da vítima para o golpe final, muitas vezes surgindo debaixo da terra. As placas chacoalhando também servem de aviso para quem não é presa.",
     "relacoes": "Ele e a subespécie Tidal são os únicos monstros grandes da classe dos wyverns serpente conhecidos pela Guilda — o parente pequeno é o Remobra. A carapaça segmentada, com placas de tamanhos variados sobre uma pele flexível, é o que permite um corpo daquele comprimento continuar rápido e ágil.",
     "curiosidades": "A toxina paralisante não está só nas presas: está também na medula óssea, e manusear o material sem cuidado paralisa o artesão. Há relatos de Najarala de cores diferentes conforme o habitat e a dieta, mas a Guilda nunca confirmou."
-   }
+   },
+   "variantes": [
+    "Tidal Najarala"
+   ]
   },
   {
    "nome": "Zamtrios",
@@ -2126,7 +2149,10 @@
     "comportamento": "Usa o frio como arma: espera nas águas geladas e cospe o líquido refrigerante dos sacos de gelo, em jato ou em esferas que drenam o calor do alvo e o congelam no lugar. A cauda em forma de machado derruba a presa num golpe só.",
     "relacoes": "O jovem é o Zamite, que com o tempo perde o chifre serrilhado do focinho — ferramenta de juventude para se enterrar na presa — e ganha o focinho achatado do adulto. A pele de lixa, que cresce em camadas cada vez mais duras por baixo da antiga, é usada para afiar armas.",
     "curiosidades": "O truque final é termodinâmica: aquecendo o líquido refrigerante até virar gás, ele infla o corpo elástico a várias vezes o tamanho e sai rolando e esmagando. Para desinflar, solta o gás por fileiras de aberturas parecidas com guelras nas laterais da barriga."
-   }
+   },
+   "variantes": [
+    "Tigerstripe Zamtrios"
+   ]
   },
   {
    "nome": "Seltas Queen",
@@ -2143,7 +2169,10 @@
     "comportamento": "Luta com o peso do corpo, com a pinça enorme da cauda e com jatos de muco aquoso de alta pressão disparados das mandíbulas. As garras dianteiras, com revestimento antiderrapante, servem para escalar terreno íngreme, cavar e empurrar comida para a boca.",
     "relacoes": "Dimorfismo sexual extremo: ela é gigante e sem voo — as asas degeneraram ao longo da evolução — e ele é o voador que a levanta e transporta. O feromônio dela atrai e entorpece o macho; se ele morre, outro vem correndo. Cooperam em combate como um monstro só, até a fome dela encerrar a parceria.",
     "curiosidades": "A carapaça verde-esmeralda é uma fortaleza viva, mas o peito é oco por dentro — é o truque para um exoesqueleto daquele tamanho não esmagar a dona pelo próprio peso. Quando ela anda, o chão treme."
-   }
+   },
+   "variantes": [
+    "Desert Seltas Queen"
+   ]
   },
   {
    "nome": "Nerscylla",
@@ -2160,7 +2189,10 @@
     "comportamento": "Emboscadora de teto: pendura de cabeça para baixo na teia ou na copa e cai sobre a presa. O ferrão do abdômen injeta toxina narcótica; com a vítima sonolenta e imóvel, ela estende as quelíceras — que dobradas parecem inofensivas — e fecha a mordida esmagadora e venenosa.",
     "relacoes": "A capa de pele de Gypceros resolve o ponto fraco dela: a pele emborrachada isola o elemento trovão, ao qual ela é naturalmente vulnerável, e ainda disfarça o corpo branco na escuridão da caverna. O preço é que a capa pega fogo fácil. O veneno residual da pele cristaliza em espinhos roxos nas costas, que pingam veneno em quem passa embaixo.",
     "curiosidades": "A carapaça branco-porcelana, leve e com partes laranja de aviso, é material de primeira linha e caríssimo. Os olhos brilham em azul — e viram vermelhos, junto com a parte de baixo do abdômen, quando ela enfurece."
-   }
+   },
+   "variantes": [
+    "Shrouded Nerscylla"
+   ]
   },
   {
    "nome": "Dalamadur",
@@ -2176,7 +2208,259 @@
     "comportamento": "Não precisa atacar para destruir: deslizar já terraforma. Ele controla as contrações dos músculos para fazer as lâminas das costas — as glaives, e o par gigante chamado fanblades — cavarem o solo, e a cauda em forma de tesoura-chocalho abre ravinas. Expulsa um sopro de chama azul-cobalto misteriosa, paralisa com a língua e, de algum modo, faz chover meteoros.",
     "relacoes": "Dragão ancião de conto de fadas, comparável ao pico de uma montanha. As escamas, chamadas de rei de todas as escamas, são duras como diamante e repelem até as lâminas mais afiadas — caçá-lo é escalar o monstro, não enfrentá-lo de frente.",
     "curiosidades": "O peito funciona como válvula de escape do calor interno: quando ele enfurece, o peito brilha e ventila ar superaquecido que queima quem chega perto — e é, ao mesmo tempo, a parte mais dura de um corpo já impenetrável."
+   },
+   "variantes": [
+    "Shah Dalamadur"
+   ]
+  },
+  {
+   "nome": "Ash Kecha Wacha",
+   "apelido": "Macaco-raposa branco",
+   "classe": "Fera de presas",
+   "jogos": [
+    "mh4u"
+   ],
+   "resumo": "Subespécie pálida do Kecha Wacha que troca o jato aquoso do parente por líquido inflamável. Passa mais tempo no chão, mas continua capaz de escalar, planar e se pendurar pela cauda.",
+   "secoes": {
+    "comportamento": "É mais ousado e rápido para se defender do que a espécie base, dobrando as orelhas endurecidas sobre o rosto mesmo antes de ficar enfurecido. O desenho escuro dessas orelhas lembra um olho único e serve como exibição de intimidação. Quando confrontado, pode expelir pela tromba bolas do líquido que se inflama ao contato com o ar.",
+    "curiosidades": "O pelo branco-acinzentado contrasta com extremidades escuras e membranas amarelo-alaranjadas. Suas orelhas são muito mais resistentes que as do Kecha Wacha comum e funcionam quase como um escudo facial. O nome em inglês combina a coloração de cinza com sua associação ao fogo.",
+    "dieta": "Alimenta-se de insetos e nozes, itens que também participam da produção do líquido inflamável guardado em seu saco de chamas. Já foi observado arrancando Altaroth de seus ninhos um a um para devorá-los. É, portanto, um forrageador oportunista, capaz de aproveitar tanto alimento vegetal quanto pequenas presas.",
+    "habitat": "É encontrado na Estepe Ancestral, na Floresta Primordial e na Everwood, em áreas onde pode alternar entre solo e copas. Diferente do Kecha Wacha comum, prefere se deslocar pelo chão, o que amplia os ambientes que consegue ocupar. Ainda assim, suas garras longas e a cauda preênsil mantêm as árvores como rota de fuga e de alimentação.",
+    "relacoes": "Pequenos neopterons como o Altaroth entram em sua dieta, enquanto sua audição sensível e a capacidade de planar ajudam a escapar de predadores terrestres. As orelhas dobradas protegem contra ruídos fortes e clarões, mas não o tornam invulnerável. Hipótese: viver mais no chão aumenta seus encontros com predadores grandes em comparação ao parente mais arborícola.",
+    "reproducao": "Os padrões das orelhas também são usados em rituais de cortejo, além da função defensiva. Hipótese: como esses desenhos variam conforme idade e ambiente, eles podem ajudar um indivíduo a avaliar outro antes da aproximação. Não há fonte confiável sobre ninho, filhotes ou cuidado parental."
+   },
+   "base": "Kecha Wacha"
+  },
+  {
+   "nome": "Berserk Tetsucabra",
+   "apelido": "Sapo-oni selvagem",
+   "classe": "Anfíbio",
+   "jogos": [
+    "mh4u"
+   ],
+   "resumo": "Subespécie verde e amarelada do Tetsucabra, adaptada a ambientes subterrâneos e vulcânicos. Sua marca registrada é desenterrar rochas explosivas e usá-las como armas, exibições territoriais e sinais para fêmeas.",
+   "secoes": {
+    "comportamento": "Apesar da fama de violência, seu comportamento geral não difere muito do Tetsucabra comum: escava pedras, carrega-as na boca e as arremessa ou esmaga. A diferença está no material escolhido, pois suas rochas explodem no impacto ou ao serem trituradas. Se segurar uma pedra explosiva por tempo demais, ela pode detonar em sua própria boca.",
+    "curiosidades": "As marcas do rosto lembram pintura facial, e cada explosão próxima faz sua face brilhar em laranja por algum tempo. Sua carapaça é mais resistente que a da espécie base, uma proteção importante para um animal que provoca explosões junto ao próprio corpo. Quando as presas estão muito danificadas, pode expelir um muco que drena a resistência de quem o toca.",
+    "habitat": "Vive principalmente em regiões subterrâneas e vulcânicas, incluindo a Cova Submersa e a Cova Vulcânica, além da Everwood. Esses locais fornecem as rochas explosivas que ele escava com as mandíbulas e as presas. A fuligem e os gases das detonações ajudam a explicar sua coloração manchada.",
+    "reproducao": "Machos usam as explosões das rochas também para assegurar território e atrair fêmeas. Hipótese: a força e a frequência das detonações funcionam como sinal de vigor, de modo parecido a exibições sonoras de anfíbios reais. Não há fonte confiável sobre ovos, girinos ou cuidado com a prole."
+   },
+   "base": "Tetsucabra"
+  },
+  {
+   "nome": "Desert Seltas Queen",
+   "apelido": "Besouro-canhão",
+   "classe": "Neopteron",
+   "jogos": [
+    "mh4u"
+   ],
+   "resumo": "Rainha dourada e gigantesca das dunas, ainda mais violenta com o próprio parceiro do que a Seltas Queen comum. Controla um Desert Seltas por feromônios, usa-o como montaria e arma e pode substituí-lo arrancando outro da areia.",
+   "secoes": {
+    "comportamento": "Quase sempre é vista com pelo menos um macho, atraído e dominado por feromônios liberados pela parte inferior do corpo. Ela o prende sobre as costas com pinças alongadas e pode lançá-lo contra um atacante com pressão de água, despedaçando-o no impacto. Se perder o parceiro, escava outro Desert Seltas do chão e o coloca imediatamente no lugar.",
+    "curiosidades": "É considerada o maior neopteron conhecido, superando a Seltas Queen comum. Suas pinças em forma de tesoura são mais longas e habilidosas que as da espécie base. O apelido de besouro-canhão vem tanto dos jatos ácidos e aquosos quanto do hábito de disparar o próprio parceiro.",
+    "dieta": "É uma carnívora oportunista capaz de localizar presas enterradas pelas vibrações captadas nos pelos das pinças da cauda. Depois de detectá-las, arranca-as do solo antes que consigam escapar. Em situação de cansaço ou necessidade, pode matar e devorar o próprio Desert Seltas que a acompanha.",
+    "habitat": "É conhecida das Dunas e da Everwood, com o corpo especialmente ajustado ao deserto. Pelos curtos e densos retêm areia sobre a carapaça, ajudando a protegê-la do sol severo. As patas dianteiras robustas, semelhantes a escudos, também melhoram a tração em terreno difícil.",
+    "relacoes": "O Desert Seltas é ao mesmo tempo parceiro, montaria, arma e alimento de emergência. Apesar da enorme diferença de tamanho, ele consegue erguer a rainha e até retirá-la de armadilhas de fosso. Essa dependência mútua é profundamente desigual, pois a rainha pode sacrificar e substituir o macho quando quiser.",
+    "reproducao": "A relação com o macho é mediada por feromônios: ela o atrai, injeta substâncias ao agarrá-lo e o mantém submisso sobre o dorso. Diferente de uma parceria estável, porém, o macho é tratado como recurso descartável e pode ser consumido ou usado como projétil. Não há fonte confiável sobre postura de ovos ou desenvolvimento dos jovens."
+   },
+   "base": "Seltas Queen"
+  },
+  {
+   "nome": "Gogmazios",
+   "apelido": "Dragão-alabarda gigante",
+   "classe": "Dragão ancião",
+   "jogos": [
+    "mh4u"
+   ],
+   "resumo": "Dragão ancião colossal e enegrecido por um óleo espesso que secreta continuamente entre as escamas. Vive de enxofre, frequentemente obtido ao saquear estoques humanos de pólvora, e depois desaparece sob a terra por longos períodos.",
+   "secoes": {
+    "comportamento": "Move-se apoiado nos seis membros e pode se erguer sobre as patas traseiras, usando os enormes braços-asa como apoio e arma. O óleo que cobre seu corpo endurece como uma armadura pegajosa, prende armas e pode ser lançado ou expelido em jatos superaquecidos. Quando enfurecido, o calor interno liquefaz parte dessa cobertura e permite que ele abra as asas rasgadas e voe.",
+    "curiosidades": "Também é chamado de Espectro da Guerra por aparecer e sumir sem deixar rastro proporcional ao seu tamanho. Diferente de outros dragões anciões, quase não aparece em contos e lendas, o que aumentou o pânico quando retornou a Dundorma. O óleo acumulado deixa poças no caminho e pode prender quem pisa nelas.",
+    "dieta": "Sua alimentação principal é enxofre, muitas vezes ingerido na forma de pólvora estocada por humanos. Órgãos internos de combustão convertem esse material em energia, enquanto as impurezas restantes alimentam a produção de seu óleo escuro. Ele localiza arsenais pelo cheiro da pólvora acumulada.",
+    "habitat": "Não possui um território comum bem documentado: surge em busca de pólvora e, depois de se alimentar, escava para o subsolo e hiberna. Esse sono pode durar anos ou até décadas, ajudando-o a passar despercebido apesar do tamanho imenso. Dundorma, com seus grandes arsenais e capacidade de se reconstruir, tornou-se um ponto de alimentação especialmente valioso para um indivíduo conhecido.",
+    "relacoes": "Sua relação mais conhecida é com povoamentos humanos, cujos estoques de pólvora ele saqueia seguindo o odor. Assentamentos menores podem ser destruídos sem deixar testemunhas, enquanto cidades fortificadas têm apenas alguma chance de repeli-lo. Armas antigas presas em seu óleo, como um Dragonator, tornam-se registro físico dessas incursões."
    }
+  },
+  {
+   "nome": "Molten Tigrex",
+   "apelido": "Grande wyvern do rugido",
+   "classe": "Wyvern voador (quadrúpede)",
+   "jogos": [
+    "mh4u"
+   ],
+   "resumo": "Espécie rara e gigantesca de Tigrex, de corpo escarlate coberto por escamas escuras e resistentes a explosões. Seu metabolismo acelerado produz poeira inflamável, e suas garras metálicas fornecem as faíscas para detoná-la.",
+   "secoes": {
+    "comportamento": "Parece lento por causa do peso, mas ganha velocidade e agressividade rapidamente quando irritado, investindo sem descanso. Em fúria mais profunda, veias vermelhas se destacam pelo corpo, os rugidos se intensificam e a carapaça amolece com o aumento do metabolismo. Sua poeira explosiva se espalha ao redor e pode ser inflamada pelas faíscas das garras durante cargas e giros.",
+    "curiosidades": "A poeira explosiva nasce da descamação acelerada da pele, consequência de seu metabolismo elevado. Suas escamas têm cheiro de queimado, mas resistem às detonações constantes sem mostrar dano evidente. Uma teoria o considera resultado de mutação que reativou traços ancestrais, e não simples evolução direta do Tigrex atual; essa explicação continua sendo conjectura.",
+    "dieta": "Hipótese: como os demais Tigrex, deve caçar presas grandes para sustentar seu corpo enorme e metabolismo intenso. A região da Torre é apontada como rica em presas desse porte, mas nenhuma fonte confiável lista seu cardápio específico. Por isso, qualquer presa nomeada para esta espécie rara seria especulação.",
+    "habitat": "Só é conhecido do topo da Torre, estrutura antiga cercada por floresta primordial densa. O ambiente preserva características primitivas e níveis elevados de oxigênio, fatores associados ao seu tamanho anormal. Hipótese: o clima mais fresco e a disponibilidade de presas grandes ao redor também favoreceriam sua permanência ali.",
+    "relacoes": "É tão raro que sua existência foi debatida por muito tempo, sustentada principalmente por pegadas e marcas de garra grandes demais para um Tigrex comum. Hipótese: poucos predadores ousariam disputar território com um animal desse porte e com explosões ao redor do corpo. Não há fonte confiável sobre interações regulares com outras espécies."
+   },
+   "base": "Tigrex"
+  },
+  {
+   "nome": "Oroshi Kirin",
+   "apelido": "Besta Fantasma",
+   "classe": "Dragão ancião",
+   "jogos": [
+    "mh4u"
+   ],
+   "resumo": "Variante negra e rara do Kirin que troca o raio pelo gelo, envolta numa aura de frio capaz de congelar a umidade do ar ao redor. É tão pouco avistada que quase tudo sobre seus hábitos continua em aberto.",
+   "secoes": {
+    "comportamento": "É tida como criatura divina por quem a viu, e sua presença é percebida antes de ser vista, pela queda brusca de temperatura. Quando enfurecida, a aura fria ao redor do corpo se intensifica e as escamas endurecem, a ponto de só lâminas muito afiadas conseguirem penetrá-las. Com um movimento do chifre rosa, ela pode resfriar o ar a ponto de fazer surgirem estilhaços de gelo do chão.",
+    "curiosidades": "O chifre rosa é apontado como a fonte do seu poder sobre o gelo, e a cauda vive coberta por uma camada permanente de gelo que brilha à luz. Lendas exageram esse domínio dizendo que um Oroshi Kirin já congelou reinos inteiros numa só noite — é folclore, não registro. Até a dieta dela permanece desconhecida.",
+    "habitat": "Os poucos registros confirmados vêm da Everwood, com avistamentos também associados ao topo de torres antigas. Diferente do Kirin comum, não há um território bem mapeado para ela: a espécie só foi confirmada pela Guilda recentemente, e os relatos confiáveis são raros e espaçados."
+   },
+   "base": "Kirin"
+  },
+  {
+   "nome": "Raging Brachydios",
+   "apelido": "Wyvern Esmagador",
+   "classe": "Wyvern bruto",
+   "jogos": [
+    "mh4u",
+    "mhgu"
+   ],
+   "resumo": "Variante gigante do Brachydios que carrega uma linhagem rara e instável do fungo explosivo, espalhada pelo corpo inteiro. Só os indivíduos maiores e mais resistentes sobrevivem a essa simbiose — e ficam muito mais agressivos.",
+   "secoes": {
+    "comportamento": "Luta com uma tenacidade quase suicida, usando punhos, cabeça e cauda para encurralar a presa e espalhar o fungo pelo chão. Quando se sente realmente ameaçado, em vez de fugir ele atrai o adversário para o coração da zona vulcânica e detona o fungo acumulado na área, selando as saídas num inferno de calor. O próprio corpo sofre com as explosões nessa fase extrema, e mesmo assim ele não recua.",
+    "curiosidades": "O calor e a pressão do fungo alteram a própria carapaça, que fica esverdeada, com brilho de esmeralda, e com componentes minerais que só se formam em ambientes extremos. Um órgão interno raro, o chamado reator, permite a ele deixar o fungo ainda mais volátil quando está em perigo, até o ponto em que o toque já detona. A existência da variante foi por muito tempo só especulação, até um texto antigo ser decifrado e confirmar os relatos.",
+    "habitat": "Não é uma população separada, e sim o que acontece quando um Brachydios encontra o fungo especial em lugares muito específicos: no Velho Mundo, só confirmado na Ingle Isle, ilha vulcânica de magma e rocha solidificada; no Novo Mundo, apenas na região vulcânica das Guiding Lands. Fora desses ambientes, esse fungo não prolifera.",
+    "relacoes": "A relação central da vida dele é com o fungo simbionte: esporos que falham em germinar ficam dormentes enterrados por anos, acumulando energia, até serem reativados por movimentos tectônicos ou erupções — é esse fungo reativado, de explosão quase instantânea, que o Brachydios recolhe. Quem não aguenta a força dele morre no ato ou foge de volta para uma colônia comum; quem aguenta, ganha uma arma e um fardo permanentes.",
+    "reproducao": "A busca pelo fungo mais forte não é só por poder: nos machos da espécie, exibir um fungo potente faz parte de se mostrar para as fêmeas, e as cores vivas da linhagem rara são especialmente chamativas. É essa disputa por prestígio que leva alguns indivíduos a arriscar a vida atrás da colônia especial."
+   },
+   "base": "Brachydios"
+  },
+  {
+   "nome": "Ruby Basarios",
+   "apelido": "Wyvern da Rocha Pêssego",
+   "classe": "Wyvern voador",
+   "jogos": [
+    "mh4u"
+   ],
+   "resumo": "Subespécie juvenil do Basarios coberta de cristais rosados, que se disfarça não de pedra comum, mas de veio de minério. Vive escondida na Everwood e foge de confronto sempre que pode.",
+   "secoes": {
+    "comportamento": "Passa boa parte do tempo enterrada, imóvel, imitando um afloramento de minério para evitar briga. É uma criatura arisca, que entra em pânico fácil, o que torna a aproximação de mineradores interessados nos cristais bem difícil. Se encurralada, sacode o corpo para arremessar os cristais soltos das costas contra o agressor.",
+    "curiosidades": "Assim como o Basarios comum, ela é um juvenil — e ninguém sabe se, ao crescer, vira um Gravios comum ou uma forma adulta própria da subespécie. O minério rosado do corpo é valiosíssimo e há quem acredite que sirva como fonte de energia; até as garras das asas contêm um metal especial difícil de achar em outro lugar. Os cristais que ela espalha na luta às vezes sobrevivem ao impacto e podem ser minerados por caçadores rápidos.",
+    "dieta": "Como o Basarios comum, é um animal que se alimenta de minerais, mas a composição da carapaça sugere um cardápio diferente do primo rochoso. A hipótese mais aceita é que os cristais rosados que ela ingere — incluindo o raro Cristal Celestial — acabam incorporados ao casco, formando as formações brilhantes das costas.",
+    "habitat": "Só foi encontrada na Everwood, floresta densa onde foi descoberta há pouco tempo — e onde o corpo coberto de musgo se mistura bem à vegetação. A hipótese é que ela dependa dos cristais rosados da região, que não ocorrem em outro lugar conhecido."
+   },
+   "base": "Basarios"
+  },
+  {
+   "nome": "Shah Dalamadur",
+   "apelido": "Dragão Imperador Serpente",
+   "classe": "Dragão ancião",
+   "jogos": [
+    "mh4u"
+   ],
+   "resumo": "A forma avermelhada e recém-trocada de pele do Dalamadur, uma serpente de escala montanhosa com o metabolismo descontrolado. O corpo oscila entre endurecer como muralha e amolecer incandescente, derretendo o chão ao toque.",
+   "secoes": {
+    "comportamento": "Antes da troca de pele, o temperamento é calmo; logo depois, a atividade e a agressividade disparam. A hipótese é a mesma dos répteis comuns: recém-saído da pele velha, o animal se sente exposto e reage com ferocidade a qualquer aproximação. Arrastando patas ou mandíbulas aquecidas pelo solo, ele deixa para trás um rastro de rocha derretida.",
+    "curiosidades": "A coloração bege com espinhos escarlates vem da pele recém-trocada, e documentos antigos descrevem ainda serpentes verdes, roxas e vermelhas — descrições nunca confirmadas. A troca desregula o metabolismo: partes do corpo superaquecem, brilham e amolecem, enquanto outras endurecem a ponto de repelir qualquer arma. A placa que protege o coração é considerada simplesmente impenetrável.",
+    "habitat": "Os encontros confirmados são no Speartip Crag, a mesma formação rochosa em torno da qual o Dalamadur comum se enrola. Não há registro de um território próprio e distinto: os avistamentos são escassíssimos e, por muito tempo, a criatura foi tratada como lenda.",
+    "relacoes": "Para os povos das redondezas, ele é ao mesmo tempo deus e presságio: já foi cultuado em eras passadas e temido em contos como símbolo de morte e renascimento. Avistamentos recentes, depois de séculos de lenda, fizeram muita gente temer que sua aparição anuncie desgraça. Um texto antigo o chama de imperador indestrutível e profetiza que, quando a montanha colossal renascer, céu e terra se tingirão de vermelho."
+   },
+   "base": "Dalamadur"
+  },
+  {
+   "nome": "Shrouded Nerscylla",
+   "apelido": "Aranha Cadáver",
+   "classe": "Temnoceran",
+   "jogos": [
+    "mh4u"
+   ],
+   "resumo": "Subespécie desértica da Nerscylla que veste a pele pálida de um Khezu como manto, o que lhe rendeu a comparação com a própria Morte. Em vez de tecer armadilhas, ela se enterra na areia e embosca a presa por baixo.",
+   "secoes": {
+    "comportamento": "Diferente da Nerscylla comum, não constrói teia de armadilha, embora produza seda: prefere vagar pelo deserto, enterrar-se na areia e esperar a presa passar por cima para emergir com as quelíceras venenosas estendidas, tentando matar numa só mordida. As garras dianteiras em gancho servem para estripar e esfolar a vítima. Também usa a seda para se balançar entre rochas e penhascos, mudando de direção no ar.",
+    "curiosidades": "Sob o manto, o casco verdadeiro é preto, com nós roxos nas articulações e detalhes azuis na parte inferior — bem diferente da imagem pálida que ela mostra ao mundo. Sugere-se que, dependendo da região, ela possa vestir peles de outros monstros além do Khezu. O nome em inglês, Shrouded, foi escolhido justamente pelo manto que lembra um capuz e pela associação com a Morte.",
+    "dieta": "Caça principalmente Khezu, cuja pele aproveita como manto, e acumula no corpo toxinas vindas das presas — os espinhos amarelos das costas são veneno cristalizado com um composto paralisante próprio desta subespécie. Quando jovem, longe do deserto, ela se alimenta de carcaças apodrecidas deixadas por grandes predadores de caverna.",
+    "habitat": "É um animal do deserto, com a maior parte dos registros nas Dunes e aparições também na Everwood. A pele clara do Khezu que ela carrega funciona como proteção dupla nesse ambiente: reflete o sol e, por ser naturalmente úmida, ajuda a reter a umidade do corpo para não ressecar.",
+    "relacoes": "A relação que define a espécie é com o Khezu: presa, fonte de toxinas e fornecedor do manto que permite viver no deserto — embora os dois só se encontrem de fato em poucos lugares, já que Khezu não entra nas Dunes. É essa dependência que obriga a jovem a abandonar a terra natal e só retornar adulta.",
+    "reproducao": "O ciclo de vida é uma migração completa: ela nasce no deserto, mas não consegue amadurecer lá, porque o Khezu de que precisa não vive naquele clima. Ainda jovem, tece uma pequena vela de seda e se deixa levar pelos ventos do deserto até terras novas, buscando cavernas como a Sunken Hollow para crescer. Só quem sobrevive e consegue esfolar um Khezu ganha o manto para voltar ao deserto, dominá-lo e pôr os próprios ovos, recomeçando o ciclo; quem não consegue, fica e se reproduz onde está."
+   },
+   "base": "Nerscylla"
+  },
+  {
+   "nome": "Tidal Najarala",
+   "apelido": "Wyvern serpente d'água",
+   "classe": "Wyvern serpente",
+   "jogos": [
+    "mh4u"
+   ],
+   "resumo": "Subespécie do Najarala adaptada ao frio e à água, com carapaça azul, amarela e roxa bem chamativa. Em vez de usar som para estilhaçar as escamas soltas, ele as transforma em refletores para seus jatos aquosos.",
+   "secoes": {
+    "comportamento": "É um predador paciente e ardiloso: espalha pelo território as placas especiais das costas e da cauda, chamadas de Splashers, e cospe bile aquosa mirando nelas para que o jato mude de direção e acerte pontos cegos da presa. As placas soltas repelem água e podem mudar de forma, o que melhora esse efeito de ricochete. No corpo a corpo, mantém o método da espécie base: morde com presas paralisantes e se enrola na vítima para imobilizá-la por constrição.",
+    "curiosidades": "O bico é forte o bastante para perfurar gelo espesso e até rocha. Sob a carapaça, a pele grossa e flexível é valorizada como material para couro de luxo. Hipótese: como as cores desbotam com o cansaço, um indivíduo apagado provavelmente está mais vulnerável e pode ser evitado ou enfrentado com mais segurança.",
+    "habitat": "Vive principalmente em regiões geladas, como a Frozen Seaway, onde consegue nadar em águas muito frias — algo que o Najarala comum, terrestre, não faz. Também há registros em áreas de clima mais ameno, como a Everwood. Suas placas translúcidas, parecidas com cristal, absorvem luz do sol e ajudam a manter o corpo aquecido no ambiente frígido.",
+    "relacoes": "Diferente do Najarala comum, trocou a arma sonora por uma estratégia baseada em água e nas próprias escamas destacáveis. As cores vivas servem ao mesmo tempo como camuflagem no gelo e como aviso para possíveis atacantes. Quando fica exausto, o brilho da carapaça desbota, denunciando seu estado."
+   },
+   "base": "Najarala"
+  },
+  {
+   "nome": "Tigerstripe Zamtrios",
+   "apelido": "Tubarão-tigre",
+   "classe": "Anfíbio",
+   "jogos": [
+    "mh4u"
+   ],
+   "resumo": "Subespécie de deserto do Zamtrios, listrada de laranja e bege, que trocou o gelo por água armazenada e saliva paralisante. Domina o corpo inflável melhor que a espécie base, inchando e desinchando quando quer.",
+   "secoes": {
+    "comportamento": "Embora consiga se enterrar, prefere circular em terra firme, e só a barbatana dorsal aparecendo na areia já deixa caravanas em alerta. Ao contrário do Zamtrios comum, não forma armadura sobre o corpo; em compensação, infla quase instantaneamente ao evaporar a água guardada e usa a forma inchada para rolar e dar saltos esmagadores. Para voltar ao tamanho normal, dispara a água armazenada num jato concentrado, e ainda cospe fluido paralisante produzido em sacos próprios.",
+    "habitat": "Vive em desertos, como as Dunes, passando a maior parte do tempo perto de oásis, onde encontra água com facilidade. O muco que cobre o corpo ajuda a segurar a umidade contra os ventos secos e ainda gruda areia na pele, melhorando a camuflagem. As escamas lisas e a pele elástica da barriga também ajudam a se mover na areia e a reter água.",
+    "relacoes": "Onde o Zamtrios comum usa sacos de gelo e armadura congelada, esta subespécie usa sacos de paralisia e o próprio reservatório de água como arma. Mantém barbatanas e dedos com membranas, úteis para nadar nos oásis. Hipótese: depender dos oásis para beber, reproduzir e recarregar os jatos faz dele um guardião involuntário desses pontos de água no deserto.",
+    "reproducao": "Os oásis são também o local de postura: é neles que ele deposita os ovos, e os filhotes passam a juventude dentro da água. A forma juvenil dessa subespécie, porém, ainda não foi documentada pela Guilda, então não se sabe como ela se compara aos Zamites da espécie base."
+   },
+   "base": "Zamtrios"
+  },
+  {
+   "nome": "Chaotic Gore Magala",
+   "apelido": "Wyvern do eclipse negro",
+   "classe": "Classificação incerta (família Magala)",
+   "jogos": [
+    "mh4u",
+    "mhgu"
+   ],
+   "resumo": "Não é uma espécie nova, e sim um Gore Magala cuja muda para Shagaru Magala foi interrompida no meio do caminho. Preso entre as duas formas, vive em dor constante e ataca praticamente tudo ao redor.",
+   "secoes": {
+    "comportamento": "A metamorfose falhada deixa o corpo se desfazendo continuamente, e a agonia permanente o torna extremamente agressivo e imprevisível. Ele alterna rapidamente entre estados de frenesi e dobra e desdobra as asas ao atacar, como se as duas metades do corpo disputassem o controle. Tem a força bruta de um Shagaru, mas sem o controle de um adulto, o que o torna ainda mais perigoso.",
+    "curiosidades": "Um dos chifres já é o chifre verdadeiro de Shagaru, sempre erguido, enquanto o outro continua sendo a antena do Gore, que só se levanta na fúria — e veias douradas o forçam sem parar, produzindo até um som de rangido. Do lado transformado do rosto há um pequeno olho vermelho, mas não se sabe se ele enxerga por ele. O processo é sempre fatal: sem intervenção, o indivíduo acaba morrendo pela própria instabilidade.",
+    "habitat": "Não tem um território próprio bem definido: foi descoberto originalmente em Heaven's Mount e depois avistado em lugares variados, como Ruined Pinnacle e Shrine Ruins, além de florestas, selvas e ruínas. Como surge onde um Gore Magala tenta mudar sob a influência de um Shagaru, sua presença indica que um Shagaru Magala maduro está ou esteve por perto. Os avistamentos são raros.",
+    "relacoes": "Só pode existir um Shagaru Magala por vez, e o adulto usa sua cepa especial do Vírus da Fúria para impedir que outros Gore Magala amadureçam e o desafiem. Quem tenta mudar mesmo assim fica preso nesta forma intermediária, de modo irreversível. O resultado é um corpo dividido: um lado ainda escuro como o Gore, o outro com escamas douradas de Shagaru irrompendo pela carapaça."
+   },
+   "base": "Gore Magala"
+  },
+  {
+   "nome": "Dah'ren Mohran",
+   "apelido": "Dragão montanha colossal",
+   "classe": "Dragão ancião",
+   "jogos": [
+    "mh4u"
+   ],
+   "resumo": "Dragão ancião gigantesco que nada pelas areias do Grande Deserto como se fossem um mar, parente próximo do Jhen Mohran. Reconhecido pelo único chifre em espiral e pela carapaça avermelhada de minerais oxidados.",
+   "secoes": {
+    "comportamento": "É bem mais agressivo que o primo Jhen Mohran, com ataques frequentes a povoados e navios de areia, e costuma esmagar com o chifre qualquer obstáculo no caminho. Sua chegada a Val Habar exige resposta total da Guilda, com todos os navios-dragão disponíveis. Felizmente, bandos de Remobra costumam precedê-lo e servem de aviso para quem viaja pelo deserto.",
+    "curiosidades": "A cor vermelha profunda vem de metais oxidados aderidos à carapaça, e as escamas polidas pela areia podem brilhar em tom carmesim, como o pôr do sol. Chifres colhidos são usados por humanos como ferramenta de escavação. Existe ainda um esboço antigo de um colosso parecido, mas de cabeça larga e sem chifre, que pode representar outra espécie ainda não confirmada.",
+    "dieta": "Alimenta-se por filtração: abre a bocarra imensa, aspira enormes quantidades de areia e aproveita os micro-organismos e minerais escondidos nela. A areia excedente é comprimida em rocha dentro do corpo e expelida pelos espiráculos das costas, em vários pedaços ou num bloco único. Esse mesmo mecanismo pode virar um sopro destrutivo quando ele se sente ameaçado.",
+    "habitat": "Reina sobre o trecho do Grande Deserto sob jurisdição da Guilda de Val Habar, deslizando sobre a areia e mergulhando nela. O chifre em espiral funciona como uma broca, permitindo escavar mais fundo que o Jhen Mohran e atravessar até rocha dura. Sob a areia, usa ouvidos muito sensíveis para vigiar o que acontece na superfície.",
+    "relacoes": "É parente próximo do Jhen Mohran e compartilha com ele a fama de 'mina viva': minerais raros se acumulam e se incrustam na carapaça ao longo da vida, formando camadas parecidas com rocha sedimentar. Como escava mais fundo, a composição desses minerais difere da do primo. Pequenos navios de areia costumam segui-lo na esperança de minerar suas costas."
+   }
+  },
+  {
+   "nome": "Scarred Yian Garuga",
+   "apelido": "Pássaro lobo negro",
+   "classe": "Wyvern pássaro",
+   "jogos": [
+    "mh4u"
+   ],
+   "resumo": "Não é uma subespécie, e sim um Yian Garuga veterano marcado por batalhas anteriores, com cicatriz no rosto, um olho perdido e parte da orelha arrancada. A experiência o torna mais rápido, preciso e agressivo que um indivíduo comum.",
+   "secoes": {
+    "comportamento": "É ainda mais agressivo que o Yian Garuga comum e ataca quase tudo o que avista. Produz e dispara bolas de fogo mais rápido, inclusive em rajadas no ar, e alterna rapidamente entre combate aéreo e terrestre para confundir o alvo. Essa agilidade, sobretudo voando, parece fruto de anos de prática em lutas mortais.",
+    "curiosidades": "Indivíduos cicatrizados assim aparecem desde os tempos de Monster Hunter Freedom, mas só receberam nome oficial em Monster Hunter World: Iceborne. Junto com o Yian Garuga comum, está entre os maiores wyverns pássaro conhecidos. Hipótese: a perda de um olho pode criar um ponto cego do lado da cicatriz, embora a agressividade dele compense essa fraqueza.",
+    "habitat": "No Novo Mundo, só é encontrado nas Guiding Lands, onde é tratado como monstro temperado e só caçadores veteranos são encarregados de enfrentá-lo. Fora isso, indivíduos com essas marcas já apareciam esporadicamente em outras regiões, mas eram considerados apenas Yian Garuga normais. Hipótese: por ser um sobrevivente de muitos combates, tende a ocupar territórios disputados, onde a experiência conta mais que a força bruta.",
+    "relacoes": "Nas Guiding Lands, trava disputas territoriais ferozes com o Zinogre. Fisicamente, continua sendo um Yian Garuga: escamas roxas resistentes, juba de pelo prateado no pescoço e nas costas e espinhos venenosos na ponta da cauda. A diferença está no histórico do indivíduo, não na espécie."
+   },
+   "base": "Yian Garuga"
   }
  ],
  "note": "A ecologia é uma só por monstro, sem divisão por jogo: cada espécie — e cada variante com diferença ecológica real — tem a própria ficha, ligada à espécie base. Os selos na ficha só mostram em quais jogos o monstro aparece. Os monstros que ainda faltam entram nas atualizações diárias, um lote por vez, com texto conferido: nada de ficha genérica repetida.",
