@@ -23,4 +23,4 @@ create view public.profiles_public as
     from public.profiles
    where status <> 'banned';
 
-grant select on public.profiles_public to anon, authenticated;
+grant select on public.profiles_public to authenticated; -- só logados (v7.15)
