@@ -1,0 +1,2236 @@
+{
+ "versao": 1,
+ "nota": "Mapas e vilas dos jogos do DSanto, com os monstros que vivem em cada lugar. Listas de monstros por mapa juntam as confirmações das fontes citadas em cada ficha; onde a fonte não fecha a lista por rank, a ficha avisa. Nome em português é tradução sugerida, não nome oficial.",
+ "jogos": [
+  {
+   "id": "mhfu",
+   "label": "Monster Hunter Freedom Unite (MHFU)",
+   "vilas": [
+    {
+     "id": "pokke-village",
+     "nome": "Pokke Village",
+     "pt": "Vila Pokke",
+     "jp": "",
+     "romaji": "",
+     "descricao": "Vila nevada aos pés das Montanhas Nevadas e base única do caçador no MHFU. É de lá que partem as missões da anciã e do salão da guilda, e onde ficam casa, fazenda e preparação entre caçadas. O frio do entorno molda a vila, inclusive armaduras feitas para resistir a ele.",
+     "servicos": [
+      "Casa do caçador (cama para salvar, baú de equipamentos)",
+      "Cozinha Felyne (1 a 5 chefs, refeições com bônus; também abriga os Amigatos/Felyne Comrades)",
+      "Salão de reunião/guilda (Gathering Hall) para missões em grupo",
+      "Missões da anciã da vila (Village Elder) e de Nekoht",
+      "Ferreiro/loja de armas e armaduras",
+      "Loja de itens e Peddling Granny (vendedora ambulante)",
+      "Fazenda Pokke (Pokke Farm): plantio, mineração, pesca, insetos, mel e cogumelos, expansível",
+      "Escola de treinamento (Training Hall/School)",
+      "Trenya (Felyne viajante da fazenda, por Pokke Points)"
+     ],
+     "notavel": [],
+     "fontes": [
+      "https://monsterhunter.neoseeker.com/wiki/Pokke",
+      "https://monsterhunter.neoseeker.com/wiki/The_Lay_of_the_Land_(MHFU)",
+      "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/78652/gathering"
+     ],
+     "incerto": false,
+     "notaFonte": ""
+    },
+    {
+     "id": "dondruma-town",
+     "nome": "Dondruma (Town)",
+     "pt": "Dondruma (Cidade)",
+     "jp": "",
+     "romaji": "",
+     "descricao": "Cidade da região de Schrade citada no jogo e defendida em missões especiais, mas NÃO é uma base visitável como Pokke no MHFU. No jogo ela aparece como o mapa de cerco 'Town', alvo de Shen Gaoren. Por isso entra aqui só como registro, e também como mapa na lista de caçada.",
+     "servicos": [],
+     "notavel": [],
+     "fontes": [
+      "https://monsterhunter.neoseeker.com/wiki/The_Lay_of_the_Land_(MHFU)",
+      "https://monsterhunter.fandom.com/wiki/Dundorma",
+      "https://monsterhunter.fandom.com/wiki/Town"
+     ],
+     "incerto": true,
+     "notaFonte": "Fontes divergem na grafia Dondruma (MHF2/MHFU) x Dundorma (MH2/MH4U); não é hub jogável no MHFU."
+    }
+   ],
+   "mapas": [
+    {
+     "id": "snowy-mountains",
+     "nome": "Snowy Mountains",
+     "pt": "Montanhas Nevadas",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "",
+     "tipo": "principal",
+     "descricao": "Cordilheira coberta de neve o ano todo, perto de Pokke, com campos temperados embaixo, lago, cavernas geladas e o topo exposto à nevasca. A fauna é de pelo grosso e adaptada ao frio, de Popo e Anteka a predadores de matilha. No topo há bandeira e pele trocada de Kushala Daora.",
+     "areas": {
+      "total": "8 áreas numeradas + área secreta",
+      "detalhe": [
+       "1: campo aberto com lago ao sul",
+       "2: campo com penhasco para subir",
+       "3: caverna-ninho",
+       "4: caverna em meia-lua, Veggie Elder, mineração e colmeia",
+       "5: caverna longa com várias saídas",
+       "6: enseada nevada aberta",
+       "7: topo de penhasco nevado, acampamento abandonado",
+       "8: topo da montanha"
+      ]
+     },
+     "clima": "Frio: Hot Drink recomendado; nas áreas 6, 7 e 8 o frio é mais forte e o efeito da bebida dura menos (guia cita Cold Elimination (Hi) e expiração acelerada).",
+     "monstrosGrandes": [
+      "Giadrome",
+      "Bulldrome",
+      "Blangonga",
+      "Copper Blangonga",
+      "Khezu",
+      "Red Khezu",
+      "Tigrex",
+      "Kushala Daora",
+      "Rajang"
+     ],
+     "monstrosPequenos": [
+      "Popo",
+      "Anteka",
+      "Giaprey",
+      "Blango",
+      "Bullfango",
+      "Shakalaka",
+      "Vespoid"
+     ],
+     "recursos": [
+      "Mountain Herbs (especialidade local)",
+      "Ice Crystal em pontos de mineração",
+      "Minério (Iron Ore e outros) em várias áreas",
+      "Mel em cavernas",
+      "Insetos à beira do lago (ex.: Carpenterbug)",
+      "Pesca no lago da área 1",
+      "Khezu Whelps perto do topo (item de conta)"
+     ],
+     "notas": [
+      "Veggie Elder na área 4.",
+      "Área 3 é caverna com ninho usado por wyverns; área 8 é o topo da montanha."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Snowy_Mountains",
+      "https://monsterhunter.neoseeker.com/wiki/The_Lay_of_the_Land_(MHFU)",
+      "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/78652/snowy-mountains"
+     ],
+     "incerto": true,
+     "notaFonte": "Rajang/Kushala Daora/Copper Blangonga constam em missões/eventos e tabelas de locais, mas a lista completa por rank não foi fechada nesta pesquisa; conferir variantes antes de publicar como definitiva."
+    },
+    {
+     "id": "jungle",
+     "nome": "Jungle",
+     "pt": "Selva",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "",
+     "tipo": "principal",
+     "descricao": "Costa tropical de praias claras, penhascos e cavernas em volta de um lago, com uma caverna central ampla usada como ninho. O calor e a presa abundante sustentam herbívoros, carapaceons da praia e primatas. Uma ilhazinha ao norte só é alcançável a pé de dia, conforme a maré.",
+     "areas": {
+      "total": "10 áreas numeradas",
+      "detalhe": []
+     },
+     "clima": "Quente/úmido, sem bebida obrigatória confirmada nas fontes; à noite bombas não funcionam nas áreas externas (chuva), Lightning Rod passa a funcionar.",
+     "monstrosGrandes": [
+      "Velocidrome",
+      "Yian Kut-Ku",
+      "Blue Yian Kut-Ku",
+      "Yian Garuga",
+      "Congalala",
+      "Emerald Congalala",
+      "Daimyo Hermitaur",
+      "Plum Daimyo Hermitaur",
+      "Rathian",
+      "Pink Rathian",
+      "Gold Rathian",
+      "Plesioth",
+      "Green Plesioth",
+      "Hypnocatrice",
+      "Nargacuga",
+      "Vespoid Queen",
+      "Bulldrome"
+     ],
+     "monstrosPequenos": [
+      "Kelbi",
+      "Aptonoth",
+      "Mosswine",
+      "Bullfango",
+      "Velociprey",
+      "Conga",
+      "Ceanataur",
+      "Hermitaur",
+      "Melynx",
+      "Great Thunderbug",
+      "Vespoid",
+      "Hornetaur"
+     ],
+     "recursos": [
+      "Special Mushrooms (alvo frequente de missões)",
+      "Mineração na área 1",
+      "Insetos da costa (ex.: Carpenterbug, Royal Rhino)",
+      "Black Pearl na praia (via carapaceons)",
+      "Pesca (ex.: Speartuna perto do acampamento)",
+      "Ovos em ninhos da caverna central"
+     ],
+     "notas": [
+      "Área 10 (ilha) fica inacessível à noite com a subida da água.",
+      "Planejar rota de fuga ao carregar ovo pelos penhascos/terraços."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Jungle",
+      "https://monsterhunter.neoseeker.com/wiki/The_Lay_of_the_Land_(MHFU)",
+      "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/78652/jungle"
+     ],
+     "incerto": true,
+     "notaFonte": "Lista de grandes reúne confirmações de várias fontes (Fandom, Lay of the Land e tabelas de locais do monsterhunterwiki.org); variantes por rank/evento podem variar."
+    },
+    {
+     "id": "old-jungle",
+     "nome": "Old Jungle",
+     "pt": "Selva Antiga",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "",
+     "tipo": "principal",
+     "descricao": "A selva da primeira geração, densa e encharcada, com rios por quase todo lado, ruínas antigas e uma caverna escura e fria com riacho raso. Uma árvore gigantesca com cachoeiras domina parte do mapa. Caçadores usam o lugar há muito tempo, mas o calor úmido e a mata fechada escondem o perigo.",
+     "areas": {
+      "total": "10 áreas numeradas",
+      "detalhe": []
+     },
+     "clima": "Quente e úmido; caverna fria pode pedir Hot Drink (relato do jogo menciona Hot Drink no local).",
+     "monstrosGrandes": [
+      "Daimyo Hermitaur",
+      "Emerald Congalala",
+      "Gypceros",
+      "Hypnocatrice",
+      "Iodrome",
+      "Khezu",
+      "Kirin",
+      "Nargacuga",
+      "Plesioth",
+      "Green Plesioth",
+      "Rathian",
+      "Pink Rathian",
+      "Gold Rathian",
+      "Vespoid Queen",
+      "Yian Kut-Ku"
+     ],
+     "monstrosPequenos": [
+      "Aptonoth",
+      "Bullfango",
+      "Conga",
+      "Felyne",
+      "Giaprey",
+      "Great Thunderbug",
+      "Hornetaur",
+      "Ioprey",
+      "Melynx",
+      "Mosswine",
+      "Remobra",
+      "Velociprey",
+      "Vespoid"
+     ],
+     "recursos": [
+      "Cogumelos (Special/Select Mushroom, Dragon Toadstool)",
+      "Mel e insetos",
+      "Minério e ervas raras na caverna",
+      "Pesca nos rios"
+     ],
+     "notas": [
+      "Não confundir com a Jungle do MH2/MHFU: esta era a 'Jungle' original do MH1."
+     ],
+     "fontes": [
+      "https://monsterhunter.neoseeker.com/wiki/Old_Jungle",
+      "https://monsterhunter.neoseeker.com/wiki/The_Lay_of_the_Land_(MHFU)",
+      "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/78652/old-jungle"
+     ],
+     "incerto": true,
+     "notaFonte": "Lista de grandes vinda do resumo do monsterhunterwiki.org (via espelho) sem separar por rank; Kirin/Vespoid Queen são de missões específicas."
+    },
+    {
+     "id": "desert",
+     "nome": "Desert",
+     "pt": "Deserto",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "",
+     "tipo": "principal",
+     "descricao": "Expansão de areia cercada por cânions de pedra e uma montanha íngreme, com cavernas subterrâneas e um lago escondido sob as rochas. De dia o sol castiga; de noite o frio aperta, e o lago subterrâneo é sempre gelado. É terra de wyverns que nadam na areia e de chifrudos territoriais.",
+     "areas": {
+      "total": "10 áreas numeradas",
+      "detalhe": []
+     },
+     "clima": "Extremo dia/noite: Cool Drink de dia nas áreas de areia aberta; Hot Drink à noite; lago subterrâneo sempre frio.",
+     "monstrosGrandes": [
+      "Gendrome",
+      "Cephadrome",
+      "Daimyo Hermitaur",
+      "Plum Daimyo Hermitaur",
+      "Monoblos",
+      "White Monoblos",
+      "Diablos",
+      "Black Diablos",
+      "Plesioth",
+      "Green Plesioth",
+      "Tigrex",
+      "Copper Blangonga",
+      "Kushala Daora"
+     ],
+     "monstrosPequenos": [
+      "Apceros",
+      "Cephalos",
+      "Ceanataur",
+      "Genprey",
+      "Bullfango",
+      "Vespoid",
+      "Great Thunderbug",
+      "Hermitaur",
+      "Melynx",
+      "Felyne"
+     ],
+     "recursos": [
+      "Cactus Flower, Power Seed, Fire Herb, Tropical Berry",
+      "Minério nas áreas rochosas",
+      "Insetos em áreas com água (ex.: Killer Beetle)",
+      "Pesca no lago subterrâneo/oásis (ex.: Goldenfish)"
+     ],
+     "notas": [
+      "Nas áreas 3 e 7 há pedra/ledges onde Diablos, Monoblos e Tigrex podem prender o chifre/focinho ao investir.",
+      "Cephadrome e Plesioth feridos dormem na área 7 (lago do cânion)."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Desert",
+      "https://monsterhunter.neoseeker.com/wiki/The_Lay_of_the_Land_(MHFU)",
+      "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/78652/desert"
+     ],
+     "incerto": true,
+     "notaFonte": "Kushala Daora/Copper Blangonga/Tigrex aparecem em missões específicas/eventos; lista por rank não fechada."
+    },
+    {
+     "id": "old-desert",
+     "nome": "Old Desert",
+     "pt": "Deserto Antigo",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "",
+     "tipo": "principal",
+     "descricao": "O deserto da primeira geração: cânions altos de pedra e baixadas de areia cercadas por penhascos, com pouca planta e caverninhas ricas em minério. Há oásis, lago subterrâneo ao norte e ninho de herbívoro. Quem manda nas areias são os chifrudos Monoblos e Diablos.",
+     "areas": {
+      "total": "11 áreas numeradas + área secreta (só G-Rank)",
+      "detalhe": []
+     },
+     "clima": "Quente de dia: Cool Drink nas áreas de areia (ex.: área 2); frio à noite pede Hot Drink.",
+     "monstrosGrandes": [
+      "Gendrome",
+      "Cephadrome",
+      "Daimyo Hermitaur",
+      "Plum Daimyo Hermitaur",
+      "Monoblos",
+      "White Monoblos",
+      "Diablos",
+      "Black Diablos",
+      "Plesioth",
+      "Rathian",
+      "Tigrex",
+      "Kushala Daora",
+      "Copper Blangonga"
+     ],
+     "monstrosPequenos": [
+      "Apceros",
+      "Cephalos",
+      "Genprey",
+      "Vespoid",
+      "Felyne",
+      "Melynx",
+      "Remobra"
+     ],
+     "recursos": [
+      "Minério nas cavernas (inclui Ruststone/Ancient Stone em ranks altos)",
+      "Plantas esparsas (Herb, Sap Plant)",
+      "Pesca no lago subterrâneo",
+      "Ovos de herbívoro no ninho da área 8",
+      "Insetos perto do lago"
+     ],
+     "notas": [
+      "Na área 1 há uma saliência onde os chifres de Diablos/Monoblos podem ficar presos.",
+      "Área 3 (oásis) é onde grandes monstros feridos dormem."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Old_Desert",
+      "https://monsterhunter.neoseeker.com/wiki/The_Lay_of_the_Land_(MHFU)",
+      "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/78652/old-desert"
+     ],
+     "incerto": true,
+     "notaFonte": "Variantes/eventos (Kushala, Tigrex, Copper) confirmados em missões, sem fechamento por rank."
+    },
+    {
+     "id": "swamp",
+     "nome": "Swamp",
+     "pt": "Pântano",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "",
+     "tipo": "principal",
+     "descricao": "Faixa estreita de brejo úmido e enevoado, com água parada, juncos, árvores altas e uma rede de cavernas frias ricas em minério e cristais. De dia chove; à noite sobem gases venenosos do chão. A umidade faz cogumelo de todo tipo, e veneno é o tema da fauna.",
+     "areas": {
+      "total": "9 áreas numeradas + área secreta",
+      "detalhe": []
+     },
+     "clima": "Cavernas frias: Hot Drink para não drenar stamina. Dia com chuva: bombas não funcionam fora; Lightning Rod funciona. Noite: poças/gases venenosos.",
+     "monstrosGrandes": [
+      "Bulldrome",
+      "Gendrome",
+      "Iodrome",
+      "Yian Kut-Ku",
+      "Blue Yian Kut-Ku",
+      "Gypceros",
+      "Purple Gypceros",
+      "Congalala",
+      "Emerald Congalala",
+      "Shogun Ceanataur",
+      "Terra Shogun Ceanataur",
+      "Khezu",
+      "Red Khezu",
+      "Gravios",
+      "Black Gravios",
+      "Basarios"
+     ],
+     "monstrosPequenos": [
+      "Kelbi",
+      "Melynx",
+      "Genprey",
+      "Ioprey",
+      "Aptonoth",
+      "Bullfango",
+      "Conga",
+      "Remobra"
+     ],
+     "recursos": [
+      "Cogumelos abundantes (Toadstool, Nitroshroom e outros)",
+      "Minério e cristais nas cavernas (ex.: Light Crystal, Sootstone Ore, Akito Jewel)",
+      "Ossos (ex.: Mystery Bone)"
+     ],
+     "notas": [
+      "Veggie Elder no acampamento base (margem lamacenta).",
+      "Levar antídoto: Ioprey, Gypceros e o próprio chão à noite envenenam."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Swamp",
+      "https://monsterhunter.neoseeker.com/wiki/The_Lay_of_the_Land_(MHFU)",
+      "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/78652/swamp"
+     ],
+     "incerto": true,
+     "notaFonte": "Total de áreas: a geografia do Fandom lista até a área 9 + secreta; algumas fontes contam diferente. Basarios/Terra Shogun sem separação por rank nesta pesquisa."
+    },
+    {
+     "id": "old-swamp",
+     "nome": "Old Swamp",
+     "pt": "Pântano Antigo",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "",
+     "tipo": "principal",
+     "descricao": "O pântano da primeira geração: neblina, lama, capim dourado alto, árvores mortas e cavernas geladas. O ar é frio e o lugar é quieto demais, com predadores que caçam as matilhas de 'prey'. Khezu espreita do teto das cavernas e Rathian domina a parte seca.",
+     "areas": {
+      "total": "11 áreas numeradas",
+      "detalhe": []
+     },
+     "clima": "Frio nas cavernas (Hot Drink recomendado por analogia ao Swamp; fonte direta parcial).",
+     "monstrosGrandes": [
+      "Basarios",
+      "Gendrome",
+      "Gravios",
+      "Black Gravios",
+      "Gypceros",
+      "Purple Gypceros",
+      "Khezu",
+      "Red Khezu",
+      "Kirin",
+      "Nargacuga",
+      "Rathalos",
+      "Azure Rathalos",
+      "Silver Rathalos",
+      "Rathian",
+      "Pink Rathian",
+      "Gold Rathian",
+      "Terra Shogun Ceanataur"
+     ],
+     "monstrosPequenos": [
+      "Aptonoth",
+      "Bullfango",
+      "Genprey",
+      "Giaprey",
+      "Hornetaur",
+      "Ioprey",
+      "Kelbi",
+      "Melynx",
+      "Mosswine",
+      "Velociprey",
+      "Vespoid"
+     ],
+     "recursos": [
+      "Cogumelos",
+      "Minerais nas caverninhas perto do acampamento (ex.: Quartz Ore citado no relato do jogo)"
+     ],
+     "notas": [
+      "Veggie Elder ao sul do acampamento, sem caminho reto até ele."
+     ],
+     "fontes": [
+      "https://monsterhunter.neoseeker.com/wiki/The_Lay_of_the_Land_(MHFU)",
+      "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/78652/swamp"
+     ],
+     "incerto": true,
+     "notaFonte": "Lista de grandes do resumo do monsterhunterwiki.org sem separar por rank; clima/bebida sem fonte direta específica do Old Swamp nesta pesquisa — confirmar antes de afirmar no app."
+    },
+    {
+     "id": "volcano",
+     "nome": "Volcano",
+     "pt": "Vulcão",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "",
+     "tipo": "principal",
+     "descricao": "Vulcão ativo maior e mais hostil que o antigo, com cavernas enegrecidas, rios e lagos de lava e quase nada de vegetação. O calor das cavernas drena a vida e a bebida gelada dura menos. É o reino de Gravios, Basarios e do Lavasioth que salta da lava.",
+     "areas": {
+      "total": "10 áreas numeradas no MHFU (áreas 9 e 10 novas no MHFU, de Lavasioth) + área secreta",
+      "detalhe": []
+     },
+     "clima": "Quente: Cool Drink a partir das cavernas (ex.: área 3 em diante); efeito reduzido pelo calor extremo.",
+     "monstrosGrandes": [
+      "Iodrome",
+      "Yian Kut-Ku",
+      "Basarios",
+      "Gravios",
+      "Black Gravios",
+      "Rathalos",
+      "Azure Rathalos",
+      "Shogun Ceanataur",
+      "Terra Shogun Ceanataur",
+      "Lavasioth",
+      "Teostra",
+      "Lunastra"
+     ],
+     "monstrosPequenos": [
+      "Apceros",
+      "Bullfango",
+      "Ioprey",
+      "Melynx",
+      "Ceanataur",
+      "Vespoid",
+      "Remobra"
+     ],
+     "recursos": [
+      "Minério em abundância (cavernas e boca do vulcão)",
+      "Fire Herb e Tropical Berry",
+      "Insetos (ex.: Hercudrome na base rochosa)",
+      "Ossos nas áreas 9 e 10"
+     ],
+     "notas": [
+      "Acampamento base é uma margem rochosa com barco, como na Jungle.",
+      "Áreas 9 e 10 são lagos de lava de onde o Lavasioth salta."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Volcano",
+      "https://monsterhunter.neoseeker.com/wiki/The_Lay_of_the_Land_(MHFU)",
+      "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/78652/gathering"
+     ],
+     "incerto": true,
+     "notaFonte": "Teostra/Lunastra e variantes constam em tabelas de locais/missões; lista por rank não fechada."
+    },
+    {
+     "id": "old-volcano",
+     "nome": "Old Volcano",
+     "pt": "Vulcão Antigo",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "",
+     "tipo": "principal",
+     "descricao": "O cinturão vulcânico da primeira geração: um vulcão ativo cercado de cânions de pedra, onde a rocha quente matou quase toda a vegetação. Só bicho duro vive aqui, entre cavernas de magma e pontos de mineração por todo lado. Também é onde se coletam Powderstones para a guilda.",
+     "areas": {
+      "total": "8 áreas numeradas + área secreta (só G-Rank)",
+      "detalhe": []
+     },
+     "clima": "Quente: Cool Drink nas cavernas de magma (ex.: área 4); guia cita áreas 6, 7 e 8 exigindo Heat Cancel (Hi).",
+     "monstrosGrandes": [
+      "Iodrome",
+      "Yian Kut-Ku",
+      "Basarios",
+      "Gravios",
+      "Black Gravios",
+      "Azure Rathalos",
+      "Rathalos",
+      "Shogun Ceanataur"
+     ],
+     "monstrosPequenos": [
+      "Apceros",
+      "Ioprey",
+      "Bullfango",
+      "Vespoid",
+      "Ceanataur",
+      "Remobra"
+     ],
+     "recursos": [
+      "Minério em abundância",
+      "Powderstone (item de transporte)",
+      "Pesca escondida na área 4",
+      "Goldenfish na fonte do acampamento (relato do jogo)"
+     ],
+     "notas": [
+      "Pedras instáveis podem desabar com explosões/impactos perto delas."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Old_Volcano",
+      "https://monsterhunter.neoseeker.com/wiki/Old_Volcano",
+      "https://monsterhunter.neoseeker.com/wiki/The_Lay_of_the_Land_(MHFU)",
+      "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/78652/old-volcano"
+     ],
+     "incerto": true,
+     "notaFonte": "Rathalos comum x Azure: fontes citam Azure como típico; confirmar por rank."
+    },
+    {
+     "id": "forest-and-hills",
+     "nome": "Forest and Hills",
+     "pt": "Floresta e Colinas",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "",
+     "tipo": "principal",
+     "descricao": "O primeiro mapa de caçada da série: floresta profunda e escura de um lado, colinas e penhascos claros do outro, com clima temperado. Herbívoros pastam nas alturas e matilhas de Velociprey caçam na mata. Rathalos e Rathian fazem ninho nos penhascos mais altos.",
+     "areas": {
+      "total": "12 áreas numeradas",
+      "detalhe": []
+     },
+     "clima": "Temperado/normal, sem bebida necessária confirmada.",
+     "monstrosGrandes": [
+      "Velocidrome",
+      "Yian Kut-Ku",
+      "Blue Yian Kut-Ku",
+      "Yian Garuga",
+      "Gypceros",
+      "Hypnocatrice",
+      "Rathian",
+      "Pink Rathian",
+      "Gold Rathian",
+      "Rathalos",
+      "Azure Rathalos",
+      "Red Khezu",
+      "King Shakalaka",
+      "Nargacuga",
+      "Rajang",
+      "Chameleos"
+     ],
+     "monstrosPequenos": [
+      "Aptonoth",
+      "Kelbi",
+      "Mosswine",
+      "Velociprey",
+      "Bullfango",
+      "Felyne",
+      "Melynx",
+      "Shakalaka",
+      "Vespoid",
+      "Great Thunderbug"
+     ],
+     "recursos": [
+      "Herb, Blue Mushroom, Paintberry, Needleberry",
+      "Mel em colmeias",
+      "Wyvern Eggs no ninho da caverna",
+      "Pesca"
+     ],
+     "notas": [
+      "Área 5 é o ninho de Rathalos/Rathian, com ossos de presas.",
+      "Toca de Melynx com barris e itens variados.",
+      "Shakalakas podem ser confundidos com cogumelos."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Forest_and_Hills",
+      "https://monsterhunter.neoseeker.com/wiki/The_Lay_of_the_Land_(MHFU)"
+     ],
+     "incerto": true,
+     "notaFonte": "Infobox do Fandom mistura jogos (inclui Frontier); a lista acima filtra só o que faz sentido no MHFU pelas demais fontes — variantes/eventos (Rajang, Chameleos, King Shakalaka) são de missões específicas."
+    },
+    {
+     "id": "great-forest",
+     "nome": "Great Forest",
+     "pt": "Grande Floresta",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "",
+     "tipo": "principal",
+     "descricao": "Floresta tropical densa vinda do Frontier, com cachoeiras, rios, lagos e uma árvore colossal no centro, oca por dentro e com cavernas nas raízes. É a casa de estreia de Nargacuga e Hypnocatrice no MHFU, e de Shakalakas violentos no coração da mata. O topo da árvore é uma arena natural.",
+     "areas": {
+      "total": "8 áreas numeradas + área secreta (topo da árvore)",
+      "detalhe": []
+     },
+     "clima": "Úmido/tropical, sem bebida obrigatória confirmada.",
+     "monstrosGrandes": [
+      "Hypnocatrice",
+      "Nargacuga",
+      "Emerald Congalala",
+      "Congalala",
+      "Yian Garuga",
+      "King Shakalaka",
+      "Bulldrome",
+      "Velocidrome",
+      "Gendrome",
+      "Iodrome"
+     ],
+     "monstrosPequenos": [
+      "Mosswine",
+      "Bullfango",
+      "Conga",
+      "Vespoid",
+      "Genprey",
+      "Velociprey",
+      "Kelbi",
+      "Aptonoth",
+      "Hermitaur",
+      "Melynx",
+      "Great Thunderbug",
+      "Shakalaka"
+     ],
+     "recursos": [
+      "Insetos e plantas da mata",
+      "Pesca nos lagos/rios (ex.: área 2)",
+      "Mel"
+     ],
+     "notas": [
+      "Área 7 é a caverna nas raízes da árvore gigante, ninho/descanso de wyverns.",
+      "Da área secreta no topo cai-se para a área 7.",
+      "Espinas é do Frontier — NÃO aparece no MHFU."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Great_Forest",
+      "https://monsterhunter.neoseeker.com/wiki/Rainforest",
+      "https://monsterhunter.neoseeker.com/wiki/The_Lay_of_the_Land_(MHFU)",
+      "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/78652/great-forest"
+     ],
+     "incerto": true,
+     "notaFonte": "Além de Hypnocatrice/Nargacuga/Emerald Congalala/King Shakalaka/Yian Garuga, os demais grandes são de missões específicas sem fechamento por rank nesta pesquisa."
+    },
+    {
+     "id": "tower",
+     "nome": "Tower",
+     "pt": "Torre",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "",
+     "tipo": "especial",
+     "descricao": "Estrutura colossal em ruínas de uma civilização antiga, furando as nuvens, descoberta na região da Jungle. Cada andar tem salas e formações diferentes, e o topo quebrado é palco de dragões anciões e espécies raras. Remobra e Great Thunderbug infestam o interior.",
+     "areas": {
+      "total": "10 áreas numeradas (formação principal)",
+      "detalhe": []
+     },
+     "clima": "Normal/sem bebida confirmada; vento e altura são o perigo, não temperatura.",
+     "monstrosGrandes": [
+      "Kirin",
+      "Kushala Daora",
+      "Rusted Kushala Daora",
+      "Lunastra",
+      "Teostra",
+      "Rathalos",
+      "Azure Rathalos",
+      "Silver Rathalos",
+      "Rathian",
+      "Pink Rathian",
+      "Gold Rathian",
+      "Old Fatalis",
+      "Yama Tsukami"
+     ],
+     "monstrosPequenos": [
+      "Aptonoth",
+      "Giaprey",
+      "Great Thunderbug",
+      "Remobra",
+      "Shakalaka"
+     ],
+     "recursos": [
+      "Minério e bagas (recursos do infobox)",
+      "Decayed Dragon Scale minerável de peles trocadas de Kushala Daora",
+      "Insetos do interior"
+     ],
+     "notas": [
+      "Área 10 é o topo, luta climática contra ancião/espécie rara.",
+      "Há formações variantes: ver Tower 2 e Tower 3.",
+      "Localização é disputada nas fontes (Jungle x mapa do Velho Mundo)."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Tower",
+      "https://monsterhunter.neoseeker.com/wiki/The_Lay_of_the_Land_(MHFU)",
+      "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/78652/tower"
+     ],
+     "incerto": true,
+     "notaFonte": "Infobox do Fandom mistura jogos; lista filtrada para MHFU. Yama Tsukami é da formação Tower 2; White Fatalis, do topo em missões específicas."
+    },
+    {
+     "id": "tower-2",
+     "nome": "Tower 2",
+     "pt": "Torre 2",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "",
+     "tipo": "especial",
+     "descricao": "Formação encurtada da Torre feita para a luta com Yama Tsukami, com o topo modificado e uma plataforma em U com escadaria. Por dentro, as áreas são mais curtas que na formação principal. Cair do andar da luta custa tempo de subida de volta.",
+     "areas": {
+      "total": "7 áreas numeradas (formação 3, segundo monsterhunterwiki.org)",
+      "detalhe": []
+     },
+     "clima": "Normal/sem bebida confirmada.",
+     "monstrosGrandes": [
+      "Yama Tsukami"
+     ],
+     "monstrosPequenos": [
+      "Remobra",
+      "Great Thunderbug",
+      "Giaprey",
+      "Shakalaka"
+     ],
+     "recursos": [
+      "Coletas do interior da Torre (parcial)"
+     ],
+     "notas": [
+      "Nome 'Tower 2' é como o guia de recursos do MHFU chama esta formação."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Tower",
+      "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/78652/tower"
+     ],
+     "incerto": true,
+     "notaFonte": "Nomenclatura divergente: monsterhunterwiki.org chama de 'Formation 3 (Tower 2)'; o GameFAQs lista Tower, Tower 2 e Tower 3 como mapas de recurso separados. Confirmar a correspondência exata antes de publicar."
+    },
+    {
+     "id": "tower-3",
+     "nome": "Tower 3",
+     "pt": "Torre 3",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "",
+     "tipo": "especial",
+     "descricao": "Terceira formação/mapa de recurso da Torre listado no guia do MHFU, ligada às lutas de topo da estrutura antiga. As fontes consultadas detalham pouco esta formação além das coletas. Tratar como variante da Torre, não como lugar separado no mundo.",
+     "areas": {
+      "total": "Incerto (guia lista ao menos área 1 de coletas)",
+      "detalhe": []
+     },
+     "clima": "Normal/sem bebida confirmada.",
+     "monstrosGrandes": [],
+     "monstrosPequenos": [
+      "Remobra",
+      "Great Thunderbug"
+     ],
+     "recursos": [
+      "Stone, Akito Jewel, Battlefield Jewel, Lapis Lazuli Jewel, Decayed Dragon Scale (área 1, segundo o guia)"
+     ],
+     "notas": [],
+     "fontes": [
+      "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/78652/tower-3",
+      "https://monsterhunter.fandom.com/wiki/Tower"
+     ],
+     "incerto": true,
+     "notaFonte": "Formação mal documentada nas fontes abertas consultadas; monstros grandes não confirmados especificamente para 'Tower 3' — não inventar. Pode corresponder a uma das formações descritas como Tower/Tower 2 em outras fontes."
+    },
+    {
+     "id": "fortress",
+     "nome": "Fortress",
+     "pt": "Fortaleza",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "",
+     "tipo": "especial",
+     "descricao": "Defesa em cânions estreitos que leva a uma fortaleza da guilda em terreno alto, última linha contra wyverns gigantes. Ballista, canhões e o Dragonator de quatro espigões esperam no fim do caminho. Pontes permitem pular nas costas do Lao-Shan Lung ou dentro da carapaça do Shen Gaoren para esculpir.",
+     "areas": {
+      "total": "5 áreas numeradas + acampamento base",
+      "detalhe": [
+       "1 a 4: cânions de aproximação",
+       "5: fortaleza com armas de cerco"
+      ]
+     },
+     "clima": "Normal/sem bebida confirmada.",
+     "monstrosGrandes": [
+      "Lao-Shan Lung",
+      "Ashen Lao-Shan Lung",
+      "Shen Gaoren"
+     ],
+     "monstrosPequenos": [
+      "Ioprey"
+     ],
+     "recursos": [
+      "Cannon S e Ballista S no acampamento/fortaleza"
+     ],
+     "notas": [
+      "Ioprey atrapalham o transporte de Cannon S até os canhões.",
+      "Dragonator exige tempo de recarga e tem alcance curto, mas dano enorme."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Fortress",
+      "https://monsterhunter.neoseeker.com/wiki/The_Lay_of_the_Land_(MHFU)",
+      "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/78652/fortress"
+     ],
+     "incerto": false,
+     "notaFonte": ""
+    },
+    {
+     "id": "town",
+     "nome": "Town",
+     "pt": "Cidade (Dondruma)",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "",
+     "tipo": "especial",
+     "descricao": "As ruas e fortificações de Dondruma, cidade acostumada a ataques de dragões anciões e carapaceons gigantes, com centro de observação de anciões e armas de cerco instaladas. No MHFU é mapa de defesa, não base visitável. Shen Gaoren avança até a fortificação enquanto a cidade revida.",
+     "areas": {
+      "total": "Ao menos 3 áreas numeradas (Shen Gaoren entra na área 3)",
+      "detalhe": []
+     },
+     "clima": "Normal/sem bebida confirmada.",
+     "monstrosGrandes": [
+      "Shen Gaoren",
+      "Rusted Kushala Daora"
+     ],
+     "monstrosPequenos": [],
+     "recursos": [
+      "Munição de ballista/canhão das defesas (parcial)"
+     ],
+     "notas": [
+      "Seis ballistas, o maior número entre os locais (Fandom).",
+      "Yama Tsukami na Town é só MH2/Frontier — NÃO no MHFU."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Town",
+      "https://monsterhunter.neoseeker.com/wiki/The_Lay_of_the_Land_(MHFU)",
+      "https://monsterhunterwiki.org/wiki/Shen_Gaoren_(MHFU)"
+     ],
+     "incerto": true,
+     "notaFonte": "Rusted Kushala Daora consta em tabela de locais como 'Town'; total exato de áreas e pequenos monstros não fechados nesta pesquisa."
+    },
+    {
+     "id": "castle-schrade",
+     "nome": "Castle Schrade",
+     "pt": "Castelo Schrade",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "",
+     "tipo": "especial",
+     "descricao": "Ruínas do castelo do reino de Schrade, destruído numa noite pelo Fatalis há mil anos, sob céu vermelho-sangue e nuvens roxas. É o palco clássico da luta com o Fatalis, com armas de cerco instaladas pela guilda que nem sempre têm o efeito esperado. No MHFU a missão dura 50 minutos e o Fatalis foge faltando 25 se tomar dano suficiente.",
+     "areas": {
+      "total": "2 áreas (1ª e 2ª gerações)",
+      "detalhe": []
+     },
+     "clima": "Normal/sem bebida confirmada; o perigo é o Fatalis.",
+     "monstrosGrandes": [
+      "Fatalis"
+     ],
+     "monstrosPequenos": [],
+     "recursos": [],
+     "notas": [
+      "Ballista, canhão e Dragonator disponíveis, mas podem não ter o efeito usual."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Castle_Schrade",
+      "https://monsterhunter.neoseeker.com/wiki/The_Lay_of_the_Land_(MHFU)"
+     ],
+     "incerto": true,
+     "notaFonte": "Crimson/White Fatalis têm palcos próprios (Battleground/Tower); aqui consta o Fatalis negro."
+    },
+    {
+     "id": "battleground",
+     "nome": "Battleground",
+     "pt": "Campo de Batalha",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "",
+     "tipo": "especial",
+     "descricao": "Arena natural fechada dentro da região vulcânica, parecida com a área 7 do Old Volcano ampliada, feita para duelo um contra um com feras terríveis. Não há cama nem caixa de suprimentos no acampamento, e depois de sair só se volta morrendo ou com Farcaster. A lava ao redor não pode ser alcançada e não causa dano de terreno.",
+     "areas": {
+      "total": "1 área de luta + acampamento base",
+      "detalhe": []
+     },
+     "clima": "Quente visualmente, mas sem dano de terreno da lava confirmado; sem bebida obrigatória confirmada.",
+     "monstrosGrandes": [
+      "Akantor",
+      "Crimson Fatalis",
+      "Kirin"
+     ],
+     "monstrosPequenos": [],
+     "recursos": [
+      "Power Seed e Armor Seed em arbustos vermelhos"
+     ],
+     "notas": [
+      "Tema do Fatalis toca também na luta com Kirin aqui."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Battleground",
+      "https://monsterhunter.neoseeker.com/wiki/Battlefield",
+      "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/78652/battleground"
+     ],
+     "incerto": true,
+     "notaFonte": "Kirin consta na nota do Fandom; confirmar missões específicas."
+    },
+    {
+     "id": "snowy-mountains-peak",
+     "nome": "Snowy Mountains Peak",
+     "pt": "Pico das Montanhas Nevadas",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "",
+     "tipo": "especial",
+     "descricao": "Setor mais alto das Montanhas Nevadas, sob nevasca constante, com um lago congelado coberto de neve. Só um monstro mora aqui: o Ukanlos, que perfura gelo e pedra com facilidade. É um mapa de duelo final, não de exploração.",
+     "areas": {
+      "total": "1 área de luta",
+      "detalhe": []
+     },
+     "clima": "Frio extremo/nevasca; bebida quente recomendada por contexto, sem confirmação direta nesta pesquisa.",
+     "monstrosGrandes": [
+      "Ukanlos"
+     ],
+     "monstrosPequenos": [],
+     "recursos": [],
+     "notas": [
+      "Estreou no próprio MHFU."
+     ],
+     "fontes": [
+      "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/78652/gathering"
+     ],
+     "incerto": true,
+     "notaFonte": "Fonte direta aberta foi o índice do guia do MHFU + resumo de busca do monsterhunterwiki.org; clima/bebida e coletas sem confirmação direta."
+    },
+    {
+     "id": "arena",
+     "nome": "Arena",
+     "pt": "Arena",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "",
+     "tipo": "arena",
+     "descricao": "Arena de treinamento e desafio onde monstros capturados são enfrentados em condições controladas, com equipamento definido pela missão. Não é habitat natural: quem aparece depende da missão de treinamento/desafio. Serve para aprender armas e monstros sem o mapa aberto.",
+     "areas": {
+      "total": "1 área de luta",
+      "detalhe": []
+     },
+     "clima": "Normal.",
+     "monstrosGrandes": [],
+     "monstrosPequenos": [],
+     "recursos": [],
+     "notas": [
+      "Monstros variam por missão de treinamento/desafio — não listar como fauna do lugar."
+     ],
+     "fontes": [
+      "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/78652/gathering"
+     ],
+     "incerto": true,
+     "notaFonte": "Lista de monstros propositalmente vazia: depende da missão; exemplos de eventos existem, mas não fecham uma 'fauna'."
+    },
+    {
+     "id": "great-arena",
+     "nome": "Great Arena",
+     "pt": "Grande Arena",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "",
+     "tipo": "arena",
+     "descricao": "Arena maior para lutas contra monstros capturados e restaurados, por treinamento ou entretenimento de patrocinadores. Tem parede sul rachada minerável, planta com Mega Potions, pontos de coleta e uma saliência com pedras onde Tigrex/Diablos podem prender presas/chifres ao investir. Missões de evento colocam vários grandes em sequência aqui.",
+     "areas": {
+      "total": "1 área de luta",
+      "detalhe": []
+     },
+     "clima": "Normal.",
+     "monstrosGrandes": [],
+     "monstrosPequenos": [],
+     "recursos": [
+      "Mineração na parede sul rachada (ex.: Unknown Skull)",
+      "Mega Potion na planta perto da entrada"
+     ],
+     "notas": [
+      "Exemplos confirmados em eventos do MHFU: Rajang (em dupla), Nargacuga, Tigrex, Black Gravios, Black Diablos, Congalala, Rathian, Shogun Ceanataur — depende da missão."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Great_Arena",
+      "https://monsterhunter.fandom.com/wiki/MHFU_Download_List"
+     ],
+     "incerto": true,
+     "notaFonte": "Monstros dependem da missão/evento; exemplos nas notas, sem lista fechada."
+    },
+    {
+     "id": "moat-arena",
+     "nome": "Moat Arena",
+     "pt": "Arena do Fosso",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "",
+     "tipo": "arena",
+     "descricao": "Arena cercada por água/fosso usada em missões de desafio e eventos com vários monstros grandes em sequência. Como as outras arenas, não é habitat: o elenco muda conforme a missão. O fosso limita o espaço de fuga e força o confronto.",
+     "areas": {
+      "total": "1 área de luta",
+      "detalhe": []
+     },
+     "clima": "Normal.",
+     "monstrosGrandes": [],
+     "monstrosPequenos": [],
+     "recursos": [],
+     "notas": [
+      "Exemplos confirmados em eventos do MHFU: Plesioth, Gravios, Blangonga, Khezu, Green Plesioth, Red Khezu, Emerald Congalala, Terra Shogun Ceanataur — depende da missão."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/MHFU_Download_List",
+      "https://gamefaqs.gamespot.com/psp/943356-monster-hunter-freedom-unite/faqs/78652/gathering"
+     ],
+     "incerto": true,
+     "notaFonte": "Descrição física e coletas sem fonte direta detalhada nesta pesquisa; monstros só como exemplos de evento."
+    }
+   ],
+   "avisos": [
+    "Arctic Ridge NÃO é nome do MHFU: é o remake/renomeação das Snowy Mountains em Monster Hunter Generations; no MHFU usa-se Snowy Mountains e Snowy Mountains Peak.",
+    "Lista de 22 locais de recurso/caçada conforme o guia de MHFU do GameFAQs (ryin77); inclui arenas e locais especiais de cerco, marcados no campo tipo quando aplicável nas notas.",
+    "Textos em pt-BR são próprios, resumidos das fontes; nenhum trecho de wiki foi copiado literalmente.",
+    "Listas de monstros grandes focam espécies confirmadas nas fontes consultadas; variantes raras/evento podem faltar onde marcado incerto."
+   ]
+  },
+  {
+   "id": "mhf",
+   "label": "Monster Hunter Freedom (MHF1)",
+   "vilas": [
+    {
+     "id": "kokoto-village",
+     "nome": "Kokoto Village",
+     "pt": "Vila Kokoto",
+     "jp": "",
+     "romaji": "",
+     "descricao": "Pequena vila rural cercada de cerejeiras, colada na Forest and Hills, e a única base do MHF1. É de onde o caçador sai para tudo: missões da vila com o chefe, missões da Guilda no salão local e treino na escola. Atrás da casa do caçador fica fincada a espada do herói da vila, que só sai da pedra depois de derrotar um Rathalos.",
+     "servicos": [
+      "Casa do caçador: baú de itens, troca de equipamento, salvar dormindo e, no MHF1, a cozinha dos Felynes (Felyne Kitchen) nos fundos",
+      "Loja de itens, com estoque que cresce ao liberar novas faixas de dificuldade",
+      "Ferreiro/loja de equipamentos: comprar e forjar armas e armaduras com materiais e partes de monstros",
+      "Gathering Hall: salão da Guilda dentro da própria vila, para missões da Guilda em grupo local e missões de tesouro",
+      "Training School: escola de treinamento com missões de regras e equipamentos fixos",
+      "Kokoto Farm: fazenda ao lado da vila para coletar minérios, insetos, peixes e ervas entre missões, expansível com Kokoto Points",
+      "Mercadores ambulantes (incl. a velhinha da mochila gigante) com itens e materiais rotativos"
+     ],
+     "notavel": [
+      "O chefe da vila entrega as missões offline e ensina o básico nas primeiras. A fazenda e a cozinha dos Felynes são novidades do Freedom em relação ao MH1 de PS2."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Kokoto_Village",
+      "https://www.monsterhunterwiki.org/wiki/Monster_Hunter_Freedom"
+     ],
+     "incerto": false,
+     "notaFonte": ""
+    }
+   ],
+   "mapas": [
+    {
+     "id": "forest-and-hills",
+     "nome": "Forest and Hills",
+     "pt": "Floresta e Colinas",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "Forest and Hills (depois Verdant Hills no MHGen)",
+     "tipo": "principal",
+     "descricao": "O mapa inicial da série, vizinho de Kokoto: campos de grama e colinas de um lado, mata fechada e penhascos altos do outro, com rio, cachoeira e uma caverna de ninho no alto. O clima é ameno e a vegetação farta sustenta herbívoros e as matilhas de Velociprey. Parece seguro para novato, mas os penhascos são território de Rathalos e Rathian.",
+     "areas": {
+      "total": "12 áreas numeradas",
+      "detalhe": [
+       "Acampamento base numa enseada da mata, com ponto de pesca atrás da barraca",
+       "Áreas 1-3: campos e planaltos gramados com Aptonoth, Kelbi e Velociprey",
+       "Área 4: colina alta com vista para campos e mata, passagem comum dos Rath",
+       "Área 5: caverna seca com ninho e ovos de wyvern, onde monstros grandes feridos vão dormir",
+       "Áreas 6-10: penhascos escaláveis, mata e pontos de coleta (mel nas áreas 7 e 9)",
+       "Área 11: rio/cachoeira isolada com pesca e mineração",
+       "Área 12: canto alto com insetos, ossos e barris"
+      ]
+     },
+     "clima": "normal/ameno",
+     "monstrosGrandes": [
+      "Velocidrome",
+      "Yian Kut-Ku",
+      "Blue Yian Kut-Ku",
+      "Gypceros",
+      "Rathalos",
+      "Azure Rathalos",
+      "Rathian",
+      "Pink Rathian",
+      "Yian Garuga"
+     ],
+     "monstrosPequenos": [
+      "Aptonoth",
+      "Kelbi",
+      "Mosswine",
+      "Velociprey",
+      "Vespoid",
+      "Felyne",
+      "Melynx",
+      "Bullfango",
+      "Shakalaka"
+     ],
+     "recursos": [
+      "Herb e Blue Mushroom em abundância",
+      "Honey nos favos das áreas 7 e 9",
+      "Paintberry, Huskberry e Needleberry (úteis para atiradores)",
+      "Mineração nas áreas 5, 6 e 11 (Iron Ore, Machalite Ore, Earth Crystal)",
+      "Pesca no acampamento e na área 11"
+     ],
+     "notas": [
+      "Mapa de estreia do caçador: a revista do jogo o recomenda para se acostumar com a vida de caçador.",
+      "Rathalos/Rathian circulam voando entre as áreas altas (9, 10, 5, 6, 4, 3) e dormem no ninho da área 5.",
+      "O Yian Garuga é o encontro especial deste mapa no MHF1 (missão urgente do chefe da vila)."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Forest_and_Hills",
+      "https://monsterhunter.fandom.com/wiki/About_the_Forest_and_Hills(MHF1_info)"
+     ],
+     "incerto": true,
+     "notaFonte": "Áreas (12) e recursos confirmados na Fandom; a lista de grandes mistura jogos (Chameleos, por exemplo, é de jogos posteriores e foi excluído). Blue Yian Kut-Ku, Azure Rathalos e Pink Rathian existem no MHF1, mas a presença de cada subespécie neste mapa específico não foi confirmada numa fonte exclusiva do MHF1."
+    },
+    {
+     "id": "jungle",
+     "nome": "Jungle",
+     "pt": "Selva",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "Old Jungle (MHFU em diante)",
+     "tipo": "principal",
+     "descricao": "Selva úmida e fechada, de árvores tropicais baixas, cipós e rios cortando o mapa inteiro, com uma árvore gigante de cachoeiras e cavernas escuras de água rasa e gelada. A visibilidade é ruim no meio da vegetação. Os rios são do Plesioth; a terra firme, da Rathian e dos wyverns-pássaro.",
+     "areas": {
+      "total": "10 áreas numeradas",
+      "detalhe": [
+       "Acampamento base num penhasco, com vista para a selva e cachoeiras ao fundo",
+       "Áreas 1-2: mata densa entre penhascos, com Aptonoth e Mosswine",
+       "Área 3: margem de rio largo onde o Plesioth nada",
+       "Área 4: caverna em L com pontos de mineração",
+       "Área 5: clareira segura com o ancião vendedor (Veggie Elder)",
+       "Área 6: ninho de wyvern no alto dos penhascos, com ovos",
+       "Áreas 7-9: continuação do rio e caverna grande com cachoeiras e água no tornozelo",
+       "Área 10: fundo do mapa, com mineração e pesca"
+      ]
+     },
+     "clima": "normal na superfície; cavernas frias · bebida: Hot Drink nas cavernas frias (a revista do jogo avisa que a temperatura das cavernas é bem baixa por causa da água subterrânea)",
+     "monstrosGrandes": [
+      "Yian Kut-Ku",
+      "Gypceros",
+      "Purple Gypceros",
+      "Khezu",
+      "Red Khezu",
+      "Plesioth",
+      "Green Plesioth",
+      "Rathian",
+      "Pink Rathian",
+      "Kirin"
+     ],
+     "monstrosPequenos": [
+      "Aptonoth",
+      "Kelbi",
+      "Mosswine",
+      "Bullfango",
+      "Velociprey",
+      "Ioprey",
+      "Vespoid",
+      "Hornetaur",
+      "Felyne",
+      "Melynx"
+     ],
+     "recursos": [
+      "Muitos pontos de cogumelos (Blue Mushroom, Special Mushroom, Dragon Toadstool)",
+      "Insetos: Flashbug, Thunderbug, Godbug, King Scarab",
+      "Honey na área 2",
+      "Mineração nas áreas 4, 9 e 10 (Iron Ore, Machalite Ore, Dragonite Ore em rank alto)",
+      "Pesca nos rios (áreas 3, 7, 9 e 10)"
+     ],
+     "notas": [
+      "Não confundir com a Jungle da 2ª geração (praia perto de Jumbo/Pokke): esta é a selva original, renomeada Old Jungle no MHFU.",
+      "Plesioth pode ser fisgado com Frog quando está na água e ainda não engajou em luta."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Old_Jungle",
+      "https://monsterhunterwiki.org/index.php?title=Old_Jungle&oldid=233734"
+     ],
+     "incerto": true,
+     "notaFonte": "Áreas (10), geografia e recursos da Fandom/monsterhunterwiki.org, mas as listas de monstros dessas páginas somam todos os jogos (Daimyo Hermitaur, Nargacuga, Vespoid Queen etc. não são do MHF1 e foram excluídos). Subespécies (Purple Gypceros, Red Khezu, Green Plesioth, Pink Rathian) e Kirin neste mapa: plausíveis pelo elenco do MHF1, sem confirmação em fonte exclusiva do jogo."
+    },
+    {
+     "id": "desert",
+     "nome": "Desert",
+     "pt": "Deserto",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "Old Desert (MHFU), depois Dunes (MH4U)",
+     "tipo": "principal",
+     "descricao": "Campo de pedra e areia cercado de montanhas, sob um sol que drena a vida de quem fica nas dunas abertas. Entre os paredões há cavernas frescas, um lago escondido e até uma moradia de Felynes escavada na rocha. É a casa dos wyverns de chifre, Monoblos e Diablos, e dos Cephalos que nadam na areia.",
+     "areas": {
+      "total": "11 áreas numeradas",
+      "detalhe": [
+       "Acampamento base no meio de um penhasco, entre a areia e a pedra",
+       "Áreas 1, 4 e 10: platôs de pedra cercados de paredões, bons para lutar, com bordas altas para atiradores",
+       "Áreas 2 e 7: dunas abertas de calor que drena HP, com Cephalos na areia",
+       "Área 3: areia com poço de água na sombra; sem dreno de calor, é onde wyverns feridos descansam",
+       "Área 5: lago frio onde o Plesioth aparece; o frio acelera a queda do HP máximo",
+       "Áreas 6, 8 e 9: cavernas frescas (mineração, ninho de Apceros com ovos e lagoa de pesca)",
+       "Área 11: moradia dos Felynes na rocha, com barris e coleta rara"
+      ]
+     },
+     "clima": "quente nas dunas (áreas 2 e 7); frio no lago da área 5 · bebida: Cool Drink para as dunas; a revista do jogo chama a bebida de indispensável no deserto",
+     "monstrosGrandes": [
+      "Gendrome",
+      "Cephadrome",
+      "Plesioth",
+      "Rathian",
+      "Monoblos",
+      "White Monoblos",
+      "Diablos",
+      "Black Diablos"
+     ],
+     "monstrosPequenos": [
+      "Apceros",
+      "Genprey",
+      "Ioprey",
+      "Velociprey",
+      "Cephalos",
+      "Vespoid",
+      "Hornetaur",
+      "Felyne",
+      "Melynx"
+     ],
+     "recursos": [
+      "Cactus Flower, que a revista do jogo diz só existir no deserto (com chance rara de King Cactus)",
+      "Power Seed e Fire Herb",
+      "Ice Crystal na caverna da área 6 (ingrediente do Cool Drink com Bitterbug)",
+      "King Scarab na área 11",
+      "Pesca nas áreas 4 e 9"
+     ],
+     "notas": [
+      "Monoblos/Diablos que investem contra as bordas altas das áreas 1 e 10 prendem o chifre na pedra, abrindo chance de quebrar o chifre e cortar a cauda.",
+      "Cephalos nadam em rota fixa quadrada nas dunas; esperar na virada facilita tirá-los da areia.",
+      "Missões de carregar ovo usam os ovos de Apceros da área 8."
+     ],
+     "fontes": [
+      "https://mh.mtwildwood.net/mhf/maps/desert/",
+      "https://monsterhunter.fandom.com/wiki/Old_Desert",
+      "https://monsterhunter.fandom.com/wiki/MHF1:_Hunting_Life_Magazine"
+     ],
+     "incerto": true,
+     "notaFonte": "Mapa mais bem documentado: uma wiki dedicada ao MHF1 (mh.mtwildwood.net), baseada no guia oficial japonês, confirma áreas, clima e os grandes Gendrome, Rathian, Plesioth, Cephadrome, Monoblos e Diablos. White Monoblos e Black Diablos existem no MHF1, mas não aparecem nessa lista específica; incluídos com ressalva."
+    },
+    {
+     "id": "swamp",
+     "nome": "Swamp",
+     "pt": "Pântano",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "Old Swamp (MHFU em diante)",
+     "tipo": "principal",
+     "descricao": "Faixa estreita de brejo úmido envolta em névoa, com capim alto dourado, árvores mortas e lama onde nem armadilha de buraco se firma. As cavernas são geladas, mas guardam cristais e minério, o que atrai caçadores mesmo com o frio comendo a stamina. No noroeste ouve-se trovão de tempestade distante.",
+     "areas": {
+      "total": "11 áreas numeradas",
+      "detalhe": [
+       "Acampamento base com riozinho e pesca atrás da barraca",
+       "Área 1: cantinho de coletas, onde o Veggie Elder às vezes aparece",
+       "Áreas 2-4: mata e campo de juncos com herbívoros e névoa mais espessa",
+       "Áreas 5-6: brejos afundados com poças; não dá para armar Pitfall Trap",
+       "Área 7: caverna pequena de cristais rosados mineráveis e lagoa de pesca; é a única área onde o Basarios luta neste mapa",
+       "Áreas 8-11: cavernas frias de mineração e coletas de cogumelos e insetos"
+      ]
+     },
+     "clima": "frio nas cavernas; superfície úmida e enevoada · bebida: Hot Drink para as cavernas geladas",
+     "monstrosGrandes": [
+      "Gendrome",
+      "Gypceros",
+      "Purple Gypceros",
+      "Khezu",
+      "Red Khezu",
+      "Rathian",
+      "Pink Rathian",
+      "Rathalos",
+      "Azure Rathalos",
+      "Basarios",
+      "Gravios",
+      "Black Gravios"
+     ],
+     "monstrosPequenos": [
+      "Aptonoth",
+      "Kelbi",
+      "Bullfango",
+      "Velociprey",
+      "Genprey",
+      "Ioprey",
+      "Vespoid",
+      "Hornetaur",
+      "Felyne",
+      "Melynx"
+     ],
+     "recursos": [
+      "Mineração forte nas cavernas (Iron Ore, Machalite Ore, Dragonite Ore, Earth Crystal)",
+      "Cogumelos de todo tipo: Blue Mushroom, Toadstool, Nitroshroom, Special Mushroom",
+      "Insetos: Flashbug, Thunderbug, Godbug, King Scarab",
+      "Pesca no acampamento e na área 7"
+     ],
+     "notas": [
+      "A lama das áreas 5 e 6 impede Pitfall Trap; planeje a captura em outro lugar.",
+      "Khezu gosta dos tetos das cavernas frias; Rathian manda na parte aberta do brejo.",
+      "A revista do jogo alerta para manadas de Bullfango e wyverns vindos do vulcão que entram no pântano."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Old_Swamp",
+      "https://monsterhunter.fandom.com/wiki/MHF1:_Hunting_Life_Magazine"
+     ],
+     "incerto": true,
+     "notaFonte": "Divergência de fonte: a página da Fandom diz que a área 7 exige Cold Drink, mas caverna gelada pede Hot Drink (e a revista do próprio MHF1 fala em stamina drenada pelo frio das cavernas); registrado Hot Drink. Lista de grandes filtrada das wikis gerais (Nargacuga, Kirin e variantes douradas/prateadas de jogos posteriores foram excluídos); subespécies sem confirmação exclusiva do MHF1 neste mapa."
+    },
+    {
+     "id": "volcano",
+     "nome": "Volcano",
+     "pt": "Vulcão",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "Old Volcano (MHFU em diante), também chamado Volcanic Belt",
+     "tipo": "principal",
+     "descricao": "Vulcão ativo e arredores de pedra: o caçador começa no pé da montanha, atravessa cavernas de magma e sobe até a borda da cratera. Quase não há vegetação, então erva e inseto são escassos, mas o minério é absurdamente farto. Só criatura resistente vive aqui, e algumas pedras explodem se forem danificadas.",
+     "areas": {
+      "total": "8 áreas numeradas",
+      "detalhe": [
+       "Acampamento base num cânion de pedra, com pesca atrás da barraca",
+       "Áreas 1-3: cânions e platôs do pé da montanha, com pedras explosivas nas áreas 2 e 3; no MHF1 o Basarios só luta na área 2",
+       "Área 4: caverna vulcânica gigante com magma dos dois lados, mineração e um ponto escondido de pesca na lava",
+       "Área 5: caverna menor com lava",
+       "Áreas 6-7: caminhos estreitos em volta de lagos de lava, com círculos de pedra de coleta",
+       "Área 8: pico, na borda da cratera, com 3 pontos de mineração e as Powderstones no fundo"
+      ]
+     },
+     "clima": "quente nas áreas de lava (principalmente 4 em diante, pior no pico) · bebida: Cool Drink",
+     "monstrosGrandes": [
+      "Iodrome",
+      "Yian Kut-Ku",
+      "Blue Yian Kut-Ku",
+      "Basarios",
+      "Gravios",
+      "Black Gravios",
+      "Rathalos",
+      "Azure Rathalos"
+     ],
+     "monstrosPequenos": [
+      "Apceros",
+      "Bullfango",
+      "Ioprey",
+      "Vespoid",
+      "Felyne",
+      "Melynx"
+     ],
+     "recursos": [
+      "Mineração em quase tudo: Iron Ore, Earth Crystal, Machalite Ore, Dragonite Ore, Firestone",
+      "Powderstone no pico (área 8), para missões de transporte da Guilda",
+      "Fire Herb e Hot Pepper nas áreas altas",
+      "Ruststone minerável no pico"
+     ],
+     "notas": [
+      "As pedras grandes das áreas 2 e 3 explodem com força de Large Barrel Bomb se forem atingidas, e podem ser usadas contra os monstros.",
+      "Gravios troca de área mergulhando na lava, não voando.",
+      "Powderstone se carrega como ovo e explode ao cair, machucando quem estiver perto.",
+      "Melhor mapa para farmar Earth Crystal e minérios em geral, segundo a Fandom."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Old_Volcano",
+      "https://monsterhunter.fandom.com/wiki/MHF1:_Hunting_Life_Magazine"
+     ],
+     "incerto": true,
+     "notaFonte": "Geografia, clima e recursos confirmados na Fandom (que cita Basarios, Gravios, Azure Rathalos, Yian Kut-Ku e Iodrome; Shogun Ceanataur citado lá é de jogos posteriores e foi excluído). Blue Yian Kut-Ku, Black Gravios e Rathalos comum incluídos pelo elenco do MHF1, sem confirmação exclusiva neste mapa."
+    },
+    {
+     "id": "fortress",
+     "nome": "Fortress",
+     "pt": "Fortaleza",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "Fortress",
+     "tipo": "especial",
+     "descricao": "Não é um bioma, é uma linha de defesa: um cânion estreito e enevoado que termina numa muralha armada com balistas, canhões e um Dragonator. Foi construída para barrar o Lao-Shan Lung, o dragão ancião colossal que atravessa o cânion rumo às povoações. A luta é uma defesa em etapas, área após área, até o portão final.",
+     "areas": {
+      "total": "6 áreas numeradas",
+      "detalhe": [
+       "Acampamento base com munição de canhão (Cannon S) e balista (Ballista S)",
+       "Áreas 1-4: cânion de avanço do monstro, com pontes de onde dá para pular nas costas do Lao-Shan Lung e esculpir",
+       "Área final: muralha e portão com balistas, canhões e o Dragonator de quatro espigões"
+      ]
+     },
+     "clima": "normal/enevoado",
+     "monstrosGrandes": [
+      "Lao-Shan Lung",
+      "Ashen Lao-Shan Lung"
+     ],
+     "monstrosPequenos": [
+      "Ioprey"
+     ],
+     "recursos": [
+      "Cannon S e Ballista S no acampamento base (munição das armas da fortaleza)"
+     ],
+     "notas": [
+      "Shen Gaoren também luta aqui, mas só a partir do MH2; no MHF1 a Fortaleza é só do Lao-Shan Lung e sua variante Ashen.",
+      "Os Ioprey atrapalham quem carrega munição de canhão e renascem poucas vezes; vale limpá-los antes.",
+      "Lao-Shan Lung só pode ser morto na área final; antes disso, no máximo é repelido."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Fortress",
+      "https://www.monsterhunterwiki.org/index.php?title=Fortress&diff=263978&oldid=237266"
+     ],
+     "incerto": true,
+     "notaFonte": "monsterhunterwiki.org conta 6 áreas na versão 1ª/2ª geração; a numeração exata (se o acampamento entra na conta) varia entre fontes, por isso o detalhe por área ficou resumido. Ashen Lao-Shan Lung existe no MHF1; a confirmação dele especificamente na Fortaleza vem das listas gerais do mapa."
+    },
+    {
+     "id": "castle-schrade",
+     "nome": "Castle Schrade",
+     "pt": "Castelo Schrade",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "Castle Schrade",
+     "tipo": "especial",
+     "descricao": "Ruínas do castelo do reino de Schrade, destruído numa única noite pelo dragão negro Fatalis segundo a lenda de mil anos atrás. O céu é vermelho-sangue com nuvens roxas, e a arena são os pátios vazios do castelo, defendidos por balistas, canhões, portão e Dragonator. É o palco exclusivo da luta contra o Fatalis.",
+     "areas": {
+      "total": "2 áreas numeradas",
+      "detalhe": [
+       "Acampamento base",
+       "Dois pátios do castelo separados pelo portão (Castle Gate); com o portão fechado, só um pátio fica acessível"
+      ]
+     },
+     "clima": "normal (céu avermelhado permanente)",
+     "monstrosGrandes": [
+      "Fatalis"
+     ],
+     "monstrosPequenos": [],
+     "recursos": [],
+     "notas": [
+      "No MH1/MHF1 a missão do Fatalis tinha quatro versões conforme a taxa paga (1600z a 2800z): quanto maior a taxa, mais armas do castelo ficam disponíveis (balistas, portão, canhões e Dragonator). Completar uma versão completava todas.",
+      "White Fatalis só luta aqui em jogos bem posteriores (MH4U/MHGU); no MHF1 é só o Fatalis negro."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Castle_Schrade"
+     ],
+     "incerto": false,
+     "notaFonte": "Seção MH1/MHF1 da Fandom confirma as quatro taxas e as armas liberadas. Número de áreas registrado como 2 pátios + acampamento, sem numeração oficial confirmada."
+    },
+    {
+     "id": "battleground",
+     "nome": "Battleground",
+     "pt": "Campo de Batalha",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "Battleground",
+     "tipo": "especial",
+     "descricao": "Espaço aberto e árido cercado de lava, parecido com a área 7 do Volcano, feito para duelo um contra um contra fera das mais perigosas. Não há cama nem caixa de suprimentos no ponto de partida, e depois de descer para a arena não dá para voltar sem desmaiar ou usar Farcaster. É onde o Crimson Fatalis é enfrentado.",
+     "areas": {
+      "total": "1 áreas numeradas",
+      "detalhe": [
+       "Ponto de partida elevado, sem cama nem caixa de suprimentos",
+       "Área 1: arena única cercada de lava que não pode ser alcançada (sem dano de terreno)"
+      ]
+     },
+     "clima": "normal (lava só no cenário, sem dreno confirmado)",
+     "monstrosGrandes": [
+      "Crimson Fatalis",
+      "Kirin"
+     ],
+     "monstrosPequenos": [],
+     "recursos": [
+      "Arbustos vermelhos de coleta com Power Seed e Armor Seed"
+     ],
+     "notas": [
+      "Introduzido no Monster Hunter G e presente no MHF1 como um dos 8 mapas.",
+      "Akantor também luta aqui, mas só em jogos posteriores; no MHF1 os nomes ligados ao mapa são Crimson Fatalis e Kirin.",
+      "Contra o Kirin aqui toca o tema do Fatalis, pois o Kirin não tem tema próprio."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Battleground"
+     ],
+     "incerto": true,
+     "notaFonte": "A Fandom descreve o mapa de forma geral (Crimson Fatalis e Akantor); Kirin neste mapa é citado na nota do tema musical. A confirmação de que no MHF1 o Kirin é enfrentado aqui (e não só na Jungle) não veio de fonte exclusiva do jogo."
+    },
+    {
+     "id": "great-arena",
+     "nome": "Great Arena",
+     "pt": "Grande Arena",
+     "jp": "",
+     "romaji": "",
+     "nomePosterior": "Great Arena",
+     "tipo": "arena",
+     "descricao": "Coliseu fechado onde monstros capturados, já recuperados, são soltos para lutas marcadas: treinamento de caçadores novos e espetáculo para patrocinadores. Não é um lugar de coleta nem de exploração; é uma arena única de combate, com uma borda alta numa parede e a parede sul rachada para minerar. No MHF1 ela tem textura própria, diferente das versões seguintes, mas o mesmo formato.",
+     "areas": {
+      "total": "1 áreas numeradas",
+      "detalhe": [
+       "Acampamento de entrada",
+       "Área 1: arena única, com borda escalável, planta de coleta e parede sul minerável"
+      ]
+     },
+     "clima": "normal",
+     "monstrosGrandes": [],
+     "monstrosPequenos": [],
+     "recursos": [
+      "Parede sul rachada minerável (Iron Ore, Machalite Ore, Earth Crystal)",
+      "Herb, Sap Plant, Cactus Flower, Power Seed, Whetstone",
+      "Planta ao lado da entrada com até 3 Mega Potions",
+      "Pontos de coleta com Sm Barrel-Bomb e Prtbl Shock Trap conforme o tipo de missão"
+     ],
+     "notas": [
+      "Os monstros variam conforme a missão de treinamento/desafio; por isso a lista de grandes ficou vazia em vez de inventar um elenco fixo.",
+      "Nas bordas há pedras onde wyverns que investem (como Diablos) prendem chifres/presas.",
+      "Além da Great Arena existe a Arena menor no MHF1 (capturas da Fandom mostram as duas); ela não foi detalhada aqui por falta de fonte própria."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Great_Arena"
+     ],
+     "incerto": true,
+     "notaFonte": "Existência no MHF1 confirmada pelo mapa e capturas da Fandom; recursos e notas são da página geral da arena, sem separação por jogo. Elenco de monstros por missão não pesquisado."
+    }
+   ],
+   "avisos": [
+    "No MHF1 os mapas de bioma ainda se chamam Jungle, Desert, Swamp e Volcano; os nomes Old Jungle/Old Desert/Old Swamp/Old Volcano só vêm depois (MHFU), quando os mapas novos da 2ª geração já existiam. O campo nomeEN traz o nome do MHF1 e nomePosterior registra o nome atual das wikis.",
+    "A Monster Hunter Wiki (monsterhunterwiki.org) conta 8 mapas de caçada vindos de Monster Hunter G e uma única zona pacífica, Kokoto. Os 8 são: Forest and Hills, Jungle, Desert, Swamp, Volcano, Fortress, Castle Schrade e Battleground. Great Arena (e a Arena menor) existem no MHF1 como arenas de treinamento/desafio e entram aqui como extra, fora dessa conta de 8.",
+    "Não há Tower no MHF1: a torre é da 2ª geração (MH2/MHF2).",
+    "Bebidas: no MHF1 a bebida contra calor é Cool Drink (não Cold Drink) e a contra frio é Hot Drink.",
+    "Listas de monstros das wikis misturam todos os jogos do mapa; aqui foram filtradas para o elenco do MHF1 (31 grandes, 14 pequenos). Onde a presença de uma subespécie num mapa específico não foi confirmada numa fonte só do MHF1, o mapa leva incerto:true com explicação.",
+    "Descrições são textos próprios, escritos a partir dos fatos das fontes; nada foi copiado das wikis.",
+    "Minegarde Town não existe neste jogo: Minegarde era a cidade online dos jogos de PS2 (MH1/MHG), com o salão da Guilda e a cozinha dos Felynes. No Freedom ela não é visitável: sem online, o jogo concentra tudo em Kokoto, com um Gathering Hall local dentro da vila. O nome continua aparecendo no MHF1 só em textos internos, como a revista Hunting Life assinada pelo geógrafo de Minegarde."
+   ]
+  },
+  {
+   "id": "mhp3",
+   "label": "Monster Hunter Portable 3rd ⚠ fonte parcial",
+   "vilas": [
+    {
+     "id": "yukumo-village",
+     "nome": "Yukumo Village",
+     "pt": "Vila Yukumo",
+     "jp": "ユクモ村",
+     "romaji": "Yukumo-mura",
+     "descricao": "Vila de montanha perto dos Misty Peaks, famosa pelas águas termais que atraem visitantes apesar do caminho difícil. É a base única do caçador no MHP3rd: da praça central saem as missões da chefe da vila, e subindo as escadas fica o salão de banhos da Guilda. A madeira das florestas ao redor é conhecida pela qualidade e vira material de armas e armaduras.",
+     "servicos": [
+      "Onsen / salão de banhos da Guilda (Gathering Hall): balcão de missões do salão, banca de bebidas e banho que aumenta vida e stamina antes da caçada — substitui a cozinha dos Felynes de outros jogos",
+      "Chefe da vila (Village Chief): missões da vila na praça central",
+      "Loja geral (General Store): itens de cura, munição, livros; estoque cresce com o progresso",
+      "Loja de armas (Weapon Shop) e ferreiro (Smithy): comprar, forjar e melhorar armas/armaduras e decorações",
+      "Ferreiro dos amigatos (Felyne/Comrade armory): equipamento dos Felynes com sucata (scraps)",
+      "Fazenda Yukumo (Yukumo Farm): plantações, insetos, mineração e treino dos Felynes; expansível com Pontos Yukumo",
+      "Escola de treinamento (Training School): lições básicas, de armas e missões de treino em grupo",
+      "Casa do caçador: cama para salvar, caixa de itens e quadro dos amigatos",
+      "Comerciante viajante (Trader) e Vovó Felyne (Felyne Granny/Neko Baa) para contratar amigatos"
+     ],
+     "notavel": [
+      "Banho de pés (footbath) no caminho, Poogie como mascote e ovo de onsen da loja geral. Missões de onsen melhoram o banho (até +50 de vida e +50 de stamina) e missões de bebida liberam bebidas com habilidades de Felyne."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Yukumo_Village",
+      "https://mh.mtwildwood.net/mhp3/maps/",
+      "https://monsterhunter.fandom.com/wiki/MHP3:_Drinks_%26_Hot_Spring_Guide"
+     ],
+     "incerto": false,
+     "notaFonte": ""
+    }
+   ],
+   "mapas": [
+    {
+     "id": "misty-peaks",
+     "nome": "Misty Peaks",
+     "pt": "Picos Nebulosos (literal do JP: Riacho de Montanha)",
+     "jp": "渓流",
+     "romaji": "Keiryū",
+     "nomePosterior": "",
+     "tipo": "principal",
+     "descricao": "Montanhas temperadas e úmidas bem perto de Yukumo, com pináculos de pedra, floresta de bambu, riachos e cachoeiras. É o mapa inicial do jogo e o quintal da vila, de onde os moradores colhem cogumelos, brotos de bambu e mel. A paisagem muda bastante de área para área: poças em terraços, penhascos, caverna de calcário e ruínas de madeira.",
+     "areas": {
+      "total": "9 áreas numeradas",
+      "detalhe": [
+       "Base Camp: Trecho plano na encosta, com cama, caixa de suprimentos, caixa de entrega e o Veggie Elder.",
+       "1: Poças em níveis com cachoeira; herbívoros, sem predadores.",
+       "2: Topo de penhasco rochoso, local de descanso de monstros; carcaça de Gargwa.",
+       "3: Área em vários níveis com bambu e Felynes; ponto para recuperar itens roubados por Melynx e coletar brotos de bambu. Tem área secreta com um ponto de mineração.",
+       "4: Área aberta grande com estruturas abandonadas quebráveis.",
+       "⚠ Detalhe das áreas 5-9 não confirmado nesta pesquisa; só o número total (9) e atalhos abaixo."
+      ]
+     },
+     "clima": "normal · bebida: nenhuma necessária",
+     "monstrosGrandes": [
+      "Arzuros",
+      "Bulldrome",
+      "Duramboros",
+      "Gold Rathian",
+      "Great Jaggi",
+      "Nargacuga",
+      "Qurupeco",
+      "Rathian",
+      "Silver Rathalos",
+      "Zinogre"
+     ],
+     "monstrosPequenos": [
+      "Kelbi",
+      "Gargwa",
+      "Jaggi",
+      "Jaggia",
+      "Melynx",
+      "Felyne",
+      "Bullfango",
+      "Altaroth"
+     ],
+     "recursos": [
+      "Yukumo Wood / Yukumo Hardwood em troncos caídos (exclusivo daqui)",
+      "Special Bamboo Shoot (brotos de bambu)",
+      "Honey / Royal Honey",
+      "Cogumelos (Blue Mushroom, Special Mushroom, Dosmatsutake)",
+      "Minérios: Iron Ore, Earth Crystal, Machalite Ore e, no High Rank, Dragonite Ore / Carbalite Ore"
+     ],
+     "notas": [
+      "Atalho: pular da ponte de corda da área 3 cai na área 7.",
+      "Árvores e cabanas quebradas por monstros grandes revelam pontos de coleta (mel, itens).",
+      "É o único mapa principal onde Deviljho NÃO aparece no MHP3rd.",
+      "Zinogre é o predador de topo associado ao mapa; Arzuros vive perto da vila."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Misty_Peaks",
+      "https://mh.mtwildwood.net/mhp3/maps/"
+     ],
+     "incerto": false,
+     "notaFonte": ""
+    },
+    {
+     "id": "sandy-plains",
+     "nome": "Sandy Plains",
+     "pt": "Planícies Arenossas",
+     "jp": "砂原",
+     "romaji": "Sagen",
+     "nomePosterior": "",
+     "tipo": "principal",
+     "descricao": "Região seca de savana e deserto, com chão rachado, cavernas de arenito, montes de Altaroth e um oásis perto do acampamento. Longe da água, o deserto aberto castiga: escaldante de dia e gelado à noite. É terra de monstros de areia e lama, como Barroth, Diablos e Nibelsnarf.",
+     "areas": {
+      "total": "11 áreas numeradas",
+      "detalhe": [
+       "Base Camp: Perto do oásis; passagem escondida atrás da caixa de entrega leva à área 7.",
+       "6: Área de cavernas/mineração; ponto secreto no alto com a habilidade Felyne Explorer.",
+       "⚠ Detalhe área a área não confirmado nesta pesquisa."
+      ]
+     },
+     "clima": "quente de dia / frio à noite nas áreas de deserto (8, 9 e 10 segundo a Fandom) · bebida: Cool Drink de dia e Hot Drink à noite nas áreas desérticas",
+     "monstrosGrandes": [
+      "Barroth",
+      "Black Diablos",
+      "Brute Tigrex",
+      "Deviljho",
+      "Diablos",
+      "Great Jaggi",
+      "Nibelsnarf",
+      "Qurupeco",
+      "Rathian",
+      "Sand Barioth",
+      "Tigrex",
+      "Volvidon"
+     ],
+     "monstrosPequenos": [
+      "Jaggi",
+      "Jaggia",
+      "Delex",
+      "Altaroth",
+      "Rhenoplos",
+      "Kelbi",
+      "Bnahabra"
+     ],
+     "recursos": [
+      "Cactus Flower e Hot Pepper nas áreas de deserto",
+      "Ossos (Mystery Bone, Long Bone) e Herbivore Egg",
+      "Minérios nas cavernas: Iron Ore, Earth Crystal, Machalite Ore, Ice Crystal, Bone Crystal"
+     ],
+     "notas": [
+      "Atalho escondido do acampamento para a área 7.",
+      "Quests de dia e de noite pedem bebidas opostas — confira o horário da quest."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Sandy_Plains",
+      "https://mh.mtwildwood.net/mhp3/maps/"
+     ],
+     "incerto": true,
+     "notaFonte": "A Fandom cita áreas quentes/frias como 8-10 (herdado de MH3), mas a fonte do MHP3rd conta 11 zonas no mapa; o número 11 segue a fonte específica do jogo e a faixa de áreas de clima pode variar."
+    },
+    {
+     "id": "flooded-forest",
+     "nome": "Flooded Forest",
+     "pt": "Floresta Alagada",
+     "jp": "水没林",
+     "romaji": "Suibotsurin",
+     "nomePosterior": "",
+     "tipo": "principal",
+     "descricao": "Floresta tropical de brejo onde grande parte das árvores fica submersa e a água rasa cobre o caminho. Sem combate subaquático no Portable 3rd, as áreas antes profundas foram drenadas e viraram lama, poças e cavernas úmidas. É habitat de Leviathans de água rasa, Wroggi venenosos e muitos insetos e cogumelos.",
+     "areas": {
+      "total": "10 áreas numeradas",
+      "detalhe": [
+       "Base Camp: Com ponto de pesca; no MHP3rd o Veggie Elder fica no acampamento, perto da fogueira.",
+       "⚠ Áreas 3, 5 e 6 não são mais totalmente submersas e 4 e 8 perderam a água profunda na revisão do MHP3rd (Fandom). Detalhe área a área não confirmado."
+      ]
+     },
+     "clima": "normal (úmido) · bebida: nenhuma necessária",
+     "monstrosGrandes": [
+      "Arzuros",
+      "Bulldrome",
+      "Crimson Qurupeco",
+      "Deviljho",
+      "Duramboros",
+      "Great Wroggi",
+      "Green Nargacuga",
+      "Nargacuga",
+      "Purple Ludroth",
+      "Royal Ludroth"
+     ],
+     "monstrosPequenos": [
+      "Ludroth",
+      "Wroggi",
+      "Slagtoth",
+      "Bnahabra",
+      "Altaroth"
+     ],
+     "recursos": [
+      "Minérios raros de decoração: Bealite Ore, Seabright Ore, Depthlite Ore e gemas brutas (Waterlight/Sunsoar/Asura Raw Gem)",
+      "Cogumelos variados (Parashroom, Exciteshroom, Toadstool)",
+      "Pesca no acampamento e na área 4 (Bomb/Burst Arowana, Goldenfish)"
+     ],
+     "notas": [
+      "Mapa revisado para o MHP3rd por causa da remoção do mergulho; atalho submerso para a área 6 foi removido."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Flooded_Forest",
+      "https://mh.mtwildwood.net/mhp3/maps/"
+     ],
+     "incerto": false,
+     "notaFonte": ""
+    },
+    {
+     "id": "deserted-island",
+     "nome": "Deserted Island",
+     "pt": "Ilha Deserta",
+     "jp": "孤島",
+     "romaji": "Kotō",
+     "nomePosterior": "",
+     "tipo": "principal",
+     "descricao": "Ilha de clima ameno e muita água, com floresta, encosta rochosa, cavernas e praias ao redor do mar. No MH3 ficava junto de Moga Village; no Portable 3rd volta sem o mergulho, com as áreas subaquáticas removidas. Mistura monstros de floresta e de costa, de Great Jaggi a Rathalos e Zinogre.",
+     "areas": {
+      "total": "10 áreas numeradas",
+      "detalhe": [
+       "4: Área escura de dia e de noite, com mineração; fácil se perder sem olhar o mapa.",
+       "8: Ninho alto com Wyvern Egg.",
+       "⚠ 10 zonas no MHP3rd (eram 12 no MH3/MH3U com as áreas subaquáticas). Detalhe completo área a área não confirmado."
+      ]
+     },
+     "clima": "normal / ameno · bebida: nenhuma necessária",
+     "monstrosGrandes": [
+      "Arzuros",
+      "Deviljho",
+      "Great Jaggi",
+      "Green Nargacuga",
+      "Purple Ludroth",
+      "Qurupeco",
+      "Rathalos",
+      "Rathian",
+      "Royal Ludroth",
+      "Zinogre"
+     ],
+     "monstrosPequenos": [
+      "Jaggi",
+      "Jaggia",
+      "Kelbi",
+      "Aptonoth",
+      "Ludroth",
+      "Bnahabra"
+     ],
+     "recursos": [
+      "Mel e cogumelos nas áreas de floresta",
+      "Mineração nas cavernas: Earth Crystal, Machalite Ore, gemas brutas e, no High Rank, Dragonite/Carbalite Ore",
+      "Wyvern Egg no ninho da área 8"
+     ],
+     "notas": [
+      "Sem Lagiacrus aqui no MHP3rd — ele foi removido do jogo junto com o combate subaquático."
+     ],
+     "fontes": [
+      "https://mh.mtwildwood.net/mhp3/maps/",
+      "https://monsterhunter.neoseeker.com/wiki/Mountain_Valley"
+     ],
+     "incerto": true,
+     "notaFonte": "A lista de pequenos veio de página antiga (MH3/MHP3 misturados, inclui Epioth/peixes do mergulho); mantidos só os terrestres plausíveis no MHP3rd, como resumo."
+    },
+    {
+     "id": "tundra",
+     "nome": "Tundra",
+     "pt": "Tundra (Terra Congelada)",
+     "jp": "凍土",
+     "romaji": "Tōdo",
+     "nomePosterior": "",
+     "tipo": "principal",
+     "descricao": "Terra de gelo permanente, com rios de água doce, formações altas de gelo, coníferas e cavernas congeladas e escuras. O frio drena a stamina em quase todo o mapa. Só monstros adaptados ao gelo vivem aqui, como Lagombi, Barioth, Gigginox e Great Baggi.",
+     "areas": {
+      "total": "9 áreas numeradas",
+      "detalhe": [
+       "Base Camp: À beira da água, com pesca; Veggie Elder pulando da borda perto da saída.",
+       "1: Passagem bloqueada por árvores caídas — só abre quando um monstro grande quebra o obstáculo, liberando as áreas 8 e 9.",
+       "6: Platô alto, território típico de Barioth/Lagombi.",
+       "⚠ Cavernas já vêm iluminadas no MHP3rd (sem precisar de tocha). Detalhe completo não confirmado."
+      ]
+     },
+     "clima": "frio · bebida: Hot Drink (ou Hot Meat) em todas as áreas exceto o acampamento",
+     "monstrosGrandes": [
+      "Baleful Gigginox",
+      "Barioth",
+      "Bulldrome",
+      "Deviljho",
+      "Gigginox",
+      "Glacial Agnaktor",
+      "Great Baggi",
+      "Jade Barroth",
+      "Lagombi",
+      "Tigrex"
+     ],
+     "monstrosPequenos": [
+      "Baggi",
+      "Popo",
+      "Giggi",
+      "Bullfango",
+      "Anteka",
+      "Bnahabra",
+      "Melynx",
+      "Felyne"
+     ],
+     "recursos": [
+      "Ice Crystal coletável sem picareta",
+      "Minérios do gelo: Aisis Metal e, no High Rank, Glacis Metal; Lightcrystal",
+      "Itens de conta: Aurora Herb e Bloodstone",
+      "Área secreta com Elder Dragon Bone e minérios raros (Felyne Explorer)"
+     ],
+     "notas": [
+      "Áreas 8 e 9 só abrem quando Jade Barroth/Deviljho (e Tigrex, segundo uma fonte) quebram o bloqueio da área 1."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Tundra",
+      "https://mh.mtwildwood.net/mhp3/maps/"
+     ],
+     "incerto": false,
+     "notaFonte": ""
+    },
+    {
+     "id": "volcano",
+     "nome": "Volcano",
+     "pt": "Vulcão",
+     "jp": "火山",
+     "romaji": "Kazan",
+     "nomePosterior": "",
+     "tipo": "principal",
+     "descricao": "Vulcão ativo coberto de cinzas, com magma constante, chuva de faíscas e cavernas de lava. Perto do acampamento ainda há floresta e praia sombria, mas subindo o calor vira extremo e o chão solta gás quente. É o mapa dos monstros de fogo: Agnaktor, Uragaan e Rathalos.",
+     "areas": {
+      "total": "10 áreas numeradas",
+      "detalhe": [
+       "1-4: Perto do acampamento, floresta/praia, sem calor extremo.",
+       "5-10: Calor extremo; mineração rica (área 5 e 9) e Powderstone na parte alta.",
+       "⚠ Detalhe fino área a área não confirmado; faixas de calor seguem Fandom + guia citado na fonte do MHP3rd."
+      ]
+     },
+     "clima": "quente nas áreas 5-10 · bebida: Cool Drink nas áreas 5-10 (Heat Cancel baixo/alto substitui conforme a área)",
+     "monstrosGrandes": [
+      "Agnaktor",
+      "Brute Tigrex",
+      "Crimson Qurupeco",
+      "Deviljho",
+      "Great Wroggi",
+      "Rathalos",
+      "Steel Uragaan",
+      "Uragaan",
+      "Volvidon"
+     ],
+     "monstrosPequenos": [
+      "Uroktor",
+      "Wroggi",
+      "Slagtoth",
+      "Rhenoplos",
+      "Altaroth",
+      "Bnahabra"
+     ],
+     "recursos": [
+      "Dragonite Ore, Firestone e, no High Rank, Firecell Stone",
+      "Burning Coal / Burning Coal+ (item de conta das quests de carvão)",
+      "Powderstone na parte alta",
+      "Volcano Pepper, Fire Herb, Hot Pepper"
+     ],
+     "notas": [
+      "Pontos do chão com fumaça vermelha queimam mesmo com Cool Drink — saia de cima.",
+      "Jatos de gás quente derrubam e dão dano; olhe o chão, não só o monstro.",
+      "Veggie Elder na área 9, no meio da subida (Fandom)."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Volcano_(3rd)",
+      "https://mh.mtwildwood.net/mhp3/maps/"
+     ],
+     "incerto": false,
+     "notaFonte": ""
+    },
+    {
+     "id": "sacred-pinnacle",
+     "nome": "Sacred Pinnacle",
+     "pt": "Pico Sagrado",
+     "jp": "霊峰",
+     "romaji": "Reihō",
+     "nomePosterior": "",
+     "tipo": "especial (chefe único)",
+     "descricao": "Topo de montanha acima dos Misty Peaks, devastado por tempestades. O céu fica vermelho e o vento ruge sem parar enquanto Amatsu, o dragão da tempestade do folclore de Yukumo, domina o lugar. Depois da morte dele, o céu limpa.",
+     "areas": {
+      "total": "1 áreas numeradas",
+      "detalhe": [
+       "1: Arena no topo com balistas; acampamento numa abertura dos penhascos, com cachoeira."
+      ]
+     },
+     "clima": "tempestade (sem bebida de clima confirmada) · bebida: nenhuma confirmada",
+     "monstrosGrandes": [
+      "Amatsu"
+     ],
+     "monstrosPequenos": [],
+     "recursos": [
+      "Restos de caixas quebradas podem dar Ballista S"
+     ],
+     "notas": [
+      "Quatro balistas para atirar e prender Amatsu; munição na caixa de suprimentos e em coletas.",
+      "Uma única quest no MHP3rd (Hall 8-40)."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Sacred_Pinnacle",
+      "https://mh.mtwildwood.net/mhp3/maps/"
+     ],
+     "incerto": false,
+     "notaFonte": ""
+    },
+    {
+     "id": "sacred-land",
+     "nome": "Sacred Land",
+     "pt": "Terra Sagrada (Domínio Divino)",
+     "jp": "神域",
+     "romaji": "Shin'iki",
+     "nomePosterior": "",
+     "tipo": "especial (chefe único)",
+     "descricao": "Campo de rocha derretida cercado por um rio de lava, em algum ponto da região vulcânica. Nada cresce e nada se coleta: é um dos poucos lugares por onde Alatreon passa. O acampamento fica escondido numa fenda da parede de pedra.",
+     "areas": {
+      "total": "1 áreas numeradas",
+      "detalhe": [
+       "1: Arena circular cercada de lava, com poças de lava no centro e bordas escaláveis dos dois lados."
+      ]
+     },
+     "clima": "quente extremo · bebida: Cool Drink ou Heat Cancel (High)",
+     "monstrosGrandes": [
+      "Alatreon"
+     ],
+     "monstrosPequenos": [],
+     "recursos": [],
+     "notas": [
+      "Sem pontos de coleta no MH3; no MHP3rd também não há coleta confirmada — leve tudo de casa.",
+      "Bordas laterais podem prender os chifres de Alatreon numa investida, se não estiverem quebrados.",
+      "Uma única quest no MHP3rd (Hall 8-38)."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Sacred_Land",
+      "https://mh.mtwildwood.net/mhp3/maps/"
+     ],
+     "incerto": true,
+     "notaFonte": "Detalhes de arena/balistas variam por jogo (MH3 sem balistas, MH3U com); para o MHP3rd só o alvo (Alatreon) e o calor estão confirmados nas fontes lidas."
+    },
+    {
+     "id": "great-desert",
+     "nome": "Great Desert",
+     "pt": "Grande Deserto",
+     "jp": "大砂漠",
+     "romaji": "Dai Sabaku",
+     "nomePosterior": "",
+     "tipo": "especial (chefe gigante)",
+     "descricao": "Mar de areia sem fim, onde a areia movediça ondula como oceano e as pessoas viajam de navio de areia. É o território de Jhen Mohran, o dragão ancião gigante visto como símbolo de fartura pelo minério nas costas. A luta acontece a bordo do navio caçador de dragões.",
+     "areas": {
+      "total": "2 áreas numeradas",
+      "detalhe": [
+       "1: A bordo do navio em movimento, ao lado de Jhen Mohran nadando na areia.",
+       "2: Fase final: navio parado e areia pisável em frente a ele."
+      ]
+     },
+     "clima": "deserto, sem bebida necessária confirmada · bebida: nenhuma",
+     "monstrosGrandes": [
+      "Jhen Mohran"
+     ],
+     "monstrosPequenos": [
+      "Delex"
+     ],
+     "recursos": [
+      "Cannonball e Ballista Shot nos pontos do navio (uso na hora, não levam para casa)",
+      "Minério nas costas de Jhen Mohran ao subir nele"
+     ],
+     "notas": [
+      "Navio tem canhões, balistas, gongo grande e Dragonator; cair na areia devolve ao navio pela corda de segurança.",
+      "3 quests no MHP3rd (vila e salão)."
+     ],
+     "fontes": [
+      "https://monsterhunter.fandom.com/wiki/Great_Desert",
+      "https://mh.mtwildwood.net/mhp3/maps/"
+     ],
+     "incerto": false,
+     "notaFonte": ""
+    },
+    {
+     "id": "lava-canyon",
+     "nome": "Lava Canyon",
+     "pt": "Cânion de Lava",
+     "jp": "溶岩峡谷",
+     "romaji": "Yōgan Kyōkoku",
+     "nomePosterior": "",
+     "tipo": "especial (chefe único)",
+     "descricao": "Cânion de penhascos coberto de quedas de lava, com ruínas de construções antigas ao fundo. É a arena de Akantor, chamado de deus negro e tirano do vulcão. Estreou no Portable 3rd.",
+     "areas": {
+      "total": "1 áreas numeradas",
+      "detalhe": [
+       "1: Arena única no cânion; acampamento em restos de navio segundo a wiki (não confirmado na fonte do MHP3rd)."
+      ]
+     },
+     "clima": "quente · bebida: Cool Drink",
+     "monstrosGrandes": [
+      "Akantor"
+     ],
+     "monstrosPequenos": [],
+     "recursos": [],
+     "notas": [
+      "Tocar o chão onde a lava aparece dá dano.",
+      "Uma única quest no MHP3rd (Hall 8-36)."
+     ],
+     "fontes": [
+      "https://mh.mtwildwood.net/mhp3/maps/",
+      "https://www.monsterhunterwiki.org/wiki/Special_Locales"
+     ],
+     "incerto": true,
+     "notaFonte": "Pouca descrição específica do MHP3rd nas fontes; ruínas e acampamento vêm de resumo da wiki geral, não do guia do jogo."
+    },
+    {
+     "id": "polar-field",
+     "nome": "Polar Field",
+     "pt": "Campo Polar (Círculo Polar)",
+     "jp": "極圏",
+     "romaji": "Kyokken",
+     "nomePosterior": "",
+     "tipo": "especial (chefe único)",
+     "descricao": "Caverna gelada ao pé de penhascos de gelo, protegida das nevascas de fora e sempre à noite no Portable 3rd, com aurora no céu. O chão de gelo racha e estalactites podem cair com sons fortes. É o domínio de Ukanlos.",
+     "areas": {
+      "total": "1 áreas numeradas",
+      "detalhe": [
+       "1: Arena única de gelo com uma fenda no meio, pulável pelas duas rampas."
+      ]
+     },
+     "clima": "frio · bebida: Hot Drink",
+     "monstrosGrandes": [
+      "Ukanlos"
+     ],
+     "monstrosPequenos": [],
+     "recursos": [],
+     "notas": [
+      "Uma única quest no MHP3rd (Hall 8-37), sempre à noite com aurora."
+     ],
+     "fontes": [
+      "https://mh.mtwildwood.net/mhp3/maps/",
+      "https://www.monsterhunterwiki.org/wiki/Special_Locales"
+     ],
+     "incerto": false,
+     "notaFonte": ""
+    },
+    {
+     "id": "arena",
+     "nome": "Arena",
+     "pt": "Arena",
+     "jp": "闘技場",
+     "romaji": "Tōgijō",
+     "nomePosterior": "",
+     "tipo": "arena",
+     "descricao": "Palco construído só para caçar, amplo, plano e sem obstáculos. A entrada do acampamento para a área 1 é só de ida: trocar de área não tira o caçador do perigo. Usada em quests de salão, de bebida e treinos de abate.",
+     "areas": {
+      "total": "1 áreas numeradas",
+      "detalhe": [
+       "1: Arena única e aberta; ponto de coleta com itens de apoio (poções, armadilha, bombas)."
+      ]
+     },
+     "clima": "normal · bebida: nenhuma",
+     "monstrosGrandes": [
+      "Agnaktor",
+      "Arzuros",
+      "Black Diablos",
+      "Brute Tigrex",
+      "Deviljho",
+      "Duramboros",
+      "Glacial Agnaktor",
+      "Green Nargacuga",
+      "Jade Barroth",
+      "Lagombi",
+      "Nargacuga",
+      "Nibelsnarf",
+      "Purple Ludroth",
+      "Sand Barioth",
+      "Steel Uragaan",
+      "Tigrex",
+      "Zinogre"
+     ],
+     "monstrosPequenos": [],
+     "recursos": [
+      "Itens de apoio no ponto de coleta da arena"
+     ],
+     "notas": [
+      "Levar Farcaster e materiais para fazer mais é a recomendação do guia, já que não dá para voltar ao acampamento andando.",
+      "11 quests no MHP3rd."
+     ],
+     "fontes": [
+      "https://mh.mtwildwood.net/mhp3/maps/"
+     ],
+     "incerto": true,
+     "notaFonte": "Lista de grandes mistura alvos de quest e monstros que só aparecem no quadro (maratona/invasão), conforme a fonte; não é fauna natural do lugar."
+    },
+    {
+     "id": "small-arena",
+     "nome": "Small Arena",
+     "pt": "Arena Pequena",
+     "jp": "小闘技場",
+     "romaji": "Shō Tōgijō",
+     "nomePosterior": "",
+     "tipo": "arena",
+     "descricao": "Versão apertada da Arena, com obstáculos para se esconder e usar itens atrás deles. Só tem acampamento e a área de luta, sem nenhum ponto de coleta. Uma vez dentro, só sai desmaiando ou terminando a caçada.",
+     "areas": {
+      "total": "1 áreas numeradas",
+      "detalhe": [
+       "1: Arena única pequena com obstáculos; entrada só de ida."
+      ]
+     },
+     "clima": "normal · bebida: nenhuma",
+     "monstrosGrandes": [
+      "Arzuros",
+      "Bulldrome",
+      "Great Baggi",
+      "Great Jaggi",
+      "Great Wroggi",
+      "Volvidon"
+     ],
+     "monstrosPequenos": [
+      "Rhenoplos",
+      "Jaggi",
+      "Baggi",
+      "Wroggi",
+      "Bullfango"
+     ],
+     "recursos": [],
+     "notas": [
+      "5 quests no MHP3rd; armas de golpe largo (Espadão, Espada Longa) são recomendadas pelo guia pelo espaço curto."
+     ],
+     "fontes": [
+      "https://mh.mtwildwood.net/mhp3/maps/"
+     ],
+     "incerto": true,
+     "notaFonte": "Lista mistura alvos e monstros do quadro de quest, conforme a fonte."
+    }
+   ],
+   "avisos": [
+    "Textos em pt-BR são próprios, escritos a partir dos fatos das fontes; nada copiado das wikis.",
+    "Nomes EN são os usados nas wikis em inglês (vários vieram de MH3/MH3U, já que o MHP3rd nunca foi localizado). Nome pt-BR é sugestão de tradução, não nome oficial.",
+    "Romaji é a leitura comum dos kanji do nome japonês; onde a fonte só deu kanji, trate o romaji como leitura, não como grafia oficial confirmada.",
+    "Monstros grandes dos 6 mapas principais foram agregados das listas por zona da fonte detalhada do MHP3rd (mh.mtwildwood.net, que cita os guias oficiais japoneses de 2011).",
+    "Monstros pequenos são lista resumida (exemplos confirmados), não lista exaustiva por quest — marcados como resumidos.",
+    "Não existem no MHP3rd: Underwater Ruin, Tainted Sea e Water Arena (são de MH3/MH3U, com combate subaquático removido no Portable 3rd). Lagiacrus, Gobul e Ceadeus também foram removidos."
+   ]
+  }
+ ],
+ "emBreve": [
+  "mh3u",
+  "mh4u",
+  "mhgu",
+  "mhw",
+  "mhr",
+  "mhwilds"
+ ],
+ "credit": "Textos próprios do DSant Monster Dex, escritos a partir das wikis de fãs Monster Hunter Wiki (monsterhunterwiki.org), Monster Hunter Wiki do Fandom e guias citados em cada ficha, consultados em 20/12/2026. Nada foi copiado das wikis; confira no jogo antes de decisões importantes da caçada."
+}
