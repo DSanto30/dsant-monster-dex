@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v7.18 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v7.19 • Sua jornada em Monster Hunter</title>
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
@@ -27,6 +27,9 @@ body[data-view="conquistas"] .hero,body[data-view="conquistas"] .stats,body[data
 body:not([data-view="conquistas"]) #conquistasPanel{display:none!important}
 body[data-view="cozinha"] .hero,body[data-view="cozinha"] .stats,body[data-view="cozinha"] .toolbar,body[data-view="cozinha"] .subbar,body[data-view="cozinha"] #monsterGrid{display:none!important}
 body:not([data-view="cozinha"]) #cozinhaPanel{display:none!important}
+body[data-view="mapas"] .hero,body[data-view="mapas"] .stats,body[data-view="mapas"] .toolbar,body[data-view="mapas"] .subbar,body[data-view="mapas"] #monsterGrid{display:none!important}
+body:not([data-view="mapas"]) #mapasPanel{display:none!important}
+.mapa-monstros{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.mapa-monstro{display:inline-flex;gap:4px;align-items:center;border:1px solid #36575d;border-radius:99px;padding:3px 6px 3px 12px;background:#0d212b;font-size:13px}
 .conq-card{border:1px solid #36575d;background:#142a31;border-radius:12px;padding:12px 14px;margin:0 0 10px;line-height:1.55}
 .conq-card h3{margin:0 0 4px;font-size:17px}.conq-card.obtida{border-color:#7ee2a8;background:#123528}
 .conq-prova-img{width:96px;height:72px;object-fit:cover;border-radius:10px;border:2px solid #7ee2a8;cursor:zoom-in;display:block;margin:8px 0}
@@ -531,7 +534,7 @@ button.cac-item:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.18</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.19</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -539,6 +542,7 @@ button.cac-item:hover{border-color:#4f957d}
   <button type="button" class="drawer-option" data-nav="armaduras" onclick="navIr('armaduras')">🛡 Armaduras<small>Peças, habilidades e montador de sets</small></button>
   <button type="button" class="drawer-option" data-nav="receitas" onclick="navIr('receitas')">🧪 Receitas<small>Combinações de itens — começando pelo MHFU</small></button>
   <button type="button" class="drawer-option" data-nav="ecologia" onclick="navIr('ecologia')">🌿 Ecologia<small>Biologia dos monstros — habitat, dieta e comportamento</small></button>
+  <button type="button" class="drawer-option" data-nav="mapas" onclick="navIr('mapas')">🗺️ Mapas e vilas<small>Onde cada monstro vive — vilas, mapas e clima</small></button>
   <button type="button" class="drawer-option" data-nav="amigatos" onclick="navIr('amigatos')">🐱 Amigatos<small>Felynes: treinamentos, habilidades e seus gatos salvos</small></button>
   <button type="button" class="drawer-option" data-nav="cozinha" onclick="navIr('cozinha')">🍳 Cozinha<small>Gatos chefs: misturas, buffs e seus chefs salvos</small></button>
   <button type="button" class="drawer-option" data-nav="conquistas" onclick="navIr('conquistas')">🏆 Conquistas<small>Prêmios e coroas — só contam com foto de prova</small></button>
@@ -700,6 +704,16 @@ function navIr(view){
 </div>
 <div id="ecoBody" role="status"><p class="hint">Abra a aba para carregar a ecologia…</p></div>
 </section>
+<section id="mapasPanel" class="calc-panel hidden" aria-label="Mapas de caçada e vilas">
+<div class="tiny">MAPAS E VILAS · ONDE A ECOLOGIA ACONTECE</div><h2>🗺️ Mapas e vilas</h2>
+<p class="calc-intro">Os lugares que <strong>carregam a ecologia</strong>: as <strong>vilas</strong> onde o caçador mora e os <strong>mapas de caçada</strong> de cada jogo, com clima, áreas e <strong>quais monstros vivem em cada um</strong> — com link para a ficha do Dex e para a 🌿 Ecologia. Começando pelos jogos do DSanto: <strong>MHFU, MHF1 e Portable 3rd</strong>; os outros jogos entram nas próximas atualizações. Nome em português é tradução sugerida, não nome oficial.</p>
+<div class="rec-controls">
+<label>Jogo <select id="mapJogo" aria-label="Jogo dos mapas"></select></label>
+<label>Buscar mapa, vila ou monstro <input type="search" id="mapBusca" placeholder="Ex.: Snowy Mountains, Pokke, Rathalos…" autocomplete="off"></label>
+</div>
+<div class="rec-chips" id="mapSecoes" role="group" aria-label="Seção dos mapas"></div>
+<div id="mapBody" role="status"><p class="hint">Abra a aba para carregar os mapas…</p></div>
+</section>
 <section id="amigatosPanel" class="calc-panel hidden" aria-label="Amigatos, os gatos companheiros">
 <div class="tiny">AMIGATOS · FELYNES COMPANHEIROS</div><h2>🐱 Amigatos</h2>
 <p class="calc-intro">O espaço dos gatinhos que caçam com você: <strong>todos os treinamentos, o que cada habilidade faz na caçada, as características e personalidades</strong> — e o cadastro dos <strong>seus gatos</strong>, com habilidades aprendidas e treinamentos feitos, salvo aqui e na nuvem. Começando pelo <strong>Freedom Unite</strong> completo e pelo <strong>Portable 3rd</strong>; no Freedom 1 ainda não existia amigato de quest. Os <strong>gatos chefs da cozinha</strong> têm aba própria: <strong>🍳 Cozinha</strong>, no menu ☰.</p>
@@ -733,7 +747,7 @@ function navIr(view){
 <div id="conqLightbox" role="dialog" aria-label="Prova ampliada"><img alt="Foto de prova ampliada"></div>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v7.18 • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. Quais dados são salvos e como são tratados: menu ☰ → ℹ️ Sobre, disclaimer e privacidade. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v7.19 • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. Quais dados são salvos e como são tratados: menu ☰ → ℹ️ Sobre, disclaimer e privacidade. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -1519,7 +1533,7 @@ function dexDadosDaTela(view){
 }
 window.__dsantDadosDaTela=dexDadosDaTela;
 // --- Rotas por hash: #/mhfu/monoblos, #/mhfu, #/calculadora ... ---
-const ROTA_TELAS=['inicio','dex','armas','armaduras','receitas','ecologia','amigatos','cozinha','conquistas','calculadora','cacadores'];
+const ROTA_TELAS=['inicio','dex','armas','armaduras','receitas','ecologia','mapas','amigatos','cozinha','conquistas','calculadora','cacadores'];
 let rotaPendente=null,rotaIgnorarHash=false;
 function rotaSlug(n){return String(n||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
 function rotaParse(hash){
@@ -1527,6 +1541,7 @@ function rotaParse(hash){
  if(!partes.length)return null;
  if(ROTA_TELAS.includes(partes[0])&&partes.length===1)return{tela:partes[0]};
  if(partes[0]==='ecologia'&&partes.length===2)return{tela:'ecologia',eco:partes[1].toLowerCase()};
+ if(partes[0]==='mapas'&&partes.length===3)return{tela:'mapas',mapaJogo:partes[1].toLowerCase(),mapa:partes[2].toLowerCase()};
  if(gameMap[partes[0]]){
   if(partes.length===1)return{jogo:partes[0]};
   const monstro=roster(partes[0]).find(x=>rotaSlug(x.name)===partes[1].toLowerCase());
@@ -1552,7 +1567,7 @@ function rotaRolarParaAberto(){
 function rotaAplicar(rota){
  if(!rota||rota.invalida)return false;
  vitrineFechar();
- if(rota.tela){if(typeof navIr==='function')navIr(rota.tela);if(rota.tela==='ecologia'&&rota.eco&&window.__dsantEcoAbrir)window.__dsantEcoAbrir(rota.eco);return true}
+ if(rota.tela){if(typeof navIr==='function')navIr(rota.tela);if(rota.tela==='ecologia'&&rota.eco&&window.__dsantEcoAbrir)window.__dsantEcoAbrir(rota.eco);if(rota.tela==='mapas'&&rota.mapa&&window.__dsantMapaAbrir)window.__dsantMapaAbrir(rota.mapaJogo,rota.mapa);return true}
  core.selected=rota.jogo;core.global=false;
  $('search').value='';$('statusFilter').value='all';$('sizeFilter').value='all';
  core.openKey=rota.monstro?progressKey(rota.jogo,rota.monstro):null;
@@ -1620,7 +1635,7 @@ function vitrineRender(){
   +(carregando?'<p class="hint">⏳ Carregando a ficha…</p>':'')
   +verifiedDetails(nome,gid)
   +'<div class="vitrine-convite"><h3>🦖 Quer o Dex inteiro?</h3>'
-  +'<p>É tudo aberto, sem precisar de conta: monstros, armas, armaduras, receitas, ecologia, amigatos, cozinha e calculadora. Seu progresso fica salvo neste aparelho. Se quiser guardar na nuvem e entrar no social dos caçadores, crie uma conta grátis.</p>'
+  +'<p>É tudo aberto, sem precisar de conta: monstros, armas, armaduras, receitas, ecologia, mapas, amigatos, cozinha e calculadora. Seu progresso fica salvo neste aparelho. Se quiser guardar na nuvem e entrar no social dos caçadores, crie uma conta grátis.</p>'
   +'<button type="button" class="btn primary" id="vitrineAbrirDex">Abrir o Dex inteiro</button> '
   +'<button type="button" class="btn" id="vitrineEntrar2">Entrar / criar conta grátis</button></div>'
   +'</div>';
@@ -1700,7 +1715,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v7.18';
+const EQ_VERSION='v7.19';
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};eqState.matsOwned=eqState.matsOwned||{};eqState.amigatos=Array.isArray(eqState.amigatos)?eqState.amigatos:[];eqState.conquistas=(eqState.conquistas&&typeof eqState.conquistas==='object')?eqState.conquistas:{};eqState.chefs=Array.isArray(eqState.chefs)?eqState.chefs:[];
@@ -2467,7 +2482,7 @@ function recRender(){
 }
 function recOpen(){
  const panel=document.getElementById('receitasPanel');
- ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','ecologiaPanel','amigatosPanel','cozinhaPanel','conquistasPanel'].forEach(function(id){
+ ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','ecologiaPanel','amigatosPanel','cozinhaPanel','conquistasPanel','mapasPanel'].forEach(function(id){
   const el=document.getElementById(id);if(el)el.classList.add('hidden');
  });
  if(panel)panel.classList.remove('hidden');
@@ -2484,7 +2499,7 @@ function recOpen(){
    própria, ligadas entre si; os selos de jogo na ficha são só
    informação de onde o monstro aparece. Monstro sem ficha mostra
    aviso honesto. */
-let ecoData=null,ecoBusca='',ecoAberto=null,ecoErro=null,ecoCarregando=false,ecoInitFeito=false;
+let ecoData=null,ecoBusca='',ecoAberto=null,ecoErro=null,ecoCarregando=false,ecoInitFeito=false,ecoMapas=null;
 const ECO_SECOES=[['habitat','🏠 Habitat'],['dieta','🍖 Dieta e alimentação'],['comportamento','🧭 Comportamento'],['reproducao','🥚 Reprodução e filhotes'],['relacoes','🤝 Relações com outros monstros'],['curiosidades','💡 Curiosidades']];
 const ECO_JOGO_NOME={mhf:'Monster Hunter Freedom (MHF1)',mhfu:'Monster Hunter Freedom Unite (MHFU)',mhp3:'Monster Hunter Portable 3rd',mh3u:'Monster Hunter 3 Ultimate (MH3U)',mh4u:'Monster Hunter 4 Ultimate (MH4U)',mhgu:'Monster Hunter Generations Ultimate (MHGU)'};
 function ecoEsc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
@@ -2496,11 +2511,12 @@ function ecoInit(){
  if(busca)busca.addEventListener('input',function(){ecoBusca=busca.value;ecoRender();});
  const body=document.getElementById('ecoBody');
  if(body)body.addEventListener('click',function(ev){
-  const t=ev.target&&ev.target.closest?ev.target.closest('[data-eco-retry],[data-eco-abrir],[data-eco-voltar],[data-eco-dex]'):null;
+  const t=ev.target&&ev.target.closest?ev.target.closest('[data-eco-retry],[data-eco-abrir],[data-eco-voltar],[data-eco-dex],[data-eco-mapa]'):null;
   if(!t)return;
   if(t.hasAttribute('data-eco-retry'))ecoLoad();
   else if(t.hasAttribute('data-eco-abrir'))ecoAbrir(t.getAttribute('data-eco-abrir'));
   else if(t.hasAttribute('data-eco-voltar')){ecoAberto=null;if(window.__dsantHashTela)window.__dsantHashTela('ecologia');ecoRender();const p=document.getElementById('ecologiaPanel');if(p)p.scrollIntoView({behavior:'smooth',block:'start'});}
+  else if(t.hasAttribute('data-eco-mapa')){const p=t.getAttribute('data-eco-mapa').split('|');if(window.__dsantMapaAbrir)window.__dsantMapaAbrir(p[0],p[1]);}
   else ecoGoDex(t.getAttribute('data-eco-dex'));
  });
 }
@@ -2511,6 +2527,7 @@ async function ecoLoad(){
   const r=await fetch('data/ecologia.json?v=3');
   if(!r.ok)throw new Error('HTTP '+r.status);
   ecoData=await r.json();
+  try{const rm=await fetch('data/mapas.json?v=1');if(rm.ok)ecoMapas=await rm.json();}catch(e2){}
   ecoCarregando=false;
   ecoRender();
  }catch(e){
@@ -2565,6 +2582,17 @@ function ecoFichaHtml(m){
   const texto=m.secoes&&m.secoes[sec[0]];
   if(texto)h+='<h4>'+sec[1]+'</h4><p>'+ecoEsc(texto)+'</p>';
  });
+ if(ecoMapas&&ecoMapas.jogos){
+  const onde=[];
+  ecoMapas.jogos.forEach(function(j){(j.mapas||[]).forEach(function(mp){
+   if((mp.monstrosGrandes||[]).indexOf(m.nome)>=0)onde.push({jogo:j.id,jogoLabel:j.label,mapa:mp});
+  });});
+  if(onde.length){
+   h+='<h4>🗺️ Onde encontrar</h4><div class="eco-jogos">'
+    +onde.map(function(o){return '<button type="button" class="eq-wname" data-eco-mapa="'+ecoEsc(o.jogo)+'|'+ecoEsc(o.mapa.id)+'" title="'+ecoEsc(o.jogoLabel)+'">'+ecoEsc(o.mapa.nome)+' ('+ecoEsc(o.jogo==='mhf'?'MHF1':o.jogo.toUpperCase())+')</button>';}).join(' · ')
+    +'</div><p class="hint">Mapas dos jogos do DSanto onde ele aparece — toque para abrir a ficha do lugar.</p>';
+  }
+ }
  h+='<p style="margin-top:16px"><button type="button" class="sns-acao" data-eco-dex="'+ecoEsc(m.nome)+'">📖 Ver a ficha do '+ecoEsc(m.nome)+' no Monster Dex (fraquezas, pontos de dano e drops)</button></p>'
   +'</div>';
  return h;
@@ -2610,7 +2638,7 @@ function ecoRender(){
 }
 function ecoOpen(){
  const panel=document.getElementById('ecologiaPanel');
- ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','receitasPanel','amigatosPanel','cozinhaPanel'].forEach(function(id){
+ ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','receitasPanel','amigatosPanel','cozinhaPanel','mapasPanel'].forEach(function(id){
   const el=document.getElementById(id);if(el)el.classList.add('hidden');
  });
  if(panel)panel.classList.remove('hidden');
@@ -2926,7 +2954,7 @@ function amiRender(){
 }
 function amiOpen(){
  const panel=document.getElementById('amigatosPanel');
- ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','receitasPanel','ecologiaPanel','conquistasPanel'].forEach(function(id){
+ ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','receitasPanel','ecologiaPanel','conquistasPanel','mapasPanel'].forEach(function(id){
   const el=document.getElementById(id);if(el)el.classList.add('hidden');
  });
  if(panel)panel.classList.remove('hidden');
@@ -3239,13 +3267,224 @@ function cozRender(){
 }
 function cozOpen(){
  const panel=document.getElementById('cozinhaPanel');
- ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','receitasPanel','ecologiaPanel','amigatosPanel','conquistasPanel'].forEach(function(id){
+ ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','receitasPanel','ecologiaPanel','amigatosPanel','conquistasPanel','mapasPanel'].forEach(function(id){
   const el=document.getElementById(id);if(el)el.classList.add('hidden');
  });
  if(panel)panel.classList.remove('hidden');
  cozInit();
  if(!cozData&&!cozCarregando&&!cozErro)cozLoad();
  else cozRender();
+ if(panel&&panel.scrollIntoView)panel.scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+
+
+/* ===== Mapas e vilas (v7.19) =====
+   Pedido do Yuri: os mapas carregam a ecologia, e as cidades
+   também merecem aba. Vilas/bases e mapas de caçada dos jogos
+   dele (MHFU, MHF1, MHP3rd), com clima, áreas e os monstros que
+   vivem em cada lugar, ligados à ficha do Dex e à Ecologia.
+   Sem imagem de mapa inventada: ficha textual organizada, com
+   fonte citada em cada lugar. Dados em data/mapas.json. */
+let mapData=null,mapJogo='mhfu',mapSecao='mapas',mapBusca='',mapAberto=null,mapErro=null,mapCarregando=false,mapInitFeito=false;
+const MAP_TIPO={principal:'🗺️ Mapa de caçada',especial:'⭐ Local especial',arena:'⚔️ Arena'};
+function mapEsc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function mapSlug(n){return String(n||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
+function mapJogoAtual(){return mapData?mapData.jogos.find(function(j){return j.id===mapJogo;}):null;}
+function mapInit(){
+ if(mapInitFeito)return;
+ mapInitFeito=true;
+ const sel=document.getElementById('mapJogo');
+ if(sel){
+  sel.innerHTML=['mhfu','mhf','mhp3'].map(function(id){
+   const g=EQ_GAMES.find(function(x){return x.id===id;});
+   return '<option value="'+id+'">'+mapEsc(g?g.label:id)+'</option>';
+  }).join('')+['mh3u','mh4u','mhgu','mhw','mhr','mhwilds'].map(function(id){
+   const g=EQ_GAMES.find(function(x){return x.id===id;});
+   return '<option value="'+id+'" disabled>'+mapEsc(g?g.label:id)+' — em breve</option>';
+  }).join('');
+  sel.value=mapJogo;
+  sel.addEventListener('change',function(){mapJogo=sel.value;mapAberto=null;mapRender();});
+ }
+ const busca=document.getElementById('mapBusca');
+ if(busca)busca.addEventListener('input',function(){mapBusca=busca.value;mapRender();});
+ const secs=document.getElementById('mapSecoes');
+ if(secs)secs.addEventListener('click',function(ev){
+  const b=ev.target&&ev.target.closest?ev.target.closest('[data-map-secao]'):null;
+  if(!b)return;
+  mapSecao=b.getAttribute('data-map-secao');mapAberto=null;
+  mapRender();
+ });
+ const body=document.getElementById('mapBody');
+ if(body)body.addEventListener('click',function(ev){
+  const t=ev.target&&ev.target.closest?ev.target.closest('[data-map-retry],[data-map-abrir],[data-map-voltar],[data-map-dex],[data-map-eco],[data-map-ir]'):null;
+  if(!t)return;
+  if(t.hasAttribute('data-map-retry'))mapLoad();
+  else if(t.hasAttribute('data-map-abrir'))mapAbrir(mapJogo,t.getAttribute('data-map-abrir'));
+  else if(t.hasAttribute('data-map-voltar')){mapAberto=null;if(window.__dsantHashTela)window.__dsantHashTela('mapas');mapRender();const p=document.getElementById('mapasPanel');if(p)p.scrollIntoView({behavior:'smooth',block:'start'});}
+  else if(t.hasAttribute('data-map-dex')){location.hash='#/'+mapJogo+'/'+mapSlug(t.getAttribute('data-map-dex'));}
+  else if(t.hasAttribute('data-map-eco')){if(window.__dsantEcoAbrir)window.__dsantEcoAbrir(t.getAttribute('data-map-eco'));}
+  else if(t.hasAttribute('data-map-ir'))navIr(t.getAttribute('data-map-ir'));
+ });
+}
+async function mapLoad(){
+ mapCarregando=true;mapErro=null;mapRender();
+ try{
+  const r=await fetch('data/mapas.json?v=1');
+  if(!r.ok)throw new Error('HTTP '+r.status);
+  mapData=await r.json();
+  mapCarregando=false;
+  mapRender();
+ }catch(e){
+  mapCarregando=false;mapErro=e;
+  mapRender();
+ }
+}
+function mapAbrir(jogo,id){
+ if(jogo&&['mhfu','mhf','mhp3'].indexOf(jogo)>=0){
+  mapJogo=jogo;
+  const sel=document.getElementById('mapJogo');if(sel)sel.value=mapJogo;
+ }
+ mapAberto=id||null;
+ if(mapAberto){
+  const h='#/mapas/'+mapJogo+'/'+mapAberto;
+  if(location.hash!==h)history.replaceState(null,'',h);
+ }
+ mapRender();
+ const panel=document.getElementById('mapasPanel');
+ if(panel)panel.scrollIntoView({behavior:'smooth',block:'start'});
+}
+window.__dsantMapaAbrir=function(jogo,id){
+ if(typeof navIr==='function')navIr('mapas');
+ mapInit();
+ if(!mapData){mapLoad().then(function(){mapAbrir(jogo,id);});return true;}
+ mapAbrir(jogo,id);
+ return true;
+};
+function mapNomeHtml(x){
+ return mapEsc(x.nome)+(x.jp?' <span class="hint">'+mapEsc(x.jp)+(x.romaji?' · '+mapEsc(x.romaji):'')+'</span>':'')
+  +(x.pt&&x.pt!==x.nome?'<div class="hint">🇧🇷 '+mapEsc(x.pt)+'</div>':'');
+}
+function mapMonstroHtml(nome){
+ const temEco=(typeof ECO_LOTE!=='undefined'&&ECO_LOTE.has(nome));
+ return '<span class="mapa-monstro"><button type="button" class="eq-wname" data-map-dex="'+mapEsc(nome)+'" title="Ver a ficha no Monster Dex">'+mapEsc(nome)+'</button>'
+  +(temEco?'<button type="button" class="eq-wname" data-map-eco="'+mapEsc(nome)+'" title="Ver a ecologia deste monstro">🌿</button>':'')
+  +'</span>';
+}
+function mapFontesHtml(x){
+ if(!x.fontes||!x.fontes.length)return '';
+ return '<p class="hint">Fontes: '+x.fontes.map(function(f){
+  return '<a href="'+mapEsc(f)+'" target="_blank" rel="noopener">'+mapEsc(f.replace(/^https?:\/\//,'').split('/')[0])+'</a>';
+ }).join(' · ')+'</p>';
+}
+function mapFichaHtml(j,x,ehVila){
+ let h='<button type="button" class="sns-acao" data-map-voltar="1">← '+(ehVila?'Todas as vilas':'Todos os mapas')+' de '+mapEsc(j.label)+'</button>';
+ h+='<div class="rec-card" style="margin-top:12px"><h3>'+(ehVila?'🏘️ ':'🗺️ ')+mapNomeHtml(x)+'</h3>';
+ if(!ehVila&&x.tipo)h+='<div class="hint">'+mapEsc(MAP_TIPO[x.tipo]||x.tipo)+(x.nomePosterior?' · '+mapEsc(x.nomePosterior):'')+'</div>';
+ h+='<p>'+mapEsc(x.descricao||'')+'</p>';
+ if(ehVila){
+  if(x.servicos&&x.servicos.length)h+='<h4>🏪 Serviços da vila</h4><ul>'+x.servicos.map(function(s){return '<li>'+mapEsc(s)+'</li>';}).join('')+'</ul>';
+  if(x.notavel&&x.notavel.length)h+='<h4>⭐ Notável</h4><ul>'+x.notavel.map(function(s){return '<li>'+mapEsc(s)+'</li>';}).join('')+'</ul>';
+ }else{
+  if(x.clima)h+='<div><strong>🌡️ Clima:</strong> '+mapEsc(x.clima)+'</div>';
+  if(x.areas&&(x.areas.total||(x.areas.detalhe||[]).length)){
+   h+='<h4>🧭 Áreas'+(x.areas.total?' — '+mapEsc(x.areas.total):'')+'</h4>';
+   if(x.areas.detalhe&&x.areas.detalhe.length)h+='<ul>'+x.areas.detalhe.map(function(a){return '<li>'+mapEsc(a)+'</li>';}).join('')+'</ul>';
+   else h+='<p class="hint">Detalhe área a área ainda sem fonte fechada — só o total acima é confirmado.</p>';
+  }
+  h+='<h4>🦖 Monstros grandes que vivem aqui ('+(x.monstrosGrandes||[]).length+')</h4>';
+  if(x.monstrosGrandes&&x.monstrosGrandes.length){
+   h+='<div class="mapa-monstros">'+x.monstrosGrandes.map(mapMonstroHtml).join('')+'</div>'
+    +'<p class="hint">Toque no nome para a ficha do Dex (fraquezas, pontos e drops); 🌿 abre a ecologia do monstro.</p>';
+  }else{
+   h+='<p class="hint">Sem lista fechada de monstros grandes aqui — neste local o alvo depende da missão (arena/cerco), então não inventamos uma fauna fixa.</p>';
+  }
+  if(x.monstrosPequenos&&x.monstrosPequenos.length)
+   h+='<h4>🐾 Monstros pequenos</h4><div>'+x.monstrosPequenos.map(function(m){return mapEsc(m);}).join(' · ')+'</div>';
+  if(x.recursos&&x.recursos.length)
+   h+='<h4>🧺 Coletas notáveis</h4><ul>'+x.recursos.map(function(r){return '<li>'+mapEsc(r)+'</li>';}).join('')+'</ul>';
+  if(x.notas&&x.notas.length)
+   h+='<h4>💡 Notas de caçada</h4><ul>'+x.notas.map(function(n){return '<li>'+mapEsc(n)+'</li>';}).join('')+'</ul>';
+ }
+ if(x.incerto&&x.notaFonte)h+='<div class="detalhe-extra"><h4>⚠ O que a fonte não confirma</h4><p class="hint">'+mapEsc(x.notaFonte)+'</p></div>';
+ h+=mapFontesHtml(x);
+ h+='</div>';
+ return h;
+}
+function mapRender(){
+ const secsBox=document.getElementById('mapSecoes');
+ const body=document.getElementById('mapBody');
+ if(!body)return;
+ const secoes=[['mapas','🗺️ Mapas de caçada'],['vilas','🏘️ Vilas e bases']];
+ if(secsBox)secsBox.innerHTML=secoes.map(function(s){
+  return '<button type="button" class="rec-chip'+(mapSecao===s[0]?' ativa':'')+'" data-map-secao="'+s[0]+'">'+s[1]+'</button>';
+ }).join('');
+ if(mapCarregando){body.innerHTML='<p class="hint">Carregando os mapas…</p>';return;}
+ if(mapErro){
+  body.innerHTML='<div class="arv-erro"><strong>⚠ Não consegui carregar os mapas.</strong><br>'
+   +'Falha ao buscar <code>data/mapas.json</code> ('+mapEsc(mapErro.message||mapErro)+'). '
+   +'O restante do Dex continua funcionando.<br>'
+   +'<button type="button" class="sns-acao" data-map-retry="1">↻ Tentar de novo</button></div>';
+  return;
+ }
+ if(!mapData){body.innerHTML='<p class="hint">Abra a aba para carregar os mapas…</p>';return;}
+ const j=mapJogoAtual();
+ if(!j){body.innerHTML='<p class="hint">Jogo ainda sem mapas — entra numa próxima atualização.</p>';return;}
+ if(mapAberto){
+  const ehVila=(j.vilas||[]).some(function(v){return v.id===mapAberto;});
+  const x=ehVila?j.vilas.find(function(v){return v.id===mapAberto;}):(j.mapas||[]).find(function(m){return m.id===mapAberto;});
+  if(x){body.innerHTML=mapFichaHtml(j,x,ehVila)+(mapData.credit?'<p class="hint">'+mapEsc(mapData.credit)+'</p>':'');return;}
+  mapAberto=null;
+ }
+ const q=mapBusca.trim().toLowerCase();
+ const bate=function(x){
+  if(!q)return true;
+  const texto=((x.nome||'')+' '+(x.pt||'')+' '+(x.jp||'')+' '+((x.monstrosGrandes||[]).join(' '))+' '+((x.monstrosPequenos||[]).join(' '))).toLowerCase();
+  return texto.indexOf(q)>=0;
+ };
+ let h='<p class="hint"><strong>'+mapEsc(j.label)+'</strong> · '+(j.vilas||[]).length+' vila(s)/base(s) · '+(j.mapas||[]).length+' mapas e locais. '+mapEsc(mapData.nota||'')+'</p>';
+ if(mapSecao==='vilas'){
+  const lista=(j.vilas||[]).filter(bate);
+  h+='<p class="hint"><strong>'+lista.length+' vila(s)</strong>'+(q?' para “'+mapEsc(mapBusca.trim())+'”':'')+' — toque para abrir a ficha.</p>';
+  h+=lista.map(function(v){
+   return '<div class="rec-card"><h3>🏘️ '+mapNomeHtml(v)+'</h3><p>'+mapEsc(v.descricao||'')+'</p>'
+    +'<div class="cac-actions"><button type="button" class="cac-btn cac-small" data-map-abrir="'+mapEsc(v.id)+'">Abrir a vila</button></div></div>';
+  }).join('')||'<p class="hint">Nenhuma vila com esse nome neste jogo.</p>';
+ }else{
+  const lista=(j.mapas||[]).filter(bate);
+  h+='<p class="hint"><strong>'+lista.length+' mapa(s)</strong>'+(q?' para “'+mapEsc(mapBusca.trim())+'” (a busca também acha pelo nome do monstro)':'')+' — toque para abrir a ficha do lugar.</p>';
+  let tipoAtual='';
+  h+=lista.map(function(m){
+   let pre='';
+   if(m.tipo!==tipoAtual){tipoAtual=m.tipo;pre='<h3>'+mapEsc(MAP_TIPO[tipoAtual]||tipoAtual)+'</h3>';}
+   const achouMonstro=q&&(m.monstrosGrandes||[]).concat(m.monstrosPequenos||[]).filter(function(n){return n.toLowerCase().indexOf(q)>=0;});
+   return pre+'<div class="rec-card"><h3>🗺️ '+mapNomeHtml(m)+'</h3>'
+    +'<p>'+mapEsc(m.descricao||'')+'</p>'
+    +(m.clima?'<div class="hint">🌡️ '+mapEsc(m.clima)+'</div>':'')
+    +'<div class="hint">🦖 '+(m.monstrosGrandes||[]).length+' monstros grandes'+(m.areas&&m.areas.total?' · 🧭 '+mapEsc(m.areas.total):'')+'</div>'
+    +(achouMonstro&&achouMonstro.length?'<div>🔎 Aqui vive: <strong>'+achouMonstro.map(function(n){return mapEsc(n);}).join(' · ')+'</strong></div>':'')
+    +'<div class="cac-actions" style="margin-top:8px"><button type="button" class="cac-btn cac-small" data-map-abrir="'+mapEsc(m.id)+'">Abrir o mapa</button></div></div>';
+  }).join('')||'<p class="hint">Nenhum mapa com esse nome — e nenhum monstro com esse nome vive nos mapas deste jogo, segundo as fontes.</p>';
+ }
+ if(j.avisos&&j.avisos.length){
+  h+='<div class="detalhe-extra"><h3>⚠ Avisos deste jogo</h3>'
+   +j.avisos.map(function(a){return '<p class="hint">• '+mapEsc(a)+'</p>';}).join('')+'</div>';
+ }
+ h+='<div class="rec-card"><h3>🌿 A ecologia mora aqui</h3>'
+  +'<div>Cada monstro da ficha do mapa tem link para a 🌿 Ecologia dele — e na ficha de ecologia, a seção <strong>🗺️ Onde encontrar</strong> traz de volta para estes mapas.</div>'
+  +'<div class="cac-actions" style="margin-top:8px"><button type="button" class="cac-btn cac-small" data-map-ir="ecologia">🌿 Abrir Ecologia</button></div></div>';
+ if(mapData.credit)h+='<p class="hint">'+mapEsc(mapData.credit)+'</p>';
+ body.innerHTML=h;
+}
+function mapOpen(){
+ const panel=document.getElementById('mapasPanel');
+ ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','receitasPanel','ecologiaPanel','amigatosPanel','cozinhaPanel','conquistasPanel'].forEach(function(id){
+  const el=document.getElementById(id);if(el)el.classList.add('hidden');
+ });
+ if(panel)panel.classList.remove('hidden');
+ mapInit();
+ if(!mapData&&!mapCarregando&&!mapErro)mapLoad();
+ else mapRender();
  if(panel&&panel.scrollIntoView)panel.scrollIntoView({behavior:'smooth',block:'start'});
 }
 
@@ -3470,7 +3709,7 @@ async function conqLoad(){
 }
 function conqOpen(){
  const panel=document.getElementById('conquistasPanel');
- ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','receitasPanel','ecologiaPanel','amigatosPanel','cozinhaPanel'].forEach(function(id){
+ ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','receitasPanel','ecologiaPanel','amigatosPanel','cozinhaPanel','mapasPanel'].forEach(function(id){
   const el=document.getElementById(id);if(el)el.classList.add('hidden');
  });
  if(panel)panel.classList.remove('hidden');
@@ -3558,12 +3797,14 @@ function navIr(view){
  const ami=document.getElementById('amigatosPanel');
  const conq=document.getElementById('conquistasPanel');
  const coz=document.getElementById('cozinhaPanel');
+ const map=document.getElementById('mapasPanel');
  const btn=document.getElementById('equipBtn');
  if(view!=='receitas'&&rec)rec.classList.add('hidden');
  if(view!=='ecologia'&&eco)eco.classList.add('hidden');
  if(view!=='amigatos'&&ami)ami.classList.add('hidden');
  if(view!=='conquistas'&&conq)conq.classList.add('hidden');
  if(view!=='cozinha'&&coz)coz.classList.add('hidden');
+ if(view!=='mapas'&&map)map.classList.add('hidden');
  if(view==='inicio'){
   if(sp)sp.classList.add('hidden');
   if(eq)eq.classList.add('hidden');
@@ -3613,6 +3854,14 @@ function navIr(view){
   if(btn)btn.classList.remove('primary');
   if(typeof ecoOpen==='function')ecoOpen();
   else if(eco){eco.classList.remove('hidden');eco.scrollIntoView({behavior:'smooth',block:'start'});}
+ }else if(view==='mapas'){
+  if(sp)sp.classList.add('hidden');
+  if(eq)eq.classList.add('hidden');
+  if(cac)cac.classList.add('hidden');
+  if(calc)calc.classList.add('hidden');
+  if(btn)btn.classList.remove('primary');
+  if(typeof mapOpen==='function')mapOpen();
+  else if(map){map.classList.remove('hidden');map.scrollIntoView({behavior:'smooth',block:'start'});}
  }else if(view==='amigatos'){
   if(sp)sp.classList.add('hidden');
   if(eq)eq.classList.add('hidden');
@@ -4210,7 +4459,7 @@ function cacLoginHtml(prefixo) {
 function cacRenderLogin() {
   cacCorpo('<div class="cac-card"><h3 style="margin-top:0">👋 Bem-vindo à guilda</h3>'
     + '<p class="cac-sub">Você não precisa de conta para usar o Dex: monstros, armas, '
-    + 'armaduras, receitas, ecologia, amigatos, cozinha e calculadora já estão abertos, e seu '
+    + 'armaduras, receitas, ecologia, mapas, amigatos, cozinha e calculadora já estão abertos, e seu '
     + 'progresso fica salvo neste aparelho. Se quiser guardar na nuvem e entrar no '
     + 'social dos caçadores (perfil, amigos, chat e grupos), crie uma conta grátis '
     + 'aqui embaixo.</p></div>'
