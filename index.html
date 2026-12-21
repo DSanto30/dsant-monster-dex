@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v7.13 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v7.14 • Sua jornada em Monster Hunter</title>
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
@@ -514,7 +514,7 @@ button.cac-item:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.13</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.14</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -549,13 +549,23 @@ button.cac-item:hover{border-color:#4f957d}
     <button type="button" class="btn warn" id="resetBtn" onclick="drawerFechar()">↺ Zerar</button>
    </div>
   </div>
- <div class="modo-box disclaimer-box" aria-label="Sobre e aviso legal">
+ <div class="modo-box disclaimer-box" aria-label="Sobre, aviso legal e privacidade">
   <details>
-   <summary>ℹ️ Sobre / Disclaimer</summary>
+   <summary>ℹ️ Sobre, disclaimer e privacidade</summary>
+   <p><strong>Sobre o projeto</strong></p>
    <p>O DSant Monster Dex é um projeto de fã, feito por fã para fãs, sem fins comerciais. Ele não é oficial e não tem afiliação, patrocínio ou endosso da Capcom.</p>
    <p>Monster Hunter e os nomes de monstros, itens, armas, armaduras e lugares citados pertencem à Capcom. Imagens e ícones exibidos são de propriedade de seus respectivos donos e aparecem aqui só para identificar o conteúdo do jogo.</p>
    <p>Os dados (fraquezas, drops, receitas, ecologia e afins) foram compilados de fontes da comunidade, creditadas nas telas do Dex, e podem conter erros ou ficar desatualizados. Confira no jogo antes de decisões importantes da sua caçada.</p>
    <p>Se você detém direitos sobre algum conteúdo exibido aqui e quer falar a respeito, procure o responsável pelo projeto pelo canal DSanto.</p>
+   <p><strong>Quais dados são salvos e como são tratados</strong></p>
+   <p><strong>Sem conta:</strong> o Dex inteiro funciona sem cadastro, e o que você marca fica salvo só neste aparelho, no armazenamento do navegador: abates, capturas, notas e drops personalizados; progresso das armas; sets de armadura, materiais que você tem e seus amigatos salvos; o modo de visualização (Simples/Detalhado); ícones que você importar; e uma cópia dos dados do Dex para abrir mais rápido e funcionar offline depois de aberto. Sem conta, nada disso é enviado para servidor nenhum.</p>
+   <p>Para apagar o que está no aparelho: menu ☰ → ⚙ Ferramentas do diário → ↺ Zerar apaga abates, capturas, notas e drops personalizados; o restante some ao limpar os dados do site no navegador. Antes de apagar, dá para baixar um Backup JSON nas mesmas ferramentas.</p>
+   <p><strong>Com conta (opcional):</strong> a conta só serve para a parte social dos Caçadores e para guardar uma cópia do progresso na nuvem. Nesse caso, ficam guardados no servidor do Supabase, que é o serviço usado para login e banco de dados do Dex: seu e-mail de cadastro; seu perfil de caçador (nome, foto se você enviar, Discord se você preencher, HR/MR, horário e fuso, bio, jogos, classes por jogo, plataformas, monstro e arma favoritos); a cópia do progresso que você salvar na nuvem; seus amigos e bloqueios; e as mensagens que você enviar nas salas, nos grupos privados e nas conversas privadas. Denúncias e ações de moderação também ficam registradas, para a moderação conseguir agir.</p>
+   <p><strong>Quem vê o quê:</strong> outros caçadores logados veem seu perfil na busca e ao abrir seu cartão — incluindo o Discord, se você preencher, para poderem te chamar. Mensagens de sala são vistas por quem está na sala; as de grupo, só pelos membros do grupo; as privadas, só por você e pela pessoa da conversa. A cópia do progresso na nuvem é só sua: nenhum outro caçador vê. Sua senha não fica visível para o responsável pelo Dex: quem cuida do login é o Supabase, e o Dex nunca pede sua senha fora da tela de entrar.</p>
+   <p><strong>Como os dados são usados:</strong> só para o Dex e o social funcionarem. Não vendemos dados, não mostramos anúncios e o Dex não usa rastreadores de visita. Para funcionar, o site é hospedado no GitHub Pages, alguns ícones de monstros carregam da Monster Hunter Wiki (wiki de fãs) e a biblioteca de login carrega de um CDN público — como em qualquer site, esses serviços recebem o pedido do seu navegador para entregar os arquivos. Links para guias externos só abrem se você tocar neles.</p>
+   <p><strong>Seu controle:</strong> dá para editar o perfil quando quiser, remover a foto, sair da conta e excluir a conta de vez na aba Caçadores (Excluir minha conta apaga perfil, mensagens e dados dos Caçadores, sem volta). O progresso salvo só no aparelho continua no aparelho mesmo se você excluir a conta; para apagar ele também, use o ↺ Zerar e a limpeza de dados do navegador, como explicado acima.</p>
+   <p>Para criar conta é preciso ter 13 anos ou mais e aceitar as regras da comunidade, como pede a caixinha do cadastro. Dúvida sobre seus dados, ou pedido para apagar alguma coisa que você não consegue apagar sozinho: procure o responsável pelo projeto pelo canal DSanto.</p>
+   <p><small>Aviso de privacidade atualizado em 20/12/2026.</small></p>
   </details>
  </div>
  <p class="drawer-foot">Toque numa opção para ir direto à tela. Feche tocando fora, no ✕ ou apertando Esc.</p>
@@ -683,7 +693,7 @@ function navIr(view){
 </section>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v7.13 • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v7.14 • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. Quais dados são salvos e como são tratados: menu ☰ → ℹ️ Sobre, disclaimer e privacidade. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -1650,7 +1660,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v7.13';
+const EQ_VERSION='v7.14';
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};eqState.matsOwned=eqState.matsOwned||{};eqState.amigatos=Array.isArray(eqState.amigatos)?eqState.amigatos:[];
