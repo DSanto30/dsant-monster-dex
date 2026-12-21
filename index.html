@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v7.15 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v7.16 • Sua jornada em Monster Hunter</title>
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
@@ -200,6 +200,9 @@ dialog{border:1px solid #56756d;border-radius:17px;background:#10232b;color:var(
 .rec-chip.ativa{background:#14532d;border-color:#7ee2a8}
 .rec-card{border:1px solid #36575d;background:#142a31;border-radius:12px;padding:12px 14px;margin:0 0 10px;line-height:1.55}
 .rec-card h3{margin:0 0 4px;font-size:17px}
+.ami-efeito{margin:6px 0}.ami-efeito strong{color:#7ee2a8}
+.ami-checks label{align-items:flex-start!important}.ami-check-txt{display:block}.ami-check-efeito{display:block;color:#9fc6d4;font-size:12px;line-height:1.45;margin-top:2px}
+.ami-gato-lista{margin:6px 0;padding-left:18px}.ami-gato-lista li{margin:3px 0}
 .rec-num{color:#9fc6d4;font-size:12px;font-weight:800}
 .eco-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:12px 0}
 .eco-mini{border:1px solid #36575d;background:#142a31;border-radius:12px;padding:12px;text-align:left;color:#e8f4f8;cursor:pointer}
@@ -514,7 +517,7 @@ button.cac-item:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.15</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.16</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -693,7 +696,7 @@ function navIr(view){
 </section>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v7.15 • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. Quais dados são salvos e como são tratados: menu ☰ → ℹ️ Sobre, disclaimer e privacidade. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v7.16 • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. Quais dados são salvos e como são tratados: menu ☰ → ℹ️ Sobre, disclaimer e privacidade. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -1660,7 +1663,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v7.15';
+const EQ_VERSION='v7.16';
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};eqState.matsOwned=eqState.matsOwned||{};eqState.amigatos=Array.isArray(eqState.amigatos)?eqState.amigatos:[];
@@ -2632,7 +2635,7 @@ function amiInit(){
 async function amiLoad(){
  amiCarregando=true;amiErro=null;amiRender();
  try{
-  const r=await fetch('data/amigatos.json?v=1');
+  const r=await fetch('data/amigatos.json?v=2');
   if(!r.ok)throw new Error('HTTP '+r.status);
   amiData=await r.json();
   amiCarregando=false;
@@ -2691,6 +2694,19 @@ function amiSalvarGato(form){
  const sel=document.getElementById('amiJogo');if(sel)sel.value=amiJogo;
  amiRender();
 }
+function amiItemDe(jogoId,lista,nome){
+ const dados=amiData?amiData.jogos.find(function(j){return j.id===jogoId;}):null;
+ const itens=dados&&dados[lista]?dados[lista]:[];
+ return itens.find(function(x){return x.nome===nome;})||null;
+}
+function amiListaComEfeito(jogoId,lista,nomes,icone,titulo){
+ if(!nomes||!nomes.length)return '';
+ return '<div>'+icone+' '+titulo+':<ul class="ami-gato-lista">'+nomes.map(function(nome){
+  const x=amiItemDe(jogoId,lista,nome);
+  return '<li><strong>'+amiEsc(nome)+'</strong>'+(x&&x.pt&&x.pt!==x.nome?' ('+amiEsc(x.pt)+')':'')
+   +(x&&x.efeito?' — '+amiEsc(x.efeito):'')+'</li>';
+ }).join('')+'</ul></div>';
+}
 function amiOpcoes(lista,valor){
  return '<option value="">— não sei / em branco —</option>'+lista.map(function(x){
   const v=x.nome+(x.pt&&x.pt!==x.nome?' ('+x.pt+')':'');
@@ -2722,15 +2738,15 @@ function amiFormHtml(gato){
  h+='<label>Treino atual <input name="treinoAtual" maxlength="60" value="'+amiEsc(g.treinoAtual)+'" placeholder="Ex.: Dumbbells"></label>';
  h+='</div>';
  if(habs.length){
-  h+='<fieldset class="ami-checks"><legend>Habilidades aprendidas</legend>'+habs.map(function(x){
+  h+='<fieldset class="ami-checks"><legend>Habilidades aprendidas — o que cada uma faz</legend>'+habs.map(function(x){
    const v=x.nome;
-   return '<label><input type="checkbox" name="habilidades" value="'+amiEsc(v)+'"'+(g.habilidades.indexOf(v)>=0?' checked':'')+'> '+amiEsc(x.nome)+(x.pt?' <span class="hint">('+amiEsc(x.pt)+')</span>':'')+'</label>';
+   return '<label><input type="checkbox" name="habilidades" value="'+amiEsc(v)+'"'+(g.habilidades.indexOf(v)>=0?' checked':'')+'><span class="ami-check-txt">'+amiEsc(x.nome)+(x.pt?' <span class="hint">('+amiEsc(x.pt)+')</span>':'')+(x.efeito?'<span class="ami-check-efeito">'+amiEsc(x.efeito)+'</span>':'')+'</span></label>';
   }).join('')+'</fieldset>';
  }
  if(treinos.length){
-  h+='<fieldset class="ami-checks"><legend>Treinamentos já feitos</legend>'+treinos.map(function(x){
+  h+='<fieldset class="ami-checks"><legend>Treinamentos já feitos — o que cada um faz</legend>'+treinos.map(function(x){
    const v=x.nome;
-   return '<label><input type="checkbox" name="treinamentosFeitos" value="'+amiEsc(v)+'"'+(g.treinamentosFeitos.indexOf(v)>=0?' checked':'')+'> '+amiEsc(x.nome)+(x.pt?' <span class="hint">('+amiEsc(x.pt)+')</span>':'')+'</label>';
+   return '<label><input type="checkbox" name="treinamentosFeitos" value="'+amiEsc(v)+'"'+(g.treinamentosFeitos.indexOf(v)>=0?' checked':'')+'><span class="ami-check-txt">'+amiEsc(x.nome)+(x.pt?' <span class="hint">('+amiEsc(x.pt)+')</span>':'')+(x.efeito?'<span class="ami-check-efeito">'+amiEsc(x.efeito)+'</span>':'')+'</span></label>';
   }).join('')+'</fieldset>';
  }
  h+='<label style="display:block;margin-top:10px">Notas <textarea name="notas" rows="2" maxlength="300" style="width:100%">'+amiEsc(g.notas)+'</textarea></label>';
@@ -2768,9 +2784,9 @@ function amiMeusHtml(){
   return '<div class="rec-card"><h3>🐱 '+amiEsc(g.nome)+'</h3>'
    +(linhas.length?'<div>'+linhas.join(' · ')+'</div>':'')
    +(stats.length?'<div>'+stats.join(' · ')+'</div>':'')
-   +(g.treinoAtual?'<div>🏋 Treino atual: <strong>'+amiEsc(g.treinoAtual)+'</strong></div>':'')
-   +(g.treinamentosFeitos&&g.treinamentosFeitos.length?'<div>✅ Treinamentos feitos: '+g.treinamentosFeitos.map(amiEsc).join(', ')+'</div>':'')
-   +(g.habilidades&&g.habilidades.length?'<div>✨ Habilidades: '+g.habilidades.map(amiEsc).join(', ')+'</div>':'')
+   +(g.treinoAtual?'<div>🏋 Treino atual: <strong>'+amiEsc(g.treinoAtual)+'</strong>'+(function(){const t=amiItemDe(g.jogo,'treinamentos',g.treinoAtual);return t&&t.efeito?' — '+amiEsc(t.efeito):'';})()+'</div>':'')
+   +amiListaComEfeito(g.jogo,'treinamentos',g.treinamentosFeitos,'✅','Treinamentos feitos')
+   +amiListaComEfeito(g.jogo,'habilidades',g.habilidades,'✨','Habilidades')
    +(g.notas?'<p class="hint">'+amiEsc(g.notas)+'</p>':'')
    +'<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">'
    +'<button type="button" class="mini-btn" data-ami-editar="'+amiEsc(g.id)+'">✏️ Editar</button>'
@@ -2781,7 +2797,7 @@ function amiMeusHtml(){
 function amiCardHtml(x,extra){
  let h='<div class="rec-card"><h3>'+amiEsc(x.nome)+(x.pt&&x.pt!==x.nome?' <span class="hint">— '+amiEsc(x.pt)+'</span>':'')+'</h3>';
  if(x.detalhe)h+='<div class="hint">'+amiEsc(x.detalhe)+'</div>';
- if(x.efeito)h+='<div>'+amiEsc(x.efeito)+'</div>';
+ if(x.efeito)h+='<div class="ami-efeito"><strong>O que faz:</strong> '+amiEsc(x.efeito)+'</div>';
  const meta=[];
  if(x.custo)meta.push('Custo: '+x.custo);
  if(x.tipo)meta.push('Tipo: '+x.tipo);
