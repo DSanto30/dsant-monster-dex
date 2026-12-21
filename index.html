@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v7.12 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v7.13 • Sua jornada em Monster Hunter</title>
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
@@ -274,6 +274,9 @@ dialog{border:1px solid #56756d;border-radius:17px;background:#10232b;color:var(
 .drawer-option:hover{border-color:#4f957d}
 .drawer-option.ativa{background:#14532d;border-color:#7ee2a8}
 .drawer-foot{margin-top:18px;color:var(--muted);font-size:12px;line-height:1.5}
+.disclaimer-box details{border:1px solid var(--border);border-radius:12px;padding:10px 12px;background:#0f2029}
+.disclaimer-box summary{cursor:pointer;font-weight:800;font-size:14px;color:var(--text)}
+.disclaimer-box p{margin:8px 0 0}
 @media(min-width:761px){.sidebar{padding-top:82px}}
 @media(max-width:760px){main{padding-top:82px}}
 @media(prefers-reduced-motion:reduce){.drawer,.drawer-overlay{transition:none}}
@@ -498,6 +501,7 @@ button.cac-item:hover{border-color:#4f957d}
 <h1>Monster Dex</h1>
 <button type="button" onclick="drawerAbrir()" style="margin-top:10px;padding:18px 34px;font-size:22px;font-weight:900;border-radius:16px;border:2px solid #7ee2a8;background:#14532d;color:#fff;cursor:pointer">☰ Abrir menu</button>
 <div class="splash-hint">Toque no menu ☰ para começar</div>
+<div style="font-size:11px;color:#8f8f8f;margin-top:14px">Projeto de fã, não oficial — sem afiliação com a Capcom.</div>
 </div>
 <div id="authGate" role="main" aria-label="Entrar no Monster Dex">
 <div class="auth-gate-inner">
@@ -510,7 +514,7 @@ button.cac-item:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.12</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.13</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -545,6 +549,15 @@ button.cac-item:hover{border-color:#4f957d}
     <button type="button" class="btn warn" id="resetBtn" onclick="drawerFechar()">↺ Zerar</button>
    </div>
   </div>
+ <div class="modo-box disclaimer-box" aria-label="Sobre e aviso legal">
+  <details>
+   <summary>ℹ️ Sobre / Disclaimer</summary>
+   <p>O DSant Monster Dex é um projeto de fã, feito por fã para fãs, sem fins comerciais. Ele não é oficial e não tem afiliação, patrocínio ou endosso da Capcom.</p>
+   <p>Monster Hunter e os nomes de monstros, itens, armas, armaduras e lugares citados pertencem à Capcom. Imagens e ícones exibidos são de propriedade de seus respectivos donos e aparecem aqui só para identificar o conteúdo do jogo.</p>
+   <p>Os dados (fraquezas, drops, receitas, ecologia e afins) foram compilados de fontes da comunidade, creditadas nas telas do Dex, e podem conter erros ou ficar desatualizados. Confira no jogo antes de decisões importantes da sua caçada.</p>
+   <p>Se você detém direitos sobre algum conteúdo exibido aqui e quer falar a respeito, procure o responsável pelo projeto pelo canal DSanto.</p>
+  </details>
+ </div>
  <p class="drawer-foot">Toque numa opção para ir direto à tela. Feche tocando fora, no ✕ ou apertando Esc.</p>
 </nav>
 <div class="app">
@@ -670,7 +683,7 @@ function navIr(view){
 </section>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v7.12 • Projeto pessoal, não oficial e sem vínculo com a Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v7.13 • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -1637,7 +1650,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v7.12';
+const EQ_VERSION='v7.13';
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};eqState.matsOwned=eqState.matsOwned||{};eqState.amigatos=Array.isArray(eqState.amigatos)?eqState.amigatos:[];
