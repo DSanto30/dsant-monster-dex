@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v7.20 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v7.21 • Sua jornada em Monster Hunter</title>
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
@@ -33,7 +33,7 @@ body:not([data-view="mapas"]) #mapasPanel{display:none!important}
 .conq-card{border:1px solid #36575d;background:#142a31;border-radius:12px;padding:12px 14px;margin:0 0 10px;line-height:1.55}
 .conq-card h3{margin:0 0 4px;font-size:17px}.conq-card.obtida{border-color:#7ee2a8;background:#123528}
 .conq-prova-img{width:96px;height:72px;object-fit:cover;border-radius:10px;border:2px solid #7ee2a8;cursor:zoom-in;display:block;margin:8px 0}
-.conq-mini{width:64px;height:48px;object-fit:cover;border-radius:8px;border:1px solid #7ee2a8;cursor:zoom-in;margin:4px}
+.conq-mini{width:64px;height:48px;object-fit:cover;border-radius:8px;border:1px solid #7ee2a8;cursor:zoom-in;margin:4px}.conq-icone{width:36px;height:36px;image-rendering:pixelated;vertical-align:middle;margin-right:8px;background:#0d212b;border:1px solid #36575d;border-radius:8px;padding:3px}.conq-simbolo{display:inline-flex;width:36px;height:36px;align-items:center;justify-content:center;vertical-align:middle;margin-right:8px;background:#0d212b;border:1px solid #36575d;border-radius:8px;font-size:19px}.conq-icone-mini{width:22px;height:22px;image-rendering:pixelated;vertical-align:middle;margin-right:5px}.coroa-mini{filter:sepia(1) saturate(3) hue-rotate(5deg)}.coroa-prata{filter:grayscale(1) brightness(1.5)}.coroa-ouro{filter:sepia(1) saturate(4) hue-rotate(-8deg) brightness(1.1)}
 .conq-bar{height:12px;background:#0d212b;border-radius:99px;overflow:hidden;margin:6px 0}.conq-bar span{display:block;height:100%;background:#7ee2a8}
 .conq-coroa{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:6px}
 .conq-coroa .slot{border:1px solid #36575d;border-radius:10px;padding:8px 10px;background:#0d212b}
@@ -534,7 +534,7 @@ button.cac-item:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.20</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.21</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -747,7 +747,7 @@ function navIr(view){
 <div id="conqLightbox" role="dialog" aria-label="Prova ampliada"><img alt="Foto de prova ampliada"></div>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v7.20 • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. Quais dados são salvos e como são tratados: menu ☰ → ℹ️ Sobre, disclaimer e privacidade. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v7.21 • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. Quais dados são salvos e como são tratados: menu ☰ → ℹ️ Sobre, disclaimer e privacidade. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -1715,7 +1715,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v7.20';
+const EQ_VERSION='v7.21';
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
 eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};eqState.matsOwned=eqState.matsOwned||{};eqState.amigatos=Array.isArray(eqState.amigatos)?eqState.amigatos:[];eqState.conquistas=(eqState.conquistas&&typeof eqState.conquistas==='object')?eqState.conquistas:{};eqState.chefs=Array.isArray(eqState.chefs)?eqState.chefs:[];
@@ -3599,6 +3599,32 @@ function conqAnexarHtml(tipo,chave){
  return '<label class="btn small primary">📷 Anexar foto de prova<input type="file" accept="image/*" class="hiddenfile" data-conq-file="'+tipo+'" data-conq-chave="'+conqEsc(chave)+'"></label>'
   +'<div class="hint">Sem foto de prova, não conta como obtida.</div>';
 }
+function conqSimbolo(categoria){
+ const c=String(categoria||'').toLowerCase();
+ if(c.indexOf('coroa')>=0)return '👑';
+ if(c.indexOf('vila')>=0||c.indexOf('aldeia')>=0)return '🏘️';
+ if(c.indexOf('gathering')>=0||c.indexOf('salão')>=0||c.indexOf('salao')>=0)return '🏛️';
+ if(c.indexOf('treinamento')>=0||c.indexOf('arma')>=0)return '⚔️';
+ if(c.indexOf('monstro')>=0)return '🦖';
+ if(c.indexOf('farm')>=0||c.indexOf('fazenda')>=0)return '🌱';
+ if(c.indexOf('felyne')>=0)return '🐱';
+ if(c.indexOf('coleção')>=0||c.indexOf('colecao')>=0||c.indexOf('equipamento')>=0||c.indexOf('tesouro')>=0)return '🎒';
+ if(c.indexOf('mapa')>=0||c.indexOf('área')>=0||c.indexOf('area')>=0)return '🗺️';
+ if(c.indexOf('captura')>=0)return '🪤';
+ if(c.indexOf('conclusão')>=0||c.indexOf('conclusao')>=0)return '🌟';
+ if(c.indexOf('transfer')>=0)return '💾';
+ return '🏅';
+}
+function conqIconeHtml(c,mini){
+ if(c&&c.icone)return '<img class="'+(mini?'conq-icone-mini':'conq-icone')+'" loading="lazy" src="'+conqEsc(c.icone)+'" alt="Ícone do prêmio '+conqEsc(c.nome)+' no jogo" title="Ícone do prêmio no jogo (Monster Hunter Wiki)" onerror="this.style.display=\'none\'">';
+ return '<span class="conq-simbolo" title="Símbolo da categoria — ícone deste prêmio ainda sem fonte confirmada">'+conqSimbolo(c&&c.categoria)+'</span>';
+}
+function conqIconePorNome(jogoId,nome){
+ if(!conqData)return '';
+ const j=conqData.jogos.find(function(x){return x.id===jogoId;});
+ const c=j?(j.conquistas||[]).find(function(x){return x.nome===nome;}):null;
+ return c?conqIconeHtml(c,true):'🏆 ';
+}
 function conqRender(){
  const body=document.getElementById('conqBody');if(!body)return;
  const sel=document.getElementById('conqJogo');
@@ -3631,7 +3657,7 @@ function conqRender(){
   if(!lista.length)h+='<p class="hint">Nenhuma conquista com esse nome. Tente o nome em inglês/japonês, como aparece no jogo.</p>';
   h+=lista.map(function(c){
    const reg=e.conquistas[c.id],obtida=!!(reg&&reg.prova);
-   return '<div class="conq-card'+(obtida?' obtida':'')+'"><h3>'+(obtida?'🏆 ':'')+conqEsc(c.nome)+' <span class="hint">— '+conqEsc(c.pt)+'</span></h3>'
+   return '<div class="conq-card'+(obtida?' obtida':'')+'"><h3>'+conqIconeHtml(c)+(obtida?'✅ ':'')+conqEsc(c.nome)+' <span class="hint">— '+conqEsc(c.pt)+'</span></h3>'
     +'<div class="hint">'+conqEsc(c.categoria)+'</div>'
     +'<div><strong>Como desbloquear:</strong> '+conqEsc(c.condicao)+'</div>'
     +(obtida?conqProvaHtml('conquista',c.id,reg):conqAnexarHtml('conquista',c.id))
@@ -3645,7 +3671,7 @@ function conqRender(){
   h+=lista.map(function(m){
    const slots=j.coroas.tipos.map(function(t){
     const chave=m+'|'+t[0],reg=e.coroas[chave],obtida=!!(reg&&reg.prova);
-    return '<span class="slot'+(obtida?' obtida':'')+'"><strong>'+conqEsc(t[1])+'</strong>'
+    return '<span class="slot'+(obtida?' obtida':'')+'"><strong><span class="coroa-'+conqEsc(t[0])+'">👑</span> '+conqEsc(t[1])+'</strong>'
      +(obtida?conqProvaHtml('coroa',chave,reg):conqAnexarHtml('coroa',chave))
      +'<label class="hint">Tamanho <input type="text" inputmode="decimal" placeholder="ex.: 1234.5" value="'+conqEsc((reg&&reg.tamanho)||'')+'" data-conq-tamanho="'+conqEsc(chave)+'" style="width:90px"></label></span>';
    }).join('');
@@ -3701,7 +3727,7 @@ function conqInit(){
 async function conqLoad(){
  conqErro=null;conqCarregando=true;conqRender();
  try{
-  const r=await fetch('data/conquistas.json?v=1');
+  const r=await fetch('data/conquistas.json?v=2');
   if(!r.ok)throw new Error('HTTP '+r.status);
   conqData=await r.json();conqCarregando=false;
  }catch(e){conqCarregando=false;conqErro=e;}
@@ -3722,7 +3748,7 @@ function conqOpen(){
    Outro caçador: resumo publicado em profiles.conquistas. */
 window.__dsantConqBlocoHtml=function(p,proprio){
  let resumo=null;
- if(proprio&&!conqData&&!conqCarregando){conqLoad().then(function(){if(typeof cacRender==='function'&&document.body.getAttribute('data-view')==='cacadores')cacRender();});}
+ if(!conqData&&!conqCarregando){conqLoad().then(function(){if(typeof cacRender==='function'&&document.body.getAttribute('data-view')==='cacadores')cacRender();});}
  if(proprio&&conqData)resumo=conqResumoPublico();
  else if(p&&p.conquistas&&typeof p.conquistas==='object')resumo=p.conquistas;
  let inner='';
@@ -3740,8 +3766,8 @@ window.__dsantConqBlocoHtml=function(p,proprio){
     const rotulo=x.nome?x.nome:(x.monstro+' · '+x.tipo);
     return '<img class="conq-mini" data-conq-cloud-img="'+conqEsc(x.cloud)+'" alt="Prova: '+conqEsc(rotulo)+'" title="'+conqEsc(rotulo)+'">';
    }).join('');
-   const nomes=cons.map(function(c){return '🏆 '+conqEsc(c.nome);}).join('<br>');
-   const nomesCoroas=coroas.map(function(c){return '👑 '+conqEsc(c.monstro)+' ('+conqEsc(c.tipo)+(c.tamanho?', '+conqEsc(c.tamanho):'')+')';}).join('<br>');
+   const nomes=cons.map(function(c){return conqIconePorNome(g,c.nome)+conqEsc(c.nome);}).join('<br>');
+   const nomesCoroas=coroas.map(function(c){return '<span class="coroa-'+conqEsc(c.tipo)+'">👑</span> '+conqEsc(c.monstro)+' ('+conqEsc(c.tipo)+(c.tamanho?', '+conqEsc(c.tamanho):'')+')';}).join('<br>');
    return '<div class="cac-bio"><strong>'+conqEsc(r.label||g)+'</strong><br>'
     +'🏆 '+cons.length+' de '+(r.total||'?')+' conquistas com prova · 👑 coroas: mini '+mini+' · prata '+prata+' · ouro '+ouro
     +(nomes?'<br>'+nomes:'')+(nomesCoroas?'<br>'+nomesCoroas:'')
