@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v7.17 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v7.18 • Sua jornada em Monster Hunter</title>
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
@@ -25,6 +25,8 @@ body:not([data-view="ecologia"]) #ecologiaPanel{display:none!important}
 body:not([data-view="amigatos"]) #amigatosPanel{display:none!important}
 body[data-view="conquistas"] .hero,body[data-view="conquistas"] .stats,body[data-view="conquistas"] .toolbar,body[data-view="conquistas"] .subbar,body[data-view="conquistas"] #monsterGrid{display:none!important}
 body:not([data-view="conquistas"]) #conquistasPanel{display:none!important}
+body[data-view="cozinha"] .hero,body[data-view="cozinha"] .stats,body[data-view="cozinha"] .toolbar,body[data-view="cozinha"] .subbar,body[data-view="cozinha"] #monsterGrid{display:none!important}
+body:not([data-view="cozinha"]) #cozinhaPanel{display:none!important}
 .conq-card{border:1px solid #36575d;background:#142a31;border-radius:12px;padding:12px 14px;margin:0 0 10px;line-height:1.55}
 .conq-card h3{margin:0 0 4px;font-size:17px}.conq-card.obtida{border-color:#7ee2a8;background:#123528}
 .conq-prova-img{width:96px;height:72px;object-fit:cover;border-radius:10px;border:2px solid #7ee2a8;cursor:zoom-in;display:block;margin:8px 0}
@@ -529,7 +531,7 @@ button.cac-item:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.17</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small>MENU · VERSÃO V7.18</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -538,6 +540,7 @@ button.cac-item:hover{border-color:#4f957d}
   <button type="button" class="drawer-option" data-nav="receitas" onclick="navIr('receitas')">🧪 Receitas<small>Combinações de itens — começando pelo MHFU</small></button>
   <button type="button" class="drawer-option" data-nav="ecologia" onclick="navIr('ecologia')">🌿 Ecologia<small>Biologia dos monstros — habitat, dieta e comportamento</small></button>
   <button type="button" class="drawer-option" data-nav="amigatos" onclick="navIr('amigatos')">🐱 Amigatos<small>Felynes: treinamentos, habilidades e seus gatos salvos</small></button>
+  <button type="button" class="drawer-option" data-nav="cozinha" onclick="navIr('cozinha')">🍳 Cozinha<small>Gatos chefs: misturas, buffs e seus chefs salvos</small></button>
   <button type="button" class="drawer-option" data-nav="conquistas" onclick="navIr('conquistas')">🏆 Conquistas<small>Prêmios e coroas — só contam com foto de prova</small></button>
   <button type="button" class="drawer-option" data-nav="calculadora" onclick="navIr('calculadora')">🧮 Calculadora de dano<small>Pontos de dano de todos os jogos, com sua arma e seu set</small></button>
   <button type="button" class="drawer-option" data-nav="cacadores" onclick="navIr('cacadores')">👥 Caçadores<small>Perfil, busca de parceiros e salas de chat</small></button>
@@ -574,7 +577,7 @@ button.cac-item:hover{border-color:#4f957d}
    <p>Os dados (fraquezas, drops, receitas, ecologia e afins) foram compilados de fontes da comunidade, creditadas nas telas do Dex, e podem conter erros ou ficar desatualizados. Confira no jogo antes de decisões importantes da sua caçada.</p>
    <p>Se você detém direitos sobre algum conteúdo exibido aqui e quer falar a respeito, procure o responsável pelo projeto pelo canal DSanto.</p>
    <p><strong>Quais dados são salvos e como são tratados</strong></p>
-   <p><strong>Sem conta:</strong> o Dex inteiro funciona sem cadastro, e o que você marca fica salvo só neste aparelho, no armazenamento do navegador: abates, capturas, notas e drops personalizados; progresso das armas; sets de armadura, materiais que você tem, seus amigatos salvos e as conquistas/coroas com as fotos de prova que você anexar; o modo de visualização (Simples/Detalhado); ícones que você importar; e uma cópia dos dados do Dex para abrir mais rápido e funcionar offline depois de aberto. Sem conta, nada disso é enviado para servidor nenhum.</p>
+   <p><strong>Sem conta:</strong> o Dex inteiro funciona sem cadastro, e o que você marca fica salvo só neste aparelho, no armazenamento do navegador: abates, capturas, notas e drops personalizados; progresso das armas; sets de armadura, materiais que você tem, seus amigatos e chefs salvos e as conquistas/coroas com as fotos de prova que você anexar; o modo de visualização (Simples/Detalhado); ícones que você importar; e uma cópia dos dados do Dex para abrir mais rápido e funcionar offline depois de aberto. Sem conta, nada disso é enviado para servidor nenhum.</p>
    <p>Para apagar o que está no aparelho: menu ☰ → ⚙ Ferramentas do diário → ↺ Zerar apaga abates, capturas, notas e drops personalizados; o restante some ao limpar os dados do site no navegador. Antes de apagar, dá para baixar um Backup JSON nas mesmas ferramentas.</p>
    <p><strong>Com conta (opcional):</strong> a conta só serve para a parte social dos Caçadores e para guardar uma cópia do progresso na nuvem. Nesse caso, ficam guardados no servidor do Supabase, que é o serviço usado para login e banco de dados do Dex: seu e-mail de cadastro; seu perfil de caçador (nome, foto se você enviar, Discord se você preencher, HR/MR, horário e fuso, bio, jogos, classes por jogo, plataformas, monstro e arma favoritos); a cópia do progresso que você salvar na nuvem; as conquistas e coroas com prova que você anexar logado (o resumo e as fotos de prova, para aparecerem no seu perfil); seus amigos e bloqueios; e as mensagens que você enviar nas salas, nos grupos privados e nas conversas privadas. Denúncias e ações de moderação também ficam registradas, para a moderação conseguir agir.</p>
    <p><strong>Quem vê o quê:</strong> quem não está logado não vê busca, lista nem perfis de caçadores — sem conta, a aba Caçadores mostra só a tela de entrar. Outros caçadores logados veem seu perfil na busca e ao abrir seu cartão — incluindo o Discord, se você preencher, para poderem te chamar. Mensagens de sala são vistas por quem está na sala; as de grupo, só pelos membros do grupo; as privadas, só por você e pela pessoa da conversa. A cópia do progresso na nuvem é só sua: nenhum outro caçador vê. Já as conquistas e coroas com prova anexadas logado aparecem no quadrado 🏆 Conquistas do seu perfil, visível só para outros caçadores logados — quem não está logado não vê perfil nem prova de ninguém. Prova anexada sem conta fica só neste aparelho. Sua senha não fica visível para o responsável pelo Dex: quem cuida do login é o Supabase, e o Dex nunca pede sua senha fora da tela de entrar.</p>
@@ -681,7 +684,7 @@ function navIr(view){
 </section>
 <section id="receitasPanel" class="calc-panel hidden" aria-label="Receitas de combinação de itens">
 <div class="tiny">RECEITAS · COMBINAÇÕES DE ITENS</div><h2>🧪 Receitas</h2>
-<p class="calc-intro">O que combinar com o quê: item resultante, os dois ingredientes, a <strong>chance base de sucesso</strong> e, quando o Dex sabe, <strong>de qual monstro cai</strong> cada ingrediente. Começando pelo <strong>Monster Hunter Freedom Unite</strong> (lista completa, 172 receitas); os outros jogos entram nas próximas atualizações.</p>
+<p class="calc-intro">O que combinar com o quê: item resultante, os dois ingredientes, a <strong>chance base de sucesso</strong> e, quando o Dex sabe, <strong>de qual monstro cai</strong> cada ingrediente. Começando pelo <strong>Monster Hunter Freedom Unite</strong> (lista completa, 172 receitas); os outros jogos entram nas próximas atualizações. Procurando a <strong>refeição dos gatos chefs</strong> antes da caçada? É na aba <strong>🍳 Cozinha</strong>, no menu ☰.</p>
 <div class="rec-controls">
 <label>Jogo <select id="recGame" aria-label="Jogo das receitas"></select></label>
 <label>Buscar item ou ingrediente <input type="search" id="recBusca" placeholder="Ex.: Mega Potion, Honey, Flashbug…" autocomplete="off"></label>
@@ -699,13 +702,23 @@ function navIr(view){
 </section>
 <section id="amigatosPanel" class="calc-panel hidden" aria-label="Amigatos, os gatos companheiros">
 <div class="tiny">AMIGATOS · FELYNES COMPANHEIROS</div><h2>🐱 Amigatos</h2>
-<p class="calc-intro">O espaço dos gatinhos que caçam com você: <strong>todos os treinamentos, o que cada habilidade faz na caçada, as características e personalidades</strong> — e o cadastro dos <strong>seus gatos</strong>, com habilidades aprendidas e treinamentos feitos, salvo aqui e na nuvem. Começando pelo <strong>Freedom Unite</strong> completo e pelo <strong>Portable 3rd</strong>; no Freedom 1 ainda não existia amigato de quest.</p>
+<p class="calc-intro">O espaço dos gatinhos que caçam com você: <strong>todos os treinamentos, o que cada habilidade faz na caçada, as características e personalidades</strong> — e o cadastro dos <strong>seus gatos</strong>, com habilidades aprendidas e treinamentos feitos, salvo aqui e na nuvem. Começando pelo <strong>Freedom Unite</strong> completo e pelo <strong>Portable 3rd</strong>; no Freedom 1 ainda não existia amigato de quest. Os <strong>gatos chefs da cozinha</strong> têm aba própria: <strong>🍳 Cozinha</strong>, no menu ☰.</p>
 <div class="rec-controls">
 <label>Jogo <select id="amiJogo" aria-label="Jogo dos amigatos"></select></label>
 <label>Buscar treinamento ou habilidade <input type="search" id="amiBusca" placeholder="Ex.: Demon Flute, halteres, bomba…" autocomplete="off"></label>
 </div>
 <div class="rec-chips" id="amiSecoes" role="group" aria-label="Seção dos amigatos"></div>
 <div id="amiBody" role="status"><p class="hint">Abra a aba para carregar os amigatos…</p></div>
+</section>
+<section id="cozinhaPanel" class="calc-panel hidden" aria-label="Cozinha dos gatos chefs">
+<div class="tiny">COZINHA · REFEIÇÃO DOS GATOS ANTES DA CAÇADA</div><h2>🍳 Cozinha</h2>
+<p class="calc-intro">A refeição que os <strong>gatos chefs</strong> preparam antes da missão: <strong>tente misturas de ingredientes</strong> e veja o buff de vida, stamina, ataque, defesa e as habilidades de comida. Não confundir com a aba <strong>🧪 Receitas</strong>, que é combinação de itens da mochila — aqui é comida de verdade, servida pelos gatos. Dá também para cadastrar <strong>seus chefs</strong>, salvo aqui e na nuvem. Os gatos de caçada ficam na aba <strong>🐱 Amigatos</strong>.</p>
+<div class="rec-controls">
+<label>Jogo <select id="cozJogo" aria-label="Jogo da cozinha"></select></label>
+<label>Buscar ingrediente, bebida ou habilidade <input type="search" id="cozBusca" placeholder="Ex.: Kirin Cheese, Demonshroom, Lucky Cat…" autocomplete="off"></label>
+</div>
+<div class="rec-chips" id="cozSecoes" role="group" aria-label="Seção da cozinha"></div>
+<div id="cozBody" role="status"><p class="hint">Abra a aba para carregar a cozinha…</p></div>
 </section>
 <section id="conquistasPanel" class="calc-panel hidden" aria-label="Conquistas e coroas com prova">
 <div class="tiny">CONQUISTAS · PRÊMIOS E COROAS DO GUILD CARD</div><h2>🏆 Conquistas</h2>
@@ -720,7 +733,7 @@ function navIr(view){
 <div id="conqLightbox" role="dialog" aria-label="Prova ampliada"><img alt="Foto de prova ampliada"></div>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer">DSant Monster Dex v7.17 • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. Quais dados são salvos e como são tratados: menu ☰ → ℹ️ Sobre, disclaimer e privacidade. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer">DSant Monster Dex v7.18 • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. Quais dados são salvos e como são tratados: menu ☰ → ℹ️ Sobre, disclaimer e privacidade. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -1506,7 +1519,7 @@ function dexDadosDaTela(view){
 }
 window.__dsantDadosDaTela=dexDadosDaTela;
 // --- Rotas por hash: #/mhfu/monoblos, #/mhfu, #/calculadora ... ---
-const ROTA_TELAS=['inicio','dex','armas','armaduras','receitas','ecologia','amigatos','conquistas','calculadora','cacadores'];
+const ROTA_TELAS=['inicio','dex','armas','armaduras','receitas','ecologia','amigatos','cozinha','conquistas','calculadora','cacadores'];
 let rotaPendente=null,rotaIgnorarHash=false;
 function rotaSlug(n){return String(n||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
 function rotaParse(hash){
@@ -1607,7 +1620,7 @@ function vitrineRender(){
   +(carregando?'<p class="hint">⏳ Carregando a ficha…</p>':'')
   +verifiedDetails(nome,gid)
   +'<div class="vitrine-convite"><h3>🦖 Quer o Dex inteiro?</h3>'
-  +'<p>É tudo aberto, sem precisar de conta: monstros, armas, armaduras, receitas, ecologia, amigatos e calculadora. Seu progresso fica salvo neste aparelho. Se quiser guardar na nuvem e entrar no social dos caçadores, crie uma conta grátis.</p>'
+  +'<p>É tudo aberto, sem precisar de conta: monstros, armas, armaduras, receitas, ecologia, amigatos, cozinha e calculadora. Seu progresso fica salvo neste aparelho. Se quiser guardar na nuvem e entrar no social dos caçadores, crie uma conta grátis.</p>'
   +'<button type="button" class="btn primary" id="vitrineAbrirDex">Abrir o Dex inteiro</button> '
   +'<button type="button" class="btn" id="vitrineEntrar2">Entrar / criar conta grátis</button></div>'
   +'</div>';
@@ -1687,10 +1700,10 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v7.17';
+const EQ_VERSION='v7.18';
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
-eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};eqState.matsOwned=eqState.matsOwned||{};eqState.amigatos=Array.isArray(eqState.amigatos)?eqState.amigatos:[];eqState.conquistas=(eqState.conquistas&&typeof eqState.conquistas==='object')?eqState.conquistas:{};
+eqState.current=eqState.current||{};eqState.target=eqState.target||{};eqState.sets=eqState.sets||{};eqState.owned=eqState.owned||{};eqState.matsOwned=eqState.matsOwned||{};eqState.amigatos=Array.isArray(eqState.amigatos)?eqState.amigatos:[];eqState.conquistas=(eqState.conquistas&&typeof eqState.conquistas==='object')?eqState.conquistas:{};eqState.chefs=Array.isArray(eqState.chefs)?eqState.chefs:[];
 function eqSave(){try{localStorage.setItem(EQ_STORE,JSON.stringify(eqState))}catch(e){}}
 function eqEsc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function eqSet(){if(!eqState.sets[eqGame])eqState.sets[eqGame]={pieces:{},decos:[],charm:{s1:'',p1:0,s2:'',p2:0}};return eqState.sets[eqGame]}
@@ -2454,7 +2467,7 @@ function recRender(){
 }
 function recOpen(){
  const panel=document.getElementById('receitasPanel');
- ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','ecologiaPanel','amigatosPanel','conquistasPanel'].forEach(function(id){
+ ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','ecologiaPanel','amigatosPanel','cozinhaPanel','conquistasPanel'].forEach(function(id){
   const el=document.getElementById(id);if(el)el.classList.add('hidden');
  });
  if(panel)panel.classList.remove('hidden');
@@ -2597,7 +2610,7 @@ function ecoRender(){
 }
 function ecoOpen(){
  const panel=document.getElementById('ecologiaPanel');
- ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','receitasPanel','amigatosPanel'].forEach(function(id){
+ ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','receitasPanel','amigatosPanel','cozinhaPanel'].forEach(function(id){
   const el=document.getElementById(id);if(el)el.classList.add('hidden');
  });
  if(panel)panel.classList.remove('hidden');
@@ -2924,6 +2937,319 @@ function amiOpen(){
 }
 
 
+/* ===== Cozinha dos gatos chefs (v7.18) =====
+   Pedido do Yuri: espaço dos gatos da cozinha com simulador de
+   misturas. MHFU/MHF1: 2 ingredientes, efeito por nº de chefs.
+   MHP3rd: sem cozinha — onsen + bebidas. Chefs do caçador em
+   eqState.chefs (mesmo localStorage dos gatos/sets -> nuvem).
+   Dados sob demanda em data/cozinha.json. */
+let cozData=null,cozJogo='mhfu',cozSecao='simulador',cozBusca='',cozErro=null,cozCarregando=false,cozInitFeito=false,cozEditando=null;
+let cozChefs=5,cozIng1='',cozIng2='';
+function cozEsc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function cozJogoAtual(){return cozData?cozData.jogos.find(function(j){return j.id===cozJogo;}):null;}
+function cozChefsSalvos(){if(!eqState.chefs||!Array.isArray(eqState.chefs))eqState.chefs=[];return eqState.chefs;}
+function cozCat(j,id){return (j.categorias||[]).find(function(c){return c.id===id;})||{id:id,nome:id,pt:id,icone:'🍽'};}
+function cozChave(j,a,b){const ids=j.categorias.map(function(c){return c.id;});return [a,b].sort(function(x,y){return ids.indexOf(x)-ids.indexOf(y);}).join('|');}
+function cozInit(){
+ if(cozInitFeito)return;
+ cozInitFeito=true;
+ const sel=document.getElementById('cozJogo');
+ if(sel){
+  sel.innerHTML=['mhfu','mhf','mhp3'].map(function(id){
+   const g=EQ_GAMES.find(function(x){return x.id===id;});
+   return '<option value="'+id+'">'+cozEsc(g?g.label:id)+'</option>';
+  }).join('')+['mh3u','mh4u','mhgu','mhw','mhr','mhwilds'].map(function(id){
+   const g=EQ_GAMES.find(function(x){return x.id===id;});
+   return '<option value="'+id+'" disabled>'+cozEsc(g?g.label:id)+' — em breve</option>';
+  }).join('');
+  sel.value=cozJogo;
+  sel.addEventListener('change',function(){cozJogo=sel.value;cozIng1='';cozIng2='';cozRender();});
+ }
+ const busca=document.getElementById('cozBusca');
+ if(busca)busca.addEventListener('input',function(){cozBusca=busca.value;cozRender();});
+ const secs=document.getElementById('cozSecoes');
+ if(secs)secs.addEventListener('click',function(ev){
+  const b=ev.target&&ev.target.closest?ev.target.closest('[data-coz-secao]'):null;
+  if(!b)return;
+  cozSecao=b.getAttribute('data-coz-secao');
+  cozRender();
+ });
+ const body=document.getElementById('cozBody');
+ if(body){
+  body.addEventListener('click',cozClique);
+  body.addEventListener('change',function(ev){
+   const t=ev.target;
+   if(t.id==='cozNumChefs'){cozChefs=parseInt(t.value,10)||5;cozIng1='';cozIng2='';cozRender();}
+   else if(t.id==='cozIng1'){cozIng1=t.value;cozRender();}
+   else if(t.id==='cozIng2'){cozIng2=t.value;cozRender();}
+  });
+  body.addEventListener('submit',function(ev){
+   if(ev.target&&ev.target.id==='cozForm'){ev.preventDefault();cozSalvarChef(ev.target);}
+  });
+ }
+}
+async function cozLoad(){
+ cozCarregando=true;cozErro=null;cozRender();
+ try{
+  const r=await fetch('data/cozinha.json?v=1');
+  if(!r.ok)throw new Error('HTTP '+r.status);
+  cozData=await r.json();
+  cozCarregando=false;
+  cozRender();
+ }catch(e){
+  cozCarregando=false;cozErro=e;
+  cozRender();
+ }
+}
+function cozClique(ev){
+ const t=ev.target&&ev.target.closest?ev.target.closest('[data-coz-retry],[data-coz-editar],[data-coz-apagar],[data-coz-novo],[data-coz-cancelar],[data-coz-ir]'):null;
+ if(!t)return;
+ if(t.hasAttribute('data-coz-retry'))cozLoad();
+ else if(t.hasAttribute('data-coz-ir'))navIr(t.getAttribute('data-coz-ir'));
+ else if(t.hasAttribute('data-coz-novo')){cozEditando='novo';cozSecao='chefs';cozRender();}
+ else if(t.hasAttribute('data-coz-cancelar')){cozEditando=null;cozRender();}
+ else if(t.hasAttribute('data-coz-editar')){cozEditando=t.getAttribute('data-coz-editar');cozSecao='chefs';cozRender();}
+ else if(t.hasAttribute('data-coz-apagar')){
+  const id=t.getAttribute('data-coz-apagar');
+  const chef=cozChefsSalvos().find(function(c){return c.id===id;});
+  if(chef&&window.confirm('Apagar o chef "'+chef.nome+'" do seu cadastro? Isso não apaga nada no jogo, só aqui no Dex.')){
+   eqState.chefs=cozChefsSalvos().filter(function(c){return c.id!==id;});
+   eqSave();
+   if(cozEditando===id)cozEditando=null;
+   cozRender();
+  }
+ }
+}
+function cozSalvarChef(form){
+ const fd=new FormData(form);
+ const nome=String(fd.get('nome')||'').trim();
+ if(!nome){window.alert('Dê um nome ao chef para salvar.');return;}
+ const chef={
+  id:cozEditando&&cozEditando!=='novo'?cozEditando:'chef-'+Date.now().toString(36),
+  nome:nome,
+  jogo:String(fd.get('jogo')||'mhfu'),
+  nivel:String(fd.get('nivel')||'').trim(),
+  especialidade:String(fd.get('especialidade')||'').trim(),
+  habilidades:String(fd.get('habilidades')||'').trim(),
+  cor:String(fd.get('cor')||'').trim(),
+  notas:String(fd.get('notas')||'').trim()
+ };
+ const chefs=cozChefsSalvos();
+ const i=chefs.findIndex(function(c){return c.id===chef.id;});
+ if(i>=0)chefs[i]=chef;else chefs.push(chef);
+ eqSave();
+ cozEditando=null;
+ cozJogo=chef.jogo;
+ const sel=document.getElementById('cozJogo');if(sel)sel.value=cozJogo;
+ cozRender();
+}
+function cozFiltrar(lista){
+ const q=cozBusca.trim().toLowerCase();
+ if(!q)return lista;
+ return lista.filter(function(x){
+  return ((x.nome||'')+' '+(x.pt||'')+' '+(x.efeito||'')+' '+(x.grupo||'')).toLowerCase().indexOf(q)>=0;
+ });
+}
+function cozCardHtml(x){
+ return '<div class="rec-card"><h3>'+cozEsc(x.nome)+(x.pt&&x.pt!==x.nome?' <span class="hint">— '+cozEsc(x.pt)+'</span>':'')+'</h3>'
+  +(x.efeito?'<div><strong>O que faz:</strong> '+cozEsc(x.efeito)+'</div>':'')
+  +(x.quest?'<div class="hint">🍽 Missão: '+cozEsc(x.quest)+'</div>':'')
+  +(x.desbloqueio?'<div class="hint">🔓 Desbloqueio: '+cozEsc(x.desbloqueio)+'</div>':'')
+  +'</div>';
+}
+function cozSimuladorHtml(j){
+ const ings=(j.ingredientesPorChefs||{})[String(cozChefs)]||[];
+ const opcoes=function(sel){
+  return '<option value="">— escolha o ingrediente —</option>'+j.categorias.map(function(cat){
+   const doCat=ings.filter(function(i){return i.cat===cat.id;});
+   if(!doCat.length)return '';
+   return '<optgroup label="'+cozEsc(cat.icone+' '+cat.nome+' ('+cat.pt+')')+'">'
+    +doCat.map(function(i){
+      return '<option value="'+cozEsc(i.nome)+'"'+(i.nome===sel?' selected':'')+'>'+cozEsc(i.nome)+'</option>';
+     }).join('')+'</optgroup>';
+  }).join('');
+ };
+ let h='<div class="rec-card"><h3>🍳 Tentar uma mistura</h3>'
+  +'<p class="hint">Escolha quantos chefs estão trabalhando e os 2 ingredientes da refeição. O buff depende das <strong>categorias</strong> misturadas e do número de chefs — a mesma mistura muda de efeito com mais chefs.</p>'
+  +'<div class="ami-grid">'
+  +'<label>Chefs trabalhando <select id="cozNumChefs">'
+  +[1,2,3,4,5].map(function(n){return '<option value="'+n+'"'+(n===cozChefs?' selected':'')+'>'+n+(n===1?' chef':' chefs')+'</option>';}).join('')
+  +'</select></label>'
+  +'<label>Ingrediente 1 <select id="cozIng1">'+opcoes(cozIng1)+'</select></label>'
+  +'<label>Ingrediente 2 <select id="cozIng2">'+opcoes(cozIng2)+'</select></label>'
+  +'</div>';
+ const i1=ings.find(function(i){return i.nome===cozIng1;});
+ const i2=ings.find(function(i){return i.nome===cozIng2;});
+ if(i1&&i2){
+  const c1=cozCat(j,i1.cat),c2=cozCat(j,i2.cat);
+  const efeitos=(j.misturas||{})[cozChave(j,i1.cat,i2.cat)]||[];
+  const efeito=efeitos[cozChefs-1];
+  h+='<div style="margin-top:12px"><strong>'+cozEsc(i1.nome)+'</strong> ('+cozEsc(c1.icone+' '+c1.pt)+') + <strong>'+cozEsc(i2.nome)+'</strong> ('+cozEsc(c2.icone+' '+c2.pt)+') com '+cozChefs+(cozChefs===1?' chef':' chefs')+':</div>';
+  if(efeito===null||efeito===undefined){
+   h+='<div class="arv-erro" style="margin-top:8px">🚫 <strong>Essa mistura não sai do cardápio</strong> com '+cozChefs+(cozChefs===1?' chef':' chefs')+': só há um ingrediente dessa categoria no menu, então não dá para repetir.</div>';
+  }else if(efeito===''){
+   h+='<div class="arv-erro" style="margin-top:8px">⚠ <strong>Sem efeito registrado</strong> para essa mistura com '+cozChefs+(cozChefs===1?' chef':' chefs')+' — a tabela da fonte deixa essa célula em branco. Melhor tentar outra combinação.</div>';
+  }else if(efeito==='Sem efeito'){
+   h+='<div class="arv-erro" style="margin-top:8px">😿 <strong>Sem efeito.</strong> Essa mistura não dá buff nenhum com '+cozChefs+(cozChefs===1?' chef':' chefs')+' — refeição desperdiçada.</div>';
+  }else{
+   const ruim=/−/.test(efeito);
+   h+='<div class="rec-card" style="margin-top:8px"><h3>'+(ruim?'⚠ ':'✨ ')+cozEsc(efeito)+'</h3>'
+    +'<div class="hint">'+(ruim?'Cuidado: essa mistura tem efeito negativo. ':'')
+    +'Buff da próxima missão. Por cima dele, cada chef ainda pode ativar uma habilidade de comida se a refeição usar o ingrediente favorito dele — veja a seção ✨ Habilidades.</div></div>';
+  }
+  h+='<p class="hint">A mesma mistura com outro número de chefs: '
+   +[1,2,3,4,5].map(function(n){
+      const e=efeitos[n-1];
+      return n+' chef'+(n===1?'':'s')+': <strong>'+cozEsc(e===null||e===undefined?'não sai':(e===''?'sem efeito registrado':e))+'</strong>';
+     }).join(' · ')+'</p>';
+ }else{
+  h+='<p class="hint" style="margin-top:10px">Escolha os dois ingredientes para ver o resultado da mistura. Dica com 5 chefs no MHFU: Leite + Bebida enche vida e stamina; Carne + Vegetal dá vida e ataque grande.</p>';
+ }
+ h+='</div>';
+ const q=cozBusca.trim().toLowerCase();
+ const listaIng=ings.filter(function(i){
+  const cat=cozCat(j,i.cat);
+  return !q||(i.nome+' '+cat.nome+' '+cat.pt).toLowerCase().indexOf(q)>=0;
+ });
+ h+='<h3>🧺 Ingredientes do cardápio com '+cozChefs+(cozChefs===1?' chef':' chefs')+' ('+listaIng.length+')</h3>';
+ h+=j.categorias.map(function(cat){
+  const doCat=listaIng.filter(function(i){return i.cat===cat.id;});
+  if(!doCat.length)return '';
+  return '<div class="rec-card"><h3>'+cozEsc(cat.icone+' '+cat.nome)+' <span class="hint">— '+cozEsc(cat.pt)+'</span></h3><div>'
+   +doCat.map(function(i){return cozEsc(i.nome);}).join(' · ')+'</div></div>';
+ }).join('');
+ if(!listaIng.length)h+='<p class="hint">Nenhum ingrediente com esse nome neste cardápio.</p>';
+ return h;
+}
+function cozChefsHtml(j){
+ const chefs=cozChefsSalvos().filter(function(c){return c.jogo===cozJogo;});
+ let h='<p class="hint">Cadastre os <strong>gatos chefs da sua cozinha</strong> neste jogo — nome, nível, especialidade e habilidades. Fica salvo neste aparelho e, logado, na cópia da nuvem. Os gatos que caçam com você ficam na aba 🐱 Amigatos.</p>';
+ if(cozEditando){
+  const chef=cozEditando==='novo'?null:cozChefsSalvos().find(function(c){return c.id===cozEditando;});
+  const c=chef||{nome:'',jogo:cozJogo,nivel:'',especialidade:'',habilidades:'',cor:'',notas:''};
+  const cats=j.categorias||[];
+  h+='<form id="cozForm" class="rec-card"><h3>'+(chef?'✏️ Editar chef':'➕ Cadastrar chef')+'</h3><div class="ami-grid">'
+   +'<label>Nome do chef <input name="nome" required maxlength="40" value="'+cozEsc(c.nome)+'" placeholder="Ex.: Mochi"></label>'
+   +'<label>Jogo <select name="jogo">'
+   +'<option value="mhfu"'+(c.jogo==='mhfu'?' selected':'')+'>Monster Hunter Freedom Unite (MHFU)</option>'
+   +'<option value="mhf"'+(c.jogo==='mhf'?' selected':'')+'>Monster Hunter Freedom (MHF1)</option></select></label>'
+   +'<label>Nível do chef <input name="nivel" inputmode="numeric" maxlength="3" value="'+cozEsc(c.nivel)+'" placeholder="1 a 9"></label>'
+   +'<label>Especialidade (ingrediente favorito) <select name="especialidade"><option value="">— não sei / em branco —</option>'
+   +cats.map(function(cat){
+      const v=cat.nome+' ('+cat.pt+')';
+      return '<option value="'+cozEsc(v)+'"'+(v===c.especialidade?' selected':'')+'>'+cozEsc(cat.icone+' '+v)+'</option>';
+     }).join('')+'</select></label>'
+   +'<label>Habilidades do chef <input name="habilidades" maxlength="160" value="'+cozEsc(c.habilidades)+'" placeholder="Ex.: Felyne Dismantle (Hi), Felyne Defense (Lo)…"></label>'
+   +'<label>Cor / pelagem <input name="cor" maxlength="40" value="'+cozEsc(c.cor)+'"></label>'
+   +'<label>Notas <input name="notas" maxlength="160" value="'+cozEsc(c.notas)+'" placeholder="Ex.: líder da cozinha"></label>'
+   +'</div><div class="cac-actions" style="margin-top:12px">'
+   +'<button type="submit" class="cac-btn cac-small">💾 Salvar chef</button>'
+   +'<button type="button" class="cac-btn cac-small" data-coz-cancelar="1">Cancelar</button>'
+   +'</div></form>';
+ }else{
+  h+='<div class="cac-actions"><button type="button" class="cac-btn cac-small" data-coz-novo="1">➕ Cadastrar chef</button></div>';
+ }
+ if(!chefs.length){
+  h+='<p class="hint">Nenhum chef cadastrado neste jogo ainda. Cadastre o primeiro aqui em cima — fica salvo neste aparelho, sem precisar de conta.</p>';
+ }else{
+  h+='<p class="hint"><strong>'+chefs.length+' chef(s)</strong> na sua cozinha deste jogo.</p>';
+  h+=chefs.map(function(c){
+   return '<div class="rec-card"><h3>👨‍🍳 '+cozEsc(c.nome)+(c.nivel?' <span class="hint">nível '+cozEsc(c.nivel)+'</span>':'')+'</h3>'
+    +(c.especialidade?'<div>⭐ Especialidade: '+cozEsc(c.especialidade)+'</div>':'')
+    +(c.habilidades?'<div>✨ Habilidades: '+cozEsc(c.habilidades)+'</div>':'')
+    +(c.cor?'<div class="hint">Cor/pelagem: '+cozEsc(c.cor)+'</div>':'')
+    +(c.notas?'<div class="hint">'+cozEsc(c.notas)+'</div>':'')
+    +'<div class="cac-actions" style="margin-top:8px">'
+    +'<button type="button" class="cac-btn cac-small" data-coz-editar="'+cozEsc(c.id)+'">✏️ Editar</button>'
+    +'<button type="button" class="cac-btn cac-small" data-coz-apagar="'+cozEsc(c.id)+'">🗑 Apagar</button>'
+    +'</div></div>';
+  }).join('');
+ }
+ return h;
+}
+function cozRender(){
+ const secsBox=document.getElementById('cozSecoes');
+ const body=document.getElementById('cozBody');
+ if(!body)return;
+ const j0=cozJogoAtual();
+ const secoes=j0&&j0.onsen
+  ?[['onsen','♨️ Onsen'],['bebidas','🥤 Bebidas'],['como','📖 Como funciona']]
+  :[['simulador','🍳 Simulador de misturas'],['chefs','👨‍🍳 Meus chefs'],['habilidades','✨ Habilidades'],['como','📖 Como funciona']];
+ if(!secoes.some(function(s){return s[0]===cozSecao;}))cozSecao=secoes[0][0];
+ if(secsBox)secsBox.innerHTML=secoes.map(function(s){
+  return '<button type="button" class="rec-chip'+(cozSecao===s[0]?' ativa':'')+'" data-coz-secao="'+s[0]+'">'+s[1]+'</button>';
+ }).join('');
+ if(cozCarregando){body.innerHTML='<p class="hint">Carregando a cozinha…</p>';return;}
+ if(cozErro){
+  body.innerHTML='<div class="arv-erro"><strong>⚠ Não consegui carregar a cozinha.</strong><br>'
+   +'Falha ao buscar <code>data/cozinha.json</code> ('+cozEsc(cozErro.message||cozErro)+'). '
+   +'O restante do Dex continua funcionando.<br>'
+   +'<button type="button" class="sns-acao" data-coz-retry="1">↻ Tentar de novo</button></div>';
+  return;
+ }
+ if(!cozData){body.innerHTML='<p class="hint">Abra a aba para carregar a cozinha…</p>';return;}
+ const j=cozJogoAtual();
+ if(!j){body.innerHTML='<p class="hint">Jogo ainda sem dados de cozinha — entra numa próxima atualização.</p>';return;}
+ let h='<p class="hint"><strong>'+cozEsc(j.label)+'</strong>'+(j.sistema?' · '+cozEsc(j.sistema):'')+'</p>';
+ if(cozSecao==='simulador'){
+  h+=cozSimuladorHtml(j);
+ }else if(cozSecao==='chefs'){
+  h+=cozChefsHtml(j);
+ }else if(cozSecao==='habilidades'){
+  if(j.habilidadesNota)h+='<p class="hint">'+cozEsc(j.habilidadesNota)+'</p>';
+  const lista=cozFiltrar(j.habilidades||[]);
+  h+='<p class="hint"><strong>'+lista.length+' habilidade(s) de comida</strong> — o que cada uma faz na caçada, nos dois modos.</p>';
+  let grupoAtual='';
+  h+=lista.map(function(x){
+   let pre='';
+   if(x.grupo&&x.grupo!==grupoAtual){grupoAtual=x.grupo;pre='<h3>'+cozEsc(grupoAtual)+'</h3>';}
+   return pre+cozCardHtml(x);
+  }).join('')||'<p class="hint">Nenhuma habilidade com esse nome.</p>';
+ }else if(cozSecao==='onsen'){
+  h+='<p>'+cozEsc(j.resumo||'')+'</p>';
+  h+='<p class="hint"><strong>'+(j.onsen||[]).length+' upgrades do onsen</strong> — somando todos, o banho dá Vida +50 e Stamina +50.</p>';
+  h+=(j.onsen||[]).map(function(u){
+   return '<div class="rec-card"><h3>♨️ Upgrade '+u.n+' — '+cozEsc(u.efeito)+'</h3>'
+    +'<div><strong>O que faz:</strong> entrar no onsen passa a dar '+cozEsc(u.efeito)+' na próxima missão.</div>'
+    +'<div class="hint">🍽 Missão: '+cozEsc(u.quest)+'</div>'
+    +'<div class="hint">🔓 Desbloqueio: '+cozEsc(u.desbloqueio)+'</div></div>';
+  }).join('');
+ }else if(cozSecao==='bebidas'){
+  const lista=cozFiltrar(j.bebidas||[]);
+  h+='<p class="hint"><strong>'+lista.length+' bebida(s)</strong> — 1 por missão; cada habilidade ativa por sorte (cada estrela = 1/3 de chance).</p>';
+  h+=lista.map(function(x){return cozCardHtml(x);}).join('')||'<p class="hint">Nenhuma bebida com esse nome.</p>';
+ }else if(cozSecao==='como'){
+  h+='<p>'+cozEsc(j.resumo||'')+'</p>';
+  h+=(j.comoFunciona||[]).map(function(s){
+   return '<div class="rec-card"><h3>'+cozEsc(s.titulo)+'</h3><div>'+cozEsc(s.texto)+'</div></div>';
+  }).join('');
+  h+='<div class="rec-card"><h3>🔗 Outras abas dos gatos e da comida</h3>'
+   +'<div>🐱 Gatos que caçam com você: aba Amigatos. 🧪 Combinação de itens da mochila: aba Receitas.</div>'
+   +'<div class="cac-actions" style="margin-top:8px">'
+   +'<button type="button" class="cac-btn cac-small" data-coz-ir="amigatos">🐱 Abrir Amigatos</button>'
+   +'<button type="button" class="cac-btn cac-small" data-coz-ir="receitas">🧪 Abrir Receitas</button>'
+   +'</div></div>';
+ }
+ if(j.avisos&&j.avisos.length){
+  h+='<div class="detalhe-extra"><h3>⚠ O que as fontes não confirmam</h3>'
+   +j.avisos.map(function(a){return '<p class="hint">• '+cozEsc(a)+'</p>';}).join('')+'</div>';
+ }
+ if(cozData.credit)h+='<p class="hint">'+cozEsc(cozData.credit)+'</p>';
+ body.innerHTML=h;
+}
+function cozOpen(){
+ const panel=document.getElementById('cozinhaPanel');
+ ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','receitasPanel','ecologiaPanel','amigatosPanel','conquistasPanel'].forEach(function(id){
+  const el=document.getElementById(id);if(el)el.classList.add('hidden');
+ });
+ if(panel)panel.classList.remove('hidden');
+ cozInit();
+ if(!cozData&&!cozCarregando&&!cozErro)cozLoad();
+ else cozRender();
+ if(panel&&panel.scrollIntoView)panel.scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+
 /* ===== Conquistas e coroas COM PROVA (v7.17) =====
    Pedido do Yuri: conquista/coroa só conta com foto de prova anexada.
    Sem foto não marca como obtida. Metadados em eqState.conquistas
@@ -3144,7 +3470,7 @@ async function conqLoad(){
 }
 function conqOpen(){
  const panel=document.getElementById('conquistasPanel');
- ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','receitasPanel','ecologiaPanel','amigatosPanel'].forEach(function(id){
+ ['snsPanel','equipPanel','cacadoresPanel','calculatorPanel','receitasPanel','ecologiaPanel','amigatosPanel','cozinhaPanel'].forEach(function(id){
   const el=document.getElementById(id);if(el)el.classList.add('hidden');
  });
  if(panel)panel.classList.remove('hidden');
@@ -3231,11 +3557,13 @@ function navIr(view){
  const eco=document.getElementById('ecologiaPanel');
  const ami=document.getElementById('amigatosPanel');
  const conq=document.getElementById('conquistasPanel');
+ const coz=document.getElementById('cozinhaPanel');
  const btn=document.getElementById('equipBtn');
  if(view!=='receitas'&&rec)rec.classList.add('hidden');
  if(view!=='ecologia'&&eco)eco.classList.add('hidden');
  if(view!=='amigatos'&&ami)ami.classList.add('hidden');
  if(view!=='conquistas'&&conq)conq.classList.add('hidden');
+ if(view!=='cozinha'&&coz)coz.classList.add('hidden');
  if(view==='inicio'){
   if(sp)sp.classList.add('hidden');
   if(eq)eq.classList.add('hidden');
@@ -3293,6 +3621,14 @@ function navIr(view){
   if(btn)btn.classList.remove('primary');
   if(typeof amiOpen==='function')amiOpen();
   else if(ami){ami.classList.remove('hidden');ami.scrollIntoView({behavior:'smooth',block:'start'});}
+ }else if(view==='cozinha'){
+  if(sp)sp.classList.add('hidden');
+  if(eq)eq.classList.add('hidden');
+  if(cac)cac.classList.add('hidden');
+  if(calc)calc.classList.add('hidden');
+  if(btn)btn.classList.remove('primary');
+  if(typeof cozOpen==='function')cozOpen();
+  else if(coz){coz.classList.remove('hidden');coz.scrollIntoView({behavior:'smooth',block:'start'});}
  }else if(view==='conquistas'){
   if(sp)sp.classList.add('hidden');
   if(eq)eq.classList.add('hidden');
@@ -3874,7 +4210,7 @@ function cacLoginHtml(prefixo) {
 function cacRenderLogin() {
   cacCorpo('<div class="cac-card"><h3 style="margin-top:0">👋 Bem-vindo à guilda</h3>'
     + '<p class="cac-sub">Você não precisa de conta para usar o Dex: monstros, armas, '
-    + 'armaduras, receitas, ecologia, amigatos e calculadora já estão abertos, e seu '
+    + 'armaduras, receitas, ecologia, amigatos, cozinha e calculadora já estão abertos, e seu '
     + 'progresso fica salvo neste aparelho. Se quiser guardar na nuvem e entrar no '
     + 'social dos caçadores (perfil, amigos, chat e grupos), crie uma conta grátis '
     + 'aqui embaixo.</p></div>'
