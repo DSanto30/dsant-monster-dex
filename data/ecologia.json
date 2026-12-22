@@ -24,7 +24,8 @@
    },
    "variantes": [
     "Azure Rathalos",
-    "Silver Rathalos"
+    "Silver Rathalos",
+    "Dreadking Rathalos"
    ]
   },
   {
@@ -50,7 +51,8 @@
    },
    "variantes": [
     "Gold Rathian",
-    "Pink Rathian"
+    "Pink Rathian",
+    "Dreadqueen Rathian"
    ]
   },
   {
@@ -185,7 +187,8 @@
     "reproducao": "O Hermitaur pequeno é a fase jovem; ao crescer, ele troca a concha por crânios cada vez maiores, medindo o espaço interno com as garras antes de se mudar. É um caranguejo-eremita em escala de monstro."
    },
    "variantes": [
-    "Plum Daimyo Hermitaur"
+    "Plum Daimyo Hermitaur",
+    "Stonefist Hermitaur"
    ]
   },
   {
@@ -388,7 +391,10 @@
     "dieta": "Onívoro guloso, quase sempre comendo. Pesca varrendo o peixe para fora da água com os antebraços blindados, mas o favorito é mel, a ponto de ignorar o perigo enquanto come. Ele mapeia as colmeias do território e reveza entre elas para não esgotar a própria despensa.",
     "habitat": "Florestas de montanha quentes e úmidas — no Portable 3rd, a Ilha Deserta e os Picos Nebulosos, onde tem rio para pescar e colmeia para assaltar. É presença comum nas montanhas ao redor de vilas como Yukumo.",
     "relacoes": "É hipótese de pesquisadores que ele tenha evoluído junto com as abelhas que produzem o mel dele, de tão amarrada que a vida dos dois está. Para caçadores, a relação é de assalto mútuo: ele rouba o mel da mochila, e o caçador usa mel como isca para distraí-lo."
-   }
+   },
+   "variantes": [
+    "Redhelm Arzuros"
+   ]
   },
   {
    "apelido": "Dragão da Montanha de Rocha",
@@ -1302,7 +1308,10 @@
     "dieta": "Principalmente herbívoro, vivendo de plantas e castanhas escassas do frio. Mas não é só salada: de vez em quando ele caça de verdade, e também já foi visto comendo Bnahabra, o inseto voador das regiões geladas.",
     "habitat": "Terras geladas, como a Tundra do Portable 3rd. O corpo inteiro é equipamento de inverno: pelo branco e espesso sobre uma camada grossa de gordura subcutânea, que segura o calor onde quase nenhum outro monstro grande quer estar.",
     "relacoes": "É parente do Arzuros e do Volvidon, o trio de feras de presas de mesmo plano de corpo e climas opostos. Na tundra, ele é presa potencial de predadores maiores — por isso a audição fina importa tanto: ouvir o perigo chegando vale mais que enxergá-lo no clarão da neve."
-   }
+   },
+   "variantes": [
+    "Snowbaron Lagombi"
+   ]
   },
   {
    "apelido": "Dragão da Velha Montanha",
@@ -1784,7 +1793,8 @@
     "reproducao": "Acredita-se que, como os sapos reais, ele comece a vida como girino — mas isso é inferência a partir da classe, não observação confirmada. Fica marcado como hipótese."
    },
    "variantes": [
-    "Berserk Tetsucabra"
+    "Berserk Tetsucabra",
+    "Drilltusk Tetsucabra"
    ]
   },
   {
@@ -1805,7 +1815,8 @@
     "relacoes": "As pedras coladas na barriga com alcatrão natural não são só munição: ficam perto das saídas de gás, sendo pré-digeridas quimicamente antes de serem comidas. Quando precisa, ele sacrifica parte dessa despensa e arremessa as pedras já ativadas como bombas."
    },
    "variantes": [
-    "Steel Uragaan"
+    "Steel Uragaan",
+    "Crystalbeard Uragaan"
    ]
   },
   {
@@ -1914,7 +1925,8 @@
     "relacoes": "É parente próximo do Yian Kut-Ku, e a semelhança é uma armadilha para caçador iniciante que espera um frango assustado. Ele é hostil até com o próprio primo, que persegue quando encontra. Predadores de topo pensam duas vezes antes de encará-lo."
    },
    "variantes": [
-    "Scarred Yian Garuga"
+    "Scarred Yian Garuga",
+    "Deadeye Yian Garuga"
    ]
   },
   {
@@ -1936,7 +1948,8 @@
     "relacoes": "A relação famosa dele é uma simbiose em três pontas: Thunderbugs são presa do Gargwa, que é presa do Zinogre — então os insetos se escondem no pelo dele em troca de proteção e pagam o aluguel armazenando e amplificando a carga elétrica, alguns virando Fulgurbugs, bem mais potentes. Sem eles, ele mal usaria o trovão."
    },
    "variantes": [
-    "Stygian Zinogre"
+    "Stygian Zinogre",
+    "Thunderlord Zinogre"
    ]
   },
   {
@@ -2461,6 +2474,258 @@
     "relacoes": "Nas Guiding Lands, trava disputas territoriais ferozes com o Zinogre. Fisicamente, continua sendo um Yian Garuga: escamas roxas resistentes, juba de pelo prateado no pescoço e nas costas e espinhos venenosos na ponta da cauda. A diferença está no histórico do indivíduo, não na espécie."
    },
    "base": "Yian Garuga"
+  },
+  {
+   "nome": "Ahtal-Ka",
+   "apelido": "Louva-a-deus da cidadela",
+   "classe": "Neopteron",
+   "jogos": [
+    "mhgu"
+   ],
+   "resumo": "Neopteron raro de carapaça dourada que constrói um ninho móvel gigantesco, o Ahtal-Neset, amarrando escombros e metal com sua seda. Para conseguir os materiais mais resistentes, saqueia povoados e fortalezas humanas.",
+   "secoes": {
+    "habitat": "É associado a ruínas e desertos, onde ocupa povoações humanas abandonadas — um indivíduo conhecido mantinha um castelo arruinado no meio de um vasto deserto, preservando a estrutura com a própria seda. Quando não está em uso, o ninho móvel fica enterrado sob o solo, e sua emersão levanta uma espessa tempestade de poeira. A placa marrom das costas ajuda a se misturar à areia e à terra vistas de cima.",
+    "comportamento": "Ela reúne os materiais mais fortes que encontra, de preferência objetos feitos por humanos, e os liga com fios dourados de altíssima resistência, controlando o conjunto como uma marionete a partir de um casulo no centro. Os braços em lâmina servem tanto para cortar quanto para manipular e arremessar objetos presos à seda, e ela guarda peças sobressalentes — com gosto especial por Dragonators — enterradas para usar contra intrusos. Se fios suficientes forem rompidos, ela perde o controle do ninho, que desaba; também pode expelir um gás corrosivo pela parte inferior do corpo.",
+    "relacoes": "Sua relação mais marcante é com os humanos: cidades e fortalezas são, para ela, depósitos de material de construção, e os saques para ampliar o ninho a colocam em conflito direto com povoados. O tamanho e a força do Ahtal-Neset fazem dela uma calamidade comparável a um dragão ancião, apesar de ser um neopteron. Hipótese: poucos predadores naturais ousariam enfrentá-la dentro do ninho, o que ajuda a explicar por que ela pode se dar ao luxo de viver exposta em ruínas.",
+    "curiosidades": "A carapaça dourada tem faixas azuis e roxas — as partes roxas valem mais — e trechos iridescentes que mudam de cor conforme o ângulo da luz. As três franjas ao redor da cabeça lembram um toucado real, e a ponta do abdômen, com cinco garras, parece uma mão virada para cima. Ela também produz um feromônio de perfume tão forte que pode ser percebido a quilômetros de distância."
+   }
+  },
+  {
+   "nome": "Great Maccao",
+   "apelido": "Wyvern cão saltador",
+   "classe": "Wyvern pássaro",
+   "jogos": [
+    "mhgu"
+   ],
+   "resumo": "O macho alfa de um bando de Maccao, reconhecível pela grande crista de penas douradas e pela plumagem verde e vermelha. Apoia-se na cauda musculosa como numa mola para desferir chutes voadores, mas manda muito pouco no próprio bando.",
+   "secoes": {
+    "habitat": "Vive principalmente na Fronteira Jurássica, com registros também na Estepe Ancestral e no Pináculo em Ruínas — florestas e savanas de aspecto primitivo. É um animal terrestre e corredor, que se desloca em bando pelo solo em busca de comida. Hipótese: ambientes abertos favorecem seus saltos e chutes, que precisam de espaço para ganhar impulso.",
+    "dieta": "Sua comida principal são ovos roubados dos ninhos de monstros grandes: ele carrega o ovo na boca até um lugar seguro e o quebra com o punho para comer a gema. As mãos curvadas em punho evoluíram justamente para isso, além de servirem para socar adversários. Como os Maccao menores, também é carniceiro oportunista e caça monstros pequenos quando a chance aparece.",
+    "comportamento": "Apesar de ser o alfa, ele quase não controla o bando: os Maccao só lutam ao seu lado enquanto ele está saudável, e fogem deixando-o sozinho se ele enfraquecer. No confronto, exibe a barriga vermelha para intimidar, equilibra-se sobre a cauda em forma de pá e se lança para frente com chutes poderosos. Diante de predadores grandes, a tendência do grupo inteiro é fugir, pois são animais ariscos.",
+    "relacoes": "Os Maccao menores são ao mesmo tempo sua companhia, seu escudo caótico e sua maior decepção: a confusão do bando pode sobrecarregar um inimigo, mas ninguém fica para defendê-lo. Roubar ovos de monstros grandes o coloca em conflito com os donos dos ninhos, de quem precisa escapar rápido. Hipótese: a crista funciona como sinal de status dentro do bando, já que seu tamanho e beleza acompanham a força do indivíduo.",
+    "curiosidades": "As escamas dele engrossam a cada golpe recebido, de modo que os indivíduos mais valentes acabam com couros cicatrizados duríssimos e muito valorizados. A ponta da cauda tem estruturas flexíveis parecidas com almofadas de pata e espinhos dourados laterais que ajudam no equilíbrio. Quando fica muito agitado, as penas da crista se abrem e ficam totalmente eretas."
+   }
+  },
+  {
+   "nome": "Malfestio",
+   "apelido": "Pássaro noturno",
+   "classe": "Wyvern pássaro",
+   "jogos": [
+    "mhgu"
+   ],
+   "resumo": "Wyvern pássaro de plumagem azul e dourada, parecido com uma coruja, que caça à noite em voo silencioso. Desorienta a presa com um pólen dourado que confunde os sentidos e com ondas que induzem ao sono, antes de atacar com garras e lâminas nas asas.",
+   "secoes": {
+    "habitat": "Habita florestas como a Fronteira Jurássica, a Ilha Deserta e a Floresta Primordial, com registros também no Pináculo em Ruínas. Descansa no alto dos galhos das árvores, longe de ameaças terrestres, de modo parecido ao Nargacuga. Hipótese: copas densas oferecem tanto esconderijo diurno quanto pontos de emboscada para o voo noturno.",
+    "dieta": "É um predador noturno que captura presas com as garras dos pés e as lâminas das asas, mergulhando do céu em voo silencioso. Já foi observado se alimentando de Kelbi para recuperar as forças, o que indica presas herbívoras de pequeno porte no cardápio. Hipótese: o pólen confuso e o sono induzido servem sobretudo para imobilizar presas que, acordadas, fugiriam ou revidariam.",
+    "comportamento": "Embora possa estar ativo de dia, prefere caçar sob a cobertura da noite, emboscando alvos desavisados com mergulhos silenciosos graças às penas especiais das asas. Ao pousar com força, espalha uma nuvem de pólen dourado que embaralha o senso de direção de quem o inala, e consegue empurrar essa nuvem com batidas de asa para alcançar quem desviou. Enfurecido, revela as lâminas escondidas nas asas e as usa com determinação brutal.",
+    "relacoes": "Dormir nas árvores o protege de predadores terrestres, enquanto a cabeça que gira 180 graus ajuda a vigiar ataques pelas costas. Suas armas de status — confusão pelo pólen e sono pelas ondas ultrassônicas das asas — o tornam perigoso mesmo para adversários maiores. Hipótese: predadores que caçam pelo som ou pela visão teriam dificuldade extra contra um animal silencioso e que embaralha os sentidos.",
+    "curiosidades": "Os olhos vermelhos contrastam com a máscara branca de penas do rosto, e as longas 'orelhas' azuis de pontas douradas, caídas em repouso, lembram um chapéu de bobo da corte. As membranas das asas têm padrões azuis elaborados e brilham ao absorver e emitir ultrassom. Em alguns indivíduos raros, uma pena-escama da plumagem brilha com cores etéreas e é tratada como tesouro."
+   },
+   "variantes": [
+    "Nightcloak Malfestio"
+   ]
+  },
+  {
+   "nome": "Nightcloak Malfestio",
+   "apelido": "Manto da noite",
+   "classe": "Wyvern pássaro",
+   "jogos": [
+    "mhgu"
+   ],
+   "base": "Malfestio",
+   "resumo": "Variante desviante do Malfestio, de asas vermelho-escuras, que levou as escamas da espécie ao extremo: além do pólen que confunde, produz escamas que refratam a luz e o tornam quase invisível. Só caçadores com permissão especial podem enfrentá-lo.",
+   "secoes": {
+    "habitat": "É encontrado nos mesmos territórios do Malfestio — Ilha Deserta, Floresta Primordial, Fronteira Jurássica e Pináculo em Ruínas — e também no Santuário. Acredita-se que surja quando uma população de Malfestio vive num ambiente especialmente duro, onde as habilidades comuns não bastam para sobreviver. Hipótese: é essa pressão constante que seleciona os indivíduos com produção de escamas fora do normal.",
+    "comportamento": "É agressivo e territorial, um lutador astuto e habilidoso moldado pelo ambiente hostil. Em vez de apenas espalhar o pó, ele dispara penas cobertas de escamas desorientadoras e pode usar a cauda em forma de mão para roubar itens de caçadores. O golpe característico é sumir de vista, desorientar o oponente e reaparecer num mergulho poderoso para o golpe final.",
+    "relacoes": "Muitos Malfestio morrem nas mãos de predadores nesse ambiente severo; os que conseguem crescer e se adaptar desenvolvem a produção de escamas até manifestar as que refratam a luz, tornando-se um Nightcloak. Para os humanos, sua aparição é uma emergência que só caçadores da Wycademy com permissão especial podem resolver. Hipótese: a invisibilidade muda sua posição na cadeia alimentar, permitindo emboscar presas e evitar predadores que um Malfestio comum não conseguiria.",
+    "curiosidades": "Cada pena dele é quase totalmente revestida pelas escamas do pólen confuso, e por isso as penas mudam de cor conforme o ângulo de observação. As escamas refratoras crescem só na cabeça: danificar bastante a cabeça prejudica sua produção e a invisibilidade, que também pode ser quebrada pela luz de uma bomba de flash. Ele é maior que o Malfestio comum, com asas e cauda um pouco mais longas e mais penas no corpo."
+   }
+  },
+  {
+   "nome": "Nakarkos",
+   "apelido": "Dragão esqueleto",
+   "classe": "Dragão ancião",
+   "jogos": [
+    "mhgu"
+   ],
+   "resumo": "Dragão ancião azul, parecido com um cefalópode gigante, cujo apetite pode despovoar ecossistemas inteiros. Cobre a presa com um muco pegajoso e luminoso, arrasta-a para o ninho de ossos e usa os restos das vítimas como armadura e armas.",
+   "secoes": {
+    "habitat": "É naturalmente um animal marinho, que vive em oceano aberto e se desloca expelindo água pelo sifão, como um jato. Às vezes entra em ambientes terrestres: um indivíduo conhecido fez seu ninho, o Fim dos Wyverns, sob a Fronteira Jurássica, numa caverna ligada ao mar e reconhecível pela quantidade enorme de ossos. Essa ligação com o oceano permite que ele saia para caçar e volte ao ninho cheio de água.",
+    "dieta": "É um predador voraz e generalista: no oceano, libera um muco odorífero dos tentáculos que atrai peixes pequenos e, atrás deles, leviatãs maiores — já foi visto predando até Ceadeus jovens. Entre as presas conhecidas estão Lagiacrus, Uragaan, Brachydios, Glavenus e até Rathalos, além de povoados humanos inteiros que desaparecem de um dia para o outro. Ele não costuma comer os ossos, que viram armadura ou ficam espalhados pelo chão do ninho.",
+    "comportamento": "Na forma de forrageio, mantém o rosto verdadeiro escondido e deixa só os dois tentáculos para fora, enfeitados com crânios que imitam outras criaturas; ao avistar presa ou ameaça, revela a face e entra na forma predatória. O muco radiante é disparado como balas de canhão dos tentáculos e do corpo, grudando a vítima nos ossos do ninho — acredita-se que é assim que derruba até wyverns voadores e dirigíveis. Também concentra energia dracônica em raios dos tentáculos e num feixe enorme pela boca, embora esse último demore a carregar e o deixe exposto.",
+    "relacoes": "Sua fome desestabiliza ecossistemas inteiros, e o espaço aéreo sobre o ninho ganhou fama de céu amaldiçoado pelo número de monstros e dirigíveis desaparecidos. As partes das presas viram ferramentas: queixo de Uragaan, lâmina de Glavenus, punhos de Brachydios e órgãos elétricos de Lagiacrus já foram vistos nas pontas dos tentáculos. Hipótese: poucos animais ousariam disputar território com ele, e os que entram no ninho tendem a virar parte da decoração de ossos.",
+    "curiosidades": "O muco luminoso não só gruda: ele preserva os ossos das presas e pode endurecê-los além da resistência natural, formando a armadura do dorso e dos tentáculos. Dentro do corpo mole há uma estrutura endurecida, o osso de siba, que funciona como uma falsa coluna. O consumo quase constante de presas faz joias se formarem dentro do seu corpo, e os pontos bioluminescentes dos tentáculos mudam de azul suave para vermelho vivo quando ele se enfurece."
+   }
+  },
+  {
+   "apelido": "Cometa prateado",
+   "classe": "Dragão ancião",
+   "jogos": [
+    "mhgu"
+   ],
+   "nome": "Valstrax",
+   "resumo": "Dragão ancião prateado que vive em altitudes extremas e voa em velocidade supersônica expelindo energia dracônica pelas pontas das asas, como um jato vivo. Por séculos foi confundido com um cometa e dado como extinto, até ser redescoberto pela Wycademy.",
+   "secoes": {
+    "comportamento": "É reservado e raramente visto, mas extremamente territorial em torno dos veios dracônicos que o sustentam, sem poupar quem invada esse espaço. Alterna ciclos de dormência e atividade conforme a força desses veios, migrando pelo mundo atrás deles. No chão, usa as asas em forma de tridente como lanças e garras; no ar, pode colidir com praticamente qualquer coisa no caminho, inclusive dirigíveis, sem se machucar.",
+    "curiosidades": "As escamas prateadas refletem a luz e protegem o corpo da radiação ultravioleta nas alturas, e o fluido dracônico que corre por dentro faz a cauda brilhar em vermelho, como o rastro de um cometa. Em voo máximo, pedaços da carapaça se soltam e caem queimando, deixando craterinhas no solo — por muito tempo, esses fragmentos foram a única pista da existência dele. Lendas dizem que ele nasceu dos próprios veios dracônicos ou veio de além dos céus, mas nada disso é confirmado; reprodução e filhotes são desconhecidos.",
+    "dieta": "É carnívoro e caça em voo: mergulha sobre a presa em alta velocidade, agarra-a com as garras e a leva para um poleiro alto para comer. Há relatos de mergulhos na água atrás de presas aquáticas, como Ludroth. Como a espécie foi redescoberta há pouco tempo, o cardápio completo ainda é mal conhecido.",
+    "habitat": "Passa a maior parte da vida bem acima das nuvens, longe de povoados, e desce em lugares muito variados, do Pinnacle em Ruínas a selvas, desertos e regiões geladas. A temperatura do local parece importar pouco; o que pesa é a presença de veios dracônicos ativos, dos quais ele depende para manter o metabolismo. Sem essa fonte de energia, pode perder até a capacidade de voar.",
+    "relacoes": "Poucos seres dividem o céu com ele, e sua relação mais marcante é com os humanos: povos antigos do Pinnacle em Ruínas o cultuavam como um cometa sagrado, erguendo templos e altares em sua honra. Ao mesmo tempo, textos antigos o tratam como presságio de ruína, e sua aparição costuma ser relatada como a queda de um cometa. Hipótese: por viver tão alto e caçar presas variadas, ele exerce pouca pressão constante sobre um único ecossistema, mas impacta vários de passagem."
+   }
+  },
+  {
+   "apelido": "Elmo vermelho",
+   "base": "Arzuros",
+   "classe": "Fera de presas",
+   "jogos": [
+    "mhgu"
+   ],
+   "nome": "Redhelm Arzuros",
+   "resumo": "Não é uma espécie nova, e sim um Arzuros Deviant: um indivíduo excepcional que sobreviveu a condições duras e mudou por isso, ficando mais que o dobro do tamanho comum, com pelo vermelho-sangue em crista e garras enormes. É tão perigoso que só caçadores com permissão especial podem enfrentá-lo.",
+   "secoes": {
+    "comportamento": "Enquanto o Arzuros comum é considerado pouco perigoso, o Redhelm é agressivo e cruel, com força para arrancar pedras enormes do chão com um golpe de garra e saltar alto para esmagar o alvo com o próprio peso. Enfurecido, seu poder de ataque dispara. A aparição de um perto de povoados é tratada como emergência.",
+    "curiosidades": "O pelo vermelho, mais áspero e eriçado que o do Arzuros comum, forma uma crista no topo da cabeça que lembra um capacete — daí o nome. Ninguém sabe ao certo por que ele fica vermelho; uma sugestão é que a cor tenha relação com a agressividade aumentada. Com mais de 13 metros, está entre os maiores de sua espécie.",
+    "dieta": "Como o Arzuros comum, é onívoro e adora mel, a ponto de comer favos para recuperar o fôlego mesmo no meio de uma luta. A diferença é o tamanho das garras: elas permitem caçar presas maiores e se alimentar com mais regularidade, o que ajuda a explicar o corpo gigante. O traço mais alarmante é que sua lista de presas inclui humanos, em especial quem cai diante dele em batalha.",
+    "habitat": "Aparece nos mesmos ambientes do Arzuros comum — florestas e montanhas úmidas, como a Ilha Deserta e os Picos Nebulosos — mas é muito mais raro de encontrar. Já foi visto até, rarissimamente, na Torre. Hipótese: como indivíduo veterano e dominante, tende a ocupar os melhores pontos de alimentação do território, expulsando Arzuros comuns.",
+    "relacoes": "Deviants são indivíduos mutantes/veteranos da espécie base, não uma população separada: nascem Arzuros comuns e se transformam ao sobreviver a extremos. Por isso, um Redhelm não forma bando nem deixa filhotes Redhelm — cada um é um caso raro e isolado. Hipótese: para os Arzuros comuns da região, ele funciona como um competidor imbatível pelos favos e peixes."
+   }
+  },
+  {
+   "apelido": "Barão da neve",
+   "base": "Lagombi",
+   "classe": "Fera de presas",
+   "jogos": [
+    "mhgu"
+   ],
+   "nome": "Snowbaron Lagombi",
+   "resumo": "Lagombi Deviant, indivíduo excepcional da espécie, maior e muito mais forte que o comum, mestre em deslizar sobre a neve e arremessar bolas de neve gigantes. Suas brincadeiras podem enterrar uma vila inteira sob uma avalanche, e só caçadores com permissão especial podem caçá-lo.",
+   "secoes": {
+    "comportamento": "É agressivo e territorial, e sua arma favorita é a própria neve: arremessa várias bolas em sequência ou ergue uma única, maior que o próprio corpo, para lançar ou rolar sobre o alvo. Acredita-se que esse arremesso sirva também para afirmar dominância. Ao deslizar de barriga, levanta tanta neve e gelo que pode congelar quem estiver perto — e, em encostas, provocar avalanches capazes de soterrar povoados.",
+    "curiosidades": "A barriga dele é diferente da do Lagombi comum: em vez de lisa, tem sulcos profundos que cortam a neve e o gelo, permitindo deslizar mais rápido e com mais controle. O pelo da parte inferior do corpo cresce escuro e volumoso, e as orelhas e a carapaça do rosto ganham espinhos. Diz-se que ele lembra um senhor que um dia governou as terras de neve — origem do título de barão.",
+    "dieta": "Hipótese: como o Lagombi comum, que é principalmente herbívoro, deve se alimentar de plantas, cogumelos e o que mais encontrar sob a neve — ele é visto comendo cogumelos para recuperar o fôlego. Não há fonte confiável de um cardápio próprio do Deviant, diferente do da espécie base.",
+    "habitat": "Vive nas mesmas terras geladas do Lagombi comum, como a Cordilheira Ártica e a Via Congelada, e raramente aparece também no Campo Polar. É bem menos comum de avistar que o parente. Reivindica territórios vastos nessas tundras, deslizando por eles como se fossem seu domínio pessoal.",
+    "relacoes": "Como todo Deviant, é um indivíduo mutante/veterano da espécie base, e não uma espécie nova: um Lagombi que sobreviveu a condições extremas e mudou. Para as vilas das regiões geladas, ele é um risco constante, menos por caçar pessoas e mais pelo estrago que seu deslocamento causa. Hipótese: Lagombi comuns provavelmente evitam o território de um Snowbaron, onde a neve está sempre revolvida."
+   }
+  },
+  {
+   "apelido": "Punho de pedra",
+   "base": "Daimyo Hermitaur",
+   "classe": "Carapaçon",
+   "jogos": [
+    "mhgu"
+   ],
+   "nome": "Stonefist Hermitaur",
+   "resumo": "Daimyo Hermitaur Deviant, indivíduo excepcional e gigantesco da espécie, reconhecido pela garra esquerda desproporcional, escura e quase impenetrável. Essa pinça funciona como um escudo que estilhaça lâminas e rebate projéteis, e só caçadores com permissão especial podem enfrentá-lo.",
+   "secoes": {
+    "comportamento": "Pouco se sabe do comportamento dele fora de combate, mas em luta ele usa a garra gigante como escudo, inclusive rebatendo projéteis de volta contra quem atirou. A dureza dessa pinça precisa ser mantida de forma ativa: se ele for atordoado ou derrubado, a superfície amolece e fica vulnerável por um tempo. Também usa a garra para rasgar o próprio chão sob os pés do adversário.",
+    "curiosidades": "A carapaça azul-arroxeada é bem mais escura e espessa que a do Daimyo Hermitaur comum, e a pinça esquerda é tão dura que lâminas se quebram nela e tiros ricocheteiam. Com cerca de 35 metros de comprimento, é um dos carapaçons mais imponentes conhecidos. Ninguém sabe exatamente como um Daimyo Hermitaur se torna um Stonefist.",
+    "dieta": "Hipótese: deve seguir o cardápio onívoro do Daimyo Hermitaur comum, que come de tudo um pouco — insetos da areia, plantas perto da água e até peixes mortos que encontra. Com as pinças, ele arranca o que for comestível e leva à boca. Não há fonte confiável de uma dieta própria do Stonefist.",
+    "habitat": "É encontrado em ambientes parecidos com os do Daimyo Hermitaur comum, que prefere áreas arenosas e costeiras: há registros na Ilha Deserta, nas Dunas e no Deserto, além de aparições na Ilha da Ingle. Como todo Deviant, é raríssimo comparado à espécie base. Hipótese: um indivíduo tão velho e grande precisa de um território amplo e rico para se sustentar.",
+    "relacoes": "Deviants são indivíduos mutantes/veteranos da espécie base, não uma espécie separada: o Stonefist é um Daimyo Hermitaur que sobreviveu a extremos e mudou, provavelmente com idade avançada, já que a carapaça extremamente grossa é associada a indivíduos velhos. Como o parente comum, carrega um crânio de Monoblos nas costas como proteção extra. Hipótese: poucos predadores arriscam enfrentar uma defesa dessas, então ele envelhece quase sem inimigos naturais."
+   }
+  },
+  {
+   "apelido": "Presa-broca",
+   "base": "Tetsucabra",
+   "classe": "Anfíbio",
+   "jogos": [
+    "mhgu"
+   ],
+   "nome": "Drilltusk Tetsucabra",
+   "resumo": "Tetsucabra Deviant, indivíduo excepcional da espécie, de escamas escuras e presas enormes e assimétricas capazes de perfurar terra e até metal. É o maior anfíbio conhecido e só pode ser caçado por quem tem permissão especial.",
+   "secoes": {
+    "comportamento": "É um lutador feroz: desenterra pedras colossais, gira com elas na boca e as esmaga com força suficiente para deixar o alvo atordoado. Apesar do tamanho, salta alto e cai com o corpo inteiro sobre o adversário. As presas funcionam como brocas, furando o solo e até aço, e a mandíbula levanta rochas como se fossem leves.",
+    "curiosidades": "As duas presas são diferentes entre si: uma é mais longa e grossa que a outra, e é ela que perfura a terra como uma broca, dando nome ao monstro. A carapaça, mais dura e espinhosa que a do Tetsucabra comum, tem desenhos únicos em vermelho e azul. Com quase 20 metros, é o maior anfíbio já registrado.",
+    "dieta": "Hipótese: como o Tetsucabra comum, deve devorar praticamente qualquer animal menor que se aproxime da água, de Kelbi a Jaggi, engolindo até terra junto, que ajudaria na digestão. Não há fonte confiável de um cardápio específico do Drilltusk, além da força para caçar presas maiores que as do parente comum.",
+    "habitat": "Aparece em ambientes variados, como a Ilha Deserta, a Fronteira Jurássica, a Via Congelada e regiões vulcânicas como a Ilha da Ingle, sempre onde há solo que ele possa escavar e água por perto. Como todo Deviant, é muito mais raro que o Tetsucabra comum. Hipótese: territórios com pedras grandes e presas abundantes são os que sustentam um indivíduo desse tamanho.",
+    "relacoes": "Como todo Deviant, é um indivíduo mutante/veterano da espécie base, e não uma espécie nova: um Tetsucabra que sobreviveu a condições duras e desenvolveu mandíbula e presas anormais. Sua presença desorganiza o ecossistema local, pois poucos animais conseguem disputar território com ele. Hipótese: até predadores grandes preferem evitar um anfíbio que esmaga pedras com a boca."
+   }
+  },
+  {
+   "apelido": "Rainha do veneno roxo",
+   "base": "Rathian",
+   "classe": "Wyvern voador",
+   "jogos": [
+    "mhgu"
+   ],
+   "nome": "Dreadqueen Rathian",
+   "resumo": "Não é uma espécie nova, e sim uma Rathian Deviant: um indivíduo cuja produção de veneno saiu do controle, a ponto de tingir a carapaça de roxo e vazar entre as escamas. É maior e muito mais letal que uma Rathian comum, e só pode ser caçada com permissão especial da Guilda.",
+   "secoes": {
+    "comportamento": "É bem mais territorial e agressiva que a Rathian comum, atacando invasores sem hesitar. Domina a cauda com uma destreza incomum, golpeando de ângulos variados, inclusive no ar e de costas. Os espinhos da ponta da cauda se soltam com facilidade, cravam no chão e continuam vazando veneno líquido e gasoso, transformando o entorno num pântano tóxico improvisado.",
+    "curiosidades": "O tom roxo da carapaça não é pigmento comum: é o próprio veneno, produzido em excesso, infiltrado nas escamas e vazando pelas frestas. Até as escamas destacadas são venenosas ao toque, e só ferreiros muito experientes conseguem trabalhá-las. O veneno dela é várias vezes mais mortal que o da Rathian comum e pode permanecer suspenso no ar em forma de nuvem.",
+    "dieta": "Como a Rathian comum, é carnívora e já foi observada se alimentando de carcaças para recuperar energia. Hipótese: a produção exagerada de veneno deve custar caro ao metabolismo, exigindo refeições frequentes de carne. Não há fonte confiável sobre presas preferidas específicas deste Deviant.",
+    "habitat": "Ocupa uma grande variedade de ambientes, como as parentes comuns, sem um território exclusivo bem documentado. Os registros a colocam nos mesmos tipos de região onde Rathians vivem, do que se conclui que o desvio não a prende a um clima específico. Hipótese: o que a diferencia não é o lugar onde vive, e sim o que o corpo dela faz com o veneno.",
+    "relacoes": "Em ocasiões raras, foi vista na companhia de Rathians comuns, sem que se saiba o motivo dessa convivência. Também já apareceu ao lado de um Dreadking Rathalos, o Deviant masculino da família, o que sugere que o status de Deviant não a isola dos parentes. Para os humanos, é uma emergência: a Guilda só autoriza a caçada com permissão especial."
+   }
+  },
+  {
+   "apelido": "Rei da chama negra",
+   "base": "Rathalos",
+   "classe": "Wyvern voador",
+   "jogos": [
+    "mhgu"
+   ],
+   "nome": "Dreadking Rathalos",
+   "resumo": "Um Rathalos Deviant gigante, de carapaça carmesim escurecida, cuja bolsa de chamas produz uma segunda substância que torna suas bolas de fogo viscosas e explosivas. Não é uma espécie separada: é um indivíduo fora do padrão, perigoso a ponto de exigir permissão especial de caçada.",
+   "secoes": {
+    "comportamento": "Pouco se sabe além da disposição agressiva: ele desce com fúria sobre quem invade seu domínio, embora costume ignorar humanos que não o desafiam. Prefere lutar voando, com músculos das asas tão desenvolvidos que nem uma bomba de flash o derruba do céu. Suas bolas de fogo aderem ao solo, queimam por um tempo e só então explodem; ele também cospe pedaços de detrito derretido que incendeiam tudo sob si.",
+    "curiosidades": "Tudo nele cresceu além do limite normal: braços das asas, espinhos e placas do dorso são exagerados, e os padrões das membranas das asas ficam mais marcados. A carapaça escurecida parece ter evoluído para repelir ataques elementais, e só golpes bem mirados quebram essa armadura real. Ninguém sabe ao certo como um Rathalos se torna um Dreadking.",
+    "dieta": "Hipótese: como os demais Rathalos, é um predador carnívoro que caça do alto e desce sobre a presa com as garras venenosas. O tamanho exagerado, com cerca de 24 metros de comprimento, indica um apetite proporcionalmente maior que o de um Rathalos comum. Não há fonte confiável listando presas específicas deste Deviant.",
+    "habitat": "Foi encontrado em regiões bem variadas: Colinas Verdejantes, Ilha Deserta, Fronteira Jurássica, Estepe Ancestral e áreas vulcânicas como a Cova Vulcânica e a Ingle Isle. Essa amplitude mostra que, como o Rathalos comum, ele domina territórios muito diferentes entre si. Hipótese: um indivíduo desse porte precisa de um território amplo e rico em presas para se sustentar.",
+    "relacoes": "A relação mais documentada é com as fêmeas da família Rath, comuns ou Deviants, com quem pode dividir território. Para povoados e caçadores, sua aparição é tratada como emergência, liberada apenas para quem tem permissão especial da Wycademy. Hipótese: poucos predadores ousariam disputar céu com um wyvern desse porte e com fogo explosivo.",
+    "reproducao": "Já foi observado convivendo e possivelmente formando par tanto com Rathians comuns quanto com uma Dreadqueen Rathian. Isso indica que ser um Deviant não o exclui da vida social e reprodutiva da espécie. Hipótese: o tamanho e a força exagerados podem até torná-lo um parceiro atraente, como acontece com machos dominantes de muitas espécies."
+   }
+  },
+  {
+   "apelido": "Tesouro vivo de gemas",
+   "base": "Uragaan",
+   "classe": "Wyvern bruto",
+   "jogos": [
+    "mhgu"
+   ],
+   "nome": "Crystalbeard Uragaan",
+   "resumo": "Um Uragaan Deviant coberto de gemas que crescem do próprio corpo, sobretudo ao redor do queixo colossal, como uma barba de cristais. Mineradores o consideram sinal de boa sorte, mas por trás do brilho há a mesma força bruta esmagadora da espécie, e a caçada exige permissão especial.",
+   "secoes": {
+    "comportamento": "O comportamento geral segue o da espécie: golpes esmagadores com o queixo, rolamentos como uma roda viva e pedras explosivas arremessadas da cauda. Algumas dessas pedras contêm minério valioso, mas também gás sonífero, que vaza em nuvens e pode apagar quem estiver perto. Mesmo a beleza dele é uma armadilha: as gemas brilhantes explodem ou liberam gás se forem atingidas.",
+    "curiosidades": "As gemas não estão grudadas nele: crescem diretamente da camada de alcatrão brilhante da barriga e do queixo. Com cerca de 33 metros, é considerado o maior wyvern bruto conhecido. Quando derrubado, é possível minerar minério das costas dele, e o queixo quebrado se solta e pode ser recolhido como material.",
+    "dieta": "Como o Uragaan comum, alimenta-se de minérios e joias que ingere nas regiões vulcânicas. O diferencial é que ele recristaliza parte do que come: os minerais ingeridos voltam a crescer para fora do corpo, formando as gemas do queixo e da cauda. Hipótese: quanto mais rica em minerais raros for a dieta, mais valiosas ficam as formações sobre ele.",
+    "habitat": "Vive só em ambientes vulcânicos, como o Vulcão, a Cova Vulcânica e a Ingle Isle, as mesmas regiões do Uragaan comum. Acredita-se que ele surge quando um Uragaan encontra e se aninha sobre um tipo raro de alcatrão mineral cristalino. Ao descansar sobre essa substância, ela se liga ao corpo e o altera aos poucos.",
+    "relacoes": "Já foi avistado ao lado de Uragaans comuns, mostrando que o desvio não o isola da espécie. Para os mineradores, é um tesouro ambulante e presságio de fortuna, famoso nas lendas da categoria há gerações. Para a Guilda, continua sendo uma ameaça de emergência, caçável só com permissão especial."
+   }
+  },
+  {
+   "apelido": "O olho morto",
+   "base": "Yian Garuga",
+   "classe": "Wyvern pássaro",
+   "jogos": [
+    "mhgu"
+   ],
+   "nome": "Deadeye Yian Garuga",
+   "resumo": "Não é uma subespécie, e sim um Yian Garuga Deviant que nasceu pequeno demais e sobreviveu até a idade adulta à força de violência. Carrega as marcas disso: um olho e uma orelha perdidos, cicatrizes pelo corpo e manchas verdes onde o veneno em excesso vazou para a carapaça.",
+   "secoes": {
+    "comportamento": "Nascido pequeno, ele luta pela sobrevivência desde o começo da vida, e é dessa violência constante que vêm o olho e a orelha perdidos. O resultado é um animal extremamente agressivo, que ataca violentamente qualquer coisa que considere suspeita. Seus gritos famosos são tão potentes que ferem quem estiver perto demais.",
+    "curiosidades": "As manchas verdes nos ombros e na ponta da cauda vêm da superprodução de veneno, cujos compostos vazam para a carapaça e a pele. Essa mudança é interpretada como adaptação ao estilo de vida violento dele. Mesmo sendo o menor da ninhada, continua entre os maiores wyverns pássaro conhecidos, com cerca de 10 metros.",
+    "dieta": "Hipótese: segue o cardápio carnívoro do Yian Garuga comum, caçando presas que consegue dominar com bico, garras e o veneno da cauda. O veneno que ele armazena é especialmente mortal, o que ajuda um indivíduo pequeno a abater presas e afastar rivais. Não há fonte confiável sobre presas específicas deste Deviant.",
+    "habitat": "Aparece em regiões variadas, como as Colinas Verdejantes, a Fronteira Jurássica, a Selva e a Cova Vulcânica. Como o Yian Garuga comum, não está preso a um único ambiente. Hipótese: por ser menor que os parentes, ele precisa disputar espaço em territórios onde a agressividade compensa a desvantagem de tamanho.",
+    "relacoes": "A relação definidora dele é com a própria espécie: é o filhote mirrado que, em vez de morrer, virou um veterano perigoso. Hipótese: indivíduos comuns provavelmente o evitam, pois a ferocidade dele supera a desvantagem de tamanho. Para os humanos, sua aparição é emergência e só caçadores com permissão especial podem enfrentá-lo."
+   }
+  },
+  {
+   "apelido": "Senhor do trovão dourado",
+   "base": "Zinogre",
+   "classe": "Wyvern de presas",
+   "jogos": [
+    "mhgu"
+   ],
+   "nome": "Thunderlord Zinogre",
+   "resumo": "Um Zinogre Deviant de escamas verdes e pelo dourado, com órgãos elétricos tão desenvolvidos que vive permanentemente supercarregado, envolto em raios esverdeados. Absorvendo ainda mais energia dos seus insetos fulgurantes, entra num estado ultracarregado de raios dourados que não consegue sustentar por muito tempo.",
+   "secoes": {
+    "comportamento": "É considerado extremamente agressivo, e o folclore diz que a fúria dele rasga os céus com mil relâmpagos a cada uivo. Diferente do Zinogre comum, já nasce da luta supercarregado e nunca se cansa, podendo entrar em fúria quando quiser. No estado ultracarregado, fica mais lento, mas cada golpe de pata invoca raios, e ele pode liberar os insetos ao redor numa explosão elétrica.",
+    "curiosidades": "Os chifres são assimétricos, com o direito bem maior e deformado que o esquerdo. O pelo dourado continua brilhando e soltando eletricidade mesmo depois de retirado do corpo, e o mesmo vale para chifres e carapaça após a morte. Lendas locais já falavam de reis dos lobos do trovão de aparência dourada, e foi daí que a Guilda tirou o título de Thunderlord; como um Zinogre se torna um deles, ninguém sabe.",
+    "dieta": "É um predador carnívoro, e os membros dianteiros avermelhados são atribuídos à quantidade de presas que já abateu. Como todo Zinogre, mantém uma relação de simbiose com insetos fulgurantes, que carrega no corpo e usa como fonte de eletricidade. Hipótese: sustentar uma carga elétrica permanente deve exigir refeições grandes e frequentes.",
+    "habitat": "Ocupa ambientes parecidos com os do Zinogre comum no Velho Mundo: Ilha Deserta, Fronteira Jurássica, Selva, Picos Nebulosos e até a Via Marinha Congelada. Nenhum foi visto no Novo Mundo até agora. Hipótese: a presença dos insetos fulgurantes de que ele depende ajuda a explicar onde esses indivíduos conseguem se manter.",
+    "relacoes": "Costuma ser solitário, mas já foi visto em pares e grupos, e ao menos uma vez numa reunião de até seis indivíduos. A relação central da vida dele é com os insetos fulgurantes, cuja energia ele absorve em escala muito maior que um Zinogre comum. Para a Guilda, é uma emergência restrita a caçadores com permissão especial."
+   }
   }
  ],
  "note": "A ecologia é uma só por monstro, sem divisão por jogo: cada espécie — e cada variante com diferença ecológica real — tem a própria ficha, ligada à espécie base. Os selos na ficha só mostram em quais jogos o monstro aparece. Os monstros que ainda faltam entram nas atualizações diárias, um lote por vez, com texto conferido: nada de ficha genérica repetida.",
