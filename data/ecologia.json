@@ -1,5 +1,5 @@
 {
- "credit": "Textos próprios do DSant Monster Dex, escritos a partir das wikis de fãs Monster Hunter Wiki (monsterhunterwiki.org) e Monster Hunter Wiki do Fandom, consultadas em 20 e 21/12/2026. As páginas de ecologia do Fandom avisam que parte do conteúdo é explicação plausível, não necessariamente cânone — por isso as interpretações vão marcadas como hipótese e a seção sem fonte confiável fica de fora. Nada foi copiado das wikis.",
+ "credit": "Textos próprios do DSant Monster Dex, escritos a partir das wikis de fãs Monster Hunter Wiki (monsterhunterwiki.org) e Monster Hunter Wiki do Fandom, consultadas entre 20 e 23/12/2026. As páginas de ecologia do Fandom avisam que parte do conteúdo é explicação plausível, não necessariamente cânone — por isso as interpretações vão marcadas como hipótese e a seção sem fonte confiável fica de fora. Nada foi copiado das wikis.",
  "monstros": [
   {
    "apelido": "Rei dos Céus",
@@ -76,7 +76,8 @@
    },
    "variantes": [
     "Brute Tigrex",
-    "Molten Tigrex"
+    "Molten Tigrex",
+    "Grimclaw Tigrex"
    ]
   },
   {
@@ -121,7 +122,8 @@
     "relacoes": "Parente próximo do Monoblos, com quem divide corpo, dieta e mau humor. No Novo Mundo, um dos maiores inimigos dele é minúsculo: formigas carregadoras que comem os cactos debaixo do nariz dele sem ele perceber."
    },
    "variantes": [
-    "Black Diablos"
+    "Black Diablos",
+    "Bloodbath Diablos"
    ]
   },
   {
@@ -234,7 +236,8 @@
    },
    "variantes": [
     "Green Nargacuga",
-    "Lucent Nargacuga"
+    "Lucent Nargacuga",
+    "Silverwind Nargacuga"
    ]
   },
   {
@@ -427,7 +430,10 @@
     "habitat": "Florestas de céu aberto e vegetação densa, quentes e úmidas — Colinas Verdejantes, Selva e Pântanos. O verde dele camufla na mata, e o calor com umidade ajuda a gerar eletricidade estática; por isso ele evita instintivamente regiões frias e secas.",
     "relacoes": "Os lugares favoritos dele são os mesmos da família Rath, então Astalos e Rathalos/Rathian vivem brigando por comida e território. A população é pequena e adultos são raros.",
     "reproducao": "Põe ninhadas grandes de ovos, mas guarda só até o primeiro eclodir — depois abandona o resto. Os jovens se viram sozinhos comendo Hornetaur, e quem cresce mais rápido que os irmãos pode virar canibal. No fim, quem sobrevive é quem aprende primeiro a gerar eletricidade."
-   }
+   },
+   "variantes": [
+    "Boltreaver Astalos"
+   ]
   },
   {
    "apelido": "Wyvern de Fogo Azul",
@@ -873,7 +879,10 @@
     "habitat": "Regiões árticas — Cordilheira Ártica, Passagem Congelada e Campo Polar. O corpo é isolamento puro: pelo grosso azul, camadas de gordura e placas duras na testa e nas pernas.",
     "relacoes": "O adulto quase não tem predador — mas o filhote é presa regular do Tigrex, e é daí que vem o ódio: crescido, o Gammoth encara o Tigrex de igual para igual, ou de superior. O filhote, de pelo branco como a neve, se encolhe tremendo para fingir que é parte da paisagem, ou se esconde no meio de um rebanho de Popo.",
     "reproducao": "A mãe fica perto do filhote e forma um vínculo forte com ele. Dizem que, defendendo a cria, um Gammoth é mais feroz e assustador que qualquer monstro carnívoro — herbívoro não é sinônimo de inofensivo."
-   }
+   },
+   "variantes": [
+    "Elderfrost Gammoth"
+   ]
   },
   {
    "apelido": "Alfa do Deserto",
@@ -964,7 +973,10 @@
     "dieta": "Predador de topo que persegue a presa sem desistir. Herbívoros como Larinoth e Apceros são o prato principal registrado, junto com outros monstros menores que cruzem o caminho.",
     "habitat": "Florestas, desertos e regiões vulcânicas do Velho Mundo: Fronteira Jurássica, Selva, Dunas e Caverna Vulcânica estão na lista. O território dele é fácil de reconhecer pelos cortes enormes no chão, deixados quando ele arrasta a cauda por superfícies duras.",
     "relacoes": "Ocupa o topo da cadeia onde vive e não divide bem: é o tipo de predador que reorganiza o ecossistema ao redor. A lâmina azul da cauda deve a cor aos depósitos de minério de ferro inflamável que vão se acumulando nela a cada arrastada."
-   }
+   },
+   "variantes": [
+    "Hellblade Glavenus"
+   ]
   },
   {
    "apelido": "Wyvern Peixe-Lanterna",
@@ -1384,7 +1396,10 @@
     "dieta": "Voraz por peixes, que engole inteiros em grande quantidade — e, junto, tudo que o peixe tinha comido antes. A teoria é que essa dieta por procuração alimenta a produção do fluido ensaboado; até cor e efeito das bolhas mudariam com o que ele comeu.",
     "habitat": "Ambientes úmidos e florestais, como os Picos Nebulosos e a Floresta Primordial, com muitos avistamentos em terra firme apesar de ser um leviatã de água. Barbatanas e bigodes detectam a umidade do ar — inclusive o estouro de uma bolha dele, que funciona como alarme.",
     "relacoes": "Disputa território com frequência com o Zinogre, porque os dois compartilham muitos habitats. Todos os Mizutsune avistados são machos — as fêmeas simplesmente nunca foram vistas, um mistério em aberto da espécie."
-   }
+   },
+   "variantes": [
+    "Soulseer Mizutsune"
+   ]
   },
   {
    "apelido": "Boca à Espreita",
@@ -1698,7 +1713,8 @@
     "reproducao": "O Ceanataur pequeno é a fase jovem: nasce com uma glândula de veneno que atrofia conforme cresce. Ao longo da vida troca de concha várias vezes, sempre para uma maior — o adulto prefere crânios de Gravios."
    },
    "variantes": [
-    "Terra Shogun Ceanataur"
+    "Terra Shogun Ceanataur",
+    "Rustrazor Ceanataur"
    ]
   },
   {
@@ -2725,6 +2741,139 @@
     "dieta": "É um predador carnívoro, e os membros dianteiros avermelhados são atribuídos à quantidade de presas que já abateu. Como todo Zinogre, mantém uma relação de simbiose com insetos fulgurantes, que carrega no corpo e usa como fonte de eletricidade. Hipótese: sustentar uma carga elétrica permanente deve exigir refeições grandes e frequentes.",
     "habitat": "Ocupa ambientes parecidos com os do Zinogre comum no Velho Mundo: Ilha Deserta, Fronteira Jurássica, Selva, Picos Nebulosos e até a Via Marinha Congelada. Nenhum foi visto no Novo Mundo até agora. Hipótese: a presença dos insetos fulgurantes de que ele depende ajuda a explicar onde esses indivíduos conseguem se manter.",
     "relacoes": "Costuma ser solitário, mas já foi visto em pares e grupos, e ao menos uma vez numa reunião de até seis indivíduos. A relação central da vida dele é com os insetos fulgurantes, cuja energia ele absorve em escala muito maior que um Zinogre comum. Para a Guilda, é uma emergência restrita a caçadores com permissão especial."
+   }
+  },
+  {
+   "apelido": "Garra ceifadora",
+   "base": "Tigrex",
+   "classe": "Wyvern voador (quadrúpede)",
+   "jogos": [
+    "mhgu"
+   ],
+   "nome": "Grimclaw Tigrex",
+   "resumo": "Um Tigrex Deviant maior e mais vibrante que o comum, com cabeça, patas dianteiras e ponta da cauda azul-vivo de tanto sangue circulando. As garras dianteiras são tão grandes e duras que rebatem armas afiadas — e é delas que vem o nome: garra sombria, de ceifador.",
+   "secoes": {
+    "comportamento": "É muito mais hostil que o Tigrex comum, com força e ferocidade lendárias — a descrição da Guilda diz que até caçadores veteranos tremem só de ouvir o nome. Arremessa pedregulhos colossais (no gelo, bolas de neve enormes), esmaga o chão com as garras levantando erupções de detritos e vapor, e atropela o que estiver no caminho. Quando enfurece, as veias das patas dianteiras incham e ficam vermelho-vivo e os músculos crescem: ganha força, mas as patas inchadas ficam bem mais vulneráveis.",
+    "curiosidades": "O azul da cabeça e das patas vem de vasos sanguíneos muito desenvolvidos, e as veias pulsam visivelmente sob a carapaça. As escamas escuras são duríssimas até nas camadas internas. O nome japonês significa algo como garra-gancho áspera; o nome em inglês foi escolhido pela imagem do Ceifador. O que faz um Tigrex virar um Grimclaw, ninguém sabe ao certo: a explicação registrada é só o desenvolvimento anormal de vasos, patas e garras.",
+    "dieta": "Hipótese: não há fonte específica da dieta deste Deviant; como o Tigrex comum, deve ser um predador de herbívoros grandes como Popo e Aptonoth, capaz de derrubar wyverns menores e reduzir rebanhos inteiros.",
+    "habitat": "Ocupa a mesma faixa ampla do Tigrex comum: montanhas nevadas, desertos secos e florestas densas. Foi registrado na Floresta Primordial, nas Dunas e na Estepe Ancestral, na Crista Ártica e no Campo Polar, e também em lugares altos e isolados como o Pináculo em Ruínas. Hipótese: como o Tigrex comum, parece se adaptar a quase qualquer ambiente por onde viaja atrás de presa.",
+    "relacoes": "É um indivíduo excepcional da espécie Tigrex, parente próximo do Brute Tigrex e do Molten Tigrex. Para a Guilda, é uma emergência: como todo Deviant, só pode ser caçado por quem tem permissão especial. Hipótese: nos ambientes que frequenta, deve disputar espaço com os mesmos rivais do Tigrex comum — Barioth e Zamtrios no gelo, Diablos e Monoblos no deserto."
+   }
+  },
+  {
+   "apelido": "Lâmina do inferno",
+   "base": "Glavenus",
+   "classe": "Wyvern bruto",
+   "jogos": [
+    "mhgu"
+   ],
+   "nome": "Hellblade Glavenus",
+   "resumo": "Um Glavenus Deviant que parece viver permanentemente enfurecido: couraça vermelho-escura, olhos carmesim e a cauda-lâmina sempre incandescente. As escamas dele têm composição parecida com o pó explosivo do Teostra, e a camada externa carbonizada se solta como uma nuvem de poeira que explode ao menor toque.",
+   "secoes": {
+    "comportamento": "É extremamente agressivo, e a descrição da Guilda compara o calor dele ao de um vulcão ativo, capaz de estilhaçar pedra com o sopro e incinerar a encosta com um golpe da cauda. Ele reveste a cauda com o próprio pó explosivo, então cada golpe detona e alcança mais longe, e também inflama esse pó na garganta, deixando o cuspe de detritos fundidos ainda mais volátil. Hipótese: a agressividade fora do comum pode ser uma forma de dissipar o calor interno excessivo — movimento e explosão como válvula de escape. Já foi avistado ocasionalmente ao lado de Glavenus comuns e de outros Deviants.",
+    "curiosidades": "O órgão de chamas dele é mutado e mantém a temperatura interna muito acima do normal; é esse calor que carboniza as escamas e gera a nuvem explosiva. Hipótese: um Glavenus comum que absorve um mineral incomum e desconhecido poderia disparar essa mutação. Um dos chifres cresce assimétrico, maior e mais retorcido que o outro, e os espinhos que no Glavenus comum são azuis aqui ficam quase pretos, com veias vermelho-brilhante. Com cerca de 31 metros, está entre os maiores wyverns brutos conhecidos.",
+    "dieta": "Hipótese: sem fonte específica deste Deviant; como o Glavenus comum, deve ser um predador de topo que persegue herbívoros como Larinoth e Apceros sem descanso.",
+    "habitat": "Foi registrado em selvas, desertos e áreas vulcânicas: Fronteira Jurássica, Selva, Dunas e o Vulcão, entre outros lugares. Hipótese: o calor interno extremo pode ajudá-lo a ocupar ambientes quentes onde um Glavenus comum sofreria — mas isso não está confirmado.",
+    "relacoes": "É um indivíduo excepcional da espécie Glavenus. A semelhança do pó dele com o do Teostra é só de composição química, não uma relação ecológica. Como todo Deviant, só pode ser caçado com permissão especial."
+   }
+  },
+  {
+   "apelido": "Ventania prateada",
+   "base": "Nargacuga",
+   "classe": "Wyvern voador (quadrúpede)",
+   "jogos": [
+    "mhgu"
+   ],
+   "nome": "Silverwind Nargacuga",
+   "resumo": "Um Nargacuga Deviant de pelagem negra atravessada por faixas branco-prateadas no dorso e na cauda. Apesar da idade avançada que se atribui a esses indivíduos, é ainda mais ágil que um Nargacuga jovem — e a cauda dele corta o ar com lâminas de vento capazes de abrir feridas que sangram.",
+   "secoes": {
+    "comportamento": "Tende a lutar mantendo distância, ao contrário do Nargacuga comum, que prefere emboscadas de perto. A arma principal é a cauda: golpes rápidos geram rajadas de vento cortantes, e ele também arremessa espinhos da cauda para o alto, que caem sobre o alvo. Os espinhos da cauda ficam expostos o tempo todo, e a ponta é mais eriçada que a do comum. É descrito como mais agressivo que a espécie base.",
+    "curiosidades": "O nome japonês significa ventania branca; o nome em inglês trocou o branco pelo prateado para soar mais cortante e rápido. A origem exata do Deviant não é conhecida. Com cerca de 14,5 metros, mantém o porte típico da espécie — o que muda é a pelagem, a agilidade e o domínio do vento.",
+    "habitat": "Foi registrado na Ilha Deserta, na Fronteira Jurássica, na Selva, nos Picos Nebulosos e no Pináculo Sagrado — ambientes variados, como os do Nargacuga comum. Não há fonte detalhando toca, território ou preferência fina de habitat deste Deviant.",
+    "relacoes": "É um indivíduo excepcional da espécie Nargacuga, ao lado de variantes como o Green e o Lucent Nargacuga. Como todo Deviant, só pode ser caçado com permissão especial. Hipótese: as faixas brancas seriam sinal de um antigo indivíduo dominante que envelheceu no comando do território e virou um ancião experiente — e a habilidade de cortar com o vento teria nascido dessa longa vida de combate."
+   }
+  },
+  {
+   "apelido": "O vidente cego",
+   "base": "Mizutsune",
+   "classe": "Leviatã",
+   "jogos": [
+    "mhgu"
+   ],
+   "nome": "Soulseer Mizutsune",
+   "resumo": "Um Mizutsune Deviant que perdeu a visão — em combate ou pelo envelhecimento — e aprendeu a enxergar pelo som das próprias bolhas estourando ao redor. A pelagem é mais clara, as garras dianteiras são longas e tortas, e entre as bolhas comuns ele produz bolhas azuis flamejantes que explodem ao estourar.",
+   "secoes": {
+    "comportamento": "No Mizutsune comum, ouvir as bolhas é um sentido auxiliar; no Soulseer, virou o sentido principal — é assim que ele localiza alvos sem enxergar. Fora da fúria, move-se e ataca mais devagar que um Mizutsune comum, e passa muito tempo dormindo, calmo até ser provocado. Quando enfurece, reveste patas e cauda com espuma avermelhada e o olho esquerdo se abre brilhando em azul, como uma chama.",
+    "curiosidades": "O apelido de vidente vem da sensação de quem cai nas bolhas dele: é como se ele enxergasse a alma de quem se aproxima. A explicação registrada para o olho em chamas é química: resíduos dos compostos do Burst Arowana se acumulam perto das órbitas e, com o calor do corpo na fúria, evaporam como vapor azul. O rosto traz cicatrizes e os olhos, feridos — marcas da vida que o deixou cego. Com cerca de 28,7 metros, é bem maior que um Mizutsune comum.",
+    "dieta": "É piscívoro, como o Mizutsune comum, mas a cegueira mudou o cardápio: criaturas pequenas e ágeis escapam da percepção dele, então ele se alimenta principalmente de peixes grandes, sobretudo o Burst Arowana. É desse peixe que vêm os compostos voláteis reaproveitados no fluido das bolhas explosivas.",
+    "habitat": "Foi registrado na Floresta Primordial, na Selva, nos Picos Nebulosos e no Pináculo Sagrado. Costuma ser encontrado enrolado, descansando, cercado por muitas bolhas — quem perturba uma acorda o dono. Não há fonte detalhando profundidade de água, margem ou toca específica deste Deviant.",
+    "relacoes": "É um indivíduo excepcional da espécie Mizutsune, e a relação ecológica mais bem registrada dele é com a presa: o Burst Arowana, que sustenta tanto a dieta quanto as bolhas de fogo. Como todo Deviant, só pode ser caçado com permissão especial."
+   }
+  },
+  {
+   "apelido": "A montanha anciã",
+   "base": "Gammoth",
+   "classe": "Fera de presas",
+   "jogos": [
+    "mhgu"
+   ],
+   "nome": "Elderfrost Gammoth",
+   "resumo": "Um Gammoth Deviant excepcionalmente velho e enorme, de pelo prateado pela idade, que pode ser confundido com o pé de uma montanha. Em vez de cobrir as patas com neve como o Gammoth comum, ele as reveste de gelo — e dizem que nevascas acompanham a sua aparição.",
+   "secoes": {
+    "comportamento": "A longa vida o tornou territorial e agressivo, com uma determinação de sobreviver que a Guilda destaca na descrição. A força é ainda maior que a do Gammoth comum: levanta e arremessa bolas de neve enormes e abre caminho na neve profunda com velocidade e potência surpreendentes para o tamanho. Hipótese: o sistema respiratório reforçado permite rajadas de vento pela tromba e o gelo como proteção que corta e bloqueia ataques.",
+    "curiosidades": "A crista da cabeça é marcada e rachada: com os anos, o tecido que forma a placa da testa incha e deforma, e ela frequentemente se parte. As patas traseiras são protegidas por placas espessadas pela idade, e as presas são maiores e mais afiadas que as do comum. Acredita-se que ele possa provocar nevascas, pois o fenômeno costuma acompanhar sua aparição — relato, não fato confirmado. Com cerca de 27,9 metros, está entre as maiores feras de presas conhecidas, e todos os indivíduos registrados são fêmeas.",
+    "dieta": "Hipótese: sem fonte específica deste Deviant; como o Gammoth comum, deve ser herbívoro, alimentando-se das plantas do ambiente nevado e até de madeira.",
+    "habitat": "Vive nas regiões mais frias: Crista Ártica, Mar Congelado e Campo Polar. O apelido junta as duas marcas dele: a idade avançada e o lar nas montanhas geladas.",
+    "relacoes": "É um indivíduo excepcional da espécie Gammoth. Hipótese: divide o ambiente gelado com predadores grandes como Tigrex, Blangonga e Zamtrios, mas pelo tamanho raramente é predado — só um Ukanlos ou um dragão ancião seria ameaça plausível. Como todo Deviant, só pode ser caçado com permissão especial."
+   }
+  },
+  {
+   "apelido": "O raio azul",
+   "base": "Astalos",
+   "classe": "Wyvern voador",
+   "jogos": [
+    "mhgu"
+   ],
+   "nome": "Boltreaver Astalos",
+   "resumo": "Um Astalos Deviant com os órgãos elétricos tão desenvolvidos que vive naturalmente carregado — e quando supercarrega cabeça, asas e cauda, o raio verde típico da espécie vira um azul elétrico intenso. A descrição da Guilda afirma que quem é atingido por esse raio some sem deixar rastro, restando só a sombra.",
+   "secoes": {
+    "comportamento": "É extremamente agressivo e ataca qualquer intruso à vista, continuando a atacar mesmo com o alvo fora de vista. Totalmente carregado, brilha em azul intenso e produz um sabre de eletricidade pura a partir da crista, projéteis de plasma e singularidades eletromagnéticas que prendem os alvos — habilidades que a própria Guilda registra como além da compreensão científica atual. Hipótese: as propriedades eletromagnéticas da carapaça modificada melhoram o voo dele; fato registrado à parte, está entre os poucos wyverns voadores já vistos voando de cabeça para baixo, por períodos curtos.",
+    "curiosidades": "A crista tem grandes espinhos frontais e um chifre único projetado para a frente, que o Astalos comum não tem; garras das asas e pinças da cauda também são bem maiores. No estado padrão ele já parece um Astalos totalmente carregado — e ainda tem um estado além disso. A causa do desenvolvimento anormal dos órgãos elétricos não é explicada nas fontes. Com cerca de 25,6 metros, é bem maior que a espécie base.",
+    "dieta": "Hipótese: sem fonte específica deste Deviant; como o Astalos comum, deve ser carnívoro, eletrocutando monstros menores que se aproximam — Vespoid e Velociprey são presas frequentes da espécie — e se alimentando dos corpos com os braços-asas.",
+    "habitat": "Foi registrado nas Colinas Verdejantes, na Estepe Ancestral, nos Pântanos e na Ilha Ígnea, entre outros lugares — uma faixa ampla, como a do Astalos comum.",
+    "relacoes": "É um indivíduo excepcional da espécie Astalos. Hipótese: como o Astalos comum, ocupa o topo da cadeia alimentar onde vive, disputando espaço com Rathalos, Mizutsune, Seregios e outros predadores grandes. Como todo Deviant, só pode ser caçado com permissão especial."
+   }
+  },
+  {
+   "apelido": "O banho de sangue",
+   "base": "Diablos",
+   "classe": "Wyvern voador",
+   "jogos": [
+    "mhgu"
+   ],
+   "nome": "Bloodbath Diablos",
+   "resumo": "Um Diablos Deviant mais musculoso que o comum, com rosto, chifres, gola e ponta da cauda tingidos de azul-escuro. O chifre direito é enorme e grosso; o esquerdo se divide em três pontas. Uma lenda do deserto conta de exércitos enviados contra ele que nunca retornaram.",
+   "secoes": {
+    "comportamento": "É extremamente agressivo, com hostilidade particular contra caçadores. Ao enfurecer, gola, chifres e asas exibem veias vermelhas; num estado ainda mais extremo, a circulação e a temperatura do corpo sobem tanto que os fluidos evaporam ao contato com a carapaça quente, produzindo uma explosão de vapor ao redor dele — e mesmo assim ele consegue mudar de direção no meio das investidas, com uma agilidade surpreendente para o tamanho.",
+    "curiosidades": "Hipótese: a história que circula é a de um Diablos jovem que perdeu um chifre num confronto com um caçador, sobreviveu, e o chifre restante cresceu de forma compensatória enquanto o perdido regenerou deformado em três pontas — a deformidade é visível, mas a motivação de vingança é interpretação da lenda. O tom azul das partes mais usadas no ataque viria do acúmulo de sangue e fluidos de oponentes de batalhas anteriores, e as pontas claras dos chifres mostram o desgaste de tanto combater. Com cerca de 32,5 metros, está entre os maiores wyverns voadores conhecidos.",
+    "habitat": "Foi registrado nas Dunas e na Ilha Ígnea — deserto e terra vulcânica, ambientes duros como os do Diablos comum. Os registros são de locais de encontro, não necessariamente de toda a distribuição dele.",
+    "relacoes": "É um indivíduo excepcional da espécie Diablos, e a relação mais registrada dele é a hostilidade com caçadores e com a Guilda: já teria rompido formações defensivas, forçado evacuações e derrotado caçadores veteranos. Como todo Deviant, só pode ser caçado com permissão especial."
+   }
+  },
+  {
+   "apelido": "Navalha enferrujada",
+   "base": "Shogun Ceanataur",
+   "classe": "Carapaçon",
+   "jogos": [
+    "mhgu"
+   ],
+   "nome": "Rustrazor Ceanataur",
+   "resumo": "Um Shogun Ceanataur Deviant de pinças maiores e serrilhadas, que só foi visto usando crânio de Gravios ou de Glavenus como concha. Com o crânio de Glavenus, ele afia as pinças nos dentes do wyvern — imitando o hábito que o Glavenus tem de afiar a própria cauda — até elas brilharem em azul iridescente e cortarem aço.",
+   "secoes": {
+    "comportamento": "Ele luta de dois jeitos, conforme a concha que usa. Com o crânio de Gravios, dispara jatos pela boca do crânio; com o de Glavenus, prioriza os cortes das pinças e as afia nos dentes do crânio, até ganharem o brilho azul de lâmina nova. Com o tempo, as pinças voltam a enferrujar e perder o fio — é dessa natureza dupla, jato e navalha, que vem o nome. Pouco se sabe do comportamento dele fora de combate, mas o ato de afiar as pinças como o Glavenus afia a cauda sugere uma inteligência notável.",
+    "curiosidades": "A origem registrada do Deviant é um defeito de nascimento: alguns Ceanataur nascem sem a glândula de veneno que os jovens usam para se defender, e a maioria morre cedo; raramente, um sobrevive dominando o uso das pinças e, adulto, vira um Rustrazor. Ao afiar as pinças no crânio de Glavenus, resíduos minerais presentes nele se fundiriam às lâminas, alterando cor e formato. Com cerca de 10 metros, está entre os maiores carapaçons conhecidos.",
+    "habitat": "Foi registrado nos Pântanos, no Pináculo em Ruínas, no Vulcão e na Ilha Ígnea. Os registros são de locais de encontro, não necessariamente de toda a distribuição dele.",
+    "relacoes": "É um indivíduo excepcional da espécie Shogun Ceanataur. Ele usa crânios de Gravios e Glavenus como concha, mas as fontes não dizem que ele matou esses indivíduos — não dá para inferir predação a partir disso. Como todo Deviant, só pode ser caçado com permissão especial."
    }
   }
  ],
