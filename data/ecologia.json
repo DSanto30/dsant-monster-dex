@@ -1,5 +1,5 @@
 {
- "credit": "Textos próprios do DSant Monster Dex, escritos a partir das wikis de fãs Monster Hunter Wiki (monsterhunterwiki.org) e Monster Hunter Wiki do Fandom, consultadas entre 20 e 23/12/2026. As páginas de ecologia do Fandom avisam que parte do conteúdo é explicação plausível, não necessariamente cânone — por isso as interpretações vão marcadas como hipótese e a seção sem fonte confiável fica de fora. Nada foi copiado das wikis.",
+ "credit": "Textos próprios do DSant Monster Dex, escritos a partir das wikis de fãs Monster Hunter Wiki (monsterhunterwiki.org) e Monster Hunter Wiki do Fandom, consultadas entre 20 e 24/12/2026. As páginas de ecologia do Fandom avisam que parte do conteúdo é explicação plausível, não necessariamente cânone — por isso as interpretações vão marcadas como hipótese e a seção sem fonte confiável fica de fora. Nada foi copiado das wikis.",
  "monstros": [
   {
    "apelido": "Rei dos Céus",
@@ -2874,6 +2874,255 @@
     "curiosidades": "A origem registrada do Deviant é um defeito de nascimento: alguns Ceanataur nascem sem a glândula de veneno que os jovens usam para se defender, e a maioria morre cedo; raramente, um sobrevive dominando o uso das pinças e, adulto, vira um Rustrazor. Ao afiar as pinças no crânio de Glavenus, resíduos minerais presentes nele se fundiriam às lâminas, alterando cor e formato. Com cerca de 10 metros, está entre os maiores carapaçons conhecidos.",
     "habitat": "Foi registrado nos Pântanos, no Pináculo em Ruínas, no Vulcão e na Ilha Ígnea. Os registros são de locais de encontro, não necessariamente de toda a distribuição dele.",
     "relacoes": "É um indivíduo excepcional da espécie Shogun Ceanataur. Ele usa crânios de Gravios e Glavenus como concha, mas as fontes não dizem que ele matou esses indivíduos — não dá para inferir predação a partir disso. Como todo Deviant, só pode ser caçado com permissão especial."
+   }
+  },
+  {
+   "apelido": "O grande glutão",
+   "classe": "Wyvern de presas",
+   "jogos": [
+    "mhw"
+   ],
+   "nome": "Great Jagras",
+   "resumo": "O macho alfa da alcateia de Jagras: caça sozinho, engole a presa inteira e volta para a toca inchado, para regurgitar carne pré-digerida para o grupo. É esse banquete que mantém a alcateia em volta dele.",
+   "secoes": {
+    "comportamento": "Patrulha o território atrás de comida e caça sozinho: a alcateia não ajuda, pelo risco de virar comida. Cheio, fica lento, mas usa a barriga inchada como arma e vomita pedaços de carne com ácido em quem chega perto.",
+    "curiosidades": "O ácido do estômago é tão forte que digeriria o próprio estômago se ele ficasse vazio — por isso ele precisa estar sempre cheio. Digerir só um pouco e vomitar para a alcateia é mais eficiente que digerir tudo: a digestão completa deixa ele exausto.",
+    "dieta": "Carnívoro voraz. As presas principais são herbívoros do tamanho dele, como Aptonoth e Kestodon, engolidos inteiros com a mandíbula que se desarticula. Faminto, ataca até monstros maiores — e já foi visto comendo Jagras menores da própria alcateia.",
+    "habitat": "Florestas tropicais densas do Novo Mundo, como a Floresta Ancestral, sempre abaixo do dossel. A alcateia se abriga em cavidades subterrâneas sob as raízes das árvores grandes.",
+    "relacoes": "O Anjanath é o predador que mais o ameaça. Os ovos desprotegidos da alcateia viram alvo fácil do Kulu-Ya-Ku, o ladrão de ovos. A alcateia só enxameia um intruso se o líder estiver enfurecido ou muito ferido.",
+    "reproducao": "O macho jovem deixa a alcateia onde nasceu e vive sozinho até crescer o bastante para voltar e disputar o posto de alfa. O vencedor corteja as fêmeas — uma alcateia tem um alfa, machos menores e de 10 a 20 fêmeas. Cada fêmea põe de 3 a 4 ovos em matéria vegetal quente, e nenhum dos pais protege os ovos."
+   }
+  },
+  {
+   "apelido": "O ladrão de ovos",
+   "classe": "Wyvern-pássaro",
+   "jogos": [
+    "mhw"
+   ],
+   "nome": "Kulu-Ya-Ku",
+   "resumo": "Um wyvern-pássaro sem asas que vive de roubar ovo: só come gema, de três a quatro ovos por dia. Sem pedra na mão ele foge de tudo; com pedra, encara até Diablos.",
+   "secoes": {
+    "comportamento": "Solitário e pouco agressivo, ignora os outros até ser provocado. Rouba o ovo com o ninho vazio, leva para a toca e só come lá — o furto inteiro dura menos de um minuto, e ele evita repetir o mesmo ninho. Ameaçado, desenterra uma pedra e a usa de escudo e arma; sem a pedra, foge.",
+    "curiosidades": "Já houve relato de um Kulu-Ya-Ku erguendo uma pedra de 300 kg. O bico é muito sensível: um golpe nele faz o monstro soltar o que estiver carregando. Hipótese: as penas seriam o resquício de asas perdidas ao longo da evolução.",
+    "dieta": "Ovívoro obrigatório: só gema de ovo, de herbívoros e de wyverns voadores, sem preferência clara. O bico extrai a gema e tem sensores para achar ovos enterrados; as mãos de três dedos são feitas para carregar objetos redondos.",
+    "habitat": "No Novo Mundo, principalmente os Ermos Selvagens, e também a Floresta Ancestral. É nômade: vaga de região em região atrás de ninhos desatendidos.",
+    "relacoes": "Saqueia ninhos de herbívoros, de wyverns voadores e do Great Jagras. Hipótese: as idas dele à Floresta Ancestral coincidem com a época de acasalamento do Great Jagras e seriam para buscar os ovos da alcateia.",
+    "reproducao": "Só o macho tem as penas laranjas decorativas, que servem para atrair a fêmea e marcar território quando caem na limpeza das penas. A fêmea põe dois ovos e o casal se separa, cada um chocando um, para reduzir o risco de perder os dois. O ovo tem uma cor única, para o pai ou a mãe não comê-lo por engano — embora alguns jejuem durante a choca e já houve caso de comer o próprio ovo de fome."
+   }
+  },
+  {
+   "apelido": "A ave venenosa",
+   "classe": "Wyvern-pássaro",
+   "jogos": [
+    "mhw"
+   ],
+   "nome": "Pukei-Pukei",
+   "resumo": "Um wyvern-pássaro herbívoro que fabrica o próprio veneno a partir do que come — e que planta a floresta ao redor do ninho sem perceber. As penas iridescentes mudam de tom conforme o humor dele.",
+   "secoes": {
+    "comportamento": "Apesar de herbívoro, é territorial: patrulha a pé, intimida monstros menores como o Great Jagras e foge rápido dos maiores. As penas abertas e avermelhadas fazem ele parecer maior; recolhidas e apagadas, denunciam medo.",
+    "curiosidades": "O veneno é fabricado da dieta: um líquido digestivo tóxico no queixo se mistura com a planta comida, fermenta e vira um gás guardado na cauda, liberado só como último recurso. Os olhos grandes enxergam uma faixa de cores incomum, útil para avistar ameaça de longe. Hipótese: os pés de ave de copa seriam resquício de uma época em que ele vivia no topo das árvores.",
+    "dieta": "Plantas e nozes, com destaque para Poisoncups e Scatternuts. A língua retrátil de mais de 4 metros alcança frutos no alto do dossel sem ele precisar voar.",
+    "habitat": "Florestas ricas em vegetação, principalmente a Floresta Ancestral, mas também aparece em áreas secas como os Ermos Selvagens.",
+    "relacoes": "Tem uma relação de troca com a flora: ao comer plantas de semente com casca dura, quebra a casca e espalha as sementes pela boca e pelas fezes. A vegetação ao redor do ninho dele é a mais diversa do local.",
+    "reproducao": "Pratica parasitismo de ninho: na época reprodutiva, põe o ovo num ninho ativo e desatendido de Mernos. O filhote nasce antes, empurra os ovos do Mernos para fora, recebe todo o cuidado do dono do ninho e depois sai para buscar o próprio território."
+   }
+  },
+  {
+   "apelido": "A sombra do pântano",
+   "classe": "Wyvern-peixe",
+   "jogos": [
+    "mhw"
+   ],
+   "nome": "Jyuratodus",
+   "resumo": "Um wyvern-peixe de lama que passa a vida escondido no pântano, respirando pela pele. A camada de lama não é sujeira: é o que mantém as escamas úmidas, duras e funcionando.",
+   "secoes": {
+    "comportamento": "Muito territorial: marca o território com lama grudenta na água e nas pedras e confronta o intruso chutando lama. Cospe a lama que engoliu para prender a presa. Sem ser perturbado, ignora até os Gajau que dividem a área com ele.",
+    "curiosidades": "Respira pela pele, sem guelras — a lama mantém as escamas úmidas e duras, e escama seca fica quebradiça. A cor verdadeira é verde-esmeralda, que desbota para marrom-acinzentado no lodo. É o wyvern-peixe mais primitivo conhecido, e estudá-lo pode ajudar a encontrar o ancestral de todos eles.",
+    "dieta": "Carnívoro: segura a presa com duas fileiras de dentes até ela afogar na lama, prefere os órgãos internos e às vezes guarda a carcaça enterrada no fundo do pântano. Come pouco — no máximo uma vez ao dia nas observações dos Ermos Selvagens.",
+    "habitat": "Águas turvas e lamacentas, como os pântanos dos Ermos Selvagens. Nada fácil na lama, mas em terra seca é lento e desajeitado.",
+    "relacoes": "Rival feroz do Barroth: os dois dividem o habitat lamacento, e o Barroth destrói as marcas de lama do Jyuratodus ao passar, o que dispara brigas. É parente próximo do Lavasioth.",
+    "reproducao": "Na estação chuvosa, reúne-se em grande número nos brejos: as fêmeas soltam ovos não fertilizados e os machos liberam os gametas por perto, fazendo a superfície da água ondular. É um ritual raro, só em chuvas muito turbulentas. Muitos ovos eclodem, mas poucos filhotes chegam à idade adulta, por predação e canibalismo entre eles."
+   }
+  },
+  {
+   "apelido": "O wyvern do trovão voador",
+   "classe": "Wyvern de presas",
+   "jogos": [
+    "mhw"
+   ],
+   "nome": "Tobi-Kadachi",
+   "resumo": "Um predador de copa de árvore que gera eletricidade esfregando o pelo nos galhos e guarda a carga em escamas-espeto pelo corpo. Evita o chão sempre que pode — é lá embaixo que moram os problemas.",
+   "secoes": {
+    "comportamento": "Solitário e recluso. Caça por emboscada furtiva e ataca por trás, com dentes e cauda — não usa as garras na luta, porque precisa delas intactas e afiadas para escalar. A membrana entre os membros permite planar de árvore em árvore e abafa o som dos movimentos.",
+    "curiosidades": "A eletricidade é estática: nasce do atrito do pelo, principalmente o do topo da cauda, com as árvores, e fica guardada em escamas-espeto que podem até ser lançadas. A pele isola o interior do corpo da própria carga, e água reduz a descarga. A cauda é tão longa quanto o corpo ou mais, e a mandíbula se desarticula para engolir presa grande. A dieta dele não tem fonte confirmada na wiki principal.",
+    "habitat": "Florestas densas como a Floresta Ancestral. Vive nas copas e nos galhos, marcando o território com arranhões e pelo deixado nas cascas das árvores.",
+    "relacoes": "Segundo a página de ecologia do Fandom, compete por presa e território com Rathalos e Anjanath — e geralmente perde — e é presa de Deviljho. A mesma fonte levanta, como hipótese, um parentesco com o Zinogre, pela aparência e pela eletricidade.",
+    "reproducao": "Quase sem fonte: nunca foi visto em grupo, nem para acasalar. Hipótese: o tamanho da cauda do macho indicaria aptidão para atrair fêmeas. Não há registro de ovos ou ninho."
+   }
+  },
+  {
+   "apelido": "A mandíbula selvagem",
+   "classe": "Wyvern bruto",
+   "jogos": [
+    "mhw"
+   ],
+   "nome": "Anjanath",
+   "resumo": "O terror de penas da Floresta Ancestral: um wyvern bruto que patrulha um território vasto, marca as bordas com muco até 30 vezes por dia e só cospe fogo depois de desgastar o oponente na força bruta.",
+   "secoes": {
+    "comportamento": "Solitário e extremamente agressivo. Rastreia presas pelo olfato, expandindo as narinas, e patrulha o território todos os dias. Em combate, primeiro desgasta o oponente fisicamente enquanto carrega o saco de chamas; só então entra no estado inflamado e cospe fogo. Fora de combate, foi observado tomando sol pelo menos três vezes ao dia, por motivo desconhecido.",
+    "curiosidades": "É o único wyvern bruto conhecido com penas: os tufos escuros são penas pequenas, densas e resistentes a fogo. A pele rosa é translúcida — a cor vem do fluxo de sangue visível por baixo. As escamas são duras como ferro, temperadas pelo calor do corpo. Hipótese: as membranas em forma de vela serviriam para regular a temperatura e/ou se comunicar, e o sopro de fogo teria evoluído como arma de último recurso contra monstros grandes. A reprodução dele não tem fonte nas páginas consultadas.",
+    "dieta": "Carnívoro voraz: a presa preferida é o Aptonoth, e ele pode comer até cinco por dia. Prefere carne crua e não usa o sopro de fogo para caçar.",
+    "habitat": "No Novo Mundo, a Floresta Ancestral e os Ermos Selvagens — ele chega a perseguir presas da floresta até os ermos.",
+    "relacoes": "Disputa território com outros monstros, inclusive outro Anjanath, e é o predador que mais ameaça Great Jagras e Kulu-Ya-Ku nas áreas que frequenta."
+   }
+  },
+  {
+   "apelido": "O senhor das Terras Altas de Coral",
+   "classe": "Wyvern voador",
+   "jogos": [
+    "mhw"
+   ],
+   "nome": "Legiana",
+   "resumo": "O predador ápice das Terras Altas de Coral: plana nas correntes de ar sem bater as asas, risca dezenas de marcas no território todos os dias e congela a presa com rajadas da cauda antes de descer com as garras.",
+   "secoes": {
+    "comportamento": "Ferozmente territorial: risca dezenas de marcas pelo território todos os dias como aviso, patrulha planando e ataca o intruso depois de um grito estridente. O voo é excepcional — paira sem bater as asas e faz manobras impossíveis para outros monstros voadores. Um indivíduo atacou a aeronave da Terceira Frota e a encalhou nas Terras Altas.",
+    "curiosidades": "Um saco congelante ligado a glândulas azuis no peito, nas asas e na cauda secreta um fluido que congela a água do ar. Em combate prolongado, o gelo cobre o corpo inteiro e potencializa os ataques. É especialmente vulnerável a veneno: envenenado, perde força e equilíbrio, voa mal e não produz gelo.",
+    "dieta": "Caça de manhã uma única refeição — principalmente Paolumu e bandos de Raphinos — e passa o resto do dia patrulhando. Come só uma porção pequena em voo, para se manter leve.",
+    "habitat": "Ambientes frios de grande altitude, descoberto nas Terras Altas de Coral, onde nidifica nos picos mais altos. Nunca foi avistado fora do Novo Mundo; corpos mortos às vezes caem no Vale Podre, lá embaixo.",
+    "relacoes": "Presas: Paolumu e Raphinos. Poucos desafiam o domínio dele — o Odogaron que sobe do Vale Podre, o Deviljho e dragões anciões são as exceções citadas. O domínio dos céus dele é comparado ao do Rathalos.",
+    "reproducao": "Normalmente visto sozinho, mas migra em grandes bandos para as áreas de reprodução. Segundo o Fandom, volta para dar à luz e criar os filhotes vivendo em bando. Hipótese: não se sabe se a colônia de nidificação observada é comportamento padrão da espécie ou reação a distúrbios no ambiente."
+   }
+  },
+  {
+   "apelido": "A garra cruel",
+   "classe": "Wyvern de presas",
+   "jogos": [
+    "mhw"
+   ],
+   "nome": "Odogaron",
+   "resumo": "O carniceiro do Vale Podre: fareja o cadáver mais fresco antes de qualquer outro, lacera a presa até sangrar e arrasta tudo para um estoque de carne nas profundezas. Quase não guarda gordura — precisa comer o tempo todo.",
+   "secoes": {
+    "comportamento": "Predador e necrófago brutal, guiado pelo instinto de matar e comer. Lacera a presa com as garras serrilhadas, causando sangramento grave, e a rastreia pelo cheiro de sangue até a morte. Arrasta a presa por uma rede de túneis até o ninho nas profundezas do Vale, onde mantém um grande estoque de carne — e costuma carregar um pedaço nas mandíbulas durante a patrulha, como reserva. Depois de comer após um longo jejum, o corpo pulsa em vermelho e solta vapor pela boca, com agressividade aumentada, mas ele cansa rápido.",
+    "curiosidades": "Não tem pálpebras: os olhos são cobertos por uma córnea espessa adaptada ao eflúvio do Vale, e ele enxerga só claro e escuro — compensa com um olfato extremamente desenvolvido e é imune aos flashes do Tzitzi-Ya-Ku. Tem dois conjuntos de garras por pé: as de combate ficam recolhidas, o que permite andar sem fazer ruído. Hipótese: o estoque de carne seria uma maturação a seco intencional, pois ele parece preferir carniça descansada. A reprodução dele não tem fonte nas páginas consultadas.",
+    "dieta": "Principalmente carniça, mas também caça ativamente. O metabolismo é exigente: quase não armazena gordura e precisa de ingestão calórica quase constante.",
+    "habitat": "Endêmico do Novo Mundo, nunca avistado em outro lugar. Vive no Vale Podre e sobe ocasionalmente às Terras Altas de Coral em busca de comida.",
+    "relacoes": "Carrega nas mandíbulas até um Legiana morto de volta ao ninho. Segundo o Fandom, supera Radobaan, Great Girros e Paolumu em combate, mas é superado por Vaal Hazak e Deviljho."
+   }
+  },
+  {
+   "apelido": "O wyvern do céu flutuante",
+   "classe": "Wyvern voador",
+   "jogos": [
+    "mhw"
+   ],
+   "nome": "Paolumu",
+   "resumo": "Um balão vivo das Terras Altas de Coral: infla a bolsa do pescoço, cavalga os ventos em silêncio e vive de ovos de coral flutuantes. Plácido por natureza — a comida dele não interessa a nenhum predador da região.",
+   "secoes": {
+    "comportamento": "Personalidade comparativamente plácida: como a comida dele difere da dos predadores da região, normalmente não disputa recursos. Infla a bolsa elástica do pescoço com ar para flutuar e economizar batidas de asa, movendo-se em silêncio; expele ar comprimido como ataque ou para manobrar. Ameaçado, infla a bolsa para parecer maior.",
+    "curiosidades": "Navega pelas Terras Altas com ondas ultrassônicas emitidas pela boca, captando os ecos com as orelhas grandes — a audição comum é pouco desenvolvida, e cápsulas gritantes não o afetam. A cauda larga e borrachenta, com cerca de metade do comprimento do corpo, pode se enrolar numa bola para golpear. Hipótese: ele provavelmente sabe que o Domo de Coral favorece as habilidades dele e atrai os inimigos para lá de propósito.",
+    "dieta": "Ovos de coral terrestre — é o único monstro grande das Terras Altas que depende deles como sustento principal. Suga o ar ao redor para atrair os ovos flutuantes até a boca e passa bastante tempo se alimentando, geralmente uma ou duas vezes ao dia, para sustentar o corpo grande com ovos minúsculos. Não precisa caçar.",
+    "habitat": "Terras Altas de Coral, nos planaltos centrais onde se reúnem muitos Raphinos. Descansa na parte baixa dos penhascos e dorme no Domo de Coral para se recuperar de ferimentos.",
+    "relacoes": "É presa do Legiana, o senhor das Terras Altas. Segundo o Fandom, defende-se de Tzitzi-Ya-Ku e Shamos, mas não é páreo para Legiana, Odogaron, Bazelgeuse e Deviljho.",
+    "reproducao": "Segundo o Fandom, nidifica e cria os filhotes em ninhos em penhascos e grutas de coral, entre as florestas de coral e as encostas rochosas baixas, longe dos predadores maiores. Detalhes de postura e incubação não têm fonte."
+   }
+  },
+  {
+   "apelido": "O martelo de osso",
+   "classe": "Wyvern bruto",
+   "jogos": [
+    "mhw"
+   ],
+   "nome": "Radobaan",
+   "resumo": "Um wyvern bruto pacífico que se veste de ossos: cobre-se de óleo alcatroado, gruda ossos selecionados no corpo como armadura e rola pelo Vale Podre comendo os ossos que caem das Terras Altas.",
+   "secoes": {
+    "comportamento": "Notavelmente passivo apesar do ambiente competitivo: o tamanho e a armadura de ossos dissuadem a maioria dos predadores. Cobre-se de óleo alcatroado escavando sob pilhas de ossos e fixa os ossos escolhidos ao corpo, reforçando também os ataques. Desloca-se rolando enrolado em bola, usando os chifres como lemes nas curvas fechadas. Contra um agressor à altura, expele um gás sonífero gerado na digestão de bactérias e ossos.",
+    "curiosidades": "Sob o óleo preto, a carapaça é naturalmente cor de marfim — entre os ossos reconhecíveis no corpo, há uma caixa torácica envolvendo a mandíbula inferior. Hipótese: pesquisadores da Comissão acreditam que a espécie é uma resposta evolutiva à abundância de ossos do Vale, e alguns especulam que os caminhos estreitos das camadas superiores foram escavados pelo próprio Radobaan.",
+    "dieta": "Ossos das carcaças que caem das Terras Altas de Coral: busca o tecido ósseo mole e as bactérias do Vale. Molares grossos em duas fileiras trituram os ossos, que ele escolhe com exigência.",
+    "habitat": "Camadas superiores do Vale Podre, exclusivo do Novo Mundo. Ao contrário da maioria dos habitantes do Vale, tem aversão ao eflúvio e não tem órgãos para as camadas médias e inferiores — patrulha só as regiões altas.",
+    "relacoes": "Parente próximo do Uragaan: os dois rolam como transporte principal e comem substâncias duras — ossos no caso dele, machalita no do Uragaan. Normalmente arisco diante de outros monstros grandes, mas já foi visto mantendo posição contra um Odogaron.",
+    "reproducao": "O macho se enfeita com ossos para atrair a fêmea — arranjos mais ordenados indicam maior apresentabilidade. A fêmea enterra os ovos sob cadáveres e ossos, aquecidos pelo calor da decomposição, e não cuida dos filhotes. Os recém-nascidos são expostos cedo à camada de alcatrão e logo grudam ossos ao corpo para se proteger."
+   }
+  },
+  {
+   "apelido": "A serpe bombardeira",
+   "classe": "Wyvern voador",
+   "jogos": [
+    "mhw"
+   ],
+   "nome": "Bazelgeuse",
+   "resumo": "O invasor que aparece no meio da briga dos outros: plana baixo e silencioso, espalha cápsulas explosivas sobre a presa e desce para comer os mortos. Trata qualquer monstro grande como concorrente por comida.",
+   "secoes": {
+    "comportamento": "Extremamente territorial e agressivo. Costuma surgir em conflitos já em andamento, às vezes esperando os envolvidos enfraquecerem: bombardeia a área de cima e depois desce para comer os mortos. Contra alvos resistentes, mergulha sobre eles detonando as próprias cápsulas.",
+    "curiosidades": "As escamas explosivas não são escamas de verdade: são cápsulas formadas por glândulas no pescoço e na cauda. Segundo a fonte, uma única cápsula teria força para derrubar um prédio. Apesar do tamanho, ele voa principalmente planando baixo e em silêncio, e as asas ainda funcionam como braços em terra. A reprodução dele não tem fonte nas páginas consultadas.",
+    "dieta": "Carnívoro generalista. Os dentes e a mordida são fracos para couros duros e ossos, então ele espalha as cápsulas explosivas sobre a presa para romper o exterior antes de se alimentar.",
+    "habitat": "Nômade, capaz de viver em quase qualquer ambiente — no Novo Mundo aparece da Floresta Ancestral ao Recanto dos Anciões. Hipótese: nidifica em locais altos para vigiar uma área ampla, e a expansão dele pelo Novo Mundo teria sido atraída pelo aumento de presas durante a Travessia dos Anciões.",
+    "relacoes": "Disputa território e presas com o Deviljho, outro invasor de hábitos semelhantes — os dois frequentemente lutam até as presas ao redor fugirem. Também pode tentar expulsar os predadores ápice de cada região."
+   }
+  },
+  {
+   "apelido": "O devorador de anciões",
+   "classe": "Dragão ancião",
+   "jogos": [
+    "mhw"
+   ],
+   "nome": "Nergigante",
+   "resumo": "O dragão ancião que caça dragões anciões: persegue a bioenergia concentrada dos mais poderosos, regenera os espinhos em segundos e faz até outros anciões fugirem da região. A fome dele nunca fecha a conta.",
+   "secoes": {
+    "comportamento": "Persegue dragões anciões de forma implacável, sem se preocupar com os próprios ferimentos. A chegada dele pode fazer outros anciões fugirem para regiões onde normalmente não vivem. Quebra deliberadamente os espinhos endurecidos demais, porque eles atrapalham os movimentos.",
+    "curiosidades": "Um indivíduo tinha cerca de 1.800 espinhos. Eles nascem brancos e flexíveis e depois endurecem e escurecem — teoria da fonte: por oxidação da superfície. Ferimentos e espinhos quebrados regeneram em segundos. No mergulho corporal dele, todos os espinhos se quebram e são lançados em todas as direções.",
+    "dieta": "Busca bioenergia pura e concentrada, sobretudo a de monstros poderosos e dragões anciões. Regenerar os espinhos consome tanta energia que ele precisa caçar continuamente.",
+    "habitat": "Encontrado no Recanto dos Anciões, mas não é nativo do Novo Mundo e o Recanto não é o verdadeiro covil dele. Viaja por muitas regiões e atravessa o oceano entre o Velho e o Novo Mundo acompanhando a Travessia dos Anciões. Hipótese: entre as migrações, talvez se alimente de dragões anciões jovens ou simplesmente hiberne — não há resposta confirmada.",
+    "relacoes": "Predador de dragões anciões: foi observado perseguindo o Zorah Magdaros e dominando fisicamente um Kushala Daora. Outros anciões fogem da presença dele.",
+    "reproducao": "Hipótese não comprovada: células germinativas dentro dos espinhos poderiam, usando energia excedente, transformar um espinho descartado num clone genético. Um experimento mostrou divisão de células semelhantes a óvulos, mas ninguém testemunhou o processo e não há prova definitiva."
+   }
+  },
+  {
+   "apelido": "O ancião pútrido",
+   "classe": "Dragão ancião",
+   "jogos": [
+    "mhw"
+   ],
+   "nome": "Vaal Hazak",
+   "resumo": "O senhor do fundo do Vale Podre vive em simbiose com o eflúvio: cobre-se de carne podre para atrair as bactérias, alimenta-se da energia delas e, em troca, mantém o equilíbrio do Vale inteiro.",
+   "secoes": {
+    "comportamento": "Considerado dócil para um dragão ancião: tende a ficar no covil enquanto houver matéria orgânica suficiente. Cobre-se deliberadamente com carne podre para atrair as colônias de eflúvio. Ao caçar, prende a presa com a mandíbula externa e usa uma segunda mandíbula, na garganta, para puxá-la para dentro.",
+    "curiosidades": "Sob o manto de carne, as escamas são prateadas-azuladas e lembram escamas de peixe. Ele regula o equilíbrio do Vale Podre: absorve o eflúvio em excesso quando há cadáveres demais e ajuda as bactérias a proliferar quando a concentração está baixa. A reprodução dele não tem fonte nas páginas consultadas.",
+    "dieta": "Alimenta-se da energia das bactérias coloniais do eflúvio, inalando-as. Também dispersa o eflúvio sobre as vítimas e depois o recolhe, absorvendo a energia roubada delas. Normalmente não engole presas para digerir.",
+    "habitat": "Restrito às profundezas do Vale Podre, no Novo Mundo. Não sobrevive sem o eflúvio abundante de lá, produzido num ambiente cheio de cadáveres de monstros.",
+    "relacoes": "Vive em simbiose com o eflúvio: fornece carne em decomposição para as bactérias e, em troca, ganha alimento e defesa. Raphinos e Girros envenenados pelo miasma morrem e viram novos focos bacterianos. O Odogaron às vezes o desafia, mas costuma sair enfraquecido sem que ele precise lutar diretamente. Hipótese sem prova: um pesquisador sugeriu que ele manipula os monstros pequenos infectados pelo eflúvio."
+   }
+  },
+  {
+   "apelido": "O dragão da montanha fundida",
+   "classe": "Dragão ancião",
+   "jogos": [
+    "mhw"
+   ],
+   "nome": "Zorah Magdaros",
+   "resumo": "Uma montanha viva de mais de 250 metros que come minerais explosivos e veste a própria lava resfriada como carapaça. Dócil para o tamanho — mas a morte dele libera energia para destruir e renovar um ecossistema inteiro.",
+   "secoes": {
+    "comportamento": "Gigante geralmente dócil, que só ataca se for continuamente provocado ou ameaçado. Move-se sobretudo de quatro, escava com as garras e pode se erguer sobre as pernas traseiras diante de obstáculos. O deslocamento dele altera a paisagem e pode abrir passagens para outros monstros.",
+    "curiosidades": "É descrito como a maior espécie viva conhecida, com cerca de 257,65 metros de comprimento. A idade pode ser estimada pelas camadas de magma solidificado da carapaça. Hipótese: alguns vulcões avistados no Velho Mundo poderiam ser um Zorah Magdaros dormindo.",
+    "dieta": "Consome minerais com materiais explosivos: extrai a energia deles e transforma o resíduo indigerível em magma, expelido pelos núcleos do corpo. Esse magma esfria e forma a carapaça rochosa. Com a idade, o processo fica mais eficiente e ele precisa se alimentar com menos frequência.",
+    "habitat": "Vive principalmente no Velho Mundo, passando longos períodos enterrado ou no fundo do oceano. Perto da morte, indivíduos dessa espécie atravessam para o Novo Mundo procurando um local final de repouso, normalmente associado ao Vale Podre.",
+    "relacoes": "Poucos monstros podem ameaçá-lo: o Nergigante é o único observado atacando-o ativamente para tentar consumir a energia dele, mas o Zorah pode repelir o ataque com magma. Barnos usam o calor da carapaça como local de nidificação, e espécies menores podem segui-lo ou viver sobre as costas dele. É parente próximo do Lao-Shan Lung.",
+    "reproducao": "Desconhecida: a fonte diz explicitamente que os hábitos reprodutivos e até a existência de machos e fêmeas distintos ainda não foram determinados. Inferência da fonte: nasce sem carapaça e com o núcleo interno menos eficiente, fica na área de nascimento enquanto cresce e depois parte em busca de novos locais de alimentação."
+   }
+  },
+  {
+   "apelido": "O dragão do farol sombrio",
+   "classe": "Dragão ancião",
+   "jogos": [
+    "mhw"
+   ],
+   "nome": "Xeno'jiiva",
+   "resumo": "Um dragão ancião recém-nascido que incubou por décadas num casulo de cristal, alimentado pela bioenergia dos anciões mortos no Vale Podre. A pele translúcida deixa ver o brilho azul da energia por dentro — e ele ainda não sabe controlar nada disso.",
+   "secoes": {
+    "comportamento": "Instintivamente destrutivo, mas, por ser recém-nascido, controla mal a energia acumulada: concentra energia em partes do corpo e a descarrega em feixes, e precisa liberar energia periodicamente para não perder o controle, ficando exausto e vulnerável depois. Pode até derreter o chão sob si mesmo por inexperiência.",
+    "curiosidades": "A pele é na verdade branca e translúcida: o brilho azul vem da bioenergia interna, e ao amadurecer ele perde a translucidez — a forma adulta da espécie é o Safi'jiiva. Os seis órgãos laranja na cabeça são órgãos sensoriais, não olhos comuns. O órgão carmesim no peito regula, armazena e distribui a energia pelo corpo. A reprodução dele não tem fonte: o que está descrito é o ciclo de desenvolvimento, do casulo cristalino ao adulto.",
+    "dieta": "Durante a incubação, absorve por décadas a bioenergia liberada pelos dragões anciões mortos. Hipótese: atrai monstros poderosos e moribundos para perto usando feromônios. Depois de maduro, o órgão central no peito gera e distribui energia, de modo que ele não precisa se alimentar de presas da maneira tradicional.",
+    "habitat": "O indivíduo do Novo Mundo incubou num casulo cristalino na Confluência dos Destinos, onde a bioenergia dos dragões anciões mortos no Vale Podre se concentra pelo fluxo subterrâneo de energia.",
+    "relacoes": "Depende indiretamente dos dragões anciões que morrem no Novo Mundo, cuja bioenergia o alimenta. Hipótese: a presença dele pode ter intensificado a Travessia dos Anciões, atraindo mais anciões. A liberação de energia associada à morte do Zorah Magdaros despertou o indivíduo do Novo Mundo."
    }
   }
  ],
