@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v7.34 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v7.35 • Sua jornada em Monster Hunter</title>
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
@@ -534,7 +534,7 @@ button.cac-item:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small id="menuVersao">MENU · VERSÃO V7.34</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small id="menuVersao">MENU · VERSÃO V7.35</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -546,7 +546,7 @@ button.cac-item:hover{border-color:#4f957d}
   <button type="button" class="drawer-option" data-nav="amigatos" onclick="navIr('amigatos')">🐱 Amigatos<small>Felynes: treinamentos, habilidades e seus gatos salvos</small></button>
   <button type="button" class="drawer-option" data-nav="cozinha" onclick="navIr('cozinha')">🍳 Cozinha<small>Gatos chefs: misturas, buffs e seus chefs salvos</small></button>
   <button type="button" class="drawer-option" data-nav="conquistas" onclick="navIr('conquistas')">🏆 Conquistas<small>Prêmios e coroas — só contam com foto de prova</small></button>
-  <button type="button" class="drawer-option" data-nav="avatar-maker" onclick="navIr('avatar-maker')">🎭 Avatar Maker<small>Monte seu caçador — sets do Khezu e do Monoblos</small></button>
+  <button type="button" class="drawer-option" data-nav="avatar-maker" onclick="navIr('avatar-maker')">🎭 Avatar Maker<small>Base do caçador — modelo manequim</small></button>
    <button type="button" class="drawer-option" data-nav="calculadora" onclick="navIr('calculadora')">🧮 Calculadora de dano<small>Pontos de dano de todos os jogos, com sua arma e seu set</small></button>
   <button type="button" class="drawer-option" data-nav="cacadores" onclick="navIr('cacadores')">👥 Caçadores<small>Perfil, busca de parceiros e salas de chat</small></button>
  </div>
@@ -582,7 +582,7 @@ button.cac-item:hover{border-color:#4f957d}
    <p>Os dados (fraquezas, drops, receitas, ecologia e afins) foram compilados de fontes da comunidade, creditadas nas telas do Dex, e podem conter erros ou ficar desatualizados. Confira no jogo antes de decisões importantes da sua caçada.</p>
    <p>Se você detém direitos sobre algum conteúdo exibido aqui e quer falar a respeito, procure o responsável pelo projeto pelo canal DSanto.</p>
    <p><strong>Quais dados são salvos e como são tratados</strong></p>
-   <p><strong>Sem conta:</strong> o Dex inteiro funciona sem cadastro, e o que você marca fica salvo só neste aparelho, no armazenamento do navegador: abates, capturas, notas e drops personalizados; progresso das armas; sets de armadura, materiais que você tem, seus amigatos e chefs salvos e as conquistas/coroas com as fotos de prova que você anexar; o modo de visualização (Simples/Detalhado); as escolhas do Avatar Maker (a imagem do caçador é gerada no seu aparelho e só sai dele se você baixar ou, logado, salvar como foto do perfil); ícones que você importar; e uma cópia dos dados do Dex para abrir mais rápido e funcionar offline depois de aberto. Sem conta, nada disso é enviado para servidor nenhum.</p>
+   <p><strong>Sem conta:</strong> o Dex inteiro funciona sem cadastro, e o que você marca fica salvo só neste aparelho, no armazenamento do navegador: abates, capturas, notas e drops personalizados; progresso das armas; sets de armadura, materiais que você tem, seus amigatos e chefs salvos e as conquistas/coroas com as fotos de prova que você anexar; o modo de visualização (Simples/Detalhado); a escolha de fundo do Avatar Maker (a imagem é gerada no seu aparelho e só sai dele se você baixar ou, logado, salvar como foto do perfil); ícones que você importar; e uma cópia dos dados do Dex para abrir mais rápido e funcionar offline depois de aberto. Sem conta, nada disso é enviado para servidor nenhum.</p>
    <p>Para apagar o que está no aparelho: menu ☰ → ⚙ Ferramentas do diário → ↺ Zerar apaga abates, capturas, notas e drops personalizados; o restante some ao limpar os dados do site no navegador. Antes de apagar, dá para baixar um Backup JSON nas mesmas ferramentas.</p>
    <p><strong>Com conta (opcional):</strong> a conta só serve para a parte social dos Caçadores e para guardar uma cópia do progresso na nuvem. Nesse caso, ficam guardados no servidor do Supabase, que é o serviço usado para login e banco de dados do Dex: seu e-mail de cadastro; seu perfil de caçador (nome, foto se você enviar, Discord se você preencher, HR/MR, horário e fuso, bio, jogos, classes por jogo, plataformas, monstro e arma favoritos); a cópia do progresso que você salvar na nuvem; as conquistas e coroas com prova que você anexar logado (o resumo e as fotos de prova, para aparecerem no seu perfil); seus amigos e bloqueios; e as mensagens que você enviar nas salas, nos grupos privados e nas conversas privadas. Denúncias e ações de moderação também ficam registradas, para a moderação conseguir agir.</p>
    <p><strong>Quem vê o quê:</strong> quem não está logado não vê busca, lista nem perfis de caçadores — sem conta, a aba Caçadores mostra só a tela de entrar. Outros caçadores logados veem seu perfil na busca e ao abrir seu cartão — incluindo o Discord, se você preencher, para poderem te chamar. Mensagens de sala são vistas por quem está na sala; as de grupo, só pelos membros do grupo; as privadas, só por você e pela pessoa da conversa. A cópia do progresso na nuvem é só sua: nenhum outro caçador vê. Já as conquistas e coroas com prova anexadas logado aparecem no quadrado 🏆 Conquistas do seu perfil, visível só para outros caçadores logados — quem não está logado não vê perfil nem prova de ninguém. Prova anexada sem conta fica só neste aparelho. Sua senha não fica visível para o responsável pelo Dex: quem cuida do login é o Supabase, e o Dex nunca pede sua senha fora da tela de entrar.</p>
@@ -746,7 +746,7 @@ function navIr(view){
 <div id="conqBody" role="status"><p class="hint">Abra a aba para carregar as conquistas…</p></div>
 </section>
 <div id="conqLightbox" role="dialog" aria-label="Prova ampliada"><img alt="Foto de prova ampliada"></div>
-<!-- ===== Avatar Maker (v7.34) — arte própria em camadas SVG ===== -->
+<!-- ===== Avatar Maker (v7.35) — modelo manequim aprovado por Yuri ===== -->
 <style>
 body[data-view="avatar-maker"] .hero,body[data-view="avatar-maker"] .stats,body[data-view="avatar-maker"] .toolbar,body[data-view="avatar-maker"] .subbar,body[data-view="avatar-maker"] #monsterGrid{display:none!important}
 body:not([data-view="avatar-maker"]) #avatarPanel{display:none!important}
@@ -769,12 +769,12 @@ body:not([data-view="avatar-maker"]) #avatarPanel{display:none!important}
 .avm-cor.ativa{border-color:#7ee2a8;outline:3px solid #7ee2a855}
 .avm-sub{margin-top:10px;font-size:13px;color:#b9d6cf}
 </style>
-<section id="avatarPanel" class="calc-panel hidden" aria-label="Avatar Maker — monte seu caçador">
-<div class="tiny">AVATAR MAKER · MONTE SEU CAÇADOR</div><h2>🎭 Avatar Maker</h2>
-<p class="calc-intro">Monte o seu caçador em camadas e baixe a imagem pronta para usar de avatar. Começando com os sets do <strong>Khezu</strong> e do <strong>Monoblos</strong> (MHFU), peças misturáveis — mais sets entram nas próximas atualizações. Arte própria do Dex, desenhada para esta aba. Funciona <strong>sem conta</strong>: a imagem é gerada no seu aparelho e nada é enviado. Quem tem conta pode salvar direto como foto do perfil.</p>
+<section id="avatarPanel" class="calc-panel hidden" aria-label="Avatar Maker — base do caçador">
+<div class="tiny">AVATAR MAKER · BASE DO CAÇADOR</div><h2>🎭 Avatar Maker</h2>
+<p class="calc-intro">Esta é a <strong>base do caçador</strong>: um manequim humano, sem cabelo, rosto ou roupa — o modelo sobre o qual o Avatar Maker vai ser montado. <strong>Cabelo, rosto e armaduras entram nas próximas atualizações</strong>, camada por camada. Por enquanto dá para trocar o fundo, baixar a imagem pronta para usar de avatar e, quem tem conta, salvar como foto do perfil. Funciona <strong>sem conta</strong>: a imagem é gerada no seu aparelho e nada é enviado.</p>
 <div class="avm-layout">
  <div class="avm-preview">
-  <div class="avm-stage" id="avmStage" role="img" aria-label="Prévia do caçador montado"></div>
+  <div class="avm-stage" id="avmStage" role="img" aria-label="Prévia do manequim base do caçador"></div>
   <p class="avm-resumo" id="avmResumo" role="status"></p>
   <div class="avm-acoes">
    <button type="button" class="btn primary" id="avmBaixar512">⬇ Baixar PNG 512×512</button>
@@ -782,55 +782,40 @@ body:not([data-view="avatar-maker"]) #avatarPanel{display:none!important}
    <button type="button" class="btn" id="avmSalvarPerfil">🛡 Salvar como foto do perfil</button>
   </div>
   <p class="hint" id="avmPerfilNota"></p>
-  <div class="avm-acoes">
-   <button type="button" class="btn" id="avmAleatorio">🎲 Aleatório</button>
-   <button type="button" class="btn" id="avmLimpar">↺ Limpar</button>
-   <button type="button" class="btn" id="avmSetKhezu">Set Khezu completo</button>
-   <button type="button" class="btn" id="avmSetMonoblos">Set Monoblos completo</button>
-  </div>
  </div>
  <div id="avmControles"></div>
 </div>
 </section>
 <script>
-/* ===== Avatar Maker (v7.34) =====
-   Caçador em camadas SVG próprias (mesma pose/estilo, encaixe por
-   desenho). Sem conta para montar e baixar; a imagem é gerada no
-   aparelho (canvas). Salvar no perfil reaproveita o envio de foto
-   existente (bucket avatars + profiles.avatar_url), sem mudança de
-   banco. Escolhas ficam no aparelho (localStorage). */
+/* ===== Avatar Maker (v7.35) =====
+   Reestruturação pedida por Yuri em 29/12/2026: as armaduras da
+   v7.34 saíram e a aba recomeça pelo modelo — manequim humano
+   aprovado por ele (sem cabelo, rosto ou roupa), em
+   data/avatar-maker/manequim.png com fundo transparente. Cabelo,
+   rosto e armaduras entram nas próximas levas, camada por camada.
+   Sem conta para baixar; a imagem é gerada no aparelho (canvas).
+   Salvar no perfil reaproveita o envio de foto existente (bucket
+   avatars + profiles.avatar_url), sem mudança de banco. A escolha
+   de fundo fica no aparelho (localStorage). */
 (function(){
 'use strict';
-var LS='dsant-avatar-maker-v1';
-var PADRAO={fundo:'emblema',fundoCor:'#14532d',pele:'#f2c49b',cabelo:'espetado',cabeloCor:'#5b3a29',
- elmo:'nenhum',peitoral:'khezu',bracos:'khezu',cintura:'khezu',pernas:'khezu',arma:'espada-longa',emblemaCanto:false};
+var LS='dsant-avatar-maker-v2';
+var MANEQUIM='data/avatar-maker/manequim.png?v=735';
+var PADRAO={fundo:'emblema',fundoCor:'#14532d',emblemaCanto:false};
 var avm=Object.assign({},PADRAO);
-try{var salvo=JSON.parse(localStorage.getItem(LS)||'null');if(salvo&&typeof salvo==='object')avm=Object.assign({},PADRAO,salvo);}catch(e){}
+try{
+ var salvo=JSON.parse(localStorage.getItem(LS)||'null');
+ if(!salvo){var antigo=JSON.parse(localStorage.getItem('dsant-avatar-maker-v1')||'null');
+  if(antigo)salvo={fundo:antigo.fundo,fundoCor:antigo.fundoCor,emblemaCanto:antigo.emblemaCanto};}
+ if(salvo&&typeof salvo==='object')avm=Object.assign({},PADRAO,salvo);
+}catch(e){}
+if(['solida','emblema','deserto','neve'].indexOf(avm.fundo)<0)avm.fundo=PADRAO.fundo;
 
 var FUNDOS=[['solida','🎨 Cor sólida'],['emblema','🛡 Emblema da guilda'],['deserto','🏜 Deserto'],['neve','❄ Neve']];
 var FUNDO_CORES=['#14532d','#7f1d1d','#1e3a5f','#3b2f63','#8a5a1d','#0f766e','#111827','#f5e6c8'];
-var PELES=[['#ffe0bd','Clara'],['#f2c49b','Média'],['#c68642','Morena'],['#8d5524','Escura']];
-var CABELOS=[['espetado','Espetado'],['longo','Longo'],['moicano','Moicano'],['coque','Coque'],['nenhum','Sem cabelo']];
-var CABELO_CORES=['#2b211c','#5b3a29','#b07d4f','#d9c07a','#b03a2e','#3b6ea5','#7ee2a8','#e8e8e8'];
-var PECAS=[['nenhum','Nenhum'],['khezu','Khezu'],['monoblos','Monoblos']];
-var ARMAS=[['nenhum','Nenhuma'],['espada-longa','Espada Longa'],['martelo','Martelo'],['espada-escudo','Espada e Escudo']];
-var CATS=[
- {id:'fundo',titulo:'🖼 Fundo',opts:FUNDOS},
- {id:'pele',titulo:'🧑 Tom de pele',cores:PELES},
- {id:'cabelo',titulo:'💇 Cabelo',opts:CABELOS},
- {id:'cabeloCor',titulo:'🎨 Cor do cabelo',cores:CABELO_CORES.map(function(c){return[c,c]})},
- {id:'elmo',titulo:'⛑ Elmo',opts:PECAS},
- {id:'peitoral',titulo:'🛡 Peitoral',opts:PECAS},
- {id:'bracos',titulo:'🧤 Braços',opts:PECAS},
- {id:'cintura',titulo:'🎽 Cintura',opts:PECAS},
- {id:'pernas',titulo:'🦵 Pernas',opts:PECAS},
- {id:'arma',titulo:'⚔ Arma',opts:ARMAS}
-];
-var NOMES={nenhum:'nenhum',khezu:'Khezu',monoblos:'Monoblos','espada-longa':'Espada Longa',martelo:'Martelo','espada-escudo':'Espada e Escudo',
- solida:'cor sólida',emblema:'emblema da guilda',deserto:'deserto',neve:'neve',
- espetado:'espetado',longo:'longo',moicano:'moicano',coque:'coque'};
+var NOMES={solida:'cor sólida',emblema:'emblema da guilda',deserto:'deserto',neve:'neve'};
 
-/* ---------- arte: camadas SVG 512x512, arte própria ---------- */
+/* ---------- fundos (desenho próprio, reaproveitados da v7.34) ---------- */
 function fundoSvg(){
  if(avm.fundo==='solida')return '<rect width="512" height="512" fill="'+avm.fundoCor+'"/><circle cx="256" cy="256" r="205" fill="#ffffff" opacity="0.08"/>';
  if(avm.fundo==='deserto')return '<rect width="512" height="512" fill="#f7d9a0"/>'
@@ -845,7 +830,7 @@ function fundoSvg(){
   +'<path d="M0,400 Q160,365 330,395 T512,390 L512,512 L0,512 Z" fill="#f4fbff"/>'
   +'<g><path fill="#2f6b4f" d="M52,430 L72,372 L92,430 Z"/><path fill="#2f6b4f" d="M58,398 L72,358 L86,398 Z"/><path fill="#2f6b4f" d="M424,438 L442,386 L460,438 Z"/><path fill="#2f6b4f" d="M429,410 L442,374 L455,410 Z"/></g>'
   +'<g fill="#ffffff" opacity="0.9"><circle cx="70" cy="80" r="5"/><circle cx="150" cy="50" r="4"/><circle cx="330" cy="70" r="5"/><circle cx="450" cy="120" r="4"/><circle cx="240" cy="110" r="4"/><circle cx="40" cy="190" r="4"/><circle cx="480" cy="220" r="5"/></g>';
- /* emblema da guilda (desenho próprio, atrás do caçador) */
+ /* emblema da guilda (desenho próprio, atrás do manequim) */
  return '<rect width="512" height="512" fill="#2a0d0d"/>'
   +'<circle cx="256" cy="256" r="215" fill="#3d1212"/><circle cx="256" cy="256" r="215" fill="none" stroke="#8a2b2b" stroke-width="4"/>'
   +'<g>'
@@ -853,151 +838,7 @@ function fundoSvg(){
   +'<path fill="#d64541" d="M212,150 Q120,110 66,150 Q130,168 150,205 Q105,200 78,232 Q160,262 216,225 Z"/>'
   +'<path fill="#d64541" d="M300,150 Q392,110 446,150 Q382,168 362,205 Q407,200 434,232 Q352,262 296,225 Z"/>'
   +'</g><path d="M256,118 L256,318" stroke="#f5e6c8" stroke-width="10" stroke-linecap="round"/>'
-  +'<path d="M226,168 L286,168" stroke="#f5e6c8" stroke-width="9" stroke-linecap="round"/>'
-  +'';
-}
-function armaSvg(){
- if(avm.arma==='espada-longa')return '<g transform="rotate(34 300 256)">'
-  +'<path d="M288,470 L288,110 L300,44 L312,110 L312,470 Z" fill="#cfd8dc" stroke="#607d8b" stroke-width="3"/>'
-  +'<path d="M300,44 L312,110 L312,470 L300,470 Z" fill="#b03a2e" opacity="0.85"/>'
-  +'<rect x="266" y="462" width="68" height="16" rx="7" fill="#6e4f27"/>'
-  +'<rect x="290" y="478" width="20" height="34" rx="8" fill="#3e2c17"/></g>';
- if(avm.arma==='martelo')return '<g transform="translate(42,-16) rotate(30 256 256)">'
-  +'<rect x="246" y="150" width="20" height="330" rx="9" fill="#6e4f27"/>'
-  +'<rect x="176" y="52" width="160" height="104" rx="26" fill="#8d9aa5" stroke="#546e7a" stroke-width="4"/>'
-  +'<rect x="176" y="88" width="160" height="18" fill="#b03a2e"/>'
-  +'<rect x="238" y="52" width="36" height="104" fill="#607d8b"/>'
-  +'<circle cx="256" cy="104" r="17" fill="#f5e6c8" stroke="#6e4f27" stroke-width="4"/></g>';
- if(avm.arma==='espada-escudo')return ''
-  +'<g><path d="M96,238 Q58,250 60,320 Q62,398 104,438 Q146,398 148,320 Q150,250 112,238 Z" fill="#546e7a" stroke="#37474f" stroke-width="4"/>'
-  +'<path d="M104,262 Q82,272 83,322 Q84,380 104,408 Q124,380 125,322 Q126,272 104,262 Z" fill="#b03a2e"/>'
-  +'<circle cx="104" cy="332" r="17" fill="#f5e6c8" stroke="#6e4f27" stroke-width="4"/></g>'
-  +'<g transform="rotate(-24 420 330)"><path d="M408,470 L408,250 L420,196 L432,250 L432,470 Z" fill="#cfd8dc" stroke="#607d8b" stroke-width="3"/>'
-  +'<rect x="388" y="462" width="64" height="15" rx="7" fill="#6e4f27"/><rect x="411" y="477" width="18" height="30" rx="8" fill="#3e2c17"/></g>';
- return '';
-}
-function corpoSvg(){
- var pele=avm.pele;
- return ''
- /* pernas e botas */
- +'<path d="M204,348 L252,348 L248,454 L200,454 Z" fill="#4a5d52"/>'
- +'<path d="M260,348 L308,348 L312,454 L264,454 Z" fill="#42554a"/>'
- +'<path d="M196,452 L252,452 L256,480 Q224,490 194,480 Z" fill="#3e2c17"/>'
- +'<path d="M260,452 L316,452 L318,480 Q288,490 256,480 Z" fill="#3e2c17"/>'
- /* braços */
- +'<path d="M192,242 Q138,262 134,348 Q136,388 164,390 Q188,390 190,352 L198,278 Z" fill="#2f6b4f"/>'
- +'<path d="M320,242 Q374,262 378,348 Q376,388 348,390 Q324,390 322,352 L314,278 Z" fill="#2f6b4f"/>'
- +'<circle cx="162" cy="398" r="21" fill="'+pele+'"/><circle cx="350" cy="398" r="21" fill="'+pele+'"/>'
- /* tronco */
- +'<path d="M184,238 Q256,214 328,238 L340,356 Q256,376 172,356 Z" fill="#35755a"/>'
- +'<path d="M224,228 L256,272 L288,228 Q256,218 224,228 Z" fill="#f5e6c8"/>'
- +'<rect x="176" y="336" width="160" height="24" rx="9" fill="#6e4f27"/>'
- +'<rect x="240" y="340" width="32" height="17" rx="4" fill="#d9a441"/>'
- /* pescoço e cabeça */
- +'<rect x="237" y="198" width="38" height="42" rx="12" fill="'+pele+'"/>'
- +'<rect x="237" y="198" width="38" height="16" rx="8" fill="#000000" opacity="0.12"/>'
- +'<circle cx="181" cy="152" r="17" fill="'+pele+'"/><circle cx="331" cy="152" r="17" fill="'+pele+'"/>'
- +'<ellipse cx="256" cy="146" rx="77" ry="82" fill="'+pele+'"/>'
- /* rosto */
- +'<ellipse cx="226" cy="152" rx="9" ry="14" fill="#2b211c"/><ellipse cx="286" cy="152" rx="9" ry="14" fill="#2b211c"/>'
- +'<circle cx="229" cy="146" r="3.4" fill="#ffffff"/><circle cx="289" cy="146" r="3.4" fill="#ffffff"/>'
- +'<path d="M210,128 Q226,119 242,127" stroke="#2b211c" stroke-width="6" fill="none" stroke-linecap="round"/>'
- +'<path d="M270,127 Q286,119 302,128" stroke="#2b211c" stroke-width="6" fill="none" stroke-linecap="round"/>'
- +'<path d="M256,158 Q250,172 257,176" stroke="#c98a5e" stroke-width="4" fill="none" stroke-linecap="round"/>'
- +'<path d="M236,192 Q256,206 276,192" stroke="#8d4b3a" stroke-width="6" fill="none" stroke-linecap="round"/>'
- +'<ellipse cx="203" cy="182" rx="15" ry="9" fill="#f2a7a7" opacity="0.65"/><ellipse cx="309" cy="182" rx="15" ry="9" fill="#f2a7a7" opacity="0.65"/>';
-}
-function cabeloSvg(){
- var c=avm.cabeloCor;
- if(avm.cabelo==='espetado')return '<path d="M182,142 Q172,70 214,58 L204,92 L238,44 L246,84 L278,40 L282,82 L316,52 L308,90 Q342,104 330,146 Q318,104 286,98 Q256,88 224,98 Q194,106 182,142 Z" fill="'+c+'"/>';
- if(avm.cabelo==='longo')return '<path d="M178,150 Q170,58 256,54 Q342,58 334,150 L342,318 Q322,332 310,312 L306,150 Q300,96 256,92 Q212,96 206,150 L202,312 Q190,332 170,318 Z" fill="'+c+'"/>'
-  +'<path d="M206,120 Q256,84 306,120 Q256,100 206,120 Z" fill="#ffffff" opacity="0.14"/>';
- if(avm.cabelo==='moicano')return '<path d="M232,128 Q226,52 248,34 L254,74 L268,30 L274,74 L288,42 Q292,96 282,128 Q256,110 232,128 Z" fill="'+c+'"/>'
-  +'<path d="M186,132 Q196,76 256,72 Q316,76 326,132 Q300,98 256,96 Q212,98 186,132 Z" fill="'+c+'" opacity="0.35"/>';
- if(avm.cabelo==='coque')return '<circle cx="256" cy="46" r="27" fill="'+c+'"/>'
-  +'<path d="M182,140 Q178,62 256,58 Q334,62 330,140 Q318,94 256,90 Q194,94 182,140 Z" fill="'+c+'"/>'
-  +'<path d="M188,132 L196,196 Q182,200 178,178 Z" fill="'+c+'"/><path d="M324,132 L316,196 Q330,200 334,178 Z" fill="'+c+'"/>';
- return '';
-}
-/* paletas dos sets */
-var K={base:'#f3e9e4',sombra:'#d9c6c0',rosa:'#e8a7b8',fundo:'#b97a8c',vermelho:'#c0392b'};
-var M={base:'#c9a06b',sombra:'#9a743f',escuro:'#6e4f27',creme:'#e8d3a8',vermelho:'#b03a2e'};
-function elmoSvg(){
- if(avm.elmo==='khezu')return '<path d="M176,168 Q166,56 256,50 Q346,56 336,168 L330,240 Q310,252 304,228 L302,152 Q298,90 256,86 Q214,90 210,152 L208,228 Q202,252 182,240 Z" fill="'+K.base+'" stroke="'+K.sombra+'" stroke-width="4"/>'
-  +'<path d="M210,152 Q214,90 256,86 Q298,90 302,152" fill="none" stroke="'+K.rosa+'" stroke-width="9"/>'
-  +'<ellipse cx="256" cy="52" rx="20" ry="13" fill="'+K.rosa+'"/>'
-  +'<circle cx="196" cy="196" r="7" fill="'+K.fundo+'"/><circle cx="316" cy="196" r="7" fill="'+K.fundo+'"/>';
- if(avm.elmo==='monoblos')return ''
-  +'<path d="M256,14 Q272,52 282,86 L230,86 Q240,52 256,14 Z" fill="'+M.vermelho+'" stroke="#7e241a" stroke-width="3"/>'
-  +'<path d="M196,96 Q150,84 128,44 Q168,52 202,74 Z" fill="'+M.vermelho+'"/>'
-  +'<path d="M316,96 Q362,84 384,44 Q344,52 310,74 Z" fill="'+M.vermelho+'"/>'
-  +'<path d="M180,134 Q186,60 256,56 Q326,60 332,134 L318,146 Q256,124 194,146 Z" fill="'+M.base+'" stroke="'+M.sombra+'" stroke-width="4"/>'
-  +'<path d="M194,146 Q256,124 318,146 L315,160 Q256,140 197,160 Z" fill="'+M.escuro+'"/>'
-  +'<path d="M184,146 L204,150 L202,216 Q186,220 182,198 Z" fill="'+M.base+'" stroke="'+M.sombra+'" stroke-width="3"/>'
-  +'<path d="M328,146 L308,150 L310,216 Q326,220 330,198 Z" fill="'+M.base+'" stroke="'+M.sombra+'" stroke-width="3"/>';
- return '';
-}
-function peitoralSvg(){
- if(avm.peitoral==='khezu')return '<path d="M176,240 Q256,212 336,240 L348,354 Q256,376 164,354 Z" fill="'+K.base+'" stroke="'+K.sombra+'" stroke-width="4"/>'
-  +'<path d="M214,226 Q256,248 298,226 L292,252 Q256,268 220,252 Z" fill="'+K.rosa+'"/>'
-  +'<path d="M256,252 L256,352" stroke="'+K.rosa+'" stroke-width="7"/>'
-  +'<path d="M196,282 Q256,300 316,282" stroke="'+K.sombra+'" stroke-width="6" fill="none"/>'
-  +'<path d="M192,318 Q256,336 320,318" stroke="'+K.sombra+'" stroke-width="6" fill="none"/>'
-  +'<circle cx="256" cy="292" r="11" fill="'+K.vermelho+'"/>';
- if(avm.peitoral==='monoblos')return ''
-  +'<path d="M150,252 Q132,206 178,196 L196,238 Q172,262 150,252 Z" fill="'+M.vermelho+'"/>'
-  +'<path d="M362,252 Q380,206 334,196 L316,238 Q340,262 362,252 Z" fill="'+M.vermelho+'"/>'
-  +'<path d="M176,240 Q256,212 336,240 L348,354 Q256,376 164,354 Z" fill="'+M.base+'" stroke="'+M.sombra+'" stroke-width="4"/>'
-  +'<ellipse cx="182" cy="252" rx="34" ry="27" fill="'+M.sombra+'"/><ellipse cx="330" cy="252" rx="34" ry="27" fill="'+M.sombra+'"/>'
-  +'<path d="M206,258 Q256,282 306,258 L300,330 Q256,348 212,330 Z" fill="'+M.creme+'" opacity="0.75"/>'
-  +'<path d="M256,268 Q266,292 256,318 Q246,292 256,268 Z" fill="'+M.vermelho+'"/>'
-  +'<path d="M196,300 Q256,318 316,300" stroke="'+M.escuro+'" stroke-width="6" fill="none"/>';
- return '';
-}
-function bracosSvg(){
- if(avm.bracos==='khezu')return ''
-  +'<path d="M194,240 Q134,260 130,350 Q132,392 162,394 Q190,394 192,352 L200,276 Z" fill="'+K.base+'" stroke="'+K.sombra+'" stroke-width="4"/>'
-  +'<path d="M318,240 Q378,260 382,350 Q380,392 350,394 Q322,394 320,352 L312,276 Z" fill="'+K.base+'" stroke="'+K.sombra+'" stroke-width="4"/>'
-  +'<path d="M132,338 Q162,350 192,340 L192,362 Q162,372 132,360 Z" fill="'+K.rosa+'"/>'
-  +'<path d="M320,340 Q350,350 380,338 L380,360 Q350,372 320,362 Z" fill="'+K.rosa+'"/>'
-  +'<circle cx="162" cy="400" r="23" fill="'+K.base+'" stroke="'+K.sombra+'" stroke-width="3"/>'
-  +'<circle cx="350" cy="400" r="23" fill="'+K.base+'" stroke="'+K.sombra+'" stroke-width="3"/>';
- if(avm.bracos==='monoblos')return ''
-  +'<path d="M194,240 Q134,260 130,350 Q132,392 162,394 Q190,394 192,352 L200,276 Z" fill="'+M.base+'" stroke="'+M.sombra+'" stroke-width="4"/>'
-  +'<path d="M318,240 Q378,260 382,350 Q380,392 350,394 Q322,394 320,352 L312,276 Z" fill="'+M.base+'" stroke="'+M.sombra+'" stroke-width="4"/>'
-  +'<path d="M138,300 L104,282 L146,268 Z" fill="'+M.vermelho+'"/><path d="M374,300 L408,282 L366,268 Z" fill="'+M.vermelho+'"/>'
-  +'<path d="M132,340 Q162,352 192,342 L192,364 Q162,374 132,362 Z" fill="'+M.escuro+'"/>'
-  +'<path d="M320,342 Q350,352 380,340 L380,362 Q350,374 320,364 Z" fill="'+M.escuro+'"/>'
-  +'<circle cx="162" cy="400" r="23" fill="'+M.escuro+'"/><circle cx="350" cy="400" r="23" fill="'+M.escuro+'"/>';
- return '';
-}
-function cinturaSvg(){
- if(avm.cintura==='khezu')return '<path d="M172,338 L340,338 L352,402 Q256,424 160,402 Z" fill="'+K.base+'" stroke="'+K.sombra+'" stroke-width="4"/>'
-  +'<path d="M160,402 Q256,424 352,402 L348,416 Q256,436 164,416 Z" fill="'+K.rosa+'"/>'
-  +'<path d="M214,344 L210,404 M256,348 L256,412 M298,344 L302,404" stroke="'+K.sombra+'" stroke-width="6"/>'
-  +'<rect x="238" y="342" width="36" height="20" rx="6" fill="'+K.fundo+'"/>';
- if(avm.cintura==='monoblos')return '<path d="M172,338 L340,338 L354,404 Q256,426 158,404 Z" fill="'+M.base+'" stroke="'+M.sombra+'" stroke-width="4"/>'
-  +'<rect x="170" y="336" width="172" height="26" rx="9" fill="'+M.escuro+'"/>'
-  +'<path d="M256,338 Q268,354 256,374 Q244,354 256,338 Z" fill="'+M.vermelho+'"/>'
-  +'<path d="M188,366 L222,366 L216,414 Q196,410 186,396 Z" fill="'+M.sombra+'"/>'
-  +'<path d="M324,366 L290,366 L296,414 Q316,410 326,396 Z" fill="'+M.sombra+'"/>';
- return '';
-}
-function pernasSvg(){
- if(avm.pernas==='khezu')return ''
-  +'<path d="M200,392 L254,392 L250,456 L196,456 Z" fill="'+K.base+'" stroke="'+K.sombra+'" stroke-width="4"/>'
-  +'<path d="M258,392 L312,392 L316,456 L262,456 Z" fill="'+K.base+'" stroke="'+K.sombra+'" stroke-width="4"/>'
-  +'<circle cx="226" cy="416" r="15" fill="'+K.rosa+'"/><circle cx="286" cy="416" r="15" fill="'+K.rosa+'"/>'
-  +'<path d="M192,454 L254,454 L258,482 Q224,492 190,482 Z" fill="'+K.base+'" stroke="'+K.sombra+'" stroke-width="3"/>'
-  +'<path d="M258,454 L320,454 L322,482 Q288,492 254,482 Z" fill="'+K.base+'" stroke="'+K.sombra+'" stroke-width="3"/>';
- if(avm.pernas==='monoblos')return ''
-  +'<path d="M200,392 L254,392 L250,456 L196,456 Z" fill="'+M.base+'" stroke="'+M.sombra+'" stroke-width="4"/>'
-  +'<path d="M258,392 L312,392 L316,456 L262,456 Z" fill="'+M.base+'" stroke="'+M.sombra+'" stroke-width="4"/>'
-  +'<path d="M226,398 L240,424 L226,446 L212,424 Z" fill="'+M.vermelho+'"/>'
-  +'<path d="M286,398 L300,424 L286,446 L272,424 Z" fill="'+M.vermelho+'"/>'
-  +'<path d="M192,454 L254,454 L258,482 Q224,492 190,482 Z" fill="'+M.escuro+'"/>'
-  +'<path d="M258,454 L320,454 L322,482 Q288,492 254,482 Z" fill="'+M.escuro+'"/>';
- return '';
+  +'<path d="M226,168 L286,168" stroke="#f5e6c8" stroke-width="9" stroke-linecap="round"/>';
 }
 function emblemaCantoSvg(){
  if(!avm.emblemaCanto)return '';
@@ -1005,52 +846,30 @@ function emblemaCantoSvg(){
   +'<path d="M64,22 L84,40 L80,92 Q64,112 48,92 L44,40 Z" fill="#c0392b"/>'
   +'<path d="M64,36 L64,98" stroke="#f5e6c8" stroke-width="7" stroke-linecap="round"/></g>';
 }
-function avmSvg(){
- return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">'
-  +fundoSvg()+armaSvg()+corpoSvg()+pernasSvg()+cinturaSvg()+peitoralSvg()+bracosSvg()
-  +cabeloSvg()+elmoSvg()+emblemaCantoSvg()+'</svg>';
+/* manequim 597x1024: na tela 512, altura 472, largura proporcional */
+var MQ={x:118,y:32,w:275,h:472};
+function avmSvgPreview(){
+ return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Manequim base do caçador">'
+  +fundoSvg()
+  +'<image href="'+MANEQUIM+'" x="'+MQ.x+'" y="'+MQ.y+'" width="'+MQ.w+'" height="'+MQ.h+'"/>'
+  +emblemaCantoSvg()+'</svg>';
 }
 
 /* ---------- interface ---------- */
 function el(id){return document.getElementById(id);}
-function rotulo(cat,valor){
- var lista=cat.opts||cat.cores||[];
- for(var i=0;i<lista.length;i++)if(lista[i][0]===valor)return lista[i][1];
- return valor;
-}
 function renderControles(){
- var h='';
- CATS.forEach(function(cat){
-  h+='<div class="avm-cat"><h3>'+cat.titulo+'</h3><div class="avm-opts" role="group" aria-label="'+cat.titulo+'">';
-  if(cat.cores){
-   cat.cores.forEach(function(c){
-    h+='<button type="button" class="avm-cor'+(avm[cat.id]===c[0]?' ativa':'')+'" data-avm-cat="'+cat.id+'" data-avm-val="'+c[0]+'" style="background:'+c[0]+'" aria-label="'+cat.titulo+': '+c[1]+'" aria-pressed="'+(avm[cat.id]===c[0])+'"></button>';
-   });
-  }else{
-   cat.opts.forEach(function(o){
-    h+='<button type="button" class="avm-opt'+(avm[cat.id]===o[0]?' ativa':'')+'" data-avm-cat="'+cat.id+'" data-avm-val="'+o[0]+'" aria-pressed="'+(avm[cat.id]===o[0])+'">'+o[1]+'</button>';
-   });
-  }
-  h+='</div>';
-  if(cat.id==='fundo'){
-   h+='<div class="avm-sub">Cor do fundo sólido:</div><div class="avm-opts" style="margin-top:8px">';
-   FUNDO_CORES.forEach(function(c){
-    h+='<button type="button" class="avm-cor'+(avm.fundoCor===c?' ativa':'')+'" data-avm-cat="fundoCor" data-avm-val="'+c+'" style="background:'+c+'" aria-label="Cor do fundo '+c+'" aria-pressed="'+(avm.fundoCor===c)+'"></button>';
-   });
-   h+='</div>';
-  }
-  if(cat.id==='arma'){
-   h+='<div class="avm-sub">Extra:</div><div class="avm-opts" style="margin-top:8px">'
-    +'<button type="button" class="avm-opt'+(avm.emblemaCanto?' ativa':'')+'" id="avmEmblemaCanto" aria-pressed="'+!!avm.emblemaCanto+'">🛡 Emblema da guilda no canto</button></div>';
-  }
-  h+='</div>';
+ var h='<div class="avm-cat"><h3>🖼 Fundo</h3><div class="avm-opts" role="group" aria-label="Fundo">';
+ FUNDOS.forEach(function(o){
+  h+='<button type="button" class="avm-opt'+(avm.fundo===o[0]?' ativa':'')+'" data-avm-cat="fundo" data-avm-val="'+o[0]+'" aria-pressed="'+(avm.fundo===o[0])+'">'+o[1]+'</button>';
  });
+ h+='</div><div class="avm-sub">Cor do fundo sólido:</div><div class="avm-opts" style="margin-top:8px">';
+ FUNDO_CORES.forEach(function(c){
+  h+='<button type="button" class="avm-cor'+(avm.fundoCor===c?' ativa':'')+'" data-avm-cat="fundoCor" data-avm-val="'+c+'" style="background:'+c+'" aria-label="Cor do fundo '+c+'" aria-pressed="'+(avm.fundoCor===c)+'"></button>';
+ });
+ h+='</div><div class="avm-sub">Extra:</div><div class="avm-opts" style="margin-top:8px">'
+  +'<button type="button" class="avm-opt'+(avm.emblemaCanto?' ativa':'')+'" id="avmEmblemaCanto" aria-pressed="'+!!avm.emblemaCanto+'">🛡 Emblema da guilda no canto</button></div></div>'
+  +'<div class="avm-cat"><h3>🧍 O modelo</h3><p class="avm-sub" style="margin-top:0">Manequim humano aprovado como base do caçador — sem cabelo, rosto ou roupa. As próximas camadas (cabelo, rosto e armaduras) entram nas próximas atualizações, uma de cada vez.</p></div>';
  el('avmControles').innerHTML=h;
-}
-function resumo(){
- var pecas=['elmo','peitoral','bracos','cintura','pernas'].map(function(p){return NOMES[avm[p]];});
- return 'Caçador montado: elmo '+pecas[0]+', peitoral '+pecas[1]+', braços '+pecas[2]+', cintura '+pecas[3]+', pernas '+pecas[4]
-  +'; arma '+(NOMES[avm.arma]||avm.arma)+'; cabelo '+(NOMES[avm.cabelo]||avm.cabelo)+'; fundo '+(NOMES[avm.fundo]||avm.fundo)+'.';
 }
 function notaPerfil(){
  var nota=el('avmPerfilNota');if(!nota)return;
@@ -1060,28 +879,44 @@ function notaPerfil(){
   :'Salvar como foto do perfil é para quem tem conta. Sem conta, baixe o PNG e use onde quiser.';
 }
 function render(){
- el('avmStage').innerHTML=avmSvg();
- el('avmResumo').textContent=resumo();
+ el('avmStage').innerHTML=avmSvgPreview();
+ el('avmResumo').textContent='Base do caçador: manequim humano, sem cabelo, rosto ou roupa. Fundo: '+(NOMES[avm.fundo]||avm.fundo)+(avm.emblemaCanto?', com emblema da guilda no canto':'')+'.';
  renderControles();
  notaPerfil();
  try{localStorage.setItem(LS,JSON.stringify(avm));}catch(e){}
 }
-function sorteio(lista){return lista[Math.floor(Math.random()*lista.length)][0];}
-function gerarPng(lado){
+
+/* ---------- gerar PNG no aparelho ---------- */
+function carregarImagem(src){
  return new Promise(function(resolve,reject){
-  var blob=new Blob([avmSvg()],{type:'image/svg+xml;charset=utf-8'});
-  var url=URL.createObjectURL(blob);
   var img=new Image();
-  img.onload=function(){
-   try{
-    var canvas=document.createElement('canvas');canvas.width=lado;canvas.height=lado;
-    canvas.getContext('2d').drawImage(img,0,0,lado,lado);
-    URL.revokeObjectURL(url);
-    canvas.toBlob(function(b){b?resolve(b):reject(new Error('Não consegui gerar a imagem.'));},'image/png');
-   }catch(e){URL.revokeObjectURL(url);reject(e);}
-  };
-  img.onerror=function(){URL.revokeObjectURL(url);reject(new Error('Não consegui gerar a imagem.'));};
-  img.src=url;
+  img.onload=function(){resolve(img);};
+  img.onerror=function(){reject(new Error('Não consegui carregar a imagem do manequim.'));};
+  img.src=src;
+ });
+}
+function svgParaImagem(svg){
+ var url=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml;charset=utf-8'}));
+ return carregarImagem(url).then(function(img){URL.revokeObjectURL(url);return img;},
+  function(e){URL.revokeObjectURL(url);throw e;});
+}
+function gerarPng(lado){
+ var fundo='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">'+fundoSvg()+emblemaCantoSvg()+'</svg>';
+ /* emblema do canto vai por cima do manequim: desenha fundo, manequim e emblema em camadas */
+ var fundoSemCanto='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">'+fundoSvg()+'</svg>';
+ var canto=avm.emblemaCanto?svgParaImagem(fundo):Promise.resolve(null);
+ return Promise.all([svgParaImagem(fundoSemCanto),carregarImagem(MANEQUIM),canto]).then(function(imgs){
+  var canvas=document.createElement('canvas');canvas.width=lado;canvas.height=lado;
+  var ctx=canvas.getContext('2d'),k=lado/512;
+  ctx.drawImage(imgs[0],0,0,lado,lado);
+  ctx.drawImage(imgs[1],MQ.x*k,MQ.y*k,MQ.w*k,MQ.h*k);
+  if(imgs[2]){
+   /* recorta só o canto do emblema da imagem composta fundo+canto */
+   ctx.drawImage(imgs[2],400,400,112,112,400*k,400*k,112*k,112*k);
+  }
+  return new Promise(function(resolve,reject){
+   canvas.toBlob(function(b){b?resolve(b):reject(new Error('Não consegui gerar a imagem.'));},'image/png');
+  });
  });
 }
 function baixar(lado){
@@ -1123,10 +958,6 @@ function salvarPerfil(){
   if(typeof toast==='function')toast('⚠ Não consegui salvar no perfil: '+((e&&e.message)||e)+' Você ainda pode baixar o PNG.');
  });
 }
-function setCompleto(set){
- ['elmo','peitoral','bracos','cintura','pernas'].forEach(function(p){avm[p]=set;});
- render();
-}
 var iniciado=false;
 function init(){
  if(iniciado)return;iniciado=true;
@@ -1140,17 +971,6 @@ function init(){
  el('avmBaixar512').addEventListener('click',function(){baixar(512);});
  el('avmBaixar1024').addEventListener('click',function(){baixar(1024);});
  el('avmSalvarPerfil').addEventListener('click',salvarPerfil);
- el('avmLimpar').addEventListener('click',function(){avm=Object.assign({},PADRAO,{elmo:'nenhum',peitoral:'nenhum',bracos:'nenhum',cintura:'nenhum',pernas:'nenhum',arma:'nenhum'});render();});
- el('avmSetKhezu').addEventListener('click',function(){setCompleto('khezu');});
- el('avmSetMonoblos').addEventListener('click',function(){setCompleto('monoblos');});
- el('avmAleatorio').addEventListener('click',function(){
-  avm.fundo=sorteio(FUNDOS);avm.pele=sorteio(PELES);avm.cabelo=sorteio(CABELOS);
-  avm.cabeloCor=CABELO_CORES[Math.floor(Math.random()*CABELO_CORES.length)];
-  avm.fundoCor=FUNDO_CORES[Math.floor(Math.random()*FUNDO_CORES.length)];
-  ['elmo','peitoral','bracos','cintura','pernas'].forEach(function(p){avm[p]=sorteio(PECAS);});
-  avm.arma=sorteio(ARMAS);avm.emblemaCanto=Math.random()<0.5;
-  render();
- });
 }
 window.avmOpen=function(){
  init();render();
@@ -1161,7 +981,7 @@ window.avmOpen=function(){
 </script>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer"><span id="rodapeVersao">DSant Monster Dex v7.34</span> • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. Quais dados são salvos e como são tratados: menu ☰ → ℹ️ Sobre, disclaimer e privacidade. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer"><span id="rodapeVersao">DSant Monster Dex v7.35</span> • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. Quais dados são salvos e como são tratados: menu ☰ → ℹ️ Sobre, disclaimer e privacidade. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -2129,7 +1949,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v7.34'; // fonte única da versão exibida (título, menu e rodapé sincronizam daqui)
+const EQ_VERSION='v7.35'; // fonte única da versão exibida (título, menu e rodapé sincronizam daqui)
 (function(){const v=EQ_VERSION.toUpperCase();document.title=document.title.replace(/v\d+\.\d+/,EQ_VERSION);const m=document.getElementById('menuVersao');if(m)m.textContent='MENU · VERSÃO '+v;const r=document.getElementById('rodapeVersao');if(r)r.textContent='DSant Monster Dex '+EQ_VERSION;})();
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
