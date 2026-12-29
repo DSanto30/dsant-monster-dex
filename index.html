@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v7.36 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v7.37 • Sua jornada em Monster Hunter</title>
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
@@ -534,7 +534,7 @@ button.cac-item:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small id="menuVersao">MENU · VERSÃO V7.36</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small id="menuVersao">MENU · VERSÃO V7.37</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -746,7 +746,7 @@ function navIr(view){
 <div id="conqBody" role="status"><p class="hint">Abra a aba para carregar as conquistas…</p></div>
 </section>
 <div id="conqLightbox" role="dialog" aria-label="Prova ampliada"><img alt="Foto de prova ampliada"></div>
-<!-- ===== Avatar Maker (v7.36) — modelo manequim aprovado por Yuri ===== -->
+<!-- ===== Avatar Maker (v7.37) — modelo manequim aprovado por Yuri ===== -->
 <style>
 body[data-view="avatar-maker"] .hero,body[data-view="avatar-maker"] .stats,body[data-view="avatar-maker"] .toolbar,body[data-view="avatar-maker"] .subbar,body[data-view="avatar-maker"] #monsterGrid{display:none!important}
 body:not([data-view="avatar-maker"]) #avatarPanel{display:none!important}
@@ -787,7 +787,7 @@ body:not([data-view="avatar-maker"]) #avatarPanel{display:none!important}
 </div>
 </section>
 <script>
-/* ===== Avatar Maker (v7.36) =====
+/* ===== Avatar Maker (v7.37) =====
    Reestruturação pedida por Yuri em 29/12/2026: as armaduras da
    v7.34 saíram e a aba recomeça pelo modelo — manequim humano
    aprovado por ele (sem cabelo, rosto ou roupa), em
@@ -802,7 +802,7 @@ body:not([data-view="avatar-maker"]) #avatarPanel{display:none!important}
 var LS='dsant-avatar-maker-v2';
 var POSES=[['neutra','🧍 Neutra'],['cruzados','💪 Braços cruzados'],['acao','⚔ Ação'],['sentado','🪑 Sentado'],['acenar','👋 Acenar'],['flexionar','🏋 Flexionar'],['apontar','👉 Apontar'],['comemorar','🎉 Comemorar'],['reverencia','🙇 Reverência']];
 var POSE_NOMES={neutra:'neutra',cruzados:'braços cruzados',acao:'ação',sentado:'sentado',acenar:'acenar',flexionar:'flexionar',apontar:'apontar',comemorar:'comemorar',reverencia:'reverência'};
-function poseSrc(){return 'data/avatar-maker/pose-'+avm.pose+'.png?v=736';}
+function poseSrc(){return 'data/avatar-maker/pose-'+avm.pose+'.png?v=737';}
 var PADRAO={pose:'neutra',fundo:'emblema',fundoCor:'#14532d',emblemaCanto:false};
 var avm=Object.assign({},PADRAO);
 try{
@@ -818,7 +818,16 @@ var FUNDOS=[['solida','🎨 Cor sólida'],['emblema','🛡 Emblema da guilda'],[
 var FUNDO_CORES=['#14532d','#7f1d1d','#1e3a5f','#3b2f63','#8a5a1d','#0f766e','#111827','#f5e6c8'];
 var NOMES={solida:'cor sólida',emblema:'emblema da guilda',deserto:'deserto',neve:'neve'};
 
-/* ---------- fundos (desenho próprio, reaproveitados da v7.34) ---------- */
+/* ---------- fundos ---------- */
+/* emblema da guilda: mesma imagem da página inicial (embutida no #splash),
+   reaproveitada aqui para o fundo e o canto mostrarem o emblema certo */
+var _emblemaSrc=null;
+function emblemaSrc(){
+ if(_emblemaSrc)return _emblemaSrc;
+ var img=document.querySelector('#splash img');
+ _emblemaSrc=img?img.src:'';
+ return _emblemaSrc;
+}
 function fundoSvg(){
  if(avm.fundo==='solida')return '<rect width="512" height="512" fill="'+avm.fundoCor+'"/><circle cx="256" cy="256" r="205" fill="#ffffff" opacity="0.08"/>';
  if(avm.fundo==='deserto')return '<rect width="512" height="512" fill="#f7d9a0"/>'
@@ -833,22 +842,15 @@ function fundoSvg(){
   +'<path d="M0,400 Q160,365 330,395 T512,390 L512,512 L0,512 Z" fill="#f4fbff"/>'
   +'<g><path fill="#2f6b4f" d="M52,430 L72,372 L92,430 Z"/><path fill="#2f6b4f" d="M58,398 L72,358 L86,398 Z"/><path fill="#2f6b4f" d="M424,438 L442,386 L460,438 Z"/><path fill="#2f6b4f" d="M429,410 L442,374 L455,410 Z"/></g>'
   +'<g fill="#ffffff" opacity="0.9"><circle cx="70" cy="80" r="5"/><circle cx="150" cy="50" r="4"/><circle cx="330" cy="70" r="5"/><circle cx="450" cy="120" r="4"/><circle cx="240" cy="110" r="4"/><circle cx="40" cy="190" r="4"/><circle cx="480" cy="220" r="5"/></g>';
- /* emblema da guilda (desenho próprio, atrás do manequim) */
+ /* emblema da guilda (imagem real, a mesma da página inicial, atrás do manequim) */
  /* fundo fixo preto, igual ao da pagina inicial do emblema; nao usa a cor solida escolhida */
  return '<rect width="512" height="512" fill="#000000"/>'
-  +'<circle cx="256" cy="256" r="215" fill="#140404"/><circle cx="256" cy="256" r="215" fill="none" stroke="#8a2b2b" stroke-width="4"/>'
-  +'<g>'
-  +'<path fill="#d64541" d="M256,88 L300,128 L292,300 Q256,352 220,300 L212,128 Z"/>'
-  +'<path fill="#d64541" d="M212,150 Q120,110 66,150 Q130,168 150,205 Q105,200 78,232 Q160,262 216,225 Z"/>'
-  +'<path fill="#d64541" d="M300,150 Q392,110 446,150 Q382,168 362,205 Q407,200 434,232 Q352,262 296,225 Z"/>'
-  +'</g><path d="M256,118 L256,318" stroke="#f5e6c8" stroke-width="10" stroke-linecap="round"/>'
-  +'<path d="M226,168 L286,168" stroke="#f5e6c8" stroke-width="9" stroke-linecap="round"/>';
+  +'<image href="'+emblemaSrc()+'" x="36" y="36" width="440" height="440"/>';
 }
 function emblemaCantoSvg(){
  if(!avm.emblemaCanto)return '';
- return '<g transform="translate(414,414) scale(0.62)"><circle cx="64" cy="64" r="60" fill="#000000" stroke="#c0392b" stroke-width="6"/>'
-  +'<path d="M64,22 L84,40 L80,92 Q64,112 48,92 L44,40 Z" fill="#c0392b"/>'
-  +'<path d="M64,36 L64,98" stroke="#f5e6c8" stroke-width="7" stroke-linecap="round"/></g>';
+ return '<image href="'+emblemaSrc()+'" x="414" y="414" width="84" height="84"/>'
+  +'<rect x="414" y="414" width="84" height="84" fill="none" stroke="#c0392b" stroke-width="3"/>';
 }
 /* manequim 597x1024: na tela 512, altura 472, largura proporcional */
 var MQ={x:88,y:32,w:337,h:472}; /* poses 731x1024, mesmo canvas/escala */
@@ -991,7 +993,7 @@ window.avmOpen=function(){
 </script>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer"><span id="rodapeVersao">DSant Monster Dex v7.36</span> • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. Quais dados são salvos e como são tratados: menu ☰ → ℹ️ Sobre, disclaimer e privacidade. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer"><span id="rodapeVersao">DSant Monster Dex v7.37</span> • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. Quais dados são salvos e como são tratados: menu ☰ → ℹ️ Sobre, disclaimer e privacidade. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -1959,7 +1961,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v7.36'; // fonte única da versão exibida (título, menu e rodapé sincronizam daqui)
+const EQ_VERSION='v7.37'; // fonte única da versão exibida (título, menu e rodapé sincronizam daqui)
 (function(){const v=EQ_VERSION.toUpperCase();document.title=document.title.replace(/v\d+\.\d+/,EQ_VERSION);const m=document.getElementById('menuVersao');if(m)m.textContent='MENU · VERSÃO '+v;const r=document.getElementById('rodapeVersao');if(r)r.textContent='DSant Monster Dex '+EQ_VERSION;})();
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
