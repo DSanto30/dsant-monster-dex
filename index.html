@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <meta name="theme-color" content="#09141a" />
-<title>DSant Monster Dex v7.35 • Sua jornada em Monster Hunter</title>
+<title>DSant Monster Dex v7.36 • Sua jornada em Monster Hunter</title>
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
@@ -534,7 +534,7 @@ button.cac-item:hover{border-color:#4f957d}
 <button type="button" class="menu-fab" id="menuFab" onclick="drawerAbrir()" aria-label="Abrir menu" aria-haspopup="true" aria-expanded="false" aria-controls="mainDrawer">☰</button>
 <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
 <nav class="drawer" id="mainDrawer" aria-label="Menu principal" aria-hidden="true">
- <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small id="menuVersao">MENU · VERSÃO V7.35</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
+ <div class="drawer-head"><div><strong>DSant Monster Dex</strong><small id="menuVersao">MENU · VERSÃO V7.36</small></div><button type="button" class="drawer-close" id="drawerClose" aria-label="Fechar menu">✕</button></div>
  <div class="drawer-options">
   <button type="button" class="drawer-option ativa" data-nav="inicio" onclick="navIr('inicio')" aria-current="page">🏠 Página inicial<small>Emblema da guilda</small></button>
   <button type="button" class="drawer-option" data-nav="dex" onclick="navIr('dex')">📖 Monster Dex<small>Monstros, fraquezas e drops</small></button>
@@ -546,7 +546,7 @@ button.cac-item:hover{border-color:#4f957d}
   <button type="button" class="drawer-option" data-nav="amigatos" onclick="navIr('amigatos')">🐱 Amigatos<small>Felynes: treinamentos, habilidades e seus gatos salvos</small></button>
   <button type="button" class="drawer-option" data-nav="cozinha" onclick="navIr('cozinha')">🍳 Cozinha<small>Gatos chefs: misturas, buffs e seus chefs salvos</small></button>
   <button type="button" class="drawer-option" data-nav="conquistas" onclick="navIr('conquistas')">🏆 Conquistas<small>Prêmios e coroas — só contam com foto de prova</small></button>
-  <button type="button" class="drawer-option" data-nav="avatar-maker" onclick="navIr('avatar-maker')">🎭 Avatar Maker<small>Base do caçador — modelo manequim</small></button>
+  <button type="button" class="drawer-option" data-nav="avatar-maker" onclick="navIr('avatar-maker')">🎭 Avatar Maker<small>Manequim com poses — base do caçador</small></button>
    <button type="button" class="drawer-option" data-nav="calculadora" onclick="navIr('calculadora')">🧮 Calculadora de dano<small>Pontos de dano de todos os jogos, com sua arma e seu set</small></button>
   <button type="button" class="drawer-option" data-nav="cacadores" onclick="navIr('cacadores')">👥 Caçadores<small>Perfil, busca de parceiros e salas de chat</small></button>
  </div>
@@ -582,7 +582,7 @@ button.cac-item:hover{border-color:#4f957d}
    <p>Os dados (fraquezas, drops, receitas, ecologia e afins) foram compilados de fontes da comunidade, creditadas nas telas do Dex, e podem conter erros ou ficar desatualizados. Confira no jogo antes de decisões importantes da sua caçada.</p>
    <p>Se você detém direitos sobre algum conteúdo exibido aqui e quer falar a respeito, procure o responsável pelo projeto pelo canal DSanto.</p>
    <p><strong>Quais dados são salvos e como são tratados</strong></p>
-   <p><strong>Sem conta:</strong> o Dex inteiro funciona sem cadastro, e o que você marca fica salvo só neste aparelho, no armazenamento do navegador: abates, capturas, notas e drops personalizados; progresso das armas; sets de armadura, materiais que você tem, seus amigatos e chefs salvos e as conquistas/coroas com as fotos de prova que você anexar; o modo de visualização (Simples/Detalhado); a escolha de fundo do Avatar Maker (a imagem é gerada no seu aparelho e só sai dele se você baixar ou, logado, salvar como foto do perfil); ícones que você importar; e uma cópia dos dados do Dex para abrir mais rápido e funcionar offline depois de aberto. Sem conta, nada disso é enviado para servidor nenhum.</p>
+   <p><strong>Sem conta:</strong> o Dex inteiro funciona sem cadastro, e o que você marca fica salvo só neste aparelho, no armazenamento do navegador: abates, capturas, notas e drops personalizados; progresso das armas; sets de armadura, materiais que você tem, seus amigatos e chefs salvos e as conquistas/coroas com as fotos de prova que você anexar; o modo de visualização (Simples/Detalhado); a escolha de pose e fundo do Avatar Maker (a imagem é gerada no seu aparelho e só sai dele se você baixar ou, logado, salvar como foto do perfil); ícones que você importar; e uma cópia dos dados do Dex para abrir mais rápido e funcionar offline depois de aberto. Sem conta, nada disso é enviado para servidor nenhum.</p>
    <p>Para apagar o que está no aparelho: menu ☰ → ⚙ Ferramentas do diário → ↺ Zerar apaga abates, capturas, notas e drops personalizados; o restante some ao limpar os dados do site no navegador. Antes de apagar, dá para baixar um Backup JSON nas mesmas ferramentas.</p>
    <p><strong>Com conta (opcional):</strong> a conta só serve para a parte social dos Caçadores e para guardar uma cópia do progresso na nuvem. Nesse caso, ficam guardados no servidor do Supabase, que é o serviço usado para login e banco de dados do Dex: seu e-mail de cadastro; seu perfil de caçador (nome, foto se você enviar, Discord se você preencher, HR/MR, horário e fuso, bio, jogos, classes por jogo, plataformas, monstro e arma favoritos); a cópia do progresso que você salvar na nuvem; as conquistas e coroas com prova que você anexar logado (o resumo e as fotos de prova, para aparecerem no seu perfil); seus amigos e bloqueios; e as mensagens que você enviar nas salas, nos grupos privados e nas conversas privadas. Denúncias e ações de moderação também ficam registradas, para a moderação conseguir agir.</p>
    <p><strong>Quem vê o quê:</strong> quem não está logado não vê busca, lista nem perfis de caçadores — sem conta, a aba Caçadores mostra só a tela de entrar. Outros caçadores logados veem seu perfil na busca e ao abrir seu cartão — incluindo o Discord, se você preencher, para poderem te chamar. Mensagens de sala são vistas por quem está na sala; as de grupo, só pelos membros do grupo; as privadas, só por você e pela pessoa da conversa. A cópia do progresso na nuvem é só sua: nenhum outro caçador vê. Já as conquistas e coroas com prova anexadas logado aparecem no quadrado 🏆 Conquistas do seu perfil, visível só para outros caçadores logados — quem não está logado não vê perfil nem prova de ninguém. Prova anexada sem conta fica só neste aparelho. Sua senha não fica visível para o responsável pelo Dex: quem cuida do login é o Supabase, e o Dex nunca pede sua senha fora da tela de entrar.</p>
@@ -746,7 +746,7 @@ function navIr(view){
 <div id="conqBody" role="status"><p class="hint">Abra a aba para carregar as conquistas…</p></div>
 </section>
 <div id="conqLightbox" role="dialog" aria-label="Prova ampliada"><img alt="Foto de prova ampliada"></div>
-<!-- ===== Avatar Maker (v7.35) — modelo manequim aprovado por Yuri ===== -->
+<!-- ===== Avatar Maker (v7.36) — modelo manequim aprovado por Yuri ===== -->
 <style>
 body[data-view="avatar-maker"] .hero,body[data-view="avatar-maker"] .stats,body[data-view="avatar-maker"] .toolbar,body[data-view="avatar-maker"] .subbar,body[data-view="avatar-maker"] #monsterGrid{display:none!important}
 body:not([data-view="avatar-maker"]) #avatarPanel{display:none!important}
@@ -771,7 +771,7 @@ body:not([data-view="avatar-maker"]) #avatarPanel{display:none!important}
 </style>
 <section id="avatarPanel" class="calc-panel hidden" aria-label="Avatar Maker — base do caçador">
 <div class="tiny">AVATAR MAKER · BASE DO CAÇADOR</div><h2>🎭 Avatar Maker</h2>
-<p class="calc-intro">Esta é a <strong>base do caçador</strong>: um manequim humano, sem cabelo, rosto ou roupa — o modelo sobre o qual o Avatar Maker vai ser montado. <strong>Cabelo, rosto e armaduras entram nas próximas atualizações</strong>, camada por camada. Por enquanto dá para trocar o fundo, baixar a imagem pronta para usar de avatar e, quem tem conta, salvar como foto do perfil. Funciona <strong>sem conta</strong>: a imagem é gerada no seu aparelho e nada é enviado.</p>
+<p class="calc-intro">Esta é a <strong>base do caçador</strong>: um manequim humano, sem cabelo, rosto ou roupa — o modelo sobre o qual o Avatar Maker vai ser montado. <strong>Cabelo, rosto e armaduras entram nas próximas atualizações</strong>, camada por camada. Por enquanto dá para trocar a pose do manequim e o fundo, baixar a imagem pronta para usar de avatar e, quem tem conta, salvar como foto do perfil. Funciona <strong>sem conta</strong>: a imagem é gerada no seu aparelho e nada é enviado.</p>
 <div class="avm-layout">
  <div class="avm-preview">
   <div class="avm-stage" id="avmStage" role="img" aria-label="Prévia do manequim base do caçador"></div>
@@ -787,11 +787,11 @@ body:not([data-view="avatar-maker"]) #avatarPanel{display:none!important}
 </div>
 </section>
 <script>
-/* ===== Avatar Maker (v7.35) =====
+/* ===== Avatar Maker (v7.36) =====
    Reestruturação pedida por Yuri em 29/12/2026: as armaduras da
    v7.34 saíram e a aba recomeça pelo modelo — manequim humano
    aprovado por ele (sem cabelo, rosto ou roupa), em
-   data/avatar-maker/manequim.png com fundo transparente. Cabelo,
+   data/avatar-maker/pose-*.png com fundo transparente, carregadas sob demanda. Cabelo,
    rosto e armaduras entram nas próximas levas, camada por camada.
    Sem conta para baixar; a imagem é gerada no aparelho (canvas).
    Salvar no perfil reaproveita o envio de foto existente (bucket
@@ -800,8 +800,10 @@ body:not([data-view="avatar-maker"]) #avatarPanel{display:none!important}
 (function(){
 'use strict';
 var LS='dsant-avatar-maker-v2';
-var MANEQUIM='data/avatar-maker/manequim.png?v=735';
-var PADRAO={fundo:'emblema',fundoCor:'#14532d',emblemaCanto:false};
+var POSES=[['neutra','🧍 Neutra'],['cruzados','💪 Braços cruzados'],['acao','⚔ Ação'],['sentado','🪑 Sentado'],['acenar','👋 Acenar'],['flexionar','🏋 Flexionar'],['apontar','👉 Apontar'],['comemorar','🎉 Comemorar'],['reverencia','🙇 Reverência']];
+var POSE_NOMES={neutra:'neutra',cruzados:'braços cruzados',acao:'ação',sentado:'sentado',acenar:'acenar',flexionar:'flexionar',apontar:'apontar',comemorar:'comemorar',reverencia:'reverência'};
+function poseSrc(){return 'data/avatar-maker/pose-'+avm.pose+'.png?v=736';}
+var PADRAO={pose:'neutra',fundo:'emblema',fundoCor:'#14532d',emblemaCanto:false};
 var avm=Object.assign({},PADRAO);
 try{
  var salvo=JSON.parse(localStorage.getItem(LS)||'null');
@@ -810,6 +812,7 @@ try{
  if(salvo&&typeof salvo==='object')avm=Object.assign({},PADRAO,salvo);
 }catch(e){}
 if(['solida','emblema','deserto','neve'].indexOf(avm.fundo)<0)avm.fundo=PADRAO.fundo;
+if(!POSE_NOMES[avm.pose])avm.pose=PADRAO.pose;
 
 var FUNDOS=[['solida','🎨 Cor sólida'],['emblema','🛡 Emblema da guilda'],['deserto','🏜 Deserto'],['neve','❄ Neve']];
 var FUNDO_CORES=['#14532d','#7f1d1d','#1e3a5f','#3b2f63','#8a5a1d','#0f766e','#111827','#f5e6c8'];
@@ -831,8 +834,9 @@ function fundoSvg(){
   +'<g><path fill="#2f6b4f" d="M52,430 L72,372 L92,430 Z"/><path fill="#2f6b4f" d="M58,398 L72,358 L86,398 Z"/><path fill="#2f6b4f" d="M424,438 L442,386 L460,438 Z"/><path fill="#2f6b4f" d="M429,410 L442,374 L455,410 Z"/></g>'
   +'<g fill="#ffffff" opacity="0.9"><circle cx="70" cy="80" r="5"/><circle cx="150" cy="50" r="4"/><circle cx="330" cy="70" r="5"/><circle cx="450" cy="120" r="4"/><circle cx="240" cy="110" r="4"/><circle cx="40" cy="190" r="4"/><circle cx="480" cy="220" r="5"/></g>';
  /* emblema da guilda (desenho próprio, atrás do manequim) */
- return '<rect width="512" height="512" fill="#2a0d0d"/>'
-  +'<circle cx="256" cy="256" r="215" fill="#3d1212"/><circle cx="256" cy="256" r="215" fill="none" stroke="#8a2b2b" stroke-width="4"/>'
+ /* fundo fixo preto, igual ao da pagina inicial do emblema; nao usa a cor solida escolhida */
+ return '<rect width="512" height="512" fill="#000000"/>'
+  +'<circle cx="256" cy="256" r="215" fill="#140404"/><circle cx="256" cy="256" r="215" fill="none" stroke="#8a2b2b" stroke-width="4"/>'
   +'<g>'
   +'<path fill="#d64541" d="M256,88 L300,128 L292,300 Q256,352 220,300 L212,128 Z"/>'
   +'<path fill="#d64541" d="M212,150 Q120,110 66,150 Q130,168 150,205 Q105,200 78,232 Q160,262 216,225 Z"/>'
@@ -842,23 +846,27 @@ function fundoSvg(){
 }
 function emblemaCantoSvg(){
  if(!avm.emblemaCanto)return '';
- return '<g transform="translate(414,414) scale(0.62)"><circle cx="64" cy="64" r="60" fill="#2a0d0d" stroke="#c0392b" stroke-width="6"/>'
+ return '<g transform="translate(414,414) scale(0.62)"><circle cx="64" cy="64" r="60" fill="#000000" stroke="#c0392b" stroke-width="6"/>'
   +'<path d="M64,22 L84,40 L80,92 Q64,112 48,92 L44,40 Z" fill="#c0392b"/>'
   +'<path d="M64,36 L64,98" stroke="#f5e6c8" stroke-width="7" stroke-linecap="round"/></g>';
 }
 /* manequim 597x1024: na tela 512, altura 472, largura proporcional */
-var MQ={x:118,y:32,w:275,h:472};
+var MQ={x:88,y:32,w:337,h:472}; /* poses 731x1024, mesmo canvas/escala */
 function avmSvgPreview(){
  return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Manequim base do caçador">'
   +fundoSvg()
-  +'<image href="'+MANEQUIM+'" x="'+MQ.x+'" y="'+MQ.y+'" width="'+MQ.w+'" height="'+MQ.h+'"/>'
+  +'<image href="'+poseSrc()+'" x="'+MQ.x+'" y="'+MQ.y+'" width="'+MQ.w+'" height="'+MQ.h+'"/>'
   +emblemaCantoSvg()+'</svg>';
 }
 
 /* ---------- interface ---------- */
 function el(id){return document.getElementById(id);}
 function renderControles(){
- var h='<div class="avm-cat"><h3>🖼 Fundo</h3><div class="avm-opts" role="group" aria-label="Fundo">';
+ var h='<div class="avm-cat"><h3>🧍 Pose do manequim</h3><div class="avm-opts" role="group" aria-label="Pose do manequim">';
+ POSES.forEach(function(o){
+  h+='<button type="button" class="avm-opt'+(avm.pose===o[0]?' ativa':'')+'" data-avm-cat="pose" data-avm-val="'+o[0]+'" aria-pressed="'+(avm.pose===o[0])+'">'+o[1]+'</button>';
+ });
+ h+='</div></div><div class="avm-cat"><h3>🖼 Fundo</h3><div class="avm-opts" role="group" aria-label="Fundo">';
  FUNDOS.forEach(function(o){
   h+='<button type="button" class="avm-opt'+(avm.fundo===o[0]?' ativa':'')+'" data-avm-cat="fundo" data-avm-val="'+o[0]+'" aria-pressed="'+(avm.fundo===o[0])+'">'+o[1]+'</button>';
  });
@@ -868,7 +876,7 @@ function renderControles(){
  });
  h+='</div><div class="avm-sub">Extra:</div><div class="avm-opts" style="margin-top:8px">'
   +'<button type="button" class="avm-opt'+(avm.emblemaCanto?' ativa':'')+'" id="avmEmblemaCanto" aria-pressed="'+!!avm.emblemaCanto+'">🛡 Emblema da guilda no canto</button></div></div>'
-  +'<div class="avm-cat"><h3>🧍 O modelo</h3><p class="avm-sub" style="margin-top:0">Manequim humano aprovado como base do caçador — sem cabelo, rosto ou roupa. As próximas camadas (cabelo, rosto e armaduras) entram nas próximas atualizações, uma de cada vez.</p></div>';
+  +'<div class="avm-cat"><h3>🧍 O modelo</h3><p class="avm-sub" style="margin-top:0">Manequim humano aprovado como base do caçador — sem cabelo, rosto ou roupa, agora com as poses aprovadas. As próximas camadas (cabelo, rosto e armaduras) entram nas próximas atualizações, uma de cada vez.</p></div>';
  el('avmControles').innerHTML=h;
 }
 function notaPerfil(){
@@ -880,7 +888,7 @@ function notaPerfil(){
 }
 function render(){
  el('avmStage').innerHTML=avmSvgPreview();
- el('avmResumo').textContent='Base do caçador: manequim humano, sem cabelo, rosto ou roupa. Fundo: '+(NOMES[avm.fundo]||avm.fundo)+(avm.emblemaCanto?', com emblema da guilda no canto':'')+'.';
+ el('avmResumo').textContent='Base do caçador: manequim humano, sem cabelo, rosto ou roupa. Pose: '+(POSE_NOMES[avm.pose]||avm.pose)+'. Fundo: '+(NOMES[avm.fundo]||avm.fundo)+(avm.emblemaCanto?', com emblema da guilda no canto':'')+'.';
  renderControles();
  notaPerfil();
  try{localStorage.setItem(LS,JSON.stringify(avm));}catch(e){}
@@ -905,7 +913,7 @@ function gerarPng(lado){
  /* emblema do canto vai por cima do manequim: desenha fundo, manequim e emblema em camadas */
  var fundoSemCanto='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">'+fundoSvg()+'</svg>';
  var canto=avm.emblemaCanto?svgParaImagem(fundo):Promise.resolve(null);
- return Promise.all([svgParaImagem(fundoSemCanto),carregarImagem(MANEQUIM),canto]).then(function(imgs){
+ return Promise.all([svgParaImagem(fundoSemCanto),carregarImagem(poseSrc()),canto]).then(function(imgs){
   var canvas=document.createElement('canvas');canvas.width=lado;canvas.height=lado;
   var ctx=canvas.getContext('2d'),k=lado/512;
   ctx.drawImage(imgs[0],0,0,lado,lado);
@@ -965,7 +973,9 @@ function init(){
   var t=ev.target.closest?ev.target.closest('[data-avm-cat],#avmEmblemaCanto'):null;
   if(!t)return;
   if(t.id==='avmEmblemaCanto'){avm.emblemaCanto=!avm.emblemaCanto;render();return;}
-  avm[t.getAttribute('data-avm-cat')]=t.getAttribute('data-avm-val');
+  var cat=t.getAttribute('data-avm-cat');
+  avm[cat]=t.getAttribute('data-avm-val');
+  if(cat==='fundoCor')avm.fundo='solida';
   render();
  });
  el('avmBaixar512').addEventListener('click',function(){baixar(512);});
@@ -981,7 +991,7 @@ window.avmOpen=function(){
 </script>
 <section id="cacadoresPanel" class="calc-panel hidden" aria-label="Caçadores"></section>
 <div id="monsterGrid" class="monster-grid"></div>
-<div class="footer"><span id="rodapeVersao">DSant Monster Dex v7.35</span> • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. Quais dados são salvos e como são tratados: menu ☰ → ℹ️ Sobre, disclaimer e privacidade. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
+<div class="footer"><span id="rodapeVersao">DSant Monster Dex v7.36</span> • Projeto de fã, não oficial, sem afiliação com a Capcom. Monster Hunter é marca da Capcom. Quais dados são salvos e como são tratados: menu ☰ → ℹ️ Sobre, disclaimer e privacidade. <span id="saveState"></span><br>Ícones: Monster Hunter Wiki (originais Capcom, exibidos por link externo); falhas de rede mostram ícone genérico. Fraquezas e partes conferidas apenas quando há fonte por jogo. Materiais iniciais da v1 não são tabelas auditadas completas.</div>
 </main></div>
 <dialog id="catalogDialog"><div class="dialoghead"><h3>Adicionar ao jogo</h3><button class="btn iconbtn" id="closeCatalog" aria-label="Fechar">✕</button></div><p class="subtitle" id="catalogGame"></p><div class="disclaimer">A lista geral reúne nomes da franquia. Nem todos os monstros pertencem ao jogo escolhido. Adicione apenas os que aparecem na sua versão.</div><input id="catalogSearch" type="search" placeholder="Pesquisar entre os monstros da franquia..." style="width:100%" /><div class="cataloglist" id="catalogList"></div><p class="hint">Não encontrou? Cadastre um nome personalizado.</p><div class="dialogfields"><input id="customMonsterName" placeholder="Nome do monstro" maxlength="90"/><select id="customMonsterSize"><option value="L">Grande</option><option value="S">Pequeno</option></select><button class="btn primary" id="customMonsterAdd">Adicionar</button></div></dialog>
 <div class="toast" id="toast" role="status"></div>
@@ -1949,7 +1959,7 @@ const EQ_STORE='dsant-monster-dex-equip-v1';
 const EQ_PARTS=[['head','Cabeça'],['chest','Peito'],['arms','Braços'],['waist','Cintura'],['legs','Pernas']];
 const EQ_COLORS=['#c0392b','#e67e22','#f1c40f','#27ae60','#2980b9','#ecf0f1','#8e44ad'];
 const EQ_COLOR_NAMES=['vermelha','laranja','amarela','verde','azul','branca','roxa'];
-const EQ_VERSION='v7.35'; // fonte única da versão exibida (título, menu e rodapé sincronizam daqui)
+const EQ_VERSION='v7.36'; // fonte única da versão exibida (título, menu e rodapé sincronizam daqui)
 (function(){const v=EQ_VERSION.toUpperCase();document.title=document.title.replace(/v\d+\.\d+/,EQ_VERSION);const m=document.getElementById('menuVersao');if(m)m.textContent='MENU · VERSÃO '+v;const r=document.getElementById('rodapeVersao');if(r)r.textContent='DSant Monster Dex '+EQ_VERSION;})();
 let eqData=null,eqGame='mhfu',eqArmorQuery='';
 let eqState=(()=>{try{return JSON.parse(localStorage.getItem(EQ_STORE))||{}}catch(e){return{}}})();
