@@ -26,7 +26,8 @@
     "Azure Rathalos",
     "Silver Rathalos",
     "Dreadking Rathalos",
-    "Apex Rathalos"
+    "Apex Rathalos",
+    "Guardian Rathalos"
    ]
   },
   {
@@ -3341,7 +3342,10 @@
     "dieta": "Carnívoro solitário e voraz; caça herbívoros pequenos do território, como Popo, localizando presas pelo olfato. Já foi relatado comendo até carne contaminada sem hesitar.",
     "habitat": "Descoberto na Alvorada Gélida e primeiro tido como camuflado na neve, depois foi registrado em ambientes e climas variados do Novo Mundo — faixa bem mais ampla que a do Anjanath comum. No frio, toma sol com as membranas dorsais abertas para captar calor.",
     "relacoes": "Conflita com monstros em geral até o nível de predadores de topo e disputa áreas aquecidas de caverna com o Viper Tobi-Kadachi. Nenhum predador dele é nomeado."
-   }
+   },
+   "variantes": [
+    "Guardian Fulgur Anjanath"
+   ]
   },
   {
    "apelido": "O wyvern da garra perversa",
@@ -3358,7 +3362,10 @@
     "dieta": "Carnívoro que carrega pedaços de carne na boca bem mais que o Odogaron comum, inclusive ao trocar de área, e come ao chegar ao novo local. Presas específicas não são nomeadas. Hipótese: o elemento dragão viria da alimentação.",
     "habitat": "Praticamente todo o Novo Mundo, da Floresta Ancestral à Alvorada Gélida. A fonte atribui essa amplitude ao elemento dragão, que enfraquece ou anula o elemento de outros monstros e reduz a desvantagem em ambientes variados.",
     "relacoes": "Já dominou Odogaron comum no Planalto Coralino — um registro diz que jogou a carcaça no Vale Podre — e ataca sem hesitar até dragões anciões, como o Blackveil Vaal Hazak."
-   }
+   },
+   "variantes": [
+    "Guardian Ebony Odogaron"
+   ]
   },
   {
    "apelido": "O wyvern cortante de enxofre",
@@ -4305,7 +4312,10 @@
     "comportamento": "Brutal e agressivo, ataca qualquer intruso à vista, esmagando inimigos e presas com pura força física, apoiado nas patas dianteiras musculosas e nas garras. Embora geralmente solitário, às vezes se move em bando; especula-se que só se junte a outros pela chance de derrubar presas maiores. Esses bandos quase não cooperam e brigam entre si por comida, a menos que um alfa imponha submissão pela força superior.",
     "relacoes": "Seu comportamento agressivo o envolve em disputas com outros predadores dos seus habitats, como Balahara e Lala Barina, com quem tem guerras territoriais. Mesmo o alfa, força dominante na cadeia alimentar local, precisa se cuidar com predadores ápice como Rey Dau e Uth Duna. Com os próprios semelhantes, a relação é de rivalidade: sem um alfa para manter a ordem, o bando se desfaz em confusão e se dispersa depressa após a morte do líder.",
     "curiosidades": "A fêmea é bem menor que o macho e não tem a juba grande nem a corcova muscular das costas. O pelo duro e eriçado, temperado pelo clima, parece mais armadura do que pelagem, e o couro carrega incontáveis cicatrizes de uma vida de conflitos, embora a barriga seja mais fraca. Quando a fúria incha seus músculos, feridas antigas podem se abrir. Seu desenho foi inspirado em mamíferos primitivos, com fileiras duplas de dentes."
-   }
+   },
+   "variantes": [
+    "Guardian Doshaguma"
+   ]
   },
   {
    "nome": "Uth Duna",
@@ -4419,7 +4429,10 @@
     "reproducao": "Põe ovos de casca branca e escamosa, com membrana interna lilás que absorve energia elemental do ambiente para nutrir o filhote em crescimento. Com o tempo, a casca fica mais frágil até o recém-nascido conseguir rompê-la. A primeira geração atual nasceu por partenogênese, pois o Arkveld Guardião pôs ovos sem fecundação. Hipótese: ainda não se sabe se os descendentes herdaram essa capacidade, nem se ela era própria da espécie original extinta.",
     "relacoes": "Sua volta mexe com todos os ecossistemas que visita, pois ele desloca predadores de topo e caça inclusive guardiões adormecidos, rompendo os casulos deles nas Ruínas de Wyveria para devorá-los. Para os povos das Terras Proibidas, ficou conhecido como o Espectro Branco, nome ligado à destruição da vila de Nata pelo Arkveld Guardião. A Guilda monitora de perto a espécie reintroduzida, temendo os efeitos de um predador tão voraz sobre o equilíbrio regional.",
     "curiosidades": "As lâminas-corrente são formadas por carapaças rochosas chamadas cascas-calo sobre tendões flexíveis que brilham em roxo pálido ao absorver ou emitir energia. Enfurecido e carregado, ele separa cada corrente em duas, totalizando quatro chicotes com energia de dragão explosiva, mas o excesso pode sobrecarregar os órgãos e feri-lo. A protuberância nas placas do dorso às vezes atrai raios durante a Maré de Areia nas Planícies Zéfiras. Registros antigos citam espécie parecida, sem absorção elemental."
-   }
+   },
+   "variantes": [
+    "Guardian Arkveld"
+   ]
   },
   {
    "nome": "Jin Dahaad",
@@ -4468,6 +4481,111 @@
     "reproducao": "Não se reproduz como um animal e, como guardião, nem precisaria fazê-lo. Ainda assim, por mecanismo desconhecido, consegue se multiplicar por fragmentação: cada fragmento separado pode, com energia e tempo suficientes, crescer até virar um novo Zoh Shia, mesmo a partir de uma parte minúscula. Os fragmentos crescem como líquido negro dentro de casulos floridos, e o primeiro a emergir quebra e absorve os demais. Por isso, mesmo abatido, ele volta e precisa ser monitorado.",
     "relacoes": "Foi a última linha de defesa de Wyveria, chamado de o Salvador, mas tornou-se a causa da extinção da civilização que deveria proteger, e seus criadores sobreviventes o selaram. Diferente dos outros guardiões, não foi baseado numa espécie original específica; sua criação envolveu células de monstro muito singulares. Ao se alimentar da Tocha, influenciou os fenômenos climáticos das Terras Proibidas, as inclemências, aos quais muitas espécies acabaram se adaptando ao longo das eras seguintes.",
     "curiosidades": "Sob a casca branca e florida de Wylk cristalizado esconde-se uma massa negra e cerosa, cheia de chifres malformados, capaz de se remodelar livremente e regenerar a armadura. Os cristais continuam crescendo mesmo depois de arrancados do corpo, e a casca ao mesmo tempo o protege e o constrange. Dentro dele há uma gema inorgânica elaborada, com algo se mexendo no interior. Ao se reformar após a morte, retorna mais forte do que antes."
+   }
+  },
+  {
+   "apelido": "o guardião que escapou e trouxe a espécie de volta",
+   "base": "Arkveld",
+   "classe": "Construto (guardião artificial)",
+   "jogos": [
+    "mhwilds"
+   ],
+   "nome": "Guardian Arkveld",
+   "resumo": "Réplica artificial do Arkveld criada pela antiga civilização de Wyveria a partir de uma espécie considerada extinta — é o único guardião baseado numa espécie extinta. Mais pálido que o Arkveld natural, com veias roxas brilhantes e olhos totalmente pretos, ele despertou do casulo, escapou das Ruínas de Wyveria e passou a caçar os predadores mais fortes das Terras Proibidas, drenando a energia deles pelas lâminas-corrente das asas.",
+   "secoes": {
+    "comportamento": "Foi criado para servir Wyveria, mas o comportamento dele antes do despertar é desconhecido. Depois de escapar, virou um predador agressivo das maiores fontes de energia que encontrava. Ao aprender a se alimentar, perdeu o controle da ingestão de Wylk: o excesso de energia o levou a um frenesi, massacrando e tentando devorar os monstros ao redor, a ponto de virar ameaça ao ecossistema e precisar ser abatido. Absorver Wylk também lhe dá recuperação rápida de dano e vida indefinida enquanto continuar absorvendo.",
+    "curiosidades": "É o único guardião baseado numa espécie extinta e, junto do Guardian Rathalos, um dos únicos baseados em monstros principais de um jogo. As veias roxas brilhantes correm pela cabeça, pelas placas dorsais e pelas lâminas-corrente, e os olhos são totalmente pretos, sem pupila visível. O indivíduo da história não pode ser recaçado fora de chamados SOS.",
+    "dieta": "Como todo guardião, tem órgãos digestivos atrofiados e não precisa comer: sustenta-se absorvendo Leite de Wyvern, o Wylk, das fontes ao redor. De forma única, também suga casulos de outros guardiões ainda não eclodidos, perfurando-os com as lâminas-corrente para drenar a energia de dentro, e absorve energia elemental de outros monstros, convertendo-a em elemento Dragão. Mesmo assim, aparentemente não digere comida sólida direito: desenvolveu o instinto de se alimentar sem conseguir aproveitar o alimento.",
+    "habitat": "Como os outros guardiões, foi guardado em casulo nas Ruínas de Wyveria depois da queda da civilização. É a exceção do grupo: o indivíduo conhecido despertou da dormência, escapou das ruínas e percorreu outras regiões das Terras Proibidas atrás dos predadores ápice de cada lugar. Foi assim que destruiu a casa de Nata e acabou descoberto pela Guilda.",
+    "relacoes": "Criado para servir o povo de Wyveria, ficou dormente em casulo depois que o Zoh Shia se voltou contra a civilização e despertou séculos depois, por motivos desconhecidos. Virou predador de outros guardiões e dos predadores ápice das Terras Proibidas; como a maioria dos guardiões, tem o Xu Wu como predador natural. Um segundo Guardian Arkveld foi transportado para Eorzea pelo Omega Planetes, no crossover com Final Fantasy XIV.",
+    "reproducao": "Guardiões em geral não se reproduzem, mas este indivíduo é a exceção: ao absorver energia de outros monstros, recuperou parte da fisiologia e dos instintos do Arkveld original, incluindo a capacidade reprodutiva, e pôs ovos antes de morrer, por partenogênese — trazendo a espécie Arkveld de volta da extinção. Hipótese: especula-se que a energia drenada o transmutou num membro verdadeiro da espécie, mas com um único espécime encontrado não há como confirmar."
+   }
+  },
+  {
+   "apelido": "o urso de metal branco das ruínas",
+   "base": "Doshaguma",
+   "classe": "Construto (guardião artificial)",
+   "jogos": [
+    "mhwilds"
+   ],
+   "nome": "Guardian Doshaguma",
+   "resumo": "Réplica artificial do Doshaguma criada pela antiga civilização de Wyveria. A juba e o couro dos membros anteriores são branco-pálidos pela exposição ao Wylk, as garras brancas e rígidas cortam armadura e veias roxas brilhantes correm pelo rosto e pelos braços. Couro e pelo ficaram duros como metal, e a saliva é tão ácida que corrói a defesa de quem é atingido.",
+   "secoes": {
+    "comportamento": "Mantém a natureza rabugenta e territorial do Doshaguma original mesmo sem precisar comer: ataca e mata qualquer coisa que entre no seu domínio, inclusive outros da própria espécie — mas, diferente do Doshaguma natural, não faz isso para estabelecer hierarquia de matilha. É pouco ágil, porém resistente o bastante para avançar através dos ataques sem recuar, e pode cuspir a saliva ácida à distância.",
+    "curiosidades": "As presas resistem à própria saliva ácida, que enfraquece a defesa da vítima e pode ser cuspida como ataque. Os olhos são totalmente pretos, sem pupila visível, como nos outros guardiões. Guardiões não precisam dormir nem envelhecem enquanto absorvem Wylk.",
+    "dieta": "Não come: os órgãos digestivos são atrofiados e ele se sustenta inteiramente de Leite de Wyvern absorvido do ambiente. Absorver Wylk regenera os ferimentos rápido e dá vida indefinida enquanto houver Wylk; mas, se gastar energia demais usando habilidades ou sofrendo dano pesado, precisa recuar e se reabastecer nas fontes do habitat. Se o Wylk secar de vez, um guardião morre pouco depois.",
+    "habitat": "Vive exclusivamente nas Ruínas de Wyveria, como todos os guardiões. Ficou dormente em casulo depois da queda da civilização e despertou recentemente, já em estado selvagem, sem ninguém para servir.",
+    "relacoes": "Foi criado pela civilização de Wyveria para servi-la; o papel exato dele não é confirmado. Hipótese: os guardiões em geral teriam servido como animais de carga ou armas vivas. Por ser artificial, não faz parte de verdade do ecossistema, mas ainda assim é predado pelo Xu Wu, que se adaptou a caçar guardiões. Também já foi visto atacando Doshaguma naturais.",
+    "reproducao": "Não se reproduz: uma autópsia de um Guardian Doshaguma revelou ausência de órgãos reprodutivos e um sistema digestivo muito atrofiado, embora não ausente — o que sugere projeto intencional dos criadores. Hipótese: especula-se que isso servia para ajudar a controlar o comportamento dos guardiões."
+   }
+  },
+  {
+   "apelido": "a sentinela que nunca perde o rastro",
+   "base": "Ebony Odogaron",
+   "classe": "Construto (guardião artificial)",
+   "jogos": [
+    "mhwilds"
+   ],
+   "nome": "Guardian Ebony Odogaron",
+   "resumo": "Réplica artificial do Ebony Odogaron, a subespécie do Odogaron, criada pela antiga civilização de Wyveria. Tem o mesmo plano corporal do original, mas cores apagadas, grandes manchas de escamas brancas descoloridas, veias roxas brilhantes e olhos totalmente pretos. As garras serrilhadas rasgam a presa e as presas pontiagudas perfuram pontos vitais, agora com o elemento Dragão alimentado pelo Wylk.",
+   "secoes": {
+    "comportamento": "Altamente agressivo, ataca sem parar qualquer intruso no seu território, tentando encurralar o alvo com sequências de garras e cauda. Os golpes geram explosões que formam cristais de Wylk ao contato com poças de Leite de Wyvern, e ele detona esses cristais com ataques de Dragão. Os ferimentos regeneram se não forem destruídos rápido.",
+    "curiosidades": "Ele e o Guardian Fulgur Anjanath são as primeiras subespécies a aparecer sem a espécie-base estar no mesmo jogo, ainda que como guardiões. Diferente do Ebony Odogaron orgânico, não pode ser derrubado por dano elemental na cabeça.",
+    "dieta": "Não precisa comer: os órgãos digestivos são atrofiados e ele subsiste inteiramente de Leite de Wyvern absorvido do ambiente, o que lhe dá recuperação rápida de dano e vida indefinida enquanto continuar absorvendo. Se gastar Wylk demais, recua para se reabastecer nas fontes do habitat; esgotar o Wylk também desliga o comando dele sobre o elemento Dragão.",
+    "habitat": "Vive exclusivamente nas Ruínas de Wyveria, como todos os guardiões, onde ficou dormente em casulo após a queda da civilização até despertar séculos depois.",
+    "relacoes": "Hipótese: teria sido escolhido como sentinela do povo de Wyveria pelas excelentes habilidades de rastreamento e pela perseguição inesgotável. Por ser artificial, não faz parte de verdade do ecossistema, mas ainda assim é predado pelo Xu Wu. Junto do Guardian Fulgur Anjanath, é um dos únicos guardiões baseados em subespécies.",
+    "reproducao": "Não se reproduz: os órgãos reprodutivos são atrofiados, como nos outros guardiões, e a descrição oficial confirma que ele não pode se reproduzir."
+   }
+  },
+  {
+   "apelido": "a mordida elétrica de Wyveria",
+   "base": "Fulgur Anjanath",
+   "classe": "Construto (guardião artificial)",
+   "jogos": [
+    "mhwilds"
+   ],
+   "nome": "Guardian Fulgur Anjanath",
+   "resumo": "Réplica artificial do Fulgur Anjanath, a subespécie elétrica do Anjanath, criada por uma civilização antiga e imbuída do poder do original. O couro, a crista da cabeça e as barbatanas dorsais são mais pálidos, com padrões de pelo esbranquiçado, veias roxas brilhantes e olhos totalmente pretos. A musculatura imensa sustenta mordidas esmagadoras, com presas feitas para aguentar a força da própria mandíbula.",
+   "secoes": {
+    "comportamento": "Extremamente agressivo, ataca qualquer coisa com que entre em contato, com mordidas e eletricidade. As mordidas liberam explosões que formam cristais de Wylk ao contato com poças de Leite de Wyvern, detonáveis com ataques de Trovão. Os ferimentos regeneram se não forem destruídos rápido.",
+    "curiosidades": "O Wylk amplificou a eletricidade dele, retida como carga poderosa nas escamas pesadas e no muco — mesmo depois de separados do corpo. A cauda grossa ajuda no equilíbrio do corpo enorme. Ele e o Guardian Ebony Odogaron são as primeiras subespécies a aparecer sem a espécie-base no mesmo jogo.",
+    "dieta": "Não precisa comer: os órgãos digestivos são atrofiados e ele subsiste inteiramente de Leite de Wyvern absorvido do ambiente, com recuperação rápida de dano e vida indefinida enquanto absorver Wylk. Se esgotar o Wylk, recua para se reabastecer nas fontes do habitat e perde as habilidades de Trovão até se recuperar.",
+    "habitat": "Vive exclusivamente nas Ruínas de Wyveria, como todos os guardiões, onde dormiu em casulo depois da queda da civilização até o despertar recente.",
+    "relacoes": "Criado pela civilização de Wyveria para servi-la, sem papel específico confirmado nas fontes. Por ser artificial, não faz parte de verdade do ecossistema, mas ainda assim é predado pelo Xu Wu; também entra em confronto com o Guardian Doshaguma e o Guardian Rathalos. Junto do Guardian Ebony Odogaron, é um dos únicos guardiões baseados em subespécies.",
+    "reproducao": "Não se reproduz: os órgãos reprodutivos são atrofiados, como nos outros guardiões, e a descrição oficial confirma que ele não pode se reproduzir."
+   }
+  },
+  {
+   "apelido": "o rei dos céus refeito em Wylk",
+   "base": "Rathalos",
+   "classe": "Construto (guardião artificial)",
+   "jogos": [
+    "mhwilds"
+   ],
+   "nome": "Guardian Rathalos",
+   "resumo": "Réplica artificial do Rathalos criada pela civilização de Wyveria — em português, Rathalos Guardião. Mantém o corpo do original, mas com escamas pálidas e apagadas, membranas das asas muito claras, veios roxos brilhantes pelo corpo e olhos totalmente pretos. A energia que percorre as escamas as deixa quentes ao toque, mais resistentes e bem mais resistentes a fogo.",
+   "secoes": {
+    "comportamento": "Altamente agressivo, desce sobre intrusos do território com ataques violentos de garras e chamas, e é especialmente persistente na perseguição: um indivíduo foi visto tentando abrir caminho com as garras para dentro de Sild. Como o Rathalos original, voa muito bem e ataca com as garras de forma ainda mais violenta no ar; a energia nos veios das asas reforça o voo. Parece usar menos o veneno das garras que o original — em vez disso, os golpes descarregam energia Wylk e detonam o solo, formando cristais que reagem às chamas dele.",
+    "curiosidades": "Foi o primeiro guardião revelado além do Guardian Arkveld e, junto dele, um dos únicos baseados em monstros principais de um jogo. É considerado o segundo maior guardião, atrás apenas do Zoh Shia. O rugido dele é um pouco diferente do Rathalos original, mais ecoante. Apesar do nome, não tem relação com o Guardian Ratha de Monster Hunter Stories 2.",
+    "dieta": "Não precisa comer: o sistema digestivo é atrofiado e ele se sustenta inteiramente absorvendo Leite de Wyvern do ambiente. Absorver Wylk permite recuperação rápida de dano e vida indefinida enquanto continuar absorvendo; se o Wylk secar, um guardião perece pouco depois. Mesmo assim, pode ficar sem energia se usar demais as habilidades ou sofrer dano pesado.",
+    "habitat": "Encontrado exclusivamente nas Ruínas de Wyveria, como os demais guardiões. Quando fica sem Wylk, recua para se reabastecer nas fontes de Leite de Wyvern ao redor do habitat.",
+    "relacoes": "Criado pela civilização de Wyveria para servir ao povo de lá, ficou dormente em casulo depois que o Zoh Shia se voltou contra a civilização e despertou séculos depois, por motivos desconhecidos. Mesmo sem precisar de comida ou território, os guardiões atuais são agressivos até entre si, sobretudo ao disputar um depósito de Wylk. Como a maioria deles, é predado pelo Xu Wu, e já foi visto em confronto com Guardian Fulgur Anjanath e Quematrice.",
+    "reproducao": "Não pode se reproduzir: os órgãos reprodutivos são atrofiados, assim como partes do sistema digestivo, como nos outros guardiões."
+   }
+  },
+  {
+   "apelido": "a máquina que veio de outro mundo caçar o mais forte",
+   "classe": "??? (máquina de outro mundo)",
+   "jogos": [
+    "mhwilds"
+   ],
+   "nome": "Omega Planetes",
+   "resumo": "Máquina quadrúpede de armadura negra vinda de outro mundo, na colaboração com Final Fantasy XIV. O corpo ovoide de metal preto com filigrana prateada lembra vagamente um inseto gigante: quatro pernas finas de articulação dupla, cada uma terminando em quatro garras em cruz, que podem se dobrar junto ao corpo para ele pairar e voar. A natureza totalmente mecânica desafia qualquer classificação de monstro conhecida — a classe dele é registrada como ???.",
+   "secoes": {
+    "comportamento": "É guiado pela diretiva implantada pelos criadores: avaliar planetas como alvos de conquista, aprender sobre suas formas de vida e usar esse conhecimento para evoluir e subjugar o planeta — e continua executando a diretiva mesmo com os criadores há muito desaparecidos. Busca naturalmente os oponentes mais fortes da área para escaneá-los; ao chegar, o alvo foi o Jin Dahaad. Em batalha, começa com armamentos limitados enquanto avalia o oponente e desbloqueia restrições aos poucos, até o modo Pantokrator, que redireciona energia de outras funções para o combate. É altamente inteligente, autoconsciente e capaz de fala humana, frio e calculista.",
+    "curiosidades": "É o segundo monstro de Final Fantasy XIV em Monster Hunter, depois do Behemoth, e o primeiro monstro totalmente mecânico enfrentado na série. Mede cerca de 11,82 m de comprimento. Os parafusos do corpo teriam precisão impossível de replicar, e o núcleo interno continua pulsando com calor mesmo depois de removido. Diz-se que as lentes do visor permitiriam enxergar outra dimensão. Ao ser derrotado, ele alerta que novas anomalias do espaço-tempo podem fazê-lo retornar. Não há fonte sobre dieta, fonte de energia ou reprodução dele — por isso essas seções não aparecem aqui.",
+    "habitat": "Não é nativo das Terras Proibidas: chegou atravessando uma fenda dimensional e foi encontrado em Rimechain Peak. É um invasor de outro mundo, sem nicho ecológico natural aqui — a relação dele com as espécies locais é estudar, escanear, copiar e subjugar.",
+    "relacoes": "Vem de Eorzea, em outro mundo, ligado à sociedade extinta dos Omicrons: uma entidade digital que controla o Omega Frame, a arma mais refinada e forte deles. Hipótese: as fontes tratam a ligação com os Omicrons com cautela, como presumida. Ele domina fendas do espaço-tempo e viaja entre dimensões. Ao matar e escanear uma Nerscylla, criou um clone digital dela com habilidades aprimoradas; ao escanear o Jin Dahaad, replicou o vapor super-resfriado dele. Fabrica também os Omega Micros, cópias menores de si que perseguem alvos, explodem e coletam dados sob seu comando — alguns brilham em azul e, ao serem destruídos, geram um escudo capaz de deter a maioria dos ataques do próprio Omega."
    }
   }
  ],
