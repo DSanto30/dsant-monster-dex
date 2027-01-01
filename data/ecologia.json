@@ -1,5 +1,5 @@
 {
- "credit": "Textos próprios do DSant Monster Dex, escritos a partir das wikis de fãs Monster Hunter Wiki (monsterhunterwiki.org) e Monster Hunter Wiki do Fandom, consultadas entre 20 e 30/12/2026. As páginas de ecologia do Fandom avisam que parte do conteúdo é explicação plausível, não necessariamente cânone — por isso as interpretações vão marcadas como hipótese e a seção sem fonte confiável fica de fora. Nada foi copiado das wikis.",
+ "credit": "Textos próprios do DSant Monster Dex, escritos a partir das wikis de fãs Monster Hunter Wiki (monsterhunterwiki.org) e Monster Hunter Wiki do Fandom, consultadas entre 20/12/2026 e 01/01/2027. As páginas de ecologia do Fandom avisam que parte do conteúdo é explicação plausível, não necessariamente cânone — por isso as interpretações vão marcadas como hipótese e a seção sem fonte confiável fica de fora. Nada foi copiado das wikis.",
  "monstros": [
   {
    "apelido": "Rei dos Céus",
@@ -80,7 +80,8 @@
    "variantes": [
     "Brute Tigrex",
     "Molten Tigrex",
-    "Grimclaw Tigrex"
+    "Grimclaw Tigrex",
+    "Diorekkusu"
    ]
   },
   {
@@ -4047,111 +4048,111 @@
    }
   },
   {
-   "nome": "Apex Arzuros",
    "apelido": "Urso azul coroado pela tempestade",
+   "base": "Arzuros",
    "classe": "Fera de presas",
    "jogos": [
     "mhr",
     "mhrs"
    ],
-   "base": "Arzuros",
+   "nome": "Apex Arzuros",
    "resumo": "Arzuros gigante de pelagem cinza-escura e carapaça azul-profunda, o primeiro Apex que Kamura conheceu. Sobreviveu às tempestades de Ibushi e saiu delas com o corpo coberto de feridas e as patas dianteiras transformadas em armas: as placas dos antebraços, as Garras de Fera Apex, são maiores e mais robustas que as de qualquer Arzuros comum. Vive dominado por raiva e terror, e mesmo assim não largou o velho vício em mel.",
    "secoes": {
-    "habitat": "Um Apex não nasce assim: é um indivíduo comum que foi pego pelas tempestades violentas do dragão ancião Ibushi, a Serpente do Vento, e sobreviveu a elas e às batalhas sem fim do Frenesi (o Rampage) contra outros monstros. Quem sai vivo disso sai maior, mais escuro, coberto de cicatrizes vermelhas que brilham quando ele se enfurece, e preso num estado constante de raiva e terror — no fundo, um medo enorme do próprio Ibushi, que o faz destruir qualquer coisa no caminho para fugir da serpente. Ele é avistado nas Ruínas do Santuário, na Floresta Inundada e nas Fontes Infernais, e em Sunbreak também na Cidadela — sempre perto das rotas do Frenesi, como se o território dele fosse o caminho da horda, não um bosque fixo como o do Arzuros comum.",
-    "dieta": "Foi observado comendo mel como um Arzuros qualquer, inclusive roubando mel de caçadores que ele derruba e imobiliza, comendo na hora sem se importar com a luta. Hipótese: o restante da dieta segue o padrão da espécie base, mas nenhum registro detalha o cardápio completo de um Apex.",
     "comportamento": "Muito mais feroz que a espécie base: ataca com sequências contínuas de garradas capazes de rasgar o chão e arremessar destroços, e quando encontra um obstáculo sério, ruge, junta força e salta num golpe de garra que parte a terra ao redor. Enfurecido, as frestas da carapaça, sobretudo nos antebraços, brilham num laranja de metal derretido. No Frenesi, esse indivíduo vira o líder da horda que ataca a Fortaleza Vermelha de Kamura: o rugido dele, mais grave e com um eco metálico, transmite a raiva e o desespero aos monstros ao redor, jogando todos em fúria e chamando reforços para o seu lado. É uma ameaça de nível de dragão ancião, mesmo sendo 'só' um indivíduo alterado da espécie. ",
-    "relacoes": "Comanda as hordas do Frenesi e o rugido dele enfurece os monstros próximos. Fora isso, as relações ecológicas normais de um Arzuros ficam em segundo plano: um Apex não disputa colmeia nem território do jeito comum, ele arrasta uma horda atrás de si e controla uma área enorme pelo medo que impõe.",
-    "curiosidades": "Mede cerca de 7,10 m, bem acima de um Arzuros comum. As cicatrizes dos antebraços são descritas como marcas das suas 'danças com a morte' durante a tempestade. Foi o primeiro Apex revelado, na primeira missão urgente de Frenesi de Rank Alto, e em Sunbreak reaparece como alvo secundário em Investigações de Anomalia de Rank Mestre, sem golpes novos."
+    "curiosidades": "Mede cerca de 7,10 m, bem acima de um Arzuros comum. As cicatrizes dos antebraços são descritas como marcas das suas 'danças com a morte' durante a tempestade. Foi o primeiro Apex revelado, na primeira missão urgente de Frenesi de Rank Alto, e em Sunbreak reaparece como alvo secundário em Investigações de Anomalia de Rank Mestre, sem golpes novos.",
+    "dieta": "Foi observado comendo mel como um Arzuros qualquer, inclusive roubando mel de caçadores que ele derruba e imobiliza, comendo na hora sem se importar com a luta. Hipótese: o restante da dieta segue o padrão da espécie base, mas nenhum registro detalha o cardápio completo de um Apex.",
+    "habitat": "Um Apex não nasce assim: é um indivíduo comum que foi pego pelas tempestades violentas do dragão ancião Ibushi, a Serpente do Vento, e sobreviveu a elas e às batalhas sem fim do Frenesi (o Rampage) contra outros monstros. Quem sai vivo disso sai maior, mais escuro, coberto de cicatrizes vermelhas que brilham quando ele se enfurece, e preso num estado constante de raiva e terror — no fundo, um medo enorme do próprio Ibushi, que o faz destruir qualquer coisa no caminho para fugir da serpente. Ele é avistado nas Ruínas do Santuário, na Floresta Inundada e nas Fontes Infernais, e em Sunbreak também na Cidadela — sempre perto das rotas do Frenesi, como se o território dele fosse o caminho da horda, não um bosque fixo como o do Arzuros comum.",
+    "relacoes": "Comanda as hordas do Frenesi e o rugido dele enfurece os monstros próximos. Fora isso, as relações ecológicas normais de um Arzuros ficam em segundo plano: um Apex não disputa colmeia nem território do jeito comum, ele arrasta uma horda atrás de si e controla uma área enorme pelo medo que impõe."
    }
   },
   {
-   "nome": "Apex Rathian",
    "apelido": "Rainha verde de veneno rosa",
+   "base": "Rathian",
    "classe": "Wyvern voador",
    "jogos": [
     "mhr",
     "mhrs"
    ],
-   "base": "Rathian",
+   "nome": "Apex Rathian",
    "resumo": "Rathian imensa de carapaça verde-escura com partes tingidas de rosa, um aviso do veneno que ela carrega. Os pelos da cauda, dobrados e renascidos sem parar, endureceram em estruturas afiadas como espadas, os Espinhos Venenosos Apex, que escorrem um veneno rosa vibrante muito mais mortal que o da espécie base. Sobrevivente das tempestades de Ibushi, patrulha com a mesma pose de rainha da Rathian comum, mas com uma fúria que não desliga.",
    "secoes": {
-    "habitat": "Um Apex não nasce assim: é um indivíduo comum que foi pego pelas tempestades violentas do dragão ancião Ibushi, a Serpente do Vento, e sobreviveu a elas e às batalhas sem fim do Frenesi (o Rampage) contra outros monstros. Quem sai vivo disso sai maior, mais escuro, coberto de cicatrizes vermelhas que brilham quando ele se enfurece, e preso num estado constante de raiva e terror — no fundo, um medo enorme do próprio Ibushi, que o faz destruir qualquer coisa no caminho para fugir da serpente. É encontrada na Selva, nas Ruínas do Santuário, na Floresta Inundada e nas Fontes Infernais, com registros também nas Planícies Arenosas (Sandy Plains), na Arena Esquecida e nas Cavernas de Lava — uma faixa de ambientes bem mais ampla que o território de ninho típico de uma Rathian.",
-    "dieta": "Hipótese: como a Rathian comum, é uma predadora carnívora que caça monstros menores no chão, mas não há registro direto da dieta de um Apex. O que se sabe é que o corpo dela produz veneno em quantidade e potência muito acima do normal, o bastante para os espinhos da cauda vazarem veneno sem parar quando ela se enfurece.",
     "comportamento": "Luta como uma Rathian, mas com muito mais destreza na cauda: golpes seguidos, cambalhotas em sequência e espinhos que ela solta e crava no terreno, onde continuam soltando vapor tóxico como armadilhas para quem pisar perto. Diante de um obstáculo forte, gira lançando espinhos venenosos para todos os lados antes do golpe final. O fogo dela também é mais potente que o da base, capaz de envolver uma área ampla em explosões. No Frenesi, esse indivíduo vira o líder da horda que ataca a Fortaleza Vermelha de Kamura: o rugido dele, mais grave e com um eco metálico, transmite a raiva e o desespero aos monstros ao redor, jogando todos em fúria e chamando reforços para o seu lado. É uma ameaça de nível de dragão ancião, mesmo sendo 'só' um indivíduo alterado da espécie. ",
-    "relacoes": "O rugido dela joga os monstros do Frenesi em fúria e os chama para o seu lado. Diferente da Rathian comum, que costuma caçar em par com um Rathalos e defender ninho e filhotes, nenhum registro mostra um Apex em vida de casal ou cuidando de ninho: o terror constante parece ter substituído esse comportamento.",
-    "curiosidades": "Mede cerca de 20,18 m. Os olhos e as cicatrizes brilham em vermelho vivo quando ela se enfurece, e até cortada, a cauda continua soltando veneno pelo toco que fica no corpo. Em Sunbreak, foi um dos dois primeiros Apex a aparecer em Investigações de Anomalia, junto do Apex Arzuros."
+    "curiosidades": "Mede cerca de 20,18 m. Os olhos e as cicatrizes brilham em vermelho vivo quando ela se enfurece, e até cortada, a cauda continua soltando veneno pelo toco que fica no corpo. Em Sunbreak, foi um dos dois primeiros Apex a aparecer em Investigações de Anomalia, junto do Apex Arzuros.",
+    "dieta": "Hipótese: como a Rathian comum, é uma predadora carnívora que caça monstros menores no chão, mas não há registro direto da dieta de um Apex. O que se sabe é que o corpo dela produz veneno em quantidade e potência muito acima do normal, o bastante para os espinhos da cauda vazarem veneno sem parar quando ela se enfurece.",
+    "habitat": "Um Apex não nasce assim: é um indivíduo comum que foi pego pelas tempestades violentas do dragão ancião Ibushi, a Serpente do Vento, e sobreviveu a elas e às batalhas sem fim do Frenesi (o Rampage) contra outros monstros. Quem sai vivo disso sai maior, mais escuro, coberto de cicatrizes vermelhas que brilham quando ele se enfurece, e preso num estado constante de raiva e terror — no fundo, um medo enorme do próprio Ibushi, que o faz destruir qualquer coisa no caminho para fugir da serpente. É encontrada na Selva, nas Ruínas do Santuário, na Floresta Inundada e nas Fontes Infernais, com registros também nas Planícies Arenosas (Sandy Plains), na Arena Esquecida e nas Cavernas de Lava — uma faixa de ambientes bem mais ampla que o território de ninho típico de uma Rathian.",
+    "relacoes": "O rugido dela joga os monstros do Frenesi em fúria e os chama para o seu lado. Diferente da Rathian comum, que costuma caçar em par com um Rathalos e defender ninho e filhotes, nenhum registro mostra um Apex em vida de casal ou cuidando de ninho: o terror constante parece ter substituído esse comportamento."
    }
   },
   {
-   "nome": "Apex Mizutsune",
    "apelido": "Raposa de bolhas de fogo infernal",
+   "base": "Mizutsune",
    "classe": "Leviatã",
    "jogos": [
     "mhr",
     "mhrs"
    ],
-   "base": "Mizutsune",
+   "nome": "Apex Mizutsune",
    "resumo": "Mizutsune colossal de escamas cinza-escuras, pelo da cauda azul-profundo e nadadeiras vermelho-acinzentadas. É a exceção entre os Apex: em vez de olhos vermelhos, os dele são azuis brilhantes. O fluido que produz, a Espuma de Bolhas Apex, é tão potente que dizem que uma gota transformaria um ermo num paraíso de espuma — e volátil a ponto de gerar bolhas azuis em chamas que explodem ao estourar, com fogo parecido com o fogo infernal do Magnamalo.",
    "secoes": {
-    "habitat": "Um Apex não nasce assim: é um indivíduo comum que foi pego pelas tempestades violentas do dragão ancião Ibushi, a Serpente do Vento, e sobreviveu a elas e às batalhas sem fim do Frenesi (o Rampage) contra outros monstros. Quem sai vivo disso sai maior, mais escuro, coberto de cicatrizes vermelhas que brilham quando ele se enfurece, e preso num estado constante de raiva e terror — no fundo, um medo enorme do próprio Ibushi, que o faz destruir qualquer coisa no caminho para fugir da serpente. Aparece nas Ruínas do Santuário, na Floresta Inundada, nas Fontes Infernais, nas Ilhas Gélidas e na Arena Esquecida. Como o Mizutsune comum, fica perto de água e umidade, mas o tamanho extra o torna menos ágil e bem menos 'dançante' que a espécie base.",
-    "dieta": "Hipótese: deve seguir a alimentação carnívora do Mizutsune comum, mas as fontes não registram presas específicas de um Apex. O dado firme é fisiológico: o fluido sinovial dele mudou a ponto de as bolhas pegarem fogo, algo que nenhum Mizutsune comum faz.",
     "comportamento": "Ataca à primeira vista, sem a elegância cerimonial da espécie base. Compensa a agilidade perdida com golpes de cauda muito mais pesados e barragens de bolhas explosivas que transformam a área num campo minado em chamas. Enfurecido, as nadadeiras ficam vermelho-violento e a cauda acende em chamas azuis tremulantes; diante de um obstáculo sério, solta bolhas laranja maiores junto de um jato de água giratório que varre o entorno. No Frenesi, esse indivíduo vira o líder da horda que ataca a Fortaleza Vermelha de Kamura: o rugido dele, mais grave e com um eco metálico, transmite a raiva e o desespero aos monstros ao redor, jogando todos em fúria e chamando reforços para o seu lado. É uma ameaça de nível de dragão ancião, mesmo sendo 'só' um indivíduo alterado da espécie. ",
-    "relacoes": "O rugido dele enfurece e reúne os monstros do Frenesi ao seu redor. Registros também apontam uma rivalidade com o Apex Zinogre, o outro Apex de ameaça máxima da região — dois sobreviventes da tempestade disputando o mesmo espaço.",
-    "curiosidades": "Mede cerca de 21,99 m, um dos maiores Apex. Todos os Apex Mizutsune observados são machos, como na espécie base só os machos são vistos. O visual e os golpes lembram o Soulseer Mizutsune, o Deviant da espécie, mas a origem é outra: não é um indivíduo velho e cego, e sim um sobrevivente das tempestades de Ibushi."
+    "curiosidades": "Mede cerca de 21,99 m, um dos maiores Apex. Todos os Apex Mizutsune observados são machos, como na espécie base só os machos são vistos. O visual e os golpes lembram o Soulseer Mizutsune, o Deviant da espécie, mas a origem é outra: não é um indivíduo velho e cego, e sim um sobrevivente das tempestades de Ibushi.",
+    "dieta": "Hipótese: deve seguir a alimentação carnívora do Mizutsune comum, mas as fontes não registram presas específicas de um Apex. O dado firme é fisiológico: o fluido sinovial dele mudou a ponto de as bolhas pegarem fogo, algo que nenhum Mizutsune comum faz.",
+    "habitat": "Um Apex não nasce assim: é um indivíduo comum que foi pego pelas tempestades violentas do dragão ancião Ibushi, a Serpente do Vento, e sobreviveu a elas e às batalhas sem fim do Frenesi (o Rampage) contra outros monstros. Quem sai vivo disso sai maior, mais escuro, coberto de cicatrizes vermelhas que brilham quando ele se enfurece, e preso num estado constante de raiva e terror — no fundo, um medo enorme do próprio Ibushi, que o faz destruir qualquer coisa no caminho para fugir da serpente. Aparece nas Ruínas do Santuário, na Floresta Inundada, nas Fontes Infernais, nas Ilhas Gélidas e na Arena Esquecida. Como o Mizutsune comum, fica perto de água e umidade, mas o tamanho extra o torna menos ágil e bem menos 'dançante' que a espécie base.",
+    "relacoes": "O rugido dele enfurece e reúne os monstros do Frenesi ao seu redor. Registros também apontam uma rivalidade com o Apex Zinogre, o outro Apex de ameaça máxima da região — dois sobreviventes da tempestade disputando o mesmo espaço."
    }
   },
   {
-   "nome": "Apex Rathalos",
    "apelido": "Rei dos céus de carapaça marrom",
+   "base": "Rathalos",
    "classe": "Wyvern voador",
    "jogos": [
     "mhr",
     "mhrs"
    ],
-   "base": "Rathalos",
+   "nome": "Apex Rathalos",
    "resumo": "Rathalos enorme de carapaça marrom-escura coberta de cicatrizes, com um saco de chamas muito mais desenvolvido que o da espécie base: o Saco de Brasas Apex, de onde sai um fogo tingido de raiva descontrolada. Enfurecido, a garganta e a cabeça dele brilham de calor incandescente, a ponto de distorcer o ar ao redor. Sobreviveu às tempestades de Ibushi e transformou o domínio aéreo do Rathalos comum numa chuva de fogo capaz de virar uma área inteira num inferno em chamas.",
    "secoes": {
-    "habitat": "Um Apex não nasce assim: é um indivíduo comum que foi pego pelas tempestades violentas do dragão ancião Ibushi, a Serpente do Vento, e sobreviveu a elas e às batalhas sem fim do Frenesi (o Rampage) contra outros monstros. Quem sai vivo disso sai maior, mais escuro, coberto de cicatrizes vermelhas que brilham quando ele se enfurece, e preso num estado constante de raiva e terror — no fundo, um medo enorme do próprio Ibushi, que o faz destruir qualquer coisa no caminho para fugir da serpente. É avistado nas Ruínas do Santuário, nas Fontes Infernais, na Arena Esquecida e nas Cavernas de Lava. Diferente do Rathalos comum, que guarda um território e um ninho definidos, o Apex aparece onde o Frenesi passa, como peça de cerco contra Kamura.",
-    "dieta": "Hipótese: como o Rathalos comum, é um predador carnívoro que caça do alto com garras e fogo, mas não há registro direto das presas de um Apex. O que as fontes destacam é a potência do fogo: as bolas de fogo dele já destruíram fortificações da Fortaleza Vermelha com um único impacto.",
     "comportamento": "Domina do ar como a espécie base, mas sem pausa: barragens de bolas de fogo explosivas e ataques de garra em sequência, muito mais agressivo e feroz que um Rathalos comum. Diante de um obstáculo forte, sobe alto no céu e despeja uma chuva de bolas de fogo carregadas que devastam tudo em volta. No Frenesi, esse indivíduo vira o líder da horda que ataca a Fortaleza Vermelha de Kamura: o rugido dele, mais grave e com um eco metálico, transmite a raiva e o desespero aos monstros ao redor, jogando todos em fúria e chamando reforços para o seu lado. É uma ameaça de nível de dragão ancião, mesmo sendo 'só' um indivíduo alterado da espécie. ",
-    "relacoes": "O rugido dele joga a horda do Frenesi em fúria e a chama para junto dele. Não há registro de Apex Rathalos em par com uma Rathian nem guardando ninho, comportamento típico da espécie base: o estado permanente de raiva e terror parece apagar esse lado social.",
-    "curiosidades": "Mede cerca de 18,75 m. O visual e os golpes lembram o Dreadking Rathalos, o Deviant da espécie, mas a origem é a sobrevivência às tempestades de Ibushi. Em Sunbreak, entrou nas Investigações de Anomalia numa atualização posterior à dos primeiros Apex, junto do Apex Mizutsune."
+    "curiosidades": "Mede cerca de 18,75 m. O visual e os golpes lembram o Dreadking Rathalos, o Deviant da espécie, mas a origem é a sobrevivência às tempestades de Ibushi. Em Sunbreak, entrou nas Investigações de Anomalia numa atualização posterior à dos primeiros Apex, junto do Apex Mizutsune.",
+    "dieta": "Hipótese: como o Rathalos comum, é um predador carnívoro que caça do alto com garras e fogo, mas não há registro direto das presas de um Apex. O que as fontes destacam é a potência do fogo: as bolas de fogo dele já destruíram fortificações da Fortaleza Vermelha com um único impacto.",
+    "habitat": "Um Apex não nasce assim: é um indivíduo comum que foi pego pelas tempestades violentas do dragão ancião Ibushi, a Serpente do Vento, e sobreviveu a elas e às batalhas sem fim do Frenesi (o Rampage) contra outros monstros. Quem sai vivo disso sai maior, mais escuro, coberto de cicatrizes vermelhas que brilham quando ele se enfurece, e preso num estado constante de raiva e terror — no fundo, um medo enorme do próprio Ibushi, que o faz destruir qualquer coisa no caminho para fugir da serpente. É avistado nas Ruínas do Santuário, nas Fontes Infernais, na Arena Esquecida e nas Cavernas de Lava. Diferente do Rathalos comum, que guarda um território e um ninho definidos, o Apex aparece onde o Frenesi passa, como peça de cerco contra Kamura.",
+    "relacoes": "O rugido dele joga a horda do Frenesi em fúria e a chama para junto dele. Não há registro de Apex Rathalos em par com uma Rathian nem guardando ninho, comportamento típico da espécie base: o estado permanente de raiva e terror parece apagar esse lado social."
    }
   },
   {
-   "nome": "Apex Diablos",
    "apelido": "Touro do deserto de chifres cicatrizados",
+   "base": "Diablos",
    "classe": "Wyvern voador",
    "jogos": [
     "mhr",
     "mhrs"
    ],
-   "base": "Diablos",
+   "nome": "Apex Diablos",
    "resumo": "Diablos gigantesco de corpo marrom-acinzentado escuro com tons azulados desbotados, coberto de feridas. Os chifres, os Chifres Curvos Apex, são muito mais desenvolvidos que os da espécie base e cheios de cicatrizes grandes, lidas como marcas da vontade de viver dele. Sobreviveu às tempestades de Ibushi e virou pura força bruta: a investida dele atropela qualquer coisa no caminho, sem a paciência territorial do Diablos comum.",
    "secoes": {
-    "habitat": "Um Apex não nasce assim: é um indivíduo comum que foi pego pelas tempestades violentas do dragão ancião Ibushi, a Serpente do Vento, e sobreviveu a elas e às batalhas sem fim do Frenesi (o Rampage) contra outros monstros. Quem sai vivo disso sai maior, mais escuro, coberto de cicatrizes vermelhas que brilham quando ele se enfurece, e preso num estado constante de raiva e terror — no fundo, um medo enorme do próprio Ibushi, que o faz destruir qualquer coisa no caminho para fugir da serpente. É encontrado nas Planícies Arenosas (Sandy Plains) e nas Fontes Infernais, além da Fortaleza Vermelha durante o Frenesi. Mantém a ligação da espécie base com terrenos áridos e abertos, onde a investida tem espaço para ganhar velocidade.",
-    "dieta": "Hipótese: como o Diablos comum, é herbívoro e se alimenta sobretudo de cactos do deserto, mas nenhum registro confirma a dieta de um Apex em si. A agressividade dele não é fome de predador: é defesa territorial levada ao extremo pelo terror constante.",
     "comportamento": "Luta com brutalidade usando o corpo inteiro: costuma atordoar o alvo com o rugido e depois atropelar com os chifres. A raiva dele cresce durante a luta, e no auge ele encadeia investidas e giros consecutivos capazes de derrubar até os maiores obstáculos; as frestas da carapaça e as cicatrizes dos chifres brilham em laranja derretido. No Frenesi, esse indivíduo vira o líder da horda que ataca a Fortaleza Vermelha de Kamura: o rugido dele, mais grave e com um eco metálico, transmite a raiva e o desespero aos monstros ao redor, jogando todos em fúria e chamando reforços para o seu lado. É uma ameaça de nível de dragão ancião, mesmo sendo 'só' um indivíduo alterado da espécie. ",
-    "relacoes": "O rugido dele enfurece os monstros próximos e os reúne na horda do Frenesi. O Diablos comum disputa território travando chifres com outros da espécie; de um Apex, o que se registra é ele arrastando uma horda atrás de si e controlando uma área vasta pelo medo, não duelos por território ou parceira.",
-    "curiosidades": "Mede cerca de 22,71 m, o maior dos seis Apex. Junto do Apex Zinogre, tem o nível de ameaça mais alto do grupo. Em Sunbreak, foi um dos dois últimos Apex a entrar nas Investigações de Anomalia, e como os outros, não ganhou golpes nem materiais novos no Rank Mestre."
+    "curiosidades": "Mede cerca de 22,71 m, o maior dos seis Apex. Junto do Apex Zinogre, tem o nível de ameaça mais alto do grupo. Em Sunbreak, foi um dos dois últimos Apex a entrar nas Investigações de Anomalia, e como os outros, não ganhou golpes nem materiais novos no Rank Mestre.",
+    "dieta": "Hipótese: como o Diablos comum, é herbívoro e se alimenta sobretudo de cactos do deserto, mas nenhum registro confirma a dieta de um Apex em si. A agressividade dele não é fome de predador: é defesa territorial levada ao extremo pelo terror constante.",
+    "habitat": "Um Apex não nasce assim: é um indivíduo comum que foi pego pelas tempestades violentas do dragão ancião Ibushi, a Serpente do Vento, e sobreviveu a elas e às batalhas sem fim do Frenesi (o Rampage) contra outros monstros. Quem sai vivo disso sai maior, mais escuro, coberto de cicatrizes vermelhas que brilham quando ele se enfurece, e preso num estado constante de raiva e terror — no fundo, um medo enorme do próprio Ibushi, que o faz destruir qualquer coisa no caminho para fugir da serpente. É encontrado nas Planícies Arenosas (Sandy Plains) e nas Fontes Infernais, além da Fortaleza Vermelha durante o Frenesi. Mantém a ligação da espécie base com terrenos áridos e abertos, onde a investida tem espaço para ganhar velocidade.",
+    "relacoes": "O rugido dele enfurece os monstros próximos e os reúne na horda do Frenesi. O Diablos comum disputa território travando chifres com outros da espécie; de um Apex, o que se registra é ele arrastando uma horda atrás de si e controlando uma área vasta pelo medo, não duelos por território ou parceira."
    }
   },
   {
-   "nome": "Apex Zinogre",
    "apelido": "Lobo do trovão dourado",
+   "base": "Zinogre",
    "classe": "Wyvern de presas",
    "jogos": [
     "mhr",
     "mhrs"
    ],
-   "base": "Zinogre",
+   "nome": "Apex Zinogre",
    "resumo": "Zinogre de escamas verde-escuras e pelo amarelo-vivo, coberto de cicatrizes, considerado o ápice de poder entre os Apex. Os insetos de trovão que ele comanda são dourados e incomuns, e envolvem o corpo dele em raios dourados crepitantes; as carapaças cicatrizadas, as Cascas de Choque Apex, conduzem eletricidade quando ele se enfurece. Sobreviveu às tempestades de Ibushi com uma descarga elétrica muito acima da de qualquer Zinogre comum.",
    "secoes": {
-    "habitat": "Um Apex não nasce assim: é um indivíduo comum que foi pego pelas tempestades violentas do dragão ancião Ibushi, a Serpente do Vento, e sobreviveu a elas e às batalhas sem fim do Frenesi (o Rampage) contra outros monstros. Quem sai vivo disso sai maior, mais escuro, coberto de cicatrizes vermelhas que brilham quando ele se enfurece, e preso num estado constante de raiva e terror — no fundo, um medo enorme do próprio Ibushi, que o faz destruir qualquer coisa no caminho para fugir da serpente. Aparece nas Ruínas do Santuário, na Floresta Inundada, nas Fontes Infernais e na Arena Esquecida, e em Sunbreak também na Cidadela e na Selva. São os mesmos bosques e ruínas do Zinogre comum, mas ocupados por um indivíduo que controla uma área enorme e não tolera rival.",
-    "dieta": "Hipótese: como o Zinogre comum, predador de topo cuja presa favorita são wyverns pássaro como o Gargwa, mas as fontes não registram a dieta específica de um Apex. O dado firme é a simbiose levada ao extremo: os insetos de trovão dourados amplificam a carga dele muito além do normal.",
     "comportamento": "Já entra na luta carregado, diferente do Zinogre comum, e despeja golpes físicos energizados e ondas de raios dourados sem parar. Lança aglomerados de insetos de trovão que grudam no terreno e criam campos elétricos que prendem o alvo; diante de um obstáculo sério, espalha os insetos, atinge todos com raios e então se joga sobre a presa. Enfurecido, as frestas das patas dianteiras brilham em laranja derretido e os olhos, em dourado vivo. No Frenesi, esse indivíduo vira o líder da horda que ataca a Fortaleza Vermelha de Kamura: o rugido dele, mais grave e com um eco metálico, transmite a raiva e o desespero aos monstros ao redor, jogando todos em fúria e chamando reforços para o seu lado. É uma ameaça de nível de dragão ancião, mesmo sendo 'só' um indivíduo alterado da espécie. ",
-    "relacoes": "O rugido dele comanda a horda do Frenesi. É o único Apex com registro de enfrentar um dragão ancião de frente: já atacou o Amatsu em circunstâncias únicas, e depois dessa disputa territorial pôde até ser montado, algo impossível com qualquer outro Apex. Também há registro de rivalidade com o Apex Mizutsune.",
-    "curiosidades": "Mede cerca de 15,41 m. No Frenesi, a estratégia dele é diferente da dos outros Apex: em vez de focar só no portão, ele mira nas instalações de defesa, quebrando-as e forçando a Fortaleza a ficar sem artilharia. Em Sunbreak, foi um dos dois últimos Apex a entrar nas Investigações de Anomalia."
+    "curiosidades": "Mede cerca de 15,41 m. No Frenesi, a estratégia dele é diferente da dos outros Apex: em vez de focar só no portão, ele mira nas instalações de defesa, quebrando-as e forçando a Fortaleza a ficar sem artilharia. Em Sunbreak, foi um dos dois últimos Apex a entrar nas Investigações de Anomalia.",
+    "dieta": "Hipótese: como o Zinogre comum, predador de topo cuja presa favorita são wyverns pássaro como o Gargwa, mas as fontes não registram a dieta específica de um Apex. O dado firme é a simbiose levada ao extremo: os insetos de trovão dourados amplificam a carga dele muito além do normal.",
+    "habitat": "Um Apex não nasce assim: é um indivíduo comum que foi pego pelas tempestades violentas do dragão ancião Ibushi, a Serpente do Vento, e sobreviveu a elas e às batalhas sem fim do Frenesi (o Rampage) contra outros monstros. Quem sai vivo disso sai maior, mais escuro, coberto de cicatrizes vermelhas que brilham quando ele se enfurece, e preso num estado constante de raiva e terror — no fundo, um medo enorme do próprio Ibushi, que o faz destruir qualquer coisa no caminho para fugir da serpente. Aparece nas Ruínas do Santuário, na Floresta Inundada, nas Fontes Infernais e na Arena Esquecida, e em Sunbreak também na Cidadela e na Selva. São os mesmos bosques e ruínas do Zinogre comum, mas ocupados por um indivíduo que controla uma área enorme e não tolera rival.",
+    "relacoes": "O rugido dele comanda a horda do Frenesi. É o único Apex com registro de enfrentar um dragão ancião de frente: já atacou o Amatsu em circunstâncias únicas, e depois dessa disputa territorial pôde até ser montado, algo impossível com qualquer outro Apex. Também há registro de rivalidade com o Apex Mizutsune."
    }
   },
   {
@@ -4235,252 +4236,252 @@
    }
   },
   {
-   "nome": "Chatacabra",
    "apelido": "O sapo gigante que cola pedras nos punhos",
    "classe": "Anfíbio",
    "jogos": [
     "mhwilds"
    ],
+   "nome": "Chatacabra",
    "resumo": "Anfíbio corpulento das Planícies Zéfiras, de couro verde-azulado riscado de preto e patas dianteiras enormes, com as quais se apoia como uma fera de presas. Vive de língua comprida e saliva grudenta: com ela apanha neopterons e também reveste os antebraços com pedras e minério, transformando cada soco numa pancada bem mais larga e pesada. Curioso e guloso, investiga acampamentos e estranhos, mas passa boa parte do tempo em rotina tranquila, bebendo, tomando sol e se banhando no oásis.",
    "secoes": {
-    "habitat": "É endêmico das Planícies Zéfiras, onde vagueia por toda a região entre savana, vales e dunas, aparecendo também no Vazio Ferido. Na estação da Fartura é visto com mais frequência perto da margem do rio, bebendo e se aquecendo ao sol. Ao sul, entre as dunas, procura um oásis escondido para beber à vontade e se banhar. Para descansar, recolhe-se a uma caverna oculta de fulgurita, onde fica a salvo de outros monstros.",
-    "dieta": "Alimenta-se sobretudo de neopterons, com destaque para os Bulaqchi, além de Windrustlers e insetos que voam por perto e são apanhados com um golpe rápido da língua. É um comedor voraz, capaz de engolir a refeição inteira de uma vez e de agir com imprudência quando está faminto. Depois de encher a barriga, pode regurgitar pedaços de Bulaqchi enquanto continua vagando pelo seu amplo território em busca de mais comida.",
     "comportamento": "Fora das disputas, leva uma rotina pacífica de beber, tomar sol e se banhar, mas é muito curioso: qualquer novidade, como um acampamento, um caçador ou outro monstro, chama sua atenção e ele vai investigar. Se julgar aquilo uma ameaça, ataca com a língua grudenta e os antebraços pesados, revestindo-os de entulho quando fica mais agitado. Também é visto enfrentando bandos de Talioth e outros monstros grandes que cruzam seu caminho.",
-    "relacoes": "Para o povo das areias, é o chamado Sapo Gigante: menos perigoso que os Balahara ou os bandos de Doshaguma, mas ainda assim digno de cautela. Disputa espaço com Talioth e outros monstros grandes das planícies, sem registro de brigas com os da própria espécie. Hipótese: por comer muitos neopterons, ajuda a controlar essas populações, ao mesmo tempo em que serve de presa potencial para predadores maiores, como o Balahara, que já foi visto prendendo um Chatacabra em sua armadilha de areia.",
-    "curiosidades": "A ponta da língua é coberta de papilas gustativas sensíveis, com as quais ele prova a comida antes de engolir, detectando venenos ou temperos indesejados. Os antebraços guardam a substância adesiva da saliva e têm placas alisadas e fortalecidas por uma vida inteira de lambidas e atrito com o chão. A gula é tanta que caçadores já conseguiram fazê-lo engolir barris explosivos inteiros, para seu próprio prejuízo. Seu couro elástico, moldado pela dieta, é material valorizado."
+    "curiosidades": "A ponta da língua é coberta de papilas gustativas sensíveis, com as quais ele prova a comida antes de engolir, detectando venenos ou temperos indesejados. Os antebraços guardam a substância adesiva da saliva e têm placas alisadas e fortalecidas por uma vida inteira de lambidas e atrito com o chão. A gula é tanta que caçadores já conseguiram fazê-lo engolir barris explosivos inteiros, para seu próprio prejuízo. Seu couro elástico, moldado pela dieta, é material valorizado.",
+    "dieta": "Alimenta-se sobretudo de neopterons, com destaque para os Bulaqchi, além de Windrustlers e insetos que voam por perto e são apanhados com um golpe rápido da língua. É um comedor voraz, capaz de engolir a refeição inteira de uma vez e de agir com imprudência quando está faminto. Depois de encher a barriga, pode regurgitar pedaços de Bulaqchi enquanto continua vagando pelo seu amplo território em busca de mais comida.",
+    "habitat": "É endêmico das Planícies Zéfiras, onde vagueia por toda a região entre savana, vales e dunas, aparecendo também no Vazio Ferido. Na estação da Fartura é visto com mais frequência perto da margem do rio, bebendo e se aquecendo ao sol. Ao sul, entre as dunas, procura um oásis escondido para beber à vontade e se banhar. Para descansar, recolhe-se a uma caverna oculta de fulgurita, onde fica a salvo de outros monstros.",
+    "relacoes": "Para o povo das areias, é o chamado Sapo Gigante: menos perigoso que os Balahara ou os bandos de Doshaguma, mas ainda assim digno de cautela. Disputa espaço com Talioth e outros monstros grandes das planícies, sem registro de brigas com os da própria espécie. Hipótese: por comer muitos neopterons, ajuda a controlar essas populações, ao mesmo tempo em que serve de presa potencial para predadores maiores, como o Balahara, que já foi visto prendendo um Chatacabra em sua armadilha de areia."
    }
   },
   {
-   "nome": "Quematrice",
    "apelido": "O galo carniceiro que acende a própria cauda",
    "classe": "Wyvern bruto",
    "jogos": [
     "mhwilds"
    ],
+   "nome": "Quematrice",
    "resumo": "Wyvern bruto pequeno e robusto, de ar quase de ave, com crista vermelha viva e carúnculas que lembram uma máscara. É carniceiro por natureza: patrulha a savana das Planícies Zéfiras atrás de carcaças deixadas por outros predadores, raramente caçando a própria presa. Sua cauda desproporcionalmente longa espalha uma substância inflamável que ele acende arrastando-a pelo chão, num espetáculo de chamas que serve tanto para espantar concorrentes quanto para impressionar quem o enfrenta.",
    "secoes": {
-    "habitat": "Habita principalmente as áreas de savana das Planícies Zéfiras, onde se reúnem grandes grupos dos herbívoros locais, e descansa em cavidades recortadas nos paredões rochosos. Se for enxotado por outro monstro, pode entrar em áreas mais áridas, mas logo retorna ao seu terreno. Indivíduos temperados também aparecem nas Ruínas de Wyveria, e a espécie pode surgir ainda no Vazio Ferido, longe da savana que é seu lar principal.",
-    "dieta": "É sobretudo carniceiro: alimenta-se de carcaças, em especial de animais abatidos por outros carnívoros, e raramente caça a própria presa. Com frequência é visto carregando carcaças nas mandíbulas até sua toca. Oportunista, luta para arrancar comida de predadores menores, como Talioth, ou até de Felynes transportando carne, espantando-os com as chamas da cauda. Em compensação, é dócil com os herbívoros vivos, que não lhe interessam como alimento.",
     "comportamento": "Patrulha a savana em busca de carcaças e defende a comida encontrada com agressividade, usando a cauda longa para espalhar o fluido inflamável e acendê-lo com faíscas ao arrastá-la pelo chão. Sacode a crista vermelha para demonstrar agressividade. É muito intolerante com os da própria espécie: quando dois Quematrice se veem, lutam de imediato até um deles recuar. Diante de predadores maiores, confronta-os, mas recua depressa se sofrer dano.",
-    "relacoes": "Seus concorrentes mais frequentes são os Talioth, com quem disputa carniça, e ele também rouba comida de Felynes que transportam carne. Predadores maiores representam perigo real, como Rathian, bandos de Doshaguma e o Rey Dau durante a Maré de Areia. Hipótese: ao consumir carcaças deixadas por outros, o Quematrice cumpre papel de faxineiro da savana, reciclando restos que, sem ele, apodreceriam ou atrairiam outros oportunistas menores para a região.",
-    "curiosidades": "A cauda secreta um fluido oleoso inflamável, conhecido como seu acendedor, que vaporiza rápido e pode ficar no chão como mancha de óleo. As chamas impressionam, mas queimam por pouco tempo, o que leva pesquisadores a crer que funcionam mais como exibição de ameaça do que como arma de verdade. As três cristas têm furos naturais e cor viva que serve de isca para predadores. Suas escamas afiadas resistem ao calor e cortam pedra."
+    "curiosidades": "A cauda secreta um fluido oleoso inflamável, conhecido como seu acendedor, que vaporiza rápido e pode ficar no chão como mancha de óleo. As chamas impressionam, mas queimam por pouco tempo, o que leva pesquisadores a crer que funcionam mais como exibição de ameaça do que como arma de verdade. As três cristas têm furos naturais e cor viva que serve de isca para predadores. Suas escamas afiadas resistem ao calor e cortam pedra.",
+    "dieta": "É sobretudo carniceiro: alimenta-se de carcaças, em especial de animais abatidos por outros carnívoros, e raramente caça a própria presa. Com frequência é visto carregando carcaças nas mandíbulas até sua toca. Oportunista, luta para arrancar comida de predadores menores, como Talioth, ou até de Felynes transportando carne, espantando-os com as chamas da cauda. Em compensação, é dócil com os herbívoros vivos, que não lhe interessam como alimento.",
+    "habitat": "Habita principalmente as áreas de savana das Planícies Zéfiras, onde se reúnem grandes grupos dos herbívoros locais, e descansa em cavidades recortadas nos paredões rochosos. Se for enxotado por outro monstro, pode entrar em áreas mais áridas, mas logo retorna ao seu terreno. Indivíduos temperados também aparecem nas Ruínas de Wyveria, e a espécie pode surgir ainda no Vazio Ferido, longe da savana que é seu lar principal.",
+    "relacoes": "Seus concorrentes mais frequentes são os Talioth, com quem disputa carniça, e ele também rouba comida de Felynes que transportam carne. Predadores maiores representam perigo real, como Rathian, bandos de Doshaguma e o Rey Dau durante a Maré de Areia. Hipótese: ao consumir carcaças deixadas por outros, o Quematrice cumpre papel de faxineiro da savana, reciclando restos que, sem ele, apodreceriam ou atrairiam outros oportunistas menores para a região."
    }
   },
   {
-   "nome": "Lala Barina",
    "apelido": "A bailarina de rosa que dança paralisando",
    "classe": "Temnoceran",
    "jogos": [
     "mhwilds"
    ],
+   "nome": "Lala Barina",
    "resumo": "Temnoceran da Floresta Escarlate, de carapaça preto-avermelhada, pernas afiadas e pelagem branca sedosa, que se move com graça quase de dança, em piruetas. No abdômen, a pelagem misturada à água tingida de escarlate do ambiente forma flósculos vermelhos parecidos com pétalas de rosa. Ao abrir esse abdômen como uma flor, ela espalha os flósculos paralisantes pelo ar e ainda guarda um ferrão enorme, capaz de injetar um fluido pegajoso com agente neuroplégico.",
    "secoes": {
-    "habitat": "É nativa e territorial da Floresta Escarlate, onde constrói seu ninho com fios escarlates e pode ficar pendurada no teto dele. Ali usa as garras dianteiras para se firmar ao baixar até a margem do rio e beber. Um indivíduo foi avistado nas Ruínas de Wyveria, longe de casa, e confirmado como o primeiro monstro temperado encontrado nas Terras do Leste. Também pode aparecer no Vazio Ferido.",
-    "dieta": "Caça paralisando a presa antes de devorá-la: foi observada usando os flósculos paralisantes contra Dalthydon, que imobiliza para então comer. Nem sempre consome no local; às vezes leva a presa capturada de volta ao ninho, enrolada em sua teia escarlate, como aconteceu com um pesquisador encontrado inconsciente na seda. Defende com fúria o que capturou e retalia contra quem tenta roubar seus espólios guardados no ninho.",
     "comportamento": "Territorial, vai atrás de outros monstros em sua área, grandes ou pequenos, e é vista com frequência repelindo enxames de Piragill ou um Doshaguma solitário. Em luta, mistura piruetas aos ataques, salta nas costas do oponente e espeta com as pernas em forma de lança. De tempos em tempos abre o abdômen e espalha flósculos com as pernas traseiras; irritada, mantém a rosa aberta e os espalha com mais frequência e alcance.",
-    "relacoes": "Na Floresta Escarlate, enfrenta Piragill e Doshaguma que invadem seu território, e preda Dalthydon, paralisando-os antes de comer. Com os da própria espécie, não parece se incomodar com a presença de outra Lala Barina, embora cada uma fique na sua. Hipótese: a água escarlate da floresta e sua pelagem se combinam de um jeito que a camufla entre as flores e a névoa vermelha do lugar, reforçando a surpresa do ataque paralisante.",
-    "curiosidades": "A pelagem fina que cobre o corpo parece branco-prateada, mas os fios são na verdade transparentes, de qualidade comparável a uma pele valiosa. O abdômen esconde um ferrão segmentado afiado como espada, que golpeia em sucessão rápida e perfura até defesas espessas. Um único flósculo não basta para derrubar um caçador, mas o contato repetido incapacita. Ela também forma fios escarlates finos para se pendurar e construir o ninho."
+    "curiosidades": "A pelagem fina que cobre o corpo parece branco-prateada, mas os fios são na verdade transparentes, de qualidade comparável a uma pele valiosa. O abdômen esconde um ferrão segmentado afiado como espada, que golpeia em sucessão rápida e perfura até defesas espessas. Um único flósculo não basta para derrubar um caçador, mas o contato repetido incapacita. Ela também forma fios escarlates finos para se pendurar e construir o ninho.",
+    "dieta": "Caça paralisando a presa antes de devorá-la: foi observada usando os flósculos paralisantes contra Dalthydon, que imobiliza para então comer. Nem sempre consome no local; às vezes leva a presa capturada de volta ao ninho, enrolada em sua teia escarlate, como aconteceu com um pesquisador encontrado inconsciente na seda. Defende com fúria o que capturou e retalia contra quem tenta roubar seus espólios guardados no ninho.",
+    "habitat": "É nativa e territorial da Floresta Escarlate, onde constrói seu ninho com fios escarlates e pode ficar pendurada no teto dele. Ali usa as garras dianteiras para se firmar ao baixar até a margem do rio e beber. Um indivíduo foi avistado nas Ruínas de Wyveria, longe de casa, e confirmado como o primeiro monstro temperado encontrado nas Terras do Leste. Também pode aparecer no Vazio Ferido.",
+    "relacoes": "Na Floresta Escarlate, enfrenta Piragill e Doshaguma que invadem seu território, e preda Dalthydon, paralisando-os antes de comer. Com os da própria espécie, não parece se incomodar com a presença de outra Lala Barina, embora cada uma fique na sua. Hipótese: a água escarlate da floresta e sua pelagem se combinam de um jeito que a camufla entre as flores e a névoa vermelha do lugar, reforçando a surpresa do ataque paralisante."
    }
   },
   {
-   "nome": "Balahara",
    "apelido": "O leviatã que nada na areia e arma a armadilha",
    "classe": "Leviatã",
    "jogos": [
     "mhwilds"
    ],
+   "nome": "Balahara",
    "resumo": "Leviatã serpentiforme que nada na areia das Planícies Zéfiras, de couro cinza-escuro e marrom e uma boca estranha de mandíbula tripla, pontilhada de olhos luminosos que revelam um brilho azul-esverdeado ao abrir. O corpo escorregadio serve tanto para escalar quanto para nadar na areia, e a cauda em forma de broca espeta quem foi retardado pelo seu muco verde-escuro. Oportunista sem piedade, tenta predar qualquer coisa que pise sobre suas armadilhas de areia movediça.",
    "secoes": {
-    "habitat": "Vive em habitats desérticos áridos como as Planícies Zéfiras, sobretudo nas regiões arenosas e dunas, e também pode aparecer no Vazio Ferido. Desloca-se escavando túneis pela areia e até pela rocha, girando o corpo inteiro como uma broca, protegido pelas escamas duras e pelo crânio pontudo. Ao escavar, afrouxa a areia e cria poços de areia movediça que prendem a presa e a sugam para baixo da superfície.",
-    "dieta": "É predador de emboscada: atrai a presa para as armadilhas de areia movediça e a suga para sua toca, onde a devora, embora também já tenha sido visto perseguindo ativamente o que quer comer. Oportunista, tenta predar qualquer coisa que pise sobre seus poços de areia, inclusive monstros grandes como um Chatacabra já flagrado preso na armadilha. A cauda guarda grande reserva de gordura e nutrientes para sustentá-lo.",
     "comportamento": "Caça sozinho ou em bandos maiores, demonstrando agressividade bem maior quando age em horda. Usa o esqueleto flexível e a cauda poderosa para manobrar em terreno irregular, escalar e nadar na areia, além de espetar alvos com golpes de estocada e varredura da cauda. Expele pela boca um muco que retarda o oponente e, ao escavar, solta areia pelas guelras, soprando-a com violência pelas abas do pescoço quando irritado.",
-    "relacoes": "O povo da Vila do Canto do Vento o chama de Leviatã da Areia, e seu comportamento em enxame faz os moradores precisarem de escolta para atravessar as areias, sob risco de serem dominados pelo número. Em bando, já foi visto atacando um Doshaguma alfa, e um Balahara sozinho consegue prender um Chatacabra em seu poço. Hipótese: seus poços de areia movediça remodelam trechos das dunas, criando armadilhas que afetam todos que cruzam a região.",
-    "curiosidades": "As escamas endurecem ao absorver a fulgurita do habitat, e exemplares envolvidos em fulgurita pura têm carapaça especialmente dura. A garganta brilha em azul-esverdeado por bactérias do muco, o que se acredita ajudar a enxergar em tempestades de areia e túneis. Os olhos ao redor da boca enxergam de verdade, mas submerso ele se guia mais pela audição. Ao longo de muitos anos, refina minério dentro do corpo até virar uma pérola negra lustrosa."
+    "curiosidades": "As escamas endurecem ao absorver a fulgurita do habitat, e exemplares envolvidos em fulgurita pura têm carapaça especialmente dura. A garganta brilha em azul-esverdeado por bactérias do muco, o que se acredita ajudar a enxergar em tempestades de areia e túneis. Os olhos ao redor da boca enxergam de verdade, mas submerso ele se guia mais pela audição. Ao longo de muitos anos, refina minério dentro do corpo até virar uma pérola negra lustrosa.",
+    "dieta": "É predador de emboscada: atrai a presa para as armadilhas de areia movediça e a suga para sua toca, onde a devora, embora também já tenha sido visto perseguindo ativamente o que quer comer. Oportunista, tenta predar qualquer coisa que pise sobre seus poços de areia, inclusive monstros grandes como um Chatacabra já flagrado preso na armadilha. A cauda guarda grande reserva de gordura e nutrientes para sustentá-lo.",
+    "habitat": "Vive em habitats desérticos áridos como as Planícies Zéfiras, sobretudo nas regiões arenosas e dunas, e também pode aparecer no Vazio Ferido. Desloca-se escavando túneis pela areia e até pela rocha, girando o corpo inteiro como uma broca, protegido pelas escamas duras e pelo crânio pontudo. Ao escavar, afrouxa a areia e cria poços de areia movediça que prendem a presa e a sugam para baixo da superfície.",
+    "relacoes": "O povo da Vila do Canto do Vento o chama de Leviatã da Areia, e seu comportamento em enxame faz os moradores precisarem de escolta para atravessar as areias, sob risco de serem dominados pelo número. Em bando, já foi visto atacando um Doshaguma alfa, e um Balahara sozinho consegue prender um Chatacabra em seu poço. Hipótese: seus poços de areia movediça remodelam trechos das dunas, criando armadilhas que afetam todos que cruzam a região."
    }
   },
   {
-   "nome": "Doshaguma",
    "apelido": "A fera de juba dourada que não divide território",
    "classe": "Fera de presas",
    "jogos": [
     "mhwilds"
    ],
+   "nome": "Doshaguma",
    "resumo": "Fera de presas muito territorial, de juba dourada selvagem e rosto nu e enrugado, que disputa território com concorrentes usando força bruta e agressividade. Na Floresta Escarlate costuma ser solitário, mas nas Planícies Zéfiras forma bandos liderados por um alfa, reconhecível pelo tamanho maior e pelas manchas vermelho-escuras na juba. Quando enfraquecido, entra num estado de fúria brutal, com os músculos inchando e velhas feridas se abrindo de novo.",
    "secoes": {
-    "habitat": "É encontrado tipicamente na Floresta Escarlate, mas pode vagar até as Planícies Zéfiras em busca de comida, especialmente quando está em bando. Também aparece nas Ruínas de Wyveria e no Vazio Ferido. Carrega a presa de volta à sua toca nas mandíbulas, e é essa toca que vira palco de disputas violentas quando outro monstro tenta roubar o que ele guardou. Seu pelo duro e eriçado é temperado por climas severos.",
-    "dieta": "Preda herbívoros como Ceratonoth e Dalthydon, carregando-os de volta à toca nas mandíbulas para comer. Em luta, pode até arremessar a presa, ou o corpo dela, contra outros inimigos próximos, usando o alimento como projétil. As presas da boca enorme são capazes de mastigar carne e osso. Hipótese: guardar comida na toca sugere que ele aproveita caçadas grandes por mais de uma refeição, o que explica defender os espólios com tanta violência.",
     "comportamento": "Brutal e agressivo, ataca qualquer intruso à vista, esmagando inimigos e presas com pura força física, apoiado nas patas dianteiras musculosas e nas garras. Embora geralmente solitário, às vezes se move em bando; especula-se que só se junte a outros pela chance de derrubar presas maiores. Esses bandos quase não cooperam e brigam entre si por comida, a menos que um alfa imponha submissão pela força superior.",
-    "relacoes": "Seu comportamento agressivo o envolve em disputas com outros predadores dos seus habitats, como Balahara e Lala Barina, com quem tem guerras territoriais. Mesmo o alfa, força dominante na cadeia alimentar local, precisa se cuidar com predadores ápice como Rey Dau e Uth Duna. Com os próprios semelhantes, a relação é de rivalidade: sem um alfa para manter a ordem, o bando se desfaz em confusão e se dispersa depressa após a morte do líder.",
-    "curiosidades": "A fêmea é bem menor que o macho e não tem a juba grande nem a corcova muscular das costas. O pelo duro e eriçado, temperado pelo clima, parece mais armadura do que pelagem, e o couro carrega incontáveis cicatrizes de uma vida de conflitos, embora a barriga seja mais fraca. Quando a fúria incha seus músculos, feridas antigas podem se abrir. Seu desenho foi inspirado em mamíferos primitivos, com fileiras duplas de dentes."
+    "curiosidades": "A fêmea é bem menor que o macho e não tem a juba grande nem a corcova muscular das costas. O pelo duro e eriçado, temperado pelo clima, parece mais armadura do que pelagem, e o couro carrega incontáveis cicatrizes de uma vida de conflitos, embora a barriga seja mais fraca. Quando a fúria incha seus músculos, feridas antigas podem se abrir. Seu desenho foi inspirado em mamíferos primitivos, com fileiras duplas de dentes.",
+    "dieta": "Preda herbívoros como Ceratonoth e Dalthydon, carregando-os de volta à toca nas mandíbulas para comer. Em luta, pode até arremessar a presa, ou o corpo dela, contra outros inimigos próximos, usando o alimento como projétil. As presas da boca enorme são capazes de mastigar carne e osso. Hipótese: guardar comida na toca sugere que ele aproveita caçadas grandes por mais de uma refeição, o que explica defender os espólios com tanta violência.",
+    "habitat": "É encontrado tipicamente na Floresta Escarlate, mas pode vagar até as Planícies Zéfiras em busca de comida, especialmente quando está em bando. Também aparece nas Ruínas de Wyveria e no Vazio Ferido. Carrega a presa de volta à sua toca nas mandíbulas, e é essa toca que vira palco de disputas violentas quando outro monstro tenta roubar o que ele guardou. Seu pelo duro e eriçado é temperado por climas severos.",
+    "relacoes": "Seu comportamento agressivo o envolve em disputas com outros predadores dos seus habitats, como Balahara e Lala Barina, com quem tem guerras territoriais. Mesmo o alfa, força dominante na cadeia alimentar local, precisa se cuidar com predadores ápice como Rey Dau e Uth Duna. Com os próprios semelhantes, a relação é de rivalidade: sem um alfa para manter a ordem, o bando se desfaz em confusão e se dispersa depressa após a morte do líder."
    },
    "variantes": [
     "Guardian Doshaguma"
    ]
   },
   {
-   "nome": "Uth Duna",
    "apelido": "O véu de água que reina sobre a floresta escarlate",
    "classe": "Leviatã",
    "jogos": [
     "mhwilds"
    ],
+   "nome": "Uth Duna",
    "resumo": "Leviatã robusto e pesado, de escamas vermelhas listradas de preto e azul, que domina a Floresta Escarlate como predador de topo. Mistura a umidade abundante do ambiente com secreções do próprio corpo e forma um véu gelatinoso sustentado por tentáculos e cílios finos. Esse manto de água protege o corpo, aumenta sua massa e, nos mergulhos e batidas, levanta ondas capazes de varrer quem estiver por perto. Nada com agilidade surpreendente para o tamanho.",
    "secoes": {
-    "habitat": "Vive na Floresta Escarlate, região de rios, bacias e reservatórios, e aparece sobretudo durante o Dilúvio, o período de chuvas torrenciais local. Nessas horas emerge das águas profundas do grande lago e patrulha a floresta inundada abaixo, quase sempre perto de cursos d'água. As garras curvas das mãos dianteiras servem para se ancorar em correntes fortes e até escalar cachoeiras, o que amplia seu alcance dentro da rede de rios. Fora da estação chuvosa, os avistamentos ficam bem mais raros.",
-    "dieta": "Alimenta-se de peixes predadores grandes, como Gajau e Great Trevally, caçados por emboscada vinda de baixo. O ataque é tão rápido que o Leviatã rompe a superfície e lança a vítima para o ar, apanhando-a em seguida com a mandíbula projetável, incomum entre Leviatãs. A refeição acontece debaixo d'água, longe de competidores terrestres. Hipótese: ao controlar os maiores peixes predadores dos rios, o Uth Duna regula indiretamente as populações de peixes menores da Floresta Escarlate.",
     "comportamento": "É territorial e ataca a maioria dos intrusos assim que os avista, usando o tamanho e o peso para dominar até outros monstros grandes. Os antebraços musculosos e a barriga robusta são suas armas principais, e o véu gelatinoso absorve golpes enquanto aumenta a força das batidas que geram ondas. Apesar do corpo pesado, nada com velocidade e graça, saltando para fora da água para esmagar oponentes. Quando o véu é destruído, recolhe os tentáculos em sulcos do corpo.",
-    "relacoes": "Como predador de topo da Floresta Escarlate, tem poucos rivais: Mizutsune, Lagiacrus e Rathalos podem enfrentá-lo, mas costumam ser expulsos do território pela força bruta do Leviatã. A única espécie capaz de fazê-lo recuar é o Arkveld, o chamado Espectro Branco. Bandos de Piragill também são atacados quando entram em sua área, enquanto os Gajios não despertam sua agressividade. Hipótese: essa tolerância seletiva sugere que só presas e rivais de porte relevante merecem o gasto de energia da defesa.",
-    "curiosidades": "Os tentáculos dos ombros são quase mais longos que o próprio corpo e sustentam véus que correm pelas laterais das costas até o quadril. As escamas têm sulcos finos que ajudam a reter água e dão resistência ao conjunto. Possui estruturas semelhantes a brânquias nas laterais da cabeça, cobertas por uma aba desenvolvida, e olhos sem pálpebras revestidos por membrana esbranquiçada. É o terceiro maior Leviatã da série em comprimento, atrás apenas de Jin Dahaad e do Abyssal Lagiacrus."
+    "curiosidades": "Os tentáculos dos ombros são quase mais longos que o próprio corpo e sustentam véus que correm pelas laterais das costas até o quadril. As escamas têm sulcos finos que ajudam a reter água e dão resistência ao conjunto. Possui estruturas semelhantes a brânquias nas laterais da cabeça, cobertas por uma aba desenvolvida, e olhos sem pálpebras revestidos por membrana esbranquiçada. É o terceiro maior Leviatã da série em comprimento, atrás apenas de Jin Dahaad e do Abyssal Lagiacrus.",
+    "dieta": "Alimenta-se de peixes predadores grandes, como Gajau e Great Trevally, caçados por emboscada vinda de baixo. O ataque é tão rápido que o Leviatã rompe a superfície e lança a vítima para o ar, apanhando-a em seguida com a mandíbula projetável, incomum entre Leviatãs. A refeição acontece debaixo d'água, longe de competidores terrestres. Hipótese: ao controlar os maiores peixes predadores dos rios, o Uth Duna regula indiretamente as populações de peixes menores da Floresta Escarlate.",
+    "habitat": "Vive na Floresta Escarlate, região de rios, bacias e reservatórios, e aparece sobretudo durante o Dilúvio, o período de chuvas torrenciais local. Nessas horas emerge das águas profundas do grande lago e patrulha a floresta inundada abaixo, quase sempre perto de cursos d'água. As garras curvas das mãos dianteiras servem para se ancorar em correntes fortes e até escalar cachoeiras, o que amplia seu alcance dentro da rede de rios. Fora da estação chuvosa, os avistamentos ficam bem mais raros.",
+    "relacoes": "Como predador de topo da Floresta Escarlate, tem poucos rivais: Mizutsune, Lagiacrus e Rathalos podem enfrentá-lo, mas costumam ser expulsos do território pela força bruta do Leviatã. A única espécie capaz de fazê-lo recuar é o Arkveld, o chamado Espectro Branco. Bandos de Piragill também são atacados quando entram em sua área, enquanto os Gajios não despertam sua agressividade. Hipótese: essa tolerância seletiva sugere que só presas e rivais de porte relevante merecem o gasto de energia da defesa."
    }
   },
   {
-   "nome": "Rompopolo",
    "apelido": "O balão venenoso que explode o pântano por baixo",
    "classe": "Wyvern bruto",
    "jogos": [
     "mhwilds"
    ],
+   "nome": "Rompopolo",
    "resumo": "Wyvern bruto de aparência bizarra, quase insetoide, com pele flácida índigo manchada de azul e roxo, olhos vermelhos sem pálpebras e um bico curvo em forma de tromba. Sacos infláveis pelo corpo incham várias vezes com gases tóxicos sob pressão: pela língua ele borrifa veneno, e pelo ferrão da cauda injeta gás no solo oleoso, fazendo o chão explodir. Habita áreas pantanosas da Bacia Oleídea, onde é extremamente territorial, inclusive contra a própria espécie.",
    "secoes": {
-    "habitat": "Habita ambientes pantanosos, nas Terras Proibidas sobretudo as camadas superiores da Bacia Oleídea, onde há poças profundas de lodo oleoso. Esse solo instável e encharcado é essencial para sua estratégia, pois é nele que injeta gás com o ferrão para provocar explosões. Também pode ser encontrado na Cavidade Ferida. Hipótese: a preferência por brejos oleosos não é só tática de caça; o ambiente úmido talvez ajude a manter a pele elástica e os sacos de gás em funcionamento.",
-    "dieta": "Come principalmente criaturas pequenas enterradas no solo, como os Crudeshell Crabs. Para alcançá-las, injeta gás pressurizado no lodo com o ferrão e detona o terreno, desenterrando as presas com a explosão antes de apanhá-las com o bico. O veneno borrifado pela língua serve para enfraquecer o alvo antes do golpe final. Restos de caranguejos encharcados de óleo ficam para trás após a refeição e funcionam como rastro para quem o persegue. Às vezes escava marcas no solo e lambe as garras.",
     "comportamento": "É muito territorial e ataca intrusos com agressividade, arrumando briga regularmente até com outros Rompopolo. Agita a língua comprida como exibição de ameaça e também como forma de comunicação com os da mesma espécie. Em combate, combina borrifadas de gás venenoso, chicotadas de língua, golpes das garras dianteiras em forma de picareta e explosões vindas do solo. Se os sacos forem danificados a ponto de murchar, perde temporariamente a capacidade de usar o veneno, e murchar todos de uma vez o derruba.",
-    "reproducao": "O que se conhece é o cortejo: o Rompopolo agita a língua como exibição tanto para ameaçar rivais quanto para atrair possíveis parceiros, o que indica comunicação visual importante na época de acasalamento. Fora isso, não há registros confiáveis sobre ovos, ninhos ou cuidado com filhotes. Hipótese: como é territorial até contra a própria espécie, os encontros para reprodução devem ser breves e precedidos de exibições claras, para que um parceiro não seja confundido com um invasor a ser expulso.",
+    "curiosidades": "A pele é extremamente elástica: estica até várias vezes o tamanho normal e sempre volta à forma original. Dizem que o padrão de manchas indica o quanto o indivíduo é venenoso. Os membros dianteiros viraram estruturas roxas em forma de picareta, capazes de perfurar pontos vitais, e os dedos dos pés lembram ventosas. É um dos poucos monstros chamados pelo nome pelos habitantes das Terras Proibidas, e seu conceito de criação buscava a sensação de um médico maluco.",
+    "dieta": "Come principalmente criaturas pequenas enterradas no solo, como os Crudeshell Crabs. Para alcançá-las, injeta gás pressurizado no lodo com o ferrão e detona o terreno, desenterrando as presas com a explosão antes de apanhá-las com o bico. O veneno borrifado pela língua serve para enfraquecer o alvo antes do golpe final. Restos de caranguejos encharcados de óleo ficam para trás após a refeição e funcionam como rastro para quem o persegue. Às vezes escava marcas no solo e lambe as garras.",
+    "habitat": "Habita ambientes pantanosos, nas Terras Proibidas sobretudo as camadas superiores da Bacia Oleídea, onde há poças profundas de lodo oleoso. Esse solo instável e encharcado é essencial para sua estratégia, pois é nele que injeta gás com o ferrão para provocar explosões. Também pode ser encontrado na Cavidade Ferida. Hipótese: a preferência por brejos oleosos não é só tática de caça; o ambiente úmido talvez ajude a manter a pele elástica e os sacos de gás em funcionamento.",
     "relacoes": "Na Bacia Oleídea, disputa território com Ajarakan, Rathian e Rathalos, em confrontos diretos registrados. Contra o Ajarakan, porém, costuma levar a pior, pois a fera de presas o agarra com os braços poderosos e o supera na força bruta. Sua defesa está no veneno e nas explosões do solo, que punem quem se aproxima sem cuidado. Hipótese: ocupando o nicho de caçador de pequenas criaturas enterradas, ele compete pouco por comida com os grandes predadores da bacia.",
-    "curiosidades": "A pele é extremamente elástica: estica até várias vezes o tamanho normal e sempre volta à forma original. Dizem que o padrão de manchas indica o quanto o indivíduo é venenoso. Os membros dianteiros viraram estruturas roxas em forma de picareta, capazes de perfurar pontos vitais, e os dedos dos pés lembram ventosas. É um dos poucos monstros chamados pelo nome pelos habitantes das Terras Proibidas, e seu conceito de criação buscava a sensação de um médico maluco."
+    "reproducao": "O que se conhece é o cortejo: o Rompopolo agita a língua como exibição tanto para ameaçar rivais quanto para atrair possíveis parceiros, o que indica comunicação visual importante na época de acasalamento. Fora isso, não há registros confiáveis sobre ovos, ninhos ou cuidado com filhotes. Hipótese: como é territorial até contra a própria espécie, os encontros para reprodução devem ser breves e precedidos de exibições claras, para que um parceiro não seja confundido com um invasor a ser expulso."
    }
   },
   {
-   "nome": "Rey Dau",
    "apelido": "O trovão dourado que a planície aprendeu a temer",
    "classe": "Wyvern voador",
    "jogos": [
     "mhwilds"
    ],
+   "nome": "Rey Dau",
    "resumo": "Enorme Wyvern voador coberto de carapaças douradas com espinhos e um par incomum de chifres horizontais que se dobram para a frente. Adaptado a tempestades violentas, seu corpo condutor absorve raios, armazena e amplifica a eletricidade, descarregando-a entre os chifres em disparos devastadores. Ao arrastar partes eletrificadas na areia, funde vidro de fulgurita sobre as escamas, formando uma armadura carregada. Reina como predador de topo das Planícies Zéfiras, sobretudo durante a Maré de Areia.",
    "secoes": {
-    "habitat": "Vive nas Planícies Zéfiras e aparece principalmente durante a Maré de Areia, o período de tempestades de areia e raios da região, embora raramente surja em outras condições. Seu ninho fica no Suspiro do Vento, área que o povo de Kunafa evita. Também pode aparecer na Cavidade Ferida. O corpo inteiro conduz eletricidade, o que lhe permite atrair e absorver os raios do ambiente para se carregar mais rápido, sem sofrer dano de descargas externas, armadilhas de choque ou enxames de Thunderbugs.",
-    "dieta": "Caça sobretudo durante a Maré de Areia e se alimenta de herbívoros como o Ceratonoth, que arrebata e leva para o ninho no Suspiro do Vento. Para comer, prende a presa com os pés traseiros e arranca pedaços de carne com as mandíbulas em forma de bico, comportamento parecido com o de Rathian e Rathalos. As fileiras concêntricas de dentes serrilhados e farpados ajudam a rasgar a carne. Hipótese: carregar a presa para o ninho reduz o risco de outros predadores roubarem a refeição.",
     "comportamento": "É extremamente territorial e ataca qualquer intruso assim que o avista. Em combate, combina varridas e cortes com as garras das asas, que funcionam como lâminas, com disparos carregados de eletricidade entre os chifres dobrados, ou estocadas seguidas de eletrocussão. Contra monstros maiores, tenta imobilizar o alvo com as asas antes de cravar as mandíbulas eletrificadas ou disparar à queima-roupa. Em repouso, bate as asas para soltar fragmentos de fulgurita presos entre as escamas das garras.",
-    "relacoes": "Como predador de topo das Planícies Zéfiras, sua simples presença impõe respeito: o som da armadura de fulgurita raspando durante os movimentos deixa todos os monstros da região em alerta. O povo de Kunafa o reverencia e teme como o Sino da Destruição, e evita seu território. Os sinos de gema da vila, ornamentos de vidro de fulgurita, imitam esse som para espantar monstros e proteger o povoado. Já foi visto em luta com o Guardian Arkveld, que o derrotou e drenou.",
-    "curiosidades": "É o maior Wyvern voador sem redução da capacidade de voo, superado em envergadura apenas pelo Bazelgeuse. Órgãos azuis brilhantes espalhados pelo corpo geram a carga elétrica, concentrados nas garras das asas, cauda, chifres e mandíbulas, com capacitores no pescoço que se projetam para fora no disparo mais forte. Depois de atirar, os chifres soltam vapor e ele os abre para esfriar. O nome mistura referências a rei, trovão, raio e luz em várias línguas."
+    "curiosidades": "É o maior Wyvern voador sem redução da capacidade de voo, superado em envergadura apenas pelo Bazelgeuse. Órgãos azuis brilhantes espalhados pelo corpo geram a carga elétrica, concentrados nas garras das asas, cauda, chifres e mandíbulas, com capacitores no pescoço que se projetam para fora no disparo mais forte. Depois de atirar, os chifres soltam vapor e ele os abre para esfriar. O nome mistura referências a rei, trovão, raio e luz em várias línguas.",
+    "dieta": "Caça sobretudo durante a Maré de Areia e se alimenta de herbívoros como o Ceratonoth, que arrebata e leva para o ninho no Suspiro do Vento. Para comer, prende a presa com os pés traseiros e arranca pedaços de carne com as mandíbulas em forma de bico, comportamento parecido com o de Rathian e Rathalos. As fileiras concêntricas de dentes serrilhados e farpados ajudam a rasgar a carne. Hipótese: carregar a presa para o ninho reduz o risco de outros predadores roubarem a refeição.",
+    "habitat": "Vive nas Planícies Zéfiras e aparece principalmente durante a Maré de Areia, o período de tempestades de areia e raios da região, embora raramente surja em outras condições. Seu ninho fica no Suspiro do Vento, área que o povo de Kunafa evita. Também pode aparecer na Cavidade Ferida. O corpo inteiro conduz eletricidade, o que lhe permite atrair e absorver os raios do ambiente para se carregar mais rápido, sem sofrer dano de descargas externas, armadilhas de choque ou enxames de Thunderbugs.",
+    "relacoes": "Como predador de topo das Planícies Zéfiras, sua simples presença impõe respeito: o som da armadura de fulgurita raspando durante os movimentos deixa todos os monstros da região em alerta. O povo de Kunafa o reverencia e teme como o Sino da Destruição, e evita seu território. Os sinos de gema da vila, ornamentos de vidro de fulgurita, imitam esse som para espantar monstros e proteger o povoado. Já foi visto em luta com o Guardian Arkveld, que o derrotou e drenou."
    }
   },
   {
-   "nome": "Hirabami",
    "apelido": "Tesouras roxas que nadam no vento gelado",
    "classe": "Leviatã",
    "jogos": [
     "mhwilds"
    ],
+   "nome": "Hirabami",
    "resumo": "Leviatã roxo de corpo longo e achatado, com nadadeiras roxas e verde-azuladas, que caça e viaja em trios pelos Escarpas Frígidas. Uma membrana elástica no pescoço se abre como capuz e captura as correntes de ar, permitindo levitar e nadar pelo céu como se fosse água. A cauda grande em forma de tesoura traz lâminas afiadíssimas dos dois lados, e ele cospe fluido congelante que solidifica ao contato, imobilizando a presa antes de se aproximar para o golpe.",
    "secoes": {
-    "habitat": "Habita os Escarpas Frígidas, onde nidifica em grupos ao longo das paredes rochosas, agarrando-se a paredes e tetos com escamas ou garras dianteiras enquanto dorme, pendurado como tecido. Indivíduos temperados também aparecem nas Ruínas de Wyveria, e a espécie pode surgir na Cavidade Ferida. A pele roxa flexível, parecida com pano, tem propriedades isolantes contra o frio. Mesmo em regiões sem vento forte, consegue pairar com relativa liberdade, e mantém voo estável até em clima extremo.",
-    "dieta": "Preda monstros menores, como o Rafma, que imobiliza enrolando a cauda ao redor do corpo da vítima antes de engoli-la inteira. Antes da aproximação, pode cuspir secreção congelante por um orifício tubular na base da boca; o fluido solidifica ao contato e prende a presa no lugar. As garras farpadas da ponta da cauda, em forma de ancinho, servem para segurar e cortar o alimento. Hipótese: caçar em trio permite cercar presas ágeis dos penhascos, que escapariam de um caçador solitário.",
     "comportamento": "É um caçador de bando, quase sempre em grupos de três, o que permite cercar a presa por várias direções. Se um membro do grupo morre ou fica gravemente ferido, os sobreviventes podem optar por recuar. No solo, desloca-se serpenteando e usa os membros pequenos só para apoio e agarre; o corpo extremamente flexível se contorce, dobra e enrola sem dificuldade. Nidifica em grupo e dorme pendurado em tetos e paredes, camuflado entre as próprias peles descartadas.",
-    "relacoes": "Disputa território com outros predadores dos Escarpas Frígidas, como o Blangonga, em confrontos em que ambos se ferem. Três Hirabami dormem sempre em uma área do Pico Rimechain durante caçadas ao Jin Dahaad, o governante da região; acordados, distraem e atacam o gigante antes de fugir. Hipótese: essa ousadia só aparece quando o grupo está completo e com rota de fuga pelo ar, pois um Hirabami sozinho não teria chance contra o predador de topo dos penhascos.",
-    "curiosidades": "Troca de pele periodicamente, deixando mudas que o povo da região colhe por suas propriedades curativas. As escamas são resistentes, porém pequenas e extremamente leves, o que ajuda a flutuar, e fáceis de processar. Diferente da maioria dos Leviatãs, seu sangue é verde. A mandíbula inferior se bifurca e se abre para fora ao abrir a boca, forrada de muitos dentes pequenos e rombudos. A cauda pode ser quebrada até cinco vezes, mais que qualquer parte de outro monstro."
+    "curiosidades": "Troca de pele periodicamente, deixando mudas que o povo da região colhe por suas propriedades curativas. As escamas são resistentes, porém pequenas e extremamente leves, o que ajuda a flutuar, e fáceis de processar. Diferente da maioria dos Leviatãs, seu sangue é verde. A mandíbula inferior se bifurca e se abre para fora ao abrir a boca, forrada de muitos dentes pequenos e rombudos. A cauda pode ser quebrada até cinco vezes, mais que qualquer parte de outro monstro.",
+    "dieta": "Preda monstros menores, como o Rafma, que imobiliza enrolando a cauda ao redor do corpo da vítima antes de engoli-la inteira. Antes da aproximação, pode cuspir secreção congelante por um orifício tubular na base da boca; o fluido solidifica ao contato e prende a presa no lugar. As garras farpadas da ponta da cauda, em forma de ancinho, servem para segurar e cortar o alimento. Hipótese: caçar em trio permite cercar presas ágeis dos penhascos, que escapariam de um caçador solitário.",
+    "habitat": "Habita os Escarpas Frígidas, onde nidifica em grupos ao longo das paredes rochosas, agarrando-se a paredes e tetos com escamas ou garras dianteiras enquanto dorme, pendurado como tecido. Indivíduos temperados também aparecem nas Ruínas de Wyveria, e a espécie pode surgir na Cavidade Ferida. A pele roxa flexível, parecida com pano, tem propriedades isolantes contra o frio. Mesmo em regiões sem vento forte, consegue pairar com relativa liberdade, e mantém voo estável até em clima extremo.",
+    "relacoes": "Disputa território com outros predadores dos Escarpas Frígidas, como o Blangonga, em confrontos em que ambos se ferem. Três Hirabami dormem sempre em uma área do Pico Rimechain durante caçadas ao Jin Dahaad, o governante da região; acordados, distraem e atacam o gigante antes de fugir. Hipótese: essa ousadia só aparece quando o grupo está completo e com rota de fuga pelo ar, pois um Hirabami sozinho não teria chance contra o predador de topo dos penhascos."
    }
   },
   {
-   "nome": "Ajarakan",
    "apelido": "O grande símio que veste metal derretido",
    "classe": "Fera de presas",
    "jogos": [
     "mhwilds"
    ],
+   "nome": "Ajarakan",
    "resumo": "Fera de presas de postura simiesca, coberta de escamas metálicas avermelhadas e carapaças retorcidas em forma de chamas nas costas, revestidas de metal derretido que ela mesma aplica sobre o corpo. Esfregando as carapaças, gera calor imenso a ponto de se incendiar, derreter o chão e levantar detritos explosivos. Ferocemente agressiva, domina oponentes com os braços poderosos. Vive na Bacia Oleídea, onde os moradores de Azuz a chamam de Grande Símio, e caça em grupos pequenos.",
    "secoes": {
-    "habitat": "Vive na Bacia Oleídea, ativo sobretudo durante a Nascente Ígnea, o período de inclemência local, entre estruturas metálicas antigas que escala e das quais se pendura com os braços fortes. Também aparece nas Ruínas de Wyveria e na Cavidade Ferida. Acredita-se que os óleos da bacia aderem ao corpo e reagem com as escamas, transformando-as na carapaça peculiar em forma de chamas. Hipótese: sem o óleo e o metal do ambiente, indivíduos criados fora da bacia talvez desenvolvessem carapaças bem diferentes.",
     "comportamento": "Ataca presas e intrusos assim que os avista. Ao engajar um alvo, bate a cauda contra a carapaça das costas como aviso e para se aquecer, antes de rugir e partir para o ataque. Já foi observado caçando em grupos de dois a três indivíduos, que cooperam para atacar e se defender. Esfregar o metal da carapaça contra si mesmo ou contra o chão gera fricção e calor capazes de derreter partes do solo e até balas; com fricção contínua, a casca amolece e brilha incandescente.",
-    "relacoes": "Disputa território com Rompopolo, Nu Udra e Arkveld. Contra o Rompopolo leva vantagem, agarrando-o com os dois braços num abraço escaldante. Já diante do Nu Udra, predador de topo da Bacia Oleídea, nem o grupo resolve: o cefalópode consegue segurar vários Ajarakan ao mesmo tempo com os tentáculos e vencê-los com facilidade. Hipótese: por isso o Ajarakan ocupa posição alta, mas não máxima, na hierarquia da bacia, e precisa do bando justamente contra rivais maiores.",
-    "curiosidades": "As escamas têm pontas afiadas que lembram pequenas chamas e resistem a arranhões até da pedra mais dura; a superfície áspera produz faíscas ao menor atrito. A medula óssea mantém temperatura alta, quase quente demais para segurar, e o tronco cerebral queima como se todo o calor do corpo estivesse concentrado nele. Raramente forma uma joia interna vermelha e brilhante, dita capaz de detonar rocha sólida. As mãos têm quatro dedos, incluindo polegar opositor, e almofadas brancas endurecidas para andar sobre os nós dos dedos."
+    "curiosidades": "As escamas têm pontas afiadas que lembram pequenas chamas e resistem a arranhões até da pedra mais dura; a superfície áspera produz faíscas ao menor atrito. A medula óssea mantém temperatura alta, quase quente demais para segurar, e o tronco cerebral queima como se todo o calor do corpo estivesse concentrado nele. Raramente forma uma joia interna vermelha e brilhante, dita capaz de detonar rocha sólida. As mãos têm quatro dedos, incluindo polegar opositor, e almofadas brancas endurecidas para andar sobre os nós dos dedos.",
+    "habitat": "Vive na Bacia Oleídea, ativo sobretudo durante a Nascente Ígnea, o período de inclemência local, entre estruturas metálicas antigas que escala e das quais se pendura com os braços fortes. Também aparece nas Ruínas de Wyveria e na Cavidade Ferida. Acredita-se que os óleos da bacia aderem ao corpo e reagem com as escamas, transformando-as na carapaça peculiar em forma de chamas. Hipótese: sem o óleo e o metal do ambiente, indivíduos criados fora da bacia talvez desenvolvessem carapaças bem diferentes.",
+    "relacoes": "Disputa território com Rompopolo, Nu Udra e Arkveld. Contra o Rompopolo leva vantagem, agarrando-o com os dois braços num abraço escaldante. Já diante do Nu Udra, predador de topo da Bacia Oleídea, nem o grupo resolve: o cefalópode consegue segurar vários Ajarakan ao mesmo tempo com os tentáculos e vencê-los com facilidade. Hipótese: por isso o Ajarakan ocupa posição alta, mas não máxima, na hierarquia da bacia, e precisa do bando justamente contra rivais maiores."
    }
   },
   {
-   "nome": "Nu Udra",
    "apelido": "a chama negra que dorme no óleo",
    "classe": "Cefalópode",
    "jogos": [
     "mhwilds"
    ],
+   "nome": "Nu Udra",
    "resumo": "Cefalópode gigante das cavernas profundas da Bacia Petrolífera, o Nu Udra vive coberto por uma secreção oleosa inflamável que mistura produção do próprio corpo e petróleo do ambiente. Quase cego após gerações no escuro, ele percebe o mundo por órgãos sensoriais luminosos nas pontas dos tentáculos. Quando enfurecido, ateia fogo na própria cobertura e vira uma massa flamejante, sem se queimar graças à pele resistente e a uma camada protetora.",
    "secoes": {
-    "habitat": "Seu território são os estratos mais baixos e quentes da Bacia Petrolífera, uma rede de cavernas, fendas e túneis estreitos por onde ele passa sem ser notado. O corpo mole e praticamente sem ossos, somado à pele elástica, permite espremer-se por passagens bem menores que ele. Para dormir, procura cavidades apertadas que bloqueiam quase todo o acesso à toca, deixando um tentáculo para fora como vigia. Raramente sai desse domínio subterrâneo.",
-    "dieta": "É um predador de topo que caça sobretudo durante a Primavera Ígnea, a inclemência da bacia. Ataca outros monstros grandes, prende a presa sob o corpo e arranca pedaços com o bico escondido entre os tentáculos menores. Também demonstra atração por fontes de calor e fogo, ficando mais agressivo perto delas. Hipótese: parte dessa atração pode estar ligada a aproveitar o calor como reforço, mas isso ainda não foi confirmado. Restos não digeridos e ossos aparecem nos resíduos que expele.",
     "comportamento": "Muito territorial, reage com agressividade a qualquer intruso e passou décadas sem ser avistado antes de ser redescoberto. Em repouso, costuma erguer vários tentáculos para sondar os arredores com os órgãos sensoriais azuis das pontas, já que a visão atrofiou. Na luta, usa os seis tentáculos grandes com grande destreza para agarrar, rasgar e se reposicionar, e pode queimar a presa à queima-roupa com chamas lançadas pelo sifão. Enfurecido, incendeia o próprio corpo.",
-    "reproducao": "Durante a Primavera Ígnea, forma sacos de ovos dentro do ninho. Os filhotes, chamados Nu Yaya, eclodem em massa à noite no período de fartura seguinte. Pequenos e vulneráveis, eles se escondem nas fendas das cavernas para fugir de predadores maiores, e aparecem por pouco tempo após o fim da inclemência. Pouquíssimos chegam à idade adulta, o que ajuda a explicar por que um Nu Udra maduro é tão raramente visto, mesmo dominando a bacia.",
+    "curiosidades": "É o primeiro cefalópode da série que não é classificado como dragão ancião. Tem oito tentáculos no total: seis grandes, para locomoção e ataque, e dois menores que escondem o bico como um lábio. Sob a cobertura de óleo, o corpo tem tons vibrantes de verde e azul, com amarelo nas pontas e faixas cinza-escuras. Como depende dos órgãos sensoriais dos tentáculos e não dos olhos, é imune a clarões de bombas de luz.",
+    "dieta": "É um predador de topo que caça sobretudo durante a Primavera Ígnea, a inclemência da bacia. Ataca outros monstros grandes, prende a presa sob o corpo e arranca pedaços com o bico escondido entre os tentáculos menores. Também demonstra atração por fontes de calor e fogo, ficando mais agressivo perto delas. Hipótese: parte dessa atração pode estar ligada a aproveitar o calor como reforço, mas isso ainda não foi confirmado. Restos não digeridos e ossos aparecem nos resíduos que expele.",
+    "habitat": "Seu território são os estratos mais baixos e quentes da Bacia Petrolífera, uma rede de cavernas, fendas e túneis estreitos por onde ele passa sem ser notado. O corpo mole e praticamente sem ossos, somado à pele elástica, permite espremer-se por passagens bem menores que ele. Para dormir, procura cavidades apertadas que bloqueiam quase todo o acesso à toca, deixando um tentáculo para fora como vigia. Raramente sai desse domínio subterrâneo.",
     "relacoes": "Ocupa o topo da cadeia alimentar da Bacia Petrolífera e é forte o bastante para subjugar monstros poderosos como o Ajarakan, com quem disputa território e pode segurar até três indivíduos de uma vez com os tentáculos. Para o povo de Azuz, ele ficou conhecido como a Chama Negra depois de um incidente antigo envolvendo a Forja Eterna durante uma Primavera Ígnea. A história virou lenda geracional, e o nome e a natureza verdadeiros da criatura quase se perderam.",
-    "curiosidades": "É o primeiro cefalópode da série que não é classificado como dragão ancião. Tem oito tentáculos no total: seis grandes, para locomoção e ataque, e dois menores que escondem o bico como um lábio. Sob a cobertura de óleo, o corpo tem tons vibrantes de verde e azul, com amarelo nas pontas e faixas cinza-escuras. Como depende dos órgãos sensoriais dos tentáculos e não dos olhos, é imune a clarões de bombas de luz."
+    "reproducao": "Durante a Primavera Ígnea, forma sacos de ovos dentro do ninho. Os filhotes, chamados Nu Yaya, eclodem em massa à noite no período de fartura seguinte. Pequenos e vulneráveis, eles se escondem nas fendas das cavernas para fugir de predadores maiores, e aparecem por pouco tempo após o fim da inclemência. Pouquíssimos chegam à idade adulta, o que ajuda a explicar por que um Nu Udra maduro é tão raramente visto, mesmo dominando a bacia."
    }
   },
   {
-   "nome": "Arkveld",
    "apelido": "o espectro branco de volta da extinção",
    "classe": "Wyvern voador",
    "jogos": [
     "mhwilds"
    ],
+   "nome": "Arkveld",
    "resumo": "Wyvern voador dado como extinto por muito tempo, o Arkveld voltou às Terras Proibidas a partir de ovos postos pelo Arkveld Guardião antes de morrer. De escamas prateadas, chifres curvos e asas peludas, ele traz nas patas dianteiras estruturas em forma de corrente que se abrem em chicotes laminados. Com elas, drena energia elemental do ambiente e de outros monstros, usando-a como alimento ou convertendo-a em elemento dragão explosivo.",
    "secoes": {
-    "habitat": "É um andarilho sem território fixo: pode aparecer em praticamente qualquer ambiente das Terras Proibidas, das Planícies Zéfiras e da Floresta Escarlate às Ruínas de Wyveria, aos Escarpas Frígidas e à Bacia Petrolífera. Não tem local certo para dormir e frequentemente invade o ninho de outros monstros para descansar. Essa mobilidade, somada à fome por energia, faz dele uma presença imprevisível, capaz de surgir onde houver presas elementais fortes para drenar.",
-    "dieta": "Embora consiga comer normalmente, ele se alimenta de um jeito incomum: absorve energia elemental diretamente do ambiente ou das presas pelas correntes das patas. Ao drenar um monstro, também pode absorver certas propriedades dele, o que pode alterar seu comportamento. Foi assim que um indivíduo, ao se alimentar de presas contaminadas pela energia com vírus da Fúria vinda da Tocha Dracônica doente, ficou violento e passou a matar sem critério, precisando ser abatido.",
     "comportamento": "Agressivo com caçadores e monstros, costuma atacar ao avistar um alvo, sobretudo se ele carregar energia elemental. Uma tática comum é derrubar a presa com um golpe pesado das correntes e depois constrangê-la e drená-la. Gravita para alvos poderosos e, com a força e a destreza das lâminas-corrente, consegue destronar predadores de topo locais e dominar o ecossistema onde se instala. Também é visto cuidando das próprias correntes, limpando-as com a boca ou as garras.",
-    "reproducao": "Põe ovos de casca branca e escamosa, com membrana interna lilás que absorve energia elemental do ambiente para nutrir o filhote em crescimento. Com o tempo, a casca fica mais frágil até o recém-nascido conseguir rompê-la. A primeira geração atual nasceu por partenogênese, pois o Arkveld Guardião pôs ovos sem fecundação. Hipótese: ainda não se sabe se os descendentes herdaram essa capacidade, nem se ela era própria da espécie original extinta.",
+    "curiosidades": "As lâminas-corrente são formadas por carapaças rochosas chamadas cascas-calo sobre tendões flexíveis que brilham em roxo pálido ao absorver ou emitir energia. Enfurecido e carregado, ele separa cada corrente em duas, totalizando quatro chicotes com energia de dragão explosiva, mas o excesso pode sobrecarregar os órgãos e feri-lo. A protuberância nas placas do dorso às vezes atrai raios durante a Maré de Areia nas Planícies Zéfiras. Registros antigos citam espécie parecida, sem absorção elemental.",
+    "dieta": "Embora consiga comer normalmente, ele se alimenta de um jeito incomum: absorve energia elemental diretamente do ambiente ou das presas pelas correntes das patas. Ao drenar um monstro, também pode absorver certas propriedades dele, o que pode alterar seu comportamento. Foi assim que um indivíduo, ao se alimentar de presas contaminadas pela energia com vírus da Fúria vinda da Tocha Dracônica doente, ficou violento e passou a matar sem critério, precisando ser abatido.",
+    "habitat": "É um andarilho sem território fixo: pode aparecer em praticamente qualquer ambiente das Terras Proibidas, das Planícies Zéfiras e da Floresta Escarlate às Ruínas de Wyveria, aos Escarpas Frígidas e à Bacia Petrolífera. Não tem local certo para dormir e frequentemente invade o ninho de outros monstros para descansar. Essa mobilidade, somada à fome por energia, faz dele uma presença imprevisível, capaz de surgir onde houver presas elementais fortes para drenar.",
     "relacoes": "Sua volta mexe com todos os ecossistemas que visita, pois ele desloca predadores de topo e caça inclusive guardiões adormecidos, rompendo os casulos deles nas Ruínas de Wyveria para devorá-los. Para os povos das Terras Proibidas, ficou conhecido como o Espectro Branco, nome ligado à destruição da vila de Nata pelo Arkveld Guardião. A Guilda monitora de perto a espécie reintroduzida, temendo os efeitos de um predador tão voraz sobre o equilíbrio regional.",
-    "curiosidades": "As lâminas-corrente são formadas por carapaças rochosas chamadas cascas-calo sobre tendões flexíveis que brilham em roxo pálido ao absorver ou emitir energia. Enfurecido e carregado, ele separa cada corrente em duas, totalizando quatro chicotes com energia de dragão explosiva, mas o excesso pode sobrecarregar os órgãos e feri-lo. A protuberância nas placas do dorso às vezes atrai raios durante a Maré de Areia nas Planícies Zéfiras. Registros antigos citam espécie parecida, sem absorção elemental."
+    "reproducao": "Põe ovos de casca branca e escamosa, com membrana interna lilás que absorve energia elemental do ambiente para nutrir o filhote em crescimento. Com o tempo, a casca fica mais frágil até o recém-nascido conseguir rompê-la. A primeira geração atual nasceu por partenogênese, pois o Arkveld Guardião pôs ovos sem fecundação. Hipótese: ainda não se sabe se os descendentes herdaram essa capacidade, nem se ela era própria da espécie original extinta."
    },
    "variantes": [
     "Guardian Arkveld"
    ]
   },
   {
-   "nome": "Jin Dahaad",
    "apelido": "o senhor congelado do pico",
    "classe": "Leviatã",
    "jogos": [
     "mhwilds"
    ],
+   "nome": "Jin Dahaad",
    "resumo": "Leviatã colossal e serpentino, de cerca de quarenta e cinco metros, o Jin Dahaad reina sobre os Escarpas Frígidas a partir do Pico da Cadeia Gélida. Placas metálicas acobreadas pelo corpo funcionam como dissipadores: absorvem calor dos arredores e o liberam pelo dorso, derrubando a temperatura ao redor. Assim ele expele névoa supergelada, congela o ambiente num instante e escala paredes prendendo os membros congelados à superfície, apesar do tamanho imenso.",
    "secoes": {
-    "habitat": "Vive exclusivamente nas montanhas geladas dos Escarpas Frígidas e do Pico da Cadeia Gélida, que domina de cima. Passa a maior parte do tempo empoleirado em encostas íngremes e desce aos penhascos durante os Ventos Gélidos, a inclemência da região. O corpo serpentino se enrosca no terreno e nas estruturas, e o congelamento dos membros funciona como aderência para subir paredes e rochas flutuantes. Um indivíduo agitado já congelou até a via subterrânea sob a Bacia Petrolífera.",
     "comportamento": "Altamente territorial, persegue sem descanso quem entra no seu domínio assim que detecta o intruso. Nem ferimentos graves o fazem desistir, e quem danifica suas placas de gelo atrai ainda mais a sua ira. Ao encarar um alvo, oscila e chacoalha as placas da cabeça e do dorso num gesto de intimidação. Se o oponente resistir por tempo suficiente, ele recua de volta ao Pico da Cadeia Gélida, em vez de prolongar o confronto nos penhascos.",
-    "relacoes": "É o predador de topo dos Escarpas Frígidas, sem competidores ou predadores naturais conhecidos na região, e impõe seu domínio aos demais habitantes, como os Hirabami que invadam seu território. Sua simples presença altera o clima local: a atividade intensa das placas pode congelar uma área inteira, e o episódio da via congelada sob a bacia vizinha causou queda de temperatura e um período de escassez prolongado nas terras ao redor, afetando monstros e pessoas.",
-    "curiosidades": "Nunca foi observado se alimentando ou predando de fato, apesar do título de predador de topo; por isso sua dieta segue desconhecida. As placas metálicas continuam resfriando os arredores mesmo depois de separadas do corpo, e brilham incandescentes com o calor acumulado, sem derreter. Ele tem oito olhos no total, dois principais cercados por três menores cada, quase escondidos pelas placas da cabeça. A mandíbula se abre em três partes, dobrando-se para fora ao escancarar a boca."
+    "curiosidades": "Nunca foi observado se alimentando ou predando de fato, apesar do título de predador de topo; por isso sua dieta segue desconhecida. As placas metálicas continuam resfriando os arredores mesmo depois de separadas do corpo, e brilham incandescentes com o calor acumulado, sem derreter. Ele tem oito olhos no total, dois principais cercados por três menores cada, quase escondidos pelas placas da cabeça. A mandíbula se abre em três partes, dobrando-se para fora ao escancarar a boca.",
+    "habitat": "Vive exclusivamente nas montanhas geladas dos Escarpas Frígidas e do Pico da Cadeia Gélida, que domina de cima. Passa a maior parte do tempo empoleirado em encostas íngremes e desce aos penhascos durante os Ventos Gélidos, a inclemência da região. O corpo serpentino se enrosca no terreno e nas estruturas, e o congelamento dos membros funciona como aderência para subir paredes e rochas flutuantes. Um indivíduo agitado já congelou até a via subterrânea sob a Bacia Petrolífera.",
+    "relacoes": "É o predador de topo dos Escarpas Frígidas, sem competidores ou predadores naturais conhecidos na região, e impõe seu domínio aos demais habitantes, como os Hirabami que invadam seu território. Sua simples presença altera o clima local: a atividade intensa das placas pode congelar uma área inteira, e o episódio da via congelada sob a bacia vizinha causou queda de temperatura e um período de escassez prolongado nas terras ao redor, afetando monstros e pessoas."
    }
   },
   {
-   "nome": "Xu Wu",
    "apelido": "o assassino perfurante das ruínas",
    "classe": "Cefalópode",
    "jogos": [
     "mhwilds"
    ],
+   "nome": "Xu Wu",
    "resumo": "Cefalópode negro e esguio das Ruínas de Wyveria, o Xu Wu é um predador cego que caça pelo olfato e pela audição apurados. Seis tentáculos finos e musculosos secretam um muco dourado que endurece no ar e vira lâminas, lanças e ganchos de cristal. Sob o corpo esconde-se uma boca enorme e azul, cheia de dentes, capaz de devorar presas bem grandes. É conhecido sobretudo por predar os monstros guardiões das ruínas.",
    "secoes": {
-    "habitat": "Habita as profundezas das Ruínas de Wyveria, no vasto sistema de cavernas sob as construções antigas, saindo à superfície só ocasionalmente. O corpo mole e sem ossos permite passar por fendas minúsculas, enterrar-se no chão e reposicionar-se rápido, inclusive emergindo do teto da própria toca. Essa mobilidade em espaços apertados é central para o seu modo de caçar, pois ele surge onde presas maiores e menos ágeis não conseguem acompanhá-lo nem fugir com facilidade.",
-    "dieta": "Sua presa característica são os monstros guardiões, os construtos de Wyveria, dos quais ele é o predador natural conhecido. É atraído pelos guardiões, pelos casulos deles e até por coisas que os imitem, mas também tenta predar qualquer outra criatura que entre nas ruínas, inclusive humanos. Depois de derrubar a vítima com os tentáculos, avança para devorá-la com a boca inferior, podendo engolir presas inteiras e bem maiores do que seu porte sugere à primeira vista.",
     "comportamento": "Predador de topo e assassino silencioso, aposta em emboscadas: usa as fendas e a agilidade para pegar a presa desprevenida e matar sem fazer barulho. Mesmo em combate direto, domina os guardiões, pois a pele repele bem os ataques deles e os tentáculos os derrubam antes da mordida final. Fica mais ativo durante o Despertar do Wyvern, a inclemência das ruínas, quando mais guardiões despertam. Em repouso, forma lâminas nos braços e as aponta ao redor, sondando o ambiente.",
-    "reproducao": "Põe conjuntos de sacos de ovos no teto da toca, que eclodem em massa gerando os filhotes chamados Xu Yo. Recém-nascidos são esféricos, com tentáculos pouco desenvolvidos, sem olhos nem boca visíveis e corpo brilhante esverdeado. Depois de eclodir, os Xu Yo se movem em grupos desorganizados com os irmãos nascidos ao mesmo tempo e, na primeira fase da vida, sustentam-se dos nutrientes vindos do próprio ovo, antes de passarem a caçar por conta própria nas ruínas.",
+    "curiosidades": "Não tem olhos, compensando com olfato e audição muito desenvolvidos, e por isso é imune a clarões. O muco dourado forma um material cristalino chamado córneo, cuja dureza aumenta com a pureza da secreção; com ele cria pontas de lança, lâminas largas, aglomerados que lança como estilhaços e ganchos para se arrastar. A cabeça grande, em forma de cogumelo, traz um falso rosto acinzentado, enquanto a boca verdadeira fica escondida embaixo do corpo.",
+    "dieta": "Sua presa característica são os monstros guardiões, os construtos de Wyveria, dos quais ele é o predador natural conhecido. É atraído pelos guardiões, pelos casulos deles e até por coisas que os imitem, mas também tenta predar qualquer outra criatura que entre nas ruínas, inclusive humanos. Depois de derrubar a vítima com os tentáculos, avança para devorá-la com a boca inferior, podendo engolir presas inteiras e bem maiores do que seu porte sugere à primeira vista.",
+    "habitat": "Habita as profundezas das Ruínas de Wyveria, no vasto sistema de cavernas sob as construções antigas, saindo à superfície só ocasionalmente. O corpo mole e sem ossos permite passar por fendas minúsculas, enterrar-se no chão e reposicionar-se rápido, inclusive emergindo do teto da própria toca. Essa mobilidade em espaços apertados é central para o seu modo de caçar, pois ele surge onde presas maiores e menos ágeis não conseguem acompanhá-lo nem fugir com facilidade.",
     "relacoes": "Ocupa o topo da cadeia alimentar de Wyveria justamente por caçar os guardiões, algo que nenhum outro monstro natural faz de forma regular, o que gera conflitos frequentes entre eles. Consegue derrubar guardiões como Doshaguma, Anjanath Fulgur e Rathalos antes mesmo de um confronto formal, tentando devorá-los; o Guardião Odogaron Ébano é exceção conhecida, com disputa territorial propriamente dita. Hipótese: ao controlar os guardiões, ele pode influenciar o equilíbrio das ruínas, mas isso não foi confirmado.",
-    "curiosidades": "Não tem olhos, compensando com olfato e audição muito desenvolvidos, e por isso é imune a clarões. O muco dourado forma um material cristalino chamado córneo, cuja dureza aumenta com a pureza da secreção; com ele cria pontas de lança, lâminas largas, aglomerados que lança como estilhaços e ganchos para se arrastar. A cabeça grande, em forma de cogumelo, traz um falso rosto acinzentado, enquanto a boca verdadeira fica escondida embaixo do corpo."
+    "reproducao": "Põe conjuntos de sacos de ovos no teto da toca, que eclodem em massa gerando os filhotes chamados Xu Yo. Recém-nascidos são esféricos, com tentáculos pouco desenvolvidos, sem olhos nem boca visíveis e corpo brilhante esverdeado. Depois de eclodir, os Xu Yo se movem em grupos desorganizados com os irmãos nascidos ao mesmo tempo e, na primeira fase da vida, sustentam-se dos nutrientes vindos do próprio ovo, antes de passarem a caçar por conta própria nas ruínas."
    }
   },
   {
-   "nome": "Zoh Shia",
    "apelido": "o salvador branco que destruiu Wyveria",
    "classe": "Construto (guardião artificial)",
    "jogos": [
     "mhwilds"
    ],
+   "nome": "Zoh Shia",
    "resumo": "O Zoh Shia não é um animal natural: é um construto, o mais poderoso dos guardiões criados pela antiga civilização de Wyveria como arma e salvador contra uma ameaça desconhecida. De corpo enorme com dois braços-asas gigantes, vive envolto numa armadura de Wylk cristalizado que o protege e armazena energia. Em vez de salvar Wyveria, ele causou a queda da civilização e depois dormiu por milênios absorvendo a energia da Tocha Dracônica.",
    "secoes": {
-    "habitat": "Não tem habitat natural, pois foi criado artificialmente. Depois da destruição de Wyveria, foi selado e passou a residir no Santuário da Tocha Dracônica, nas Ruínas de Wyveria, onde dormiu num casulo cristalizado junto à Tocha. Ali permaneceu absorvendo energia em silêncio por um tempo imenso, até ser redescoberto ainda em hibernação. É nesse santuário, colado à fonte de Wylk, que ele pode ser encontrado e para onde seus fragmentos tendem a se regenerar.",
-    "dieta": "Como guardião artificial, não precisa comer nem caçar: sustenta-se apenas de Leite de Wyvern, o Wylk, absorvendo a energia da Tocha Dracônica, fonte dessa substância. Não há dieta natural, presa ou comportamento alimentar de animal; o que parece alimentação é acúmulo de energia, que a armadura cristalina armazena e depois descarrega em explosões. Hipótese: especula-se que essa absorção prolongada servia a alguma metamorfose ou fortalecimento, mas o motivo exato permanece desconhecido.",
     "comportamento": "Pouco se sabe do comportamento original, dado o tempo decorrido entre seu despertar antigo e a redescoberta. Sabe-se que devastou a capital de Wyveria, entrou em sono profundo e reagiu com violência ao ser despertado de repente. Em batalha, conforme a armadura branca se quebra, revela a forma verdadeira negra e deformada, ficando mais agressivo e destrutivo, com fogo e raios vermelhos. Hipótese: há relatos de conflito interno entre a natureza guardiã e impulsos destrutivos, sem confirmação.",
-    "reproducao": "Não se reproduz como um animal e, como guardião, nem precisaria fazê-lo. Ainda assim, por mecanismo desconhecido, consegue se multiplicar por fragmentação: cada fragmento separado pode, com energia e tempo suficientes, crescer até virar um novo Zoh Shia, mesmo a partir de uma parte minúscula. Os fragmentos crescem como líquido negro dentro de casulos floridos, e o primeiro a emergir quebra e absorve os demais. Por isso, mesmo abatido, ele volta e precisa ser monitorado.",
+    "curiosidades": "Sob a casca branca e florida de Wylk cristalizado esconde-se uma massa negra e cerosa, cheia de chifres malformados, capaz de se remodelar livremente e regenerar a armadura. Os cristais continuam crescendo mesmo depois de arrancados do corpo, e a casca ao mesmo tempo o protege e o constrange. Dentro dele há uma gema inorgânica elaborada, com algo se mexendo no interior. Ao se reformar após a morte, retorna mais forte do que antes.",
+    "dieta": "Como guardião artificial, não precisa comer nem caçar: sustenta-se apenas de Leite de Wyvern, o Wylk, absorvendo a energia da Tocha Dracônica, fonte dessa substância. Não há dieta natural, presa ou comportamento alimentar de animal; o que parece alimentação é acúmulo de energia, que a armadura cristalina armazena e depois descarrega em explosões. Hipótese: especula-se que essa absorção prolongada servia a alguma metamorfose ou fortalecimento, mas o motivo exato permanece desconhecido.",
+    "habitat": "Não tem habitat natural, pois foi criado artificialmente. Depois da destruição de Wyveria, foi selado e passou a residir no Santuário da Tocha Dracônica, nas Ruínas de Wyveria, onde dormiu num casulo cristalizado junto à Tocha. Ali permaneceu absorvendo energia em silêncio por um tempo imenso, até ser redescoberto ainda em hibernação. É nesse santuário, colado à fonte de Wylk, que ele pode ser encontrado e para onde seus fragmentos tendem a se regenerar.",
     "relacoes": "Foi a última linha de defesa de Wyveria, chamado de o Salvador, mas tornou-se a causa da extinção da civilização que deveria proteger, e seus criadores sobreviventes o selaram. Diferente dos outros guardiões, não foi baseado numa espécie original específica; sua criação envolveu células de monstro muito singulares. Ao se alimentar da Tocha, influenciou os fenômenos climáticos das Terras Proibidas, as inclemências, aos quais muitas espécies acabaram se adaptando ao longo das eras seguintes.",
-    "curiosidades": "Sob a casca branca e florida de Wylk cristalizado esconde-se uma massa negra e cerosa, cheia de chifres malformados, capaz de se remodelar livremente e regenerar a armadura. Os cristais continuam crescendo mesmo depois de arrancados do corpo, e a casca ao mesmo tempo o protege e o constrange. Dentro dele há uma gema inorgânica elaborada, com algo se mexendo no interior. Ao se reformar após a morte, retorna mais forte do que antes."
+    "reproducao": "Não se reproduz como um animal e, como guardião, nem precisaria fazê-lo. Ainda assim, por mecanismo desconhecido, consegue se multiplicar por fragmentação: cada fragmento separado pode, com energia e tempo suficientes, crescer até virar um novo Zoh Shia, mesmo a partir de uma parte minúscula. Os fragmentos crescem como líquido negro dentro de casulos floridos, e o primeiro a emergir quebra e absorve os demais. Por isso, mesmo abatido, ele volta e precisa ser monitorado."
    }
   },
   {
@@ -4586,6 +4587,248 @@
     "curiosidades": "É o segundo monstro de Final Fantasy XIV em Monster Hunter, depois do Behemoth, e o primeiro monstro totalmente mecânico enfrentado na série. Mede cerca de 11,82 m de comprimento. Os parafusos do corpo teriam precisão impossível de replicar, e o núcleo interno continua pulsando com calor mesmo depois de removido. Diz-se que as lentes do visor permitiriam enxergar outra dimensão. Ao ser derrotado, ele alerta que novas anomalias do espaço-tempo podem fazê-lo retornar. Não há fonte sobre dieta, fonte de energia ou reprodução dele — por isso essas seções não aparecem aqui.",
     "habitat": "Não é nativo das Terras Proibidas: chegou atravessando uma fenda dimensional e foi encontrado em Rimechain Peak. É um invasor de outro mundo, sem nicho ecológico natural aqui — a relação dele com as espécies locais é estudar, escanear, copiar e subjugar.",
     "relacoes": "Vem de Eorzea, em outro mundo, ligado à sociedade extinta dos Omicrons: uma entidade digital que controla o Omega Frame, a arma mais refinada e forte deles. Hipótese: as fontes tratam a ligação com os Omicrons com cautela, como presumida. Ele domina fendas do espaço-tempo e viaja entre dimensões. Ao matar e escanear uma Nerscylla, criou um clone digital dela com habilidades aprimoradas; ao escanear o Jin Dahaad, replicou o vapor super-resfriado dele. Fabrica também os Omega Micros, cópias menores de si que perseguem alvos, explodem e coletam dados sob seu comando — alguns brilham em azul e, ao serem destruídos, geram um escudo capaz de deter a maioria dos ataques do próprio Omega."
+   }
+  },
+  {
+   "apelido": "O wyvern feroz de cauda em lâmina",
+   "classe": "Wyvern Brutamontes",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Abiorugu",
+   "resumo": "Wyvern bípede verde-pantanoso, com placas dorsais trapezoidais e uma cauda laranja em forma de lâmina cheia de espinhos. É voraz e muito agressivo: ruge forte, cospe fogo e saliva corrosiva, e suas placas avermelham quando ele se enfurece. Apesar da fome comparável à de um Deviljho, já foi visto caçando em dupla, em cooperação com outro da mesma espécie.",
+   "secoes": {
+    "comportamento": "É um predador notoriamente agressivo, que caça principalmente durante o dia e persegue sem parar quem o provoca. Não há relatos de canibalismo entre eles; em certas épocas, dois indivíduos trabalham juntos. Suas placas dorsais ajudam a regular a temperatura do corpo, absorvendo e liberando calor.",
+    "curiosidades": "Quando enfurecido, o sangue enche as placas das costas e elas ficam laranja-escuras ou vermelhas, aumentando sua força, mas deixando partes do corpo, como as pernas, mais vulneráveis. A cauda óssea pode cortar presas e ainda arremessar espinhos a distância.",
+    "dieta": "Hipótese: fica alto na cadeia alimentar e caça herbívoros como Aptonoth, Mosswine e Popo, além de presas como Bulldrome e até predadores menores, como Velocidrome. Na prática, ataca e come quase tudo o que consegue abater, com saliva muito ácida que ajuda a digerir a presa.",
+    "habitat": "Aparece em florestas, selvas e pântanos, e também em montanhas nevadas, o que mostra grande tolerância a climas diferentes. Hipótese: seria uma espécie invasora vinda do Novo Mundo que migrou para o Velho Mundo, espalhando-se por vários ambientes em busca de comida.",
+    "relacoes": "Seu parente mais citado é o Giaorugu, espécie da qual teria se originado segundo a página de ecologia da Fandom. Hipótese: essa origem e o parentesco próximo com o Deviljho, usado como comparação pelo apetite, ainda carecem de confirmação oficial clara."
+   },
+   "variantes": [
+    "Giaorugu"
+   ]
+  },
+  {
+   "apelido": "O escorpião de cristal da cauda",
+   "classe": "Carapaçon",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Akura Vashimu",
+   "resumo": "Carapaçon em forma de escorpião, de carapaça escura coberta por cristais azul-arroxeados nas garras, nas costas e, sobretudo, na ponta da cauda, onde forma um grande geodo. Esconde-se enterrado deixando só o cristal exposto, como isca brilhante. Seu fluido corporal cristaliza ao contato com o ar e serve para reparar a própria carapaça e para atacar.",
+   "secoes": {
+    "comportamento": "É sobretudo noturno, preferindo o frescor da noite ao calor do dia. Enterra-se na areia e deixa só a ponta da cauda visível; o brilho azul-arroxeado atrai a presa, que é atingida pela cauda, agarrada pelas pinças ou banhada pelo jato cristalino sob pressão. Se provocado, defende-se com ataques rápidos e brutais.",
+    "curiosidades": "O padrão de ataque muda conforme a cor do sangue — cinza, verde, azul ou vermelho. Ele pode comer a própria cauda para recuperar fôlego e impedir que caçadores a aproveitem, e os cristais separados do corpo crescem até explodir.",
+    "dieta": "A dieta é em grande parte desconhecida, mas sabe-se que ele embosca Genprey, provavelmente para se alimentar. Hipótese: também abateria com facilidade Apceros, Remobra, Aptonoth e até Gendrome, usando garras e a cauda como maça.",
+    "habitat": "É encontrado em desertos e pântanos, vivendo em cavernas onde pode formar populações grandes. Hipótese: sua área iria de florestas boreais do extremo norte até deserto, Moonlands e pântano, graças ao ajuste do fluido corporal a cada ambiente.",
+    "relacoes": "Seu único parente conhecido é o Akura Jebia, sua subespécie. Hipótese: o único predador conhecido seria o Odibatorasu, já visto matando e devorando adultos com facilidade.",
+    "reproducao": "Reúne-se no deserto para se reproduzir, o que provoca explosões populacionais periódicas na região. Fora esse ajuntamento, pouco se sabe sobre corte, ovos ou cuidado com os filhotes."
+   },
+   "variantes": [
+    "Akura Jebia"
+   ]
+  },
+  {
+   "apelido": "O escorpião de cristal cinzento",
+   "base": "Akura Vashimu",
+   "classe": "Carapaçon",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Akura Jebia",
+   "resumo": "Subespécie do Akura Vashimu, também em forma de escorpião, mas coberta por cristais brancos, azuis e pálidos, com um chifre característico no rosto que a espécie base não tem. É mais forte, mais rápida e mais feroz que o Vashimu. Como ele, caça enterrada, usando os cristais expostos como isca para atrair a presa até o alcance das garras e da cauda cristalina.",
+   "secoes": {
+    "comportamento": "O comportamento geral é parecido com o do Vashimu — emboscada enterrado, com os cristais como isca —, mas ele é bem mais agressivo e feroz. Pode arremessar cristais afiados como projéteis explosivos e saltar girando a cauda em 360 graus, cobrindo uma área enorme.",
+    "curiosidades": "Se a cauda é cortada, em vez de fugir ele faz crescer cristais vermelhos de sangue no toco para fechar o ferimento. Esses espinhos ensanguentados podem ser lançados em onda como projéteis explosivos.",
+    "habitat": "Ao contrário do Akura Vashimu, prefere lugares úmidos: é comum em cavernas de pântano e no Lago Esther, embora também possa aparecer em desertos. Os registros são raros, em parte porque a população é pequena."
+   }
+  },
+  {
+   "apelido": "O imperador do Mar Polar",
+   "classe": "Wyvern Voador",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Anorupatisu",
+   "resumo": "Wyvern voador azul de barriga branca, com barbatanas no dorso e na cauda, olhos vermelhos e um longo chifre farpado no focinho, parecido com o de um tubarão-serra. Move-se com liberdade na terra, no mar e no céu, furando o gelo com o chifre. Seu corpo quente solta vapor que congela no ar frio, virando névoa e chuva de fragmentos de gelo afiados ao redor dele.",
+   "secoes": {
+    "comportamento": "É feroz e ataca qualquer criatura que vê, inclusive outros da própria espécie — as cicatrizes no corpo denunciam essas brigas. Perfura o gelo em velocidade e irrompe de surpresa, rasgando a presa com o chifre serrilhado. Em perigo mortal, passa a emitir energia dracônica junto aos ataques de gelo.",
+    "curiosidades": "Expele vapor congelante que forma projéteis de gelo afiados e também cospe água pressurizada. Perto da morte, uma aura de elemento Dragão envolve seu corpo e reforça quase todos os seus ataques.",
+    "dieta": "É voraz e caça sem parar para manter a temperatura corporal alta no frio extremo. As fontes não listam presas específicas da dieta; o que se sabe é que ataca praticamente qualquer ser vivo que encontra.",
+    "habitat": "É encontrado exclusivamente no Mar Polar, ambiente de gelo e água gelada onde caça por cima, por baixo e através do gelo. Nenhum outro habitat foi registrado para a espécie.",
+    "relacoes": "É considerado o predador de topo do Mar Polar, capaz de enfrentar monstros maiores atacando de cima e de baixo; já foi visto lutando contra um Pokaradon. Apesar de ser Wyvern Voador, lembra Wyverns Piscinos como o Plesioth."
+   }
+  },
+  {
+   "apelido": "O wyvern piscino de prata",
+   "classe": "Wyvern Piscino",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Aruganosu",
+   "resumo": "Wyvern piscino parente do Lavasioth, coberto de escamas prateadas brilhantes e envolto numa névoa constante de poeira de prata, sem a armadura típica dos parentes. Em vez de lava, usa gelo: arremessa blocos congelados com líquido paralisante e cria redemoinhos gelados. Vive em rivalidade permanente com seu primo dourado, o Goruganosu, com quem divide a Torre.",
+   "secoes": {
+    "comportamento": "É extremamente territorial e vive em luta constante com o Goruganosu, com dano colateral ao redor. Se algo interrompe a briga, os dois deixam a rivalidade de lado e se unem contra o intruso, combinando gelo e eletricidade em redemoinhos maiores. Um ainda reanima o outro caído para a luta continuar.",
+    "curiosidades": "Junto com o Goruganosu, é dos poucos Wyverns Piscinos capazes de escavar solo sólido, saltando da pedra como um golfinho sai da água. Suas escamas são ditas frias como gelo e refletem a luz; o nome vem de argentum, prata em latim.",
+    "habitat": "Só foi visto na Torre, onde escava com facilidade os pisos de pedra sólida. Nunca foi registrado em outro ambiente, nem sem um Goruganosu por perto, o que torna sua distribuição conhecida bem restrita.",
+    "relacoes": "Seus parentes mais próximos são o Goruganosu dourado e o Lavasioth vulcânico, de quem já foi tratado como variação suprema antes de ser reconhecido como monstro separado. Hipótese: ainda não se sabe se Aruganosu e Goruganosu são a mesma espécie ou duas espécies distintas."
+   }
+  },
+  {
+   "apelido": "O leviatã que bebe sangue",
+   "classe": "Leviatã",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Baruragaru",
+   "resumo": "Leviatã invasor de corpo longo e pele viscosa, cinzenta com listras azuladas e nadadeiras vermelhas na cabeça e nas costas. Da boca cheia de dentes sai uma língua vermelha enorme, terminada em farpas, feita para perfurar a presa e sugar seus fluidos. O sangue drenado fica guardado em bolsas ao longo do pescoço e pode virar arma contra inimigos. É o retrato de um predador que rouba até as armas da presa.",
+   "secoes": {
+    "comportamento": "É agressivo e predatório: ataca o que enxerga como presa ou ameaça. Usa a língua como chicote para cortar e fisgar de longe, escava com as patas dianteiras fortes e também cospe água. Quando guarda fluido, pode expeli-lo pela língua ou pela cauda, transformando a refeição em defesa.",
+    "curiosidades": "As linhas em forma de fenda na cabeça, no pescoço e na cauda são as bolsas onde o fluido fica armazenado. Foi o monstro de destaque de Monster Hunter Frontier G3 e o primeiro do Frontier com ataque de imobilizar a vítima enquanto drena. O nome oficial em inglês, Barlagual, só foi definido depois, em TEPPEN.",
+    "dieta": "Alimenta-se de sangue e outros fluidos corporais, drenados com a língua tubular. Se sugar um Iodrome, passa a usar veneno; se sugar um Gendrome, ganha ataques paralisantes; de Velocidrome ou até de caçadores, tira o próprio sangue para usar como projétil. As toxinas da vítima são separadas e guardadas, em vez de envenenar o leviatã.",
+    "habitat": "É uma espécie invasora vinda do ambiente marinho, mas já se espalhou para águas do interior. Prefere cavernas escuras com fonte de água, como as do Pântano e da Selva, e também aparece nos poucos pontos com água do Deserto. Onde chega, passa a caçar a fauna local sem fazer parte do equilíbrio original do lugar."
+   }
+  },
+  {
+   "apelido": "O wyvern da dança elétrica",
+   "classe": "Wyvern Voador",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Berukyurosu",
+   "resumo": "Wyvern voador esverdeado, de chifre cinzento grande, juba amarela e espinhos rombudos nas costas e na cauda. Das asas pendem dedos longos como chicotes, terminados em ganchinhos, e da cintura saem dois tentáculos parecidos. Voa em padrões que lembram uma dança, carregando correntes elétricas poderosas por todo o corpo. É famoso pela inteligência tenaz, rara entre wyverns voadores.",
+   "secoes": {
+    "comportamento": "É muito inteligente para um wyvern voador: aprende os padrões de ataque dos caçadores e passa a contra-atacar ou desviar de acordo, mudando de tática conforme a arma e a missão. Fora isso, é agressivo e territorial como outros da classe. Enfurecido, a juba avermelha e ele mergulha do alto soltando uma explosão de raios.",
+    "curiosidades": "Se o chifre, as costas e as asas forem quebrados, pode perder o controle da própria eletricidade e se ferir sozinho, às vezes explodindo perto da morte e impedindo a captura. Como ele gera e guarda tanta energia continua sendo um mistério: há bolsas elétricas no corpo, mas nenhum órgão gerador confirmado.",
+    "habitat": "Vive principalmente no Desfiladeiro (Gorge), lugar antes tido como sem valor e por isso pouco explorado, o que manteve a espécie quase desconhecida por muito tempo. Também já foi avistado na Torre e na região de Floresta e Colinas. Com o desfiladeiro reavaliado como área de caça, sua existência ficou pública."
+   },
+   "variantes": [
+    "Doragyurosu"
+   ]
+  },
+  {
+   "apelido": "A névoa que explode",
+   "classe": "Wyvern Voador",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Bogabadorumu",
+   "resumo": "Wyvern voador enorme e incapaz de voar, de corpo cinza-azulado, papadas no pescoço e estruturas ósseas vermelhas chamativas nas costas. Guarda gás explosivo em bolsas translúcidas na cabeça, nos braços e na cauda, soltando-o como névoa por tubos azuis espalhados pelo corpo. Cada golpe pesado dos antebraços pode detonar essa névoa. É o monstro de destaque de Monster Hunter Frontier Z Zenith.",
+   "secoes": {
+    "comportamento": "Apesar do tamanho, é lento e desajeitado, mas teimoso e feroz: provocado, persegue o alvo sem parar e provoca explosões repetidas em larga escala. Solta nuvens de gás e as detona batendo os antebraços no chão, escava para debaixo da terra e usa a cauda como clava. O rugido dele pode atordoar quem estiver perto.",
+    "curiosidades": "Quando já está bem ferido, o corpo treme, solta uma grande nuvem de gás e os braços se transformam, com espinhos vermelhos surgindo e a pele endurecendo. Depois disso, as explosões deixam nuvens persistentes que detonam de novo. Quebrar um braço ou cortar a cauda impede aquela parte de soltar gás.",
+    "habitat": "Foi visto recentemente no Lago Branco (White Lake) e nas Cataratas Pintadas (Painted Falls), regiões de água corrente rápida. É uma espécie Zenith sem espécie-base conhecida, ou seja, não existe uma forma comum da qual ele seja a versão extrema. Por isso, pouco se sabe sobre onde mais ele poderia viver."
+   }
+  },
+  {
+   "apelido": "O Tigrex de armadura magnética",
+   "base": "Tigrex",
+   "classe": "Wyvern Voador",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Diorekkusu",
+   "resumo": "Parente do Tigrex de escamas pálidas e macias, em tons de cinza, que compensa a pele fraca vestindo uma armadura de minério azul brilhante. Órgãos pelo corpo geram eletricidade e magnetismo, com os quais ele atrai o minério para si e carrega os membros para golpes mais fortes e rápidos. O rugido, já devastador nos parentes, vem junto de descarga elétrica.",
+   "secoes": {
+    "comportamento": "É extremamente agressivo, considerado um dos wyverns voadores mais mortais. Ao notar um inimigo, magnetiza minério ao redor do corpo como armadura e ruge soltando uma onda de choque. Carrega eletricidade na cabeça, nas pernas, nas asas e na cauda antes de atacar, e pode arrancar blocos do chão para usar como plataforma ou projétil.",
+    "dieta": "Hipótese: como os parentes da família do Tigrex, é um predador poderoso que caça herbívoros locais, como Aptonoth, Mosswine e Kelbi. Monstros menores que entram na Grande Floresta, como Hypnocatrice, Farunokku e Velocidrome, também podem virar presa. É uma espécie Burst do Tigrex, forma extrema e rara do parente.",
+    "habitat": "Vive em áreas ricas em minério, sobretudo no Pico da Grande Floresta (Great Forest Peak), onde foi descoberto, e também já foi encontrado nas Ruínas da Fortaleza. Hipótese: até agora só foi visto na Grande Floresta, e não se sabe se a espécie existe em outros lugares.",
+    "relacoes": "Hipótese: disputa comida e território com outros predadores grandes da Grande Floresta, como a Espécie Rara de Espinas, Kuarusepusu, Rathian e Doragyurosu. A armadura de minério cai aos poucos conforme ele apanha, e a parte carregada de eletricidade fica mais fraca justamente enquanto prepara o golpe."
+   }
+  },
+  {
+   "apelido": "O trovão negro das neves",
+   "base": "Berukyurosu",
+   "classe": "Wyvern Voador",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Doragyurosu",
+   "resumo": "Subespécie do Berukyurosu adaptada ao frio, de pelagem pálida e prateada que se mistura à neve, com a juba da cabeça ficando laranja quando enfurecido. O corpo gera eletricidade como o do parente, mas impregnada do elemento Dragão, o que torna os raios negros e instáveis. Com a idade, o poder cresce e vai corroendo o próprio corpo. No geral, é mais forte e menos resistente que o Berukyurosu.",
+   "secoes": {
+    "comportamento": "Ao contrário do Berukyurosu, que luta muito no ar, ele fica mais no chão e tem golpes terrestres mais fortes e variados. Usa os dedos longos das asas para arrancar e arremessar pedras, mergulha de cima do alvo e solta tempestades de trovão negro capazes de paralisar. A carapaça é menos resistente, mas a força compensa.",
+    "curiosidades": "É um dos poucos monstros que paralisam com ataques do elemento Dragão. Há relatos de um indivíduo raríssimo e feroz chamado de Fantasma (Phantom), que parece morrer, se levanta numa explosão de trovão negro e volta ainda mais agressivo. Hipótese: estudiosos ligam a camuflagem e o elemento Dragão à fuga de um predador das neves, sem prova.",
+    "dieta": "É um wyvern carnívoro e ocupa posição alta na cadeia alimentar das Montanhas Nevadas, como o Berukyurosu faz na sua região. Não há registro confiável de presas específicas, então o cardápio exato continua em aberto. O que se sabe é que a força física dele é ainda mais marcante que a do parente.",
+    "habitat": "Diferente do Berukyurosu, que vive em região quente, ele habita o topo rigoroso e gelado das Montanhas Nevadas. A pelagem branca funciona como camuflagem na neve. Hipótese: a cor de proteção sugere que existe algo nas montanhas capaz de caçá-lo, embora isso nunca tenha sido observado."
+   }
+  },
+  {
+   "apelido": "a raposa de gelo escondida nas ruínas",
+   "classe": "Wyvern Voador",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Dyuragaua",
+   "resumo": "Wyvern quadrúpede de escamas verde-azuladas, rosto alongado que lembra uma raposa e patas dianteiras muito musculosas. Ficou tanto tempo escondido em ruínas antigas que só foi confirmado quando caçadores chegaram ao seu ninho. O corpo exala ar gelado capaz de congelar o entorno e, quando excitado, ele próprio se cobre de gelo; a cauda ainda libera um gás que dá sono.",
+   "secoes": {
+    "comportamento": "É extremamente cauteloso e evita contato, mas defende o território com ferocidade quando encurralado. Sai do ninho para caçar e volta para descansar depois de comer. Embora tenha asas, voa pouco: luta no chão com garras, giros e a cauda, soltando ondas e redemoinhos de ar frio. Ao se enfurecer, a umidade congela sobre rosto, patas e cauda, formando uma armadura de gelo.",
+    "curiosidades": "As escamas mudam de tom conforme a temperatura ao redor. O cheiro forte do corpo e o gás liberado pela cauda em forma de clava podem deixar o oponente sonolento. Indivíduos mais velhos e fortes exibem chifres e garras maiores e cores mais vivas, com detalhes avermelhados. O desenho da espécie foi inspirado nas raposas do folclore japonês.",
+    "habitat": "Foi confirmado primeiro no buraco de ninho da Torre antiga e depois visto também no Desfiladeiro e nas Terras Altas. Apesar dos ataques de gelo, raramente aparece em regiões glaciais: prefere áreas mais secas e quentes, onde se abriga em ruínas e sai para caçar. Esse isolamento explica por que passou tanto tempo sem ser avistado por pessoas.",
+    "relacoes": "É parente próximo do misterioso Mi Ru. Hipótese: ocuparia o topo da cadeia alimentar dos lugares onde vive, competindo por presas e território com predadores como Rathalos Prateado, Rathian Dourada, Tigrex, Rajang e até alguns Dragões Anciões. Evitar competição ajudaria a explicar o longo período em que permaneceu oculto na Torre."
+   }
+  },
+  {
+   "apelido": "a ave dançante que carrega raios nas penas",
+   "classe": "Wyvern Pássaro",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Farunokku",
+   "resumo": "Parente vistoso do Hypnocatrice, coberto de penas verde-azuladas e amarelo-vivo, com juba eriçada na cabeça e cauda longa curvada para cima. Suas danças chamativas servem para atrair parceiros, mas também geram eletricidade estática no pelo e nas penas secas. Quando carregado, descarrega choques potentes em quem se aproxima e pode cuspir esferas elétricas.",
+   "secoes": {
+    "comportamento": "Deixado em paz, é relativamente calmo e curioso. Ao se agitar, pula e se move como se dançasse, atacando com cabeça, pés e cauda enquanto acumula estática; então faz poses para descarregar a eletricidade ao redor. Carregado ou enfurecido, muda de temperamento e persegue até predadores sem piedade, com movimentos erráticos e difíceis de prever.",
+    "dieta": "Hipótese: seria onívoro, comendo frutas, talos, nozes e plantas, além de peixes, pequenos animais, carne fresca e carcaças. Ao caçar, agarraria a presa com as garras e a mataria com descargas elétricas. Essa dieta ampla o colocaria em competição direta com o Hypnocatrice, que aproveita muitos dos mesmos alimentos.",
+    "habitat": "Vive principalmente na Grande Floresta, onde água e comida são abundantes, mas também foi visto no Deserto. Há registros ainda nas Ruínas da Fortaleza e na Floresta do Véu Sombrio. Seu território se sobrepõe ao do Hypnocatrice, espécie parente com a qual divide boa parte dos ambientes.",
+    "relacoes": "Hipótese: por ocupar o mesmo nicho do Hypnocatrice, competiria com ele por alimento e espaço. As cores vivas atrairiam predadores como Velocidrome, Yian Garuga, Tigrex, Hyujikiki, Mi Ru, Abiorugu e Zinogre. Em compensação, os choques que produz podem ferir gravemente ou até matar um atacante descuidado.",
+    "reproducao": "A plumagem fluorescente não é cor de alerta: nasceu do cortejo, pois indivíduos mais vistosos se atraem mutuamente. As danças elaboradas, combinadas às cores verde e amarelo, servem para impressionar parceiros. Manter esse visual chamativo também funciona como prova de força, já que torna o animal mais fácil de ser encontrado por predadores."
+   }
+  },
+  {
+   "apelido": "o beija-flor gigante que bebe veneno de flor",
+   "classe": "Wyvern Pássaro",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Forokururu",
+   "resumo": "Grande wyvern pássaro de penas vibrantes, cauda longa e bico curvo e dentado feito para sugar néctar, como um beija-flor gigante. As flores de que se alimenta são em geral tóxicas, mas ele é imune e guarda as toxinas no próprio corpo para se defender. Conforme o néctar bebido, as penas das asas e da cauda mudam de cor, de padrão e do efeito que ele consegue liberar.",
+   "secoes": {
+    "comportamento": "Por natureza é tímido e evita combate, mas depois de se alimentar de néctar fica agressivo. A cor variável do corpo serve como aviso para estranhos e também faz parte do cortejo. Ao se sentir ameaçado ou com fome, procura flores para recarregar suas toxinas antes de enfrentar o perigo.",
+    "dieta": "Alimenta-se sobretudo do néctar especializado das flores da região, muitas delas venenosas. O néctar fica armazenado em sacos especiais na papada e sob as asas, e as toxinas são reaproveitadas como arma ao voar ou lutar. Cada tipo de flor muda a cor das penas e o efeito liberado: paralisia, sono, defesa reduzida e até um néctar verde que cura.",
+    "habitat": "Só foi visto no Campo de Flores, também chamado de Prados Florais, ambiente colorido cheio de flores perigosas. Evoluiu sozinho para aproveitar esse lugar único, voando de flor em flor em busca de néctar. É um voador extremamente habilidoso e passa a maior parte do tempo no ar.",
+    "relacoes": "Vive em conflito com os Uruki, porque se alimenta das flores que eles cultivam, inclusive as grandes plantas carnívoras usadas para proteger suas aldeias. Hipótese: coexistiria em paz com a maioria dos outros moradores do Campo de Flores, como Kelbi, Bulldrome e Congalala, e sua maior ameaça conhecida seria o Espinas.",
+    "reproducao": "As cores e padrões que surgem nas penas conforme a dieta podem ser usados para atrair o sexo oposto, como parte do comportamento de cortejo. Hipótese: indivíduos capazes de exibir cores raras ou intensas sinalizariam boa saúde e bom acesso às flores, o que os tornaria parceiros mais atraentes."
+   }
+  },
+  {
+   "apelido": "o bruto venenoso do lago que secou",
+   "classe": "Wyvern Brutamontes",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Gasurabazura",
+   "resumo": "Wyvern brutamontes de escamas marrons manchadas, presas grandes, barbatanas no corpo e cauda em forma de clava com espinhos roxos. Era semi-aquático, mas se readaptou à vida em terra quando as águas do seu lago recuaram. Guarda no corpo o veneno da presa de que se alimenta e, ao se enfurecer, incha braços e cauda com sangue e troca o veneno por força bruta.",
+   "secoes": {
+    "comportamento": "Fora de luta, mostra um comportamento estranhamente cauteloso, como se estivesse sempre vigiando alguma coisa, apesar de ser o ápice do Lago Branco. Lutando, é brutal e muito móvel: corre, escava em alta velocidade e prende presas em poças de areia movediça. Enfurecido, o fluxo de sangue incha mãos e cauda, abre as membranas da boca e do dorso e ele abandona o veneno, atacando só com força e areia. Apesar da aparência bruta, é notavelmente inteligente.",
+    "curiosidades": "Em repouso tem aparência discreta, mas ao ser atacado o sangue circula e o corpo incha, mudando completamente o rosto — daí o apelido de wyvern da face enfurecida. As patas dianteiras longas e desenvolvidas lembram as do Brachydios. Ele pode até ficar preso na própria areia movediça se for atraído para uma poça dela.",
+    "dieta": "Seu alimento principal é o Kusubami, criatura venenosa. Ao comer essa presa ao longo do tempo, desenvolveu órgãos para acumular as toxinas no corpo, que vazam por vários pontos e escorrem em gotas quando ele está calmo. Com esse estoque, produz bolhas tóxicas, cospe lama venenosa e enche de veneno as armadilhas de areia que escava.",
+    "habitat": "É endêmico do Lago Branco, único lugar onde foi encontrado, e considerado o predador de topo de lá. Pesquisas indicam que antes vivia na água; quando o lago secou e tomou a forma atual, a espécie se adaptou à terra, embora ainda conserve barbatanas pelo corpo. Escava a areia com facilidade e cria armadilhas de areia movediça no próprio território."
+   }
+  },
+  {
+   "apelido": "o feroz de gelo das montanhas do norte",
+   "base": "Abiorugu",
+   "classe": "Wyvern Brutamontes",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Giaorugu",
+   "resumo": "Subespécie gelada do Abiorugu, de couro azul-acinzentado, placas dorsais azuis com pontas amareladas e uma única crista grande cercada de espinhos. Vive só em regiões congeladas e usa o próprio ambiente como arma: bate a cauda em forma de lâmina no chão para cobri-la de gelo e cospe água gelada pressurizada. É um predador ativo e muito agressivo com quem entra no seu território.",
+   "secoes": {
+    "comportamento": "Predador ativo e agressivo, enfrenta qualquer ameaça percebida dentro do território. Consegue rolar o corpo para a frente como uma roda, de modo parecido ao Uragaan, e disparar um feixe de gelo. Ao bater a cauda no solo, ela se encrusta de gelo, ganhando alcance e força nos golpes cortantes. Enfurecido, as placas dorsais se cobrem de geada e ele solta névoa gelada pela boca.",
+    "curiosidades": "As duas cristas da cabeça do Abiorugu se fundiram nele em uma só, maior e mais forte, cercada de espinhos. Tem presas longas saindo da mandíbula e espinhos amarelados nas garras e na cauda-lâmina. Seu rugido é tão potente que exige proteção reforçada para os ouvidos, e o conceito do desenho veio da gunlance.",
+    "dieta": "É um predador que precisa comer muito, como o Abiorugu. Hipótese: manteria a temperatura do corpo alta vibrando os músculos para sobreviver ao frio, o que gastaria muita energia e o faria preferir presas com bastante gordura, em vez de aceitar qualquer alimento como o parente. Também usa a mandíbula para arremessar pedras, embora isso seja mais arma do que caça.",
+    "habitat": "Habita lugares frígidos como o Mar Polar e as Montanhas Nevadas de Yilufa, dos quais depende para os ataques de gelo da cauda. Também já foi enfrentado nas Ruínas da Fortaleza. Diferente do Abiorugu, que se adapta a muitos ambientes, o Giaorugu só é encontrado em regiões frias, totalmente ajustado ao gelo.",
+    "relacoes": "É tratado como subespécie do Abiorugu. Segundo as notas de caçador, os indivíduos que sobreviveram no norte duro e com pouca comida viraram Giaorugu, enquanto os que vagaram em busca de alimento e se adaptaram a novos ambientes viraram Abiorugu. Hipótese: alguns estudiosos invertem a história e veem o Giaorugu como o ancestral, restrito ao frio, do qual o Abiorugu teria se espalhado."
    }
   }
  ],
