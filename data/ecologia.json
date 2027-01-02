@@ -1,5 +1,5 @@
 {
- "credit": "Textos próprios do DSant Monster Dex, escritos a partir das wikis de fãs Monster Hunter Wiki (monsterhunterwiki.org) e Monster Hunter Wiki do Fandom, consultadas entre 20/12/2026 e 01/01/2027. As páginas de ecologia do Fandom avisam que parte do conteúdo é explicação plausível, não necessariamente cânone — por isso as interpretações vão marcadas como hipótese e a seção sem fonte confiável fica de fora. Nada foi copiado das wikis.",
+ "credit": "Textos próprios do DSant Monster Dex, escritos a partir das wikis de fãs Monster Hunter Wiki (monsterhunterwiki.org) e Monster Hunter Wiki do Fandom, consultadas entre 20/12/2026 e 02/01/2027. As páginas de ecologia do Fandom avisam que parte do conteúdo é explicação plausível, não necessariamente cânone — por isso as interpretações vão marcadas como hipótese e a seção sem fonte confiável fica de fora. Nada foi copiado das wikis.",
  "monstros": [
   {
    "apelido": "Rei dos Céus",
@@ -3826,7 +3826,8 @@
     "relacoes": "Quase nenhum monstro ousa desafiá-lo no seu território, e sua agressividade quando acordado basta para afastar até predadores de topo locais como o Nargacuga. Há registro de disputa territorial com Kushala Daora, dragão ancião que o Espinas às vezes consegue arremessar por cima da cabeça e repelir. Para os humanos de Elgado, seu veneno potentíssimo chegou a ser buscado como ingrediente para tratar envenenamento por Qurio."
    },
    "variantes": [
-    "Flaming Espinas"
+    "Flaming Espinas",
+    "Meraginasu"
    ]
   },
   {
@@ -4829,6 +4830,241 @@
     "dieta": "É um predador que precisa comer muito, como o Abiorugu. Hipótese: manteria a temperatura do corpo alta vibrando os músculos para sobreviver ao frio, o que gastaria muita energia e o faria preferir presas com bastante gordura, em vez de aceitar qualquer alimento como o parente. Também usa a mandíbula para arremessar pedras, embora isso seja mais arma do que caça.",
     "habitat": "Habita lugares frígidos como o Mar Polar e as Montanhas Nevadas de Yilufa, dos quais depende para os ataques de gelo da cauda. Também já foi enfrentado nas Ruínas da Fortaleza. Diferente do Abiorugu, que se adapta a muitos ambientes, o Giaorugu só é encontrado em regiões frias, totalmente ajustado ao gelo.",
     "relacoes": "É tratado como subespécie do Abiorugu. Segundo as notas de caçador, os indivíduos que sobreviveram no norte duro e com pouca comida viraram Giaorugu, enquanto os que vagaram em busca de alimento e se adaptaram a novos ambientes viraram Abiorugu. Hipótese: alguns estudiosos invertem a história e veem o Giaorugu como o ancestral, restrito ao frio, do qual o Abiorugu teria se espalhado."
+   }
+  },
+  {
+   "apelido": "A fera escarlate que se balança nas árvores",
+   "classe": "Fera de presas",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Gogomoa",
+   "resumo": "Primata grande de pelo vermelho listrado de creme, rosto azul com dois chifrinhos e cauda longa de ponta achatada. Das palmas, sob as garras curvas enormes, sai um fio grosso, grudento e elástico, parecido com seda de aranha. Com esse fio ele se desloca pela copa, prende adversários, arremessa plantas das árvores e até dorme pendurado no alto. Quase sempre carrega nas costas o filhote, o Kokomoa, e vira uma fera se alguém machuca a cria.",
+   "secoes": {
+    "comportamento": "No dia a dia é relativamente pacífico e solitário, passando o tempo se balançando entre os galhos e comendo. O temperamento muda quando há um Kokomoa por perto: protege a cria com ferocidade e ataca quem se aproxima, sobretudo as fêmeas. Se o filhote é ferido, o adulto entra em fúria e fica bem mais perigoso que o normal.",
+    "curiosidades": "O fio produzido nos braços serve para quase tudo: imobilizar oponentes, agarrar e lançar plantas venenosas ou sedativas que crescem nas árvores do seu habitat, ganhar velocidade e se pendurar para dormir longe do chão. Hipótese: a forma Hard Core, de pelo e olhos amarelos, braços e garras maiores e chifres mais longos, seria sempre de machos.",
+    "habitat": "Só foi encontrado vivendo entre as árvores da Ilha das Marés (Tide Island), onde foi o primeiro monstro registrado do local. Nenhum outro ambiente tem registro da espécie.",
+    "relacoes": "Repele certos neopterons, comportamento que as notas de caçador interpretam como instinto de proteção ao filhote. Fora isso, as fontes não apontam predadores nem presas específicas para ele.",
+    "reproducao": "O filhote, chamado Kokomoa, passa os primeiros anos montado nas costas do pai ou da mãe, e raramente o adulto é visto sem ele. Se o pequeno cai e se machuca, o adulto enfurece; o Kokomoa em si não é morto em combate, pois foge cavando para debaixo da terra e volta a se juntar ao adulto depois."
+   }
+  },
+  {
+   "apelido": "O wyvern piscino de ouro",
+   "classe": "Wyvern piscino",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Goruganosu",
+   "resumo": "Parente do Lavasioth coberto de escamas douradas metálicas e brilhantes, sem a armadura típica dos parentes e envolto numa poeira de ouro constante. Em vez de lava, usa eletricidade: cospe esferas elétricas com gás sedativo e levanta redemoinhos carregados. Vive em rivalidade permanente com seu primo prateado, o Aruganosu, com quem divide a Torre e escava a pedra sólida como se fosse água.",
+   "secoes": {
+    "comportamento": "É extremamente territorial e vive em briga quase sem fim com o Aruganosu, com estrago ao redor. Se algo interrompe a disputa, os dois deixam a rivalidade de lado e se unem contra o intruso, combinando eletricidade e gelo em redemoinhos ainda maiores. Um ainda reanima o outro caído, para a luta poder continuar.",
+    "curiosidades": "Junto com o Aruganosu, é dos poucos Wyverns Piscinos capazes de escavar solo sólido, saltando da pedra como um golfinho sai da água. Suas esferas elétricas carregam um gás sedativo que derruba de sono quem o inala, e o nome mistura ouro com a ideia de peixe de escamas duras.",
+    "habitat": "Só foi visto na Torre, onde escava com facilidade os pisos de pedra sólida. Nunca foi registrado em outro ambiente, nem sem um Aruganosu por perto, o que torna sua distribuição conhecida bem restrita.",
+    "relacoes": "Seus parentes mais próximos são o Aruganosu prateado e o Lavasioth vulcânico, de quem já foi tratado como variação suprema antes de ser reconhecido como monstro separado. Hipótese: ainda não se sabe se Goruganosu e Aruganosu são a mesma espécie ou duas espécies distintas."
+   }
+  },
+  {
+   "apelido": "A fera lutadora vermelha que comanda a dupla",
+   "base": "Ray Gougarf",
+   "classe": "Fera de presas",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Lolo Gougarf",
+   "resumo": "Forma vermelha dos Gougarf, feras grandes de jeito simiesco, cauda bem peluda e traços de cachorro: rosto achatado tipo buldogue, corpo branco de listras cinzentas e um tufo redondo de pelo nas costas. Nunca é visto sem um Ray Gougarf ao lado, e é ele quem manda na dupla. O pelo dos dois gera cargas elétricas opostas que, juntas, manipulam campos magnéticos para lutar em conjunto.",
+   "secoes": {
+    "comportamento": "É o lado agressivo da dupla: encara a briga de frente e não recua, enquanto o Ray prefere evitar conflito. Bate os punhos no chão várias vezes para dar o comando antes dos ataques combinados e consegue até tirar o parceiro de um nocaute com uma ordem. Se o Ray morre, o Lolo entra em fúria permanente e luta até a morte; se o parceiro cai numa armadilha, ele corre para libertá-lo.",
+    "curiosidades": "É fisicamente muito forte, capaz de erguer e arremessar objetos do próprio peso ou mais, inclusive o parceiro e pedregulhos enormes. Sozinho, seu magnetismo é fraco, mas junto do Ray rivaliza com o de um Rukodiora, prendendo ou repelindo inimigos à vontade.",
+    "habitat": "É encontrado sobretudo no Desfiladeiro (Gorge/Canyon), mas também aparece na Floresta de Bambu e nas Ruínas da Fortaleza, sempre na companhia de um Ray Gougarf.",
+    "relacoes": "Não é o macho de um casal, como Rathalos e Rathian: a diferença entre Lolo e Ray é genética e herdada, não de sexo, e os dois são formas da mesma espécie. Hipótese: o Lolo carregaria o gene recessivo, o que o tornaria mais raro e mais agressivo que o Ray, de gene dominante — embora uma tradução antiga das notas sugira o contrário quanto à frequência da forma vermelha."
+   }
+  },
+  {
+   "apelido": "A fera lutadora azul que segue o comando",
+   "classe": "Fera de presas",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Ray Gougarf",
+   "resumo": "Forma azul dos Gougarf, feras grandes de jeito simiesco, cauda bem peluda e traços de cachorro: rosto comprido tipo lobo, corpo azul-marinho de listras brancas e um tufo de pelo em V nas costas. Nunca é visto sem um Lolo Gougarf ao lado, de quem segue as ordens na luta. O pelo dos dois gera cargas elétricas opostas que, juntas, manipulam campos magnéticos para combater em dupla.",
+   "secoes": {
+    "comportamento": "É o lado dócil da dupla: evita conflito quando pode e segue fielmente os comandos do Lolo nos ataques combinados. Se o parceiro morre, foge da área e nem consegue entrar em estado de fúria; já a fúria do Lolo o arrasta junto. Se o Lolo cai numa armadilha, o Ray salta sobre ele para libertá-lo e ainda acerta o chão ao pousar.",
+    "curiosidades": "É fisicamente muito forte, capaz de erguer e arremessar objetos do próprio peso ou mais, inclusive o parceiro e pedregulhos enormes. Ao enfurecer, ruge soltando um pequeno campo magnético que arrepia seu pelo e o cerca de estática azul. Sozinho, seu magnetismo é fraco, mas junto do Lolo rivaliza com o de um Rukodiora.",
+    "habitat": "É encontrado sobretudo no Desfiladeiro (Gorge/Canyon), mas também aparece na Floresta de Bambu e nas Ruínas da Fortaleza, sempre na companhia de um Lolo Gougarf.",
+    "relacoes": "Não é a fêmea de um casal, como Rathalos e Rathian: a diferença entre Ray e Lolo é genética e herdada, não de sexo, e os dois são formas da mesma espécie, com o Ray como forma padrão. Hipótese: o Ray carregaria o gene dominante e seria a forma mais comum, enquanto o Lolo, recessivo, seria mais raro — embora uma tradução antiga das notas sugira o contrário quanto à frequência da forma vermelha."
+   },
+   "variantes": [
+    "Lolo Gougarf"
+   ]
+  },
+  {
+   "apelido": "A fortaleza de água do deserto",
+   "classe": "Wyvern voador",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Gureadomosu",
+   "resumo": "Wyvern parente antigo do Gravios, de corpo bege e verde bem claro salpicado de musgo verde e amarelo, cristas em forma de machado na cabeça e espinhos no queixo, na barriga e ao longo da cauda até a maça final. O traço mais marcante são os tubos de vários tamanhos espalhados por cabeça, asas, pernas, costas e cauda. Sem o fogo e os gases dos descendentes, guarda uma quantidade enorme de água no corpo e a usa como arma e propulsão.",
+   "secoes": {
+    "comportamento": "Não tolera outros no seu território e é extremamente agressivo com qualquer coisa que o ameace ou ataque. Luta com a força física e com a água armazenada: dispara jatos pela cauda para se propulsionar em alta velocidade, lança explosões de água das costas como um morteiro e cospe um feixe pela boca. Enfurecido, os respiros pelo corpo ficam azuis e soltam vapor quase sem parar.",
+    "curiosidades": "Os tubos servem para captar e guardar grandes volumes de água, o que o ajuda a atravessar secas longas no deserto, e também para dispará-la com força capaz de ferir até um Plesioth. O musgo que cresce na carapaça só se desenvolve em água limpa e ajuda na camuflagem entre as pedras das cavernas. Hipótese: musgo e monstro viveriam em simbiose, já que esse musgo só é encontrado crescendo sobre ele.",
+    "habitat": "Habita principalmente os oásis e as cavernas subterrâneas do Deserto, perto de água limpa, e também pode ser encontrado nas Ruínas da Fortaleza. A Guilda ainda estuda sua ecologia, e sua presença afeta o ecossistema do deserto de forma importante.",
+    "relacoes": "É uma Espécie de Origem do Gravios: um parente primitivo, muito mais próximo dos ancestrais da linhagem, e acredita-se que possa ser ancestral do Gravios vulcânico. Diferente dos descendentes, não tem sopro de fogo nem gases, trocando-os pela água guardada no corpo."
+   }
+  },
+  {
+   "apelido": "O wyvern bárbaro guardião dos rebanhos",
+   "classe": "Wyvern voador",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Gurenzeburu",
+   "resumo": "Wyvern voador azul-marinho e creme, com um grande chifre único e espinhos metálicos na cauda. Apesar do apelido de bárbaro, em condições normais é pacífico e convive com os herbívoros das Terras Altas, que costumam ficar perto dele em busca de proteção. Só vira uma fera territorial quando algo ameaça seu território, os rebanhos ao redor ou quando uma tempestade atinge a região.",
+   "secoes": {
+    "comportamento": "É territorial e usa o corpo inteiro, com força bruta, para expulsar qualquer ameaça, mas essa agressividade não se estende aos herbívoros locais. Quando provocado, quando os rebanhos são atacados ou durante tempestades, passa a atacar sem descanso tudo o que julga ser um perigo.",
+    "curiosidades": "Cospe água sob pressão e pode arremessar os espinhos condutores da cauda, que fincados no chão atraem raios durante tempestades, funcionando como minas elétricas. Hipótese: ninguém sabe ao certo de onde vem tanta água; uma teoria citada nas fontes é que ele a comprime dentro do próprio corpo.",
+    "dieta": "Hipótese: alimentaria-se sobretudo de plantas, insetos e minério, e só comeria herbívoros dos rebanhos vizinhos quando esses recursos escasseiam. As fontes divergem um pouco — há registro de que sua dieta ainda é considerada um mistério —, mas concordam que ele normalmente não caça os herbívoros das Terras Altas.",
+    "habitat": "Vive principalmente nas Terras Altas (Highland), região de tempo instável e tempestades de raios frequentes, e raramente é visto também em Floresta e Colinas. O chifre e os espinhos metálicos da cauda o tornam um alvo fácil para raios, que podem feri-lo se o atingirem diretamente.",
+    "relacoes": "Grupos de Erupe e Burukku costumam permanecer ao redor dele, aproveitando a proteção indireta contra predadores. Em troca, ele ganha companhia pacífica e, em tempos de escassez, uma reserva de alimento ao alcance — uma convivência incomum para um wyvern desse tamanho."
+   }
+  },
+  {
+   "apelido": "O wyvern coberto de agulhas",
+   "classe": "Wyvern voador",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Hyujikiki",
+   "resumo": "Wyvern voador de pelo amarelo-dourado coberto por centenas de agulhas escuras nas costas, asas e cauda, lembrando um ouriço gigante. É ágil e muito agressivo: arremessa os espinhos em massa, cria redemoinhos com o sopro e espalha as agulhas pelo vento. Ferido, passa a envenenar os espinhos com uma mistura que causa veneno, paralisia e sono ao mesmo tempo.",
+   "secoes": {
+    "comportamento": "Como outros monstros grandes das Terras Altas, é extremamente agressivo e usa todo o arsenal natural com intenção letal contra presa, predador ou caçador. Ataca com investidas, golpes de cauda e quedas de costas sobre o alvo, e os espinhos fincados no chão continuam machucando quem pisa neles.",
+    "curiosidades": "Os espinhos são na verdade pelos endurecidos por um óleo que o corpo secreta, o que o deixa muito vulnerável a fogo. Os redemoinhos que ele cria com a boca persistem por um tempo e, se um feixe de agulhas os atinge, espalham os espinhos em direções aleatórias.",
+    "dieta": "É um predador astuto que usa os espinhos para ferir e encurralar a presa antes de abatê-la. As fontes consultadas não listam presas específicas, então o cardápio exato dele segue sem registro confiável.",
+    "habitat": "Vive nas Terras Altas (Highland) e no Deserto, e já foi avistado também nas Ruínas da Fortaleza. Nas Terras Altas, as tempestades de raios da região podem feri-lo se um raio o atingir diretamente.",
+    "relacoes": "Hipótese: os espinhos teriam evoluído como defesa contra ataques do Poborubarumu, um dos gigantes que dividem as Terras Altas com ele. Existe ainda uma forma Zenith, mais metálica e com agulhas maiores, registrada no Frontier Z."
+   }
+  },
+  {
+   "apelido": "O lobo ressonante macho",
+   "classe": "Fera de presas",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Kamu Orugaron",
+   "resumo": "Fera de presas de aspecto canino, pelo cinza-escuro, duas presas longas e uma fileira de espinhos afiados nas costas e na cauda, com um tufo de pelo na cabeça que lembra um moicano. É o macho do par Orugaron e quase nunca se afasta da fêmea, Nono Orugaron, com quem caça e viaja. Seus pulmões poderosos produzem um uivo capaz de atordoar e até arremessar quem estiver perto.",
+   "secoes": {
+    "comportamento": "É muito agressivo e o mais forte do casal, atacando com força bruta, garras, cabeçadas e rajadas de vento de longo alcance. Hipótese: os jovens seriam solitários e só formariam o par ao atingir a idade adulta. Se um dos dois está fraco, o outro pode defendê-lo enquanto dorme.",
+    "curiosidades": "O uivo serve tanto para se comunicar com a Nono a grandes distâncias quanto como arma, e ele ainda dispara rajadas de vento comprimido. Hipótese: teria um saco de gelo pouco desenvolvido; alguns indivíduos, talvez os mais velhos e musculosos, encobrem as pernas com uma armadura de gelo e lançam espinhos congelados das costas.",
+    "dieta": "Hipótese: seria um predador de topo que se alimenta de presas como Bullfango, Aptonoth e Mosswine, precisando abater algo praticamente todo dia — o que pressiona as populações ao redor. Essa lista vem da página de ecologia da Fandom, sem confirmação oficial.",
+    "habitat": "É nômade e percorre um território amplo: aparece com mais frequência no Pântano, mas também na Torre e nas Ruínas da Fortaleza. Não tem uma morada fixa conhecida, mudando-se conforme o casal caça.",
+    "relacoes": "Forma par para a vida toda com a Nono Orugaron, a fêmea da espécie: os dois caçam juntos, coordenam ataques e não se separam durante a caçada, e há relatos de luto — um uiva em desespero se o parceiro é morto. Hipótese: competiria com predadores como Abiorugu, Khezu e Akura Jebia no Pântano, e machos solitários que perdem a parceira e migram para o vulcão se transformariam no Midogaron."
+   }
+  },
+  {
+   "apelido": "O leviatã de cristais de quartzo",
+   "classe": "Leviatã",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Kuarusepusu",
+   "resumo": "Leviatã marrom de barriga cinza, cauda grossa em forma de clava e dezenas de cristais parecidos com quartzo espalhados pelas costas, cabeça e cauda. Os cristais funcionam como armadura e como arma: absorvem luz do sol ou eletricidade das tempestades e devolvem essa energia em clarões e descargas. Apesar de ser um leviatã, o adulto vive em terra firme, escavando o solo com a cabeça em forma de broca.",
+   "secoes": {
+    "comportamento": "Escava para emboscar por baixo e usa a cabeça como âncora para girar e varrer a área ao redor. Pode soltar cristais no chão, que explodem depois de um tempo ou ao seu rugido; no Deserto, já foi visto em duplas que parecem se comunicar piscando os cristais e combinam um clarão de calor devastador.",
+    "curiosidades": "O elemento dele muda com o tempo: em céu limpo usa fogo e clarões que atordoam, e em tempestade usa trovão e descargas que paralisam. Segundo a descrição do jogo, o jovem passa a fase inicial no mar e só ao crescer se muda para a terra em busca de presas — um leviatã terrestre bem incomum. Foi o primeiro leviatã a aparecer na série Frontier.",
+    "habitat": "Habita principalmente as Terras Altas (Highland), em menor número o Deserto, e já foi visto no Pico da Grande Floresta, onde indivíduos incomumente fortes aparecem. É cauteloso e passa muito tempo escondido fundo debaixo da terra, o que o torna difícil de encontrar."
+   }
+  },
+  {
+   "apelido": "O wyvern broca negra das cavernas",
+   "base": "Espinas",
+   "classe": "Wyvern voador",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Meraginasu",
+   "resumo": "Wyvern voador negro coberto de espinhos dourados, com um chifre espiralado e uma cauda em clava, parente do Espinas na forma conhecida como Espécie Explosiva (Burst). Foi dado como extinto por muito tempo, conhecido só por fósseis, até ser redescoberto vivo nas cavernas profundas da Ilha da Maré. É cego: caça pelo ouvido apuradíssimo, localizando a presa pelo menor ruído.",
+   "secoes": {
+    "comportamento": "Ao identificar um som, ele se volta para a fonte e fixa o alvo: passa a atacar sem descanso quem faz mais barulho ou mais o fere, e raramente troca de alvo no meio da perseguição. O chifre funciona como uma broca para escavar a rocha e a cauda bate como um martelo pneumático.",
+    "curiosidades": "Usa o elemento Trevas, uma combinação de gelo e dragão produzida pelo próprio corpo e expelida sobretudo pela cauda, que também o impulsiona em arrancadas de grande velocidade. Por ser cego, bombas de flash não o afetam, e bombas sônicas também não o incomodam, pois a frequência do som não o atinge.",
+    "dieta": "A dieta é desconhecida: há tão pouca vida nas cavernas onde ele mora que as fontes admitem não saber do que ele se alimenta. O que se sabe é que ele ronda sem parar, ouvindo em busca de qualquer presa ou intruso.",
+    "habitat": "Vive nas cavernas subterrâneas mais profundas e escuras da Ilha da Maré (Tide Island), sem registros confirmados em nenhum outro lugar. A vida inteira na escuridão fez a visão regredir e a audição se tornar o sentido principal.",
+    "relacoes": "É uma Espécie Explosiva (Burst) do Espinas, seu parente mais próximo conhecido, do qual herdou os espinhos pelo corpo — mas trocou o veneno e o fogo por um elemento próprio. Antes da redescoberta, só era conhecido por fósseis antigos, e a notícia de que estava vivo reacendeu o interesse dos estudiosos pela espécie."
+   }
+  },
+  {
+   "apelido": "A raposa negra que muda de forma",
+   "classe": "Não classificado",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Mi Ru",
+   "resumo": "Wyvern enigmático quase todo preto, de orelhas longas e pontudas, presas na mandíbula inferior e pelo espesso nos ombros, parecido com o Dyuragaua. Produz cristais a partir dos fluidos do corpo e os usa como armadura e arma. Sua marca é mudar de forma, tamanho e estilo de luta, assumindo cinco formas alternativas além da original. A classificação oficial nunca foi revelada.",
+   "secoes": {
+    "comportamento": "É muito hostil, como vários wyverns quadrúpedes. Ao mudar de forma, altera também o jeito de lutar, ora mais rápido, ora mais pesado ou mais voltado a ataques à distância, com sopros de fogo e cristais. Cristais presos a uma presa drenam o fôlego dela e, se ficarem tempo demais, explodem.",
+    "curiosidades": "Cada forma tem cristais e olhos de cor própria: verde na de distância, vermelha na de força, azul na de velocidade, roxa na de cristal e branca na forma final. Na forma normal, ele é imune a elementos; nas outras, cada parte do corpo responde a um elemento diferente.",
+    "habitat": "Só foi encontrado no Nest Hole, sem registros confirmados em outros ambientes. Isso torna sua distribuição conhecida muito restrita e boa parte da ecologia ainda um mistério.",
+    "relacoes": "O parente mais próximo citado é o Dyuragaua, a quem ele se assemelha bastante. Hipótese: esse parentesco sugere que ele seja um Wyvern voador, mas a classificação oficial nunca foi confirmada antes do fim do Frontier."
+   }
+  },
+  {
+   "apelido": "O lobo explosivo solitário",
+   "classe": "Fera de presas",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Midogaron",
+   "resumo": "Fera de presas em forma de lobo gigante, de pelo preto e vermelho e juba carmesim. Ele é um Kamu Orugaron que perdeu a parceira, não encontrou outra e se mudou para ambientes vulcânicos, onde o corpo mudou drasticamente. Trocou o gelo pelo fogo e ganhou arranques de velocidade tão bruscos que parecem teleporte. Vive sozinho, ao contrário dos casais de Orugaron.",
+   "secoes": {
+    "comportamento": "É um lobo solitário e muito agressivo, que persegue um alvo escolhido com insistência. Move-se em explosões curtas de velocidade e cospe fogo, mas esse ritmo custa caro: o esforço drena sua energia depressa e ele precisa parar para recuperar o fôlego.",
+    "curiosidades": "A mudança troca até o elemento: onde o Kamu usa gelo, o Midogaron usa fogo. A força física também aumenta muito, e os arranques deixam para trás pelo e poeira quente no ponto de partida.",
+    "habitat": "Vive em regiões vulcânicas, onde o pelo avermelhado resiste bem ao calor e às chamas. Também há registros antigos dele em pântanos, herança do território dos Orugaron.",
+    "relacoes": "Nasce da perda: é um Kamu Orugaron viúvo que, sem nova parceira, se isolou no vulcão e se transformou. Hipótese: há relatos de Midogaron atacando casais de Kamu e Nono Orugaron, como se voltasse contra a vida que perdeu."
+   }
+  },
+  {
+   "apelido": "A loba branca do uivo",
+   "classe": "Fera de presas",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Nono Orugaron",
+   "resumo": "Fera de presas fêmea, de pelo branco, presas grandes e espinhos afiados ao longo das costas e da cauda. Forma par para a vida toda com o macho, o Kamu Orugaron, e os dois viajam e caçam juntos. É a metade rápida do casal, de ataques ágeis de perto. Seu uivo potentíssimo serve tanto para se comunicar com o parceiro quanto como arma.",
+   "secoes": {
+    "comportamento": "Caça em dupla com o Kamu Orugaron, usando velocidade e ataques curtos, enquanto ele bate mais pesado. Uiva repetidamente perto de cavernas, e a ressonância natural levaria o sinal ao parceiro distante. É territorial e muito protetora: se o Kamu se fere, ela se enfurece; se ele morre, uiva de desespero.",
+    "curiosidades": "Indivíduos mais velhos e fortes cobrem as pernas com uma armadura de gelo e disparam espinhos gelados das costas. Hipótese: isso viria de uma bolsa de gelo pouco desenvolvida, que só alguns aprendem a usar. Quando enfurecida, o pelo fofo das pernas, costas, cabeça e cauda avermelha.",
+    "habitat": "É nômade e percorre um território amplo com o parceiro, sendo vista sobretudo no Pântano e na Torre, e também em lugares como as Ruínas da Fortaleza. Não fica fixa num único ponto.",
+    "relacoes": "Seu par é o Kamu Orugaron, o macho cinzento; juntos, são o caso raro de fera de presas que vive e caça em casal, como Rathalos e Rathian entre os wyverns. Hipótese: como predadores de topo, disputariam espaço com Abiorugu, Khezu, Akura Jebia e até dragões anciãos, e caçar em dupla ajudaria a afastar rivais maiores."
+   }
+  },
+  {
+   "apelido": "A montanha vermelha de canhão de areia",
+   "classe": "Wyvern voador",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Odibatorasu",
+   "resumo": "Wyvern voador gigantesco e sem voo, de corpo vermelho com pontas creme e uma carapaça enorme nas costas, com uma estrutura que lembra um canhão. Lembra Akantor e Ukanlos no porte e no jeito de se mover. Engole grandes quantidades de areia e a dispara pela boca e pelas aberturas da carapaça. No deserto, é conhecido como uma espécie de torre vermelha viva.",
+   "secoes": {
+    "comportamento": "Fora o descanso enterrado na duna, pouco se sabe do seu dia a dia, além de ser agressivo com quem entra no território dele. Manipula a areia com o rugido, a ponto de provocar explosões de areia ao se enfurecer, e usa a força bruta típica de monstros do seu tamanho.",
+    "curiosidades": "Os indivíduos são poucos e quase tudo nele continua mistério, segundo a descrição do jogo. Um livro antigo já falava de um parente do Ukanlos chamado de Terceiro Deus, que viveria num deserto, o que combina com ele.",
+    "dieta": "É extremamente voraz: a descrição do jogo diz que ele devora sem distinção os minerais e os seres vivos ao redor. Já foi mostrado caçando um Akura Vashimu e fazendo manadas de Apceros e bandos de Genprey fugirem em debandada.",
+    "habitat": "Habita o Deserto, onde escava a areia com facilidade apesar do tamanho. Em repouso, cobre-se com uma grande duna e some na paisagem.",
+    "relacoes": "É parente próximo de Akantor e Ukanlos, os wyverns sem voo das montanhas e do gelo, sendo a versão do deserto dessa família. No seu ambiente, funciona como predador dominante, inclusive sobre outros monstros grandes como o Akura Vashimu."
+   }
+  },
+  {
+   "apelido": "O wyvern que engole tudo",
+   "classe": "Wyvern voador",
+   "jogos": [
+    "frontier"
+   ],
+   "nome": "Pariapuria",
+   "resumo": "Wyvern voador quadrúpede e anfíbio, marrom-escuro de barriga branca, com seis nadadeiras vermelhas na cabeça, língua azul comprida e membranas coloridas nas asas. É um glutão famoso: come sem parar qualquer coisa ao alcance e, quando exagera, vomita. Apesar da fome sem fim, é exigente com o tipo de carne que quer em cada momento. As asas atrofiadas não o sustentam em voo de verdade.",
+   "secoes": {
+    "comportamento": "Passa o tempo comendo; de barriga cheia, anda gemendo e ignorando os caçadores até digerir. Se for atacado nesse estado, não consegue digerir e usa o conteúdo do estômago como arma, vomitando sobre os oponentes. Curiosamente, ele não tem um estado de fúria como a maioria dos monstros.",
+    "curiosidades": "Não pode ser envenenado, paralisado nem posto para dormir. Hipótese: a imunidade viria de comer tanta coisa tóxica ao longo da vida. No vômito já apareceram partes de outros monstros e até de outros Pariapuria, o que levanta a suspeita de canibalismo.",
+    "dieta": "Engole qualquer carne e uma multidão de objetos, de modo que o estômago costuma guardar itens estranhos e valiosos, que é o motivo de muita gente caçá-lo. A cor da baba indica a carne que ele deseja na hora; se recebe a certa, come e fica manso por um tempo, e se recebe a errada, se enfurece e se debate.",
+    "habitat": "É encontrado principalmente no Desfiladeiro (Gorge), nas Terras Altas (Highland), nas áreas baixas e cheias de lagos, e na Ilha da Maré (Tide Island). As nadadeiras e a cauda longa combinam com esses ambientes úmidos."
    }
   }
  ],
