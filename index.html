@@ -2869,7 +2869,7 @@ function ecoFichaHtml(m){
   +'<div><span class="eco-apelido">'+ecoEsc(m.apelido||'')+'</span> · '+ecoEsc(m.classe||'')+'</div>'
   +((m.jogos&&m.jogos.length)?'<div class="hint">Aparece em:</div><div class="eco-jogos">'+m.jogos.map(function(g){return '<span class="eco-jogo">'+ecoEsc(ECO_JOGO_NOME[g]||g)+'</span>';}).join('')+'</div>':'')
   +(m.base?'<p class="hint">Variante/subespécie de <button type="button" class="eq-wname" data-eco-abrir="'+ecoEsc(m.base)+'">'+ecoEsc(m.base)+'</button> — esta ficha foca no que muda na ecologia dela.</p>':'')
-  +((m.variantes&&m.variantes.length)?'<p class="hint">Variantes com ficha própria: '+m.variantes.map(function(v){return '<button type="button" class="eq-wname" data-eco-abrir="'+ecoEsc(v)+'">'+ecoEsc(v)+'</button>';}).join(' · ')+'</p>':'')
+  +((m.variantes&&m.variantes.length)?'<p class="hint">Variantes com ficha própria: '+m.variantes.map(function(v){return '<button type="button" class="eq-wname" style="margin-left:4px" data-eco-abrir="'+ecoEsc(v)+'">'+ecoEsc(v)+'</button>';}).join(' · ')+'</p>':'')
   +'<img class="eco-sombra" loading="lazy" src="data/sombras/'+ecoSlug(m.nome)+'.png" alt="Sombra do corpo inteiro de '+ecoEsc(m.nome)+'" onerror="this.style.display=\'none\'">'
   +'<p><strong>'+ecoEsc(m.resumo||'')+'</strong></p>';
  ECO_SECOES.forEach(function(sec){
